@@ -181,6 +181,300 @@ export const STORIES: Story[] = [
 
 
   {
+    id: "ntk-martine-moise-depot-pieces-bed-ouest-1-2026-11-28",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:50:00-05:00",
+    headline: {
+      ht: "Martine Moïse depoze dosye kandidati li pou prezidans lan nan BED Lwès 1",
+      fr: "Martine Moïse a déposé ses pièces de candidature à la présidence au BED de l'Ouest 1",
+    },
+    teaser: {
+      ht: "Li te rantre nan peyi a pa Okap 25 novanm. Vandredi, li te pase DCPJ an premye pou sètifika polis li, dapre Vant Bèf Info.",
+      fr: "Rentrée au pays par le Cap-Haïtien le 25 novembre, elle est d'abord passée vendredi à la DCPJ pour son certificat de police, selon Vant Bèf Info.",
+    },
+    brief: {
+      ht: "Martine Moïse, vèv prezidan Jovenel Moïse yo te asasinen an 2021, depoze vandredi 27 novanm 2026 pyès kandidati li pou prezidans lan nan Biwo elektoral depatmantal (BED) Lwès 1, anba banyè Gwoupman Angaje pou Demokrasi (GAD), dapre Le Nouvelliste ak Vant Bèf Info.",
+      fr: "Martine Moïse, veuve du président Jovenel Moïse assassiné en 2021, a déposé vendredi 27 novembre 2026 les pièces de sa candidature à la présidence au Bureau électoral départemental (BED) de l'Ouest 1, sous la bannière du Gwoupman Angaje pou Demokrasi (GAD), rapportent Le Nouvelliste et Vant Bèf Info.",
+    },
+    body: {
+      ht: "Martine Moïse te enskri sou entènèt 15 novanm 2026 anba banyè GAD, epi li te retounen nan peyi a 25 novanm pou l depoze pyès dekrè elektoral la mande yo, Le Nouvelliste ekri. Se pa Okap li te antre.\n\nVandredi 27 novanm, li te kite Okap pou Pòtoprens. Dapre Vant Bèf Info, li te pase an premye nan Direksyon santral polis jidisyè a (DCPJ) pou l mande sètifika polis li, anvan l al depoze dosye a nan BED Lwès 1, vè 3 è nan apremidi. Le Nouvelliste pale de yon ti gwoup patizan ki te resevwa l lè l rive Pòtoprens, alòske Vant Bèf Info dekri yon gwo rasanbleman devan BED la, kote moun t ap rele « Jistis pou Jovenel Moïse! ».\n\nDepo a fèt twa jou anvan dat limit 30 novanm Konsèy elektoral la kenbe pou kandida prezidansyèl ak lejislatif yo. Twa jou anvan dat limit lan, 22 sou 33 kandida te deja konplete fòmalite sa a, dapre Le Nouvelliste.",
+      fr: "Martine Moïse s'était inscrite en ligne le 15 novembre 2026 sous la bannière du GAD, puis elle est rentrée au pays le 25 novembre pour déposer les pièces exigées par le décret électoral, écrit Le Nouvelliste. Elle est arrivée par le Cap-Haïtien.\n\nVendredi 27 novembre, elle a rejoint Port-au-Prince depuis le Cap. D'après Vant Bèf Info, elle s'est d'abord rendue à la Direction centrale de la police judiciaire (DCPJ) pour demander son certificat de police, avant de déposer son dossier au BED de l'Ouest 1, vers 15 heures. Le Nouvelliste évoque un petit groupe de partisans venus l'accueillir à son arrivée à Port-au-Prince, alors que Vant Bèf Info décrit un important rassemblement devant le BED, où la foule scandait « Jistis pou Jovenel Moïse ! ».\n\nCe dépôt intervient à trois jours de la date butoir du 30 novembre, que le Conseil électoral maintient pour les candidatures à la présidence et aux législatives. À ce moment-là, 22 des 33 candidats avaient déjà accompli cette formalité, selon Le Nouvelliste.",
+    },
+    sources: ["Le Nouvelliste","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274371/martine-moise-submits-her-documents-for-the-2027-presidential-election" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/martine-moise-cinq-ans-apres-le-crime-du-7-juillet-le-retour-dune-femme-toujours-en-quete-de-justice/" },
+    ],
+  },
+
+  {
+    id: "ntk-jamaique-chang-gangsters-haitiens-barbecue-2026-11-28",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:48:00-05:00",
+    headline: {
+      ht: "Jamayik: plis pase yon douzèn gangstè ayisyen vize zile a, dapre minis Horace Chang; Barbecue pa jwenn",
+      fr: "Jamaïque : plus d'une douzaine de gangsters haïtiens visent l'île, selon le ministre Horace Chang; Barbecue reste introuvable",
+    },
+    teaser: {
+      ht: "Lapolis jamayiken fouye Old Harbour apre yo te di Jimmy Chérizier te la, men li pa jwenn li. Li pa ka konfime tou prezans moun ame nan St Thomas.",
+      fr: "La police jamaïcaine a fouillé Old Harbour après des signalements sur Jimmy Chérizier, sans le trouver. Elle n'a pas pu confirmer non plus la présence d'hommes armés à St Thomas.",
+    },
+    brief: {
+      ht: "Minis Sekirite nasyonal Jamayik la, Horace Chang, di vandredi 27 novanm 2026 plis pase yon douzèn gangstè k ap chèche kite Pòtoprens idantifye Jamayik kòm yon kote yo ta ka ale, The Gleaner rapòte. « Nou p ap ka entèsepte yo tout », li di.",
+      fr: "Le ministre jamaïcain de la Sécurité nationale, Horace Chang, a affirmé vendredi 27 novembre 2026 que plus d'une douzaine de gangsters cherchant à fuir Port-au-Prince ont identifié la Jamaïque comme destination possible, rapporte The Gleaner. « Nous ne pourrons pas tous les intercepter », a-t-il dit.",
+    },
+    body: {
+      ht: "Horace Chang, ki se vis-premye minis tou, te pale vandredi nan reouvèti estasyon polis Newmarket, nan St Elizabeth, dapre The Gleaner. Li di eleman kriminèl ayisyen yo ap chèche kontak ak moun nan Jamayik, e fòs sekirite yo, malgre plis siveyans, p ap ka bloke tout moun k ap debake san otorizasyon. Li fè diferans ant moun k ap kouri kite kriz la ann Ayiti ak kriminèl k ap kouri pou lalwa.\n\nKòmansman semèn nan, Jamaica Constabulary Force (JCF) te anonse li t ap mennen ankèt sou mesaj sou rezo sosyal ki di gen manm gang ayisyen ame ki kache nan rakbwa Amity Hall, nan St Thomas. Lapolis di li pa t ka verifye enfòmasyon sa yo. Rimè sa yo te deja simen panik e dezòganize komès nan kèk zòn St Thomas 19 novanm, dapre Jamaica Observer.\n\nJCF di tou enfòmasyon ki di Jimmy Chérizier, alyas « Barbecue », chèf alyans gang Viv Ansanm nan, te Old Harbour, nan St Catherine, te lakoz rechèch kowòdone touswit. Yo pa jwenn li. Depi kòmansman 2026, operasyon jwenti yo entèsepte 148 Ayisyen nan 22 ka, toujou dapre JCF.\n\nLapolis jamayiken mande popilasyon an rete kalm epi pa pataje enfòmasyon ki pa verifye ki ka simen panik oswa pouse moun atake migran yo. Le Quotidien 509 ak Vant Bèf Info relè nouvèl la ann Ayiti.",
+      fr: "Horace Chang, également vice-Premier ministre, s'exprimait vendredi lors de la réouverture du poste de police de Newmarket, à St Elizabeth, selon The Gleaner. Il a affirmé que des éléments criminels haïtiens cherchent à nouer des contacts en Jamaïque et que les forces de sécurité, malgré une surveillance renforcée, ne pourront pas stopper toutes les arrivées non autorisées. Il a distingué les personnes qui fuient la crise en Haïti des criminels qui cherchent à échapper à la justice.\n\nEn début de semaine, la Jamaica Constabulary Force (JCF) a annoncé enquêter sur des messages diffusés sur les réseaux sociaux selon lesquels des membres armés de gangs haïtiens se cacheraient dans des zones boisées d'Amity Hall, à St Thomas. La police a dit ne pas pouvoir vérifier ces informations. Ces rumeurs avaient déjà semé la panique et perturbé le commerce dans une partie de St Thomas le 19 novembre, rapporte le Jamaica Observer.\n\nLa JCF a aussi indiqué que des signalements plaçant Jimmy Chérizier, dit « Barbecue », chef de l'alliance de gangs Viv Ansanm, à Old Harbour, dans la paroisse de St Catherine, ont déclenché des recherches coordonnées. Il n'a pas été retrouvé. Depuis le début de 2026, les opérations conjointes ont permis d'intercepter 148 Haïtiens lors de 22 incidents, toujours selon la JCF.\n\nLa police jamaïcaine demande au public de rester calme et de ne pas relayer d'informations non vérifiées qui pourraient semer la panique ou attiser l'hostilité envers les migrants. En Haïti, Le Quotidien 509 et Vant Bèf Info ont relayé l'information.",
+    },
+    sources: ["The Gleaner","Jamaica Observer","Le Quotidien 509","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "The Gleaner, déclarations de Horace Chang", url: "https://jamaica-gleaner.com/article/news/20261128/we-cant-intercept-them-all-chang-warns-haitian-gangsters-eyeing-jamaica-gaps" },
+      { name: "The Gleaner, communiqué de la JCF", url: "https://jamaica-gleaner.com/article/news/20261125/jcf-probing-claims-armed-haitian-gang-members-st-thomas-warns-against-sharing" },
+      { name: "Jamaica Observer", url: "https://www.jamaicaobserver.com/2026/11/25/jcf-probing-reports-haitian-gang-leaders-st-thomas-old-harbour/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-banditisme-jimmy-cherizier-barbecue-aurait-ete-apercu-en-jamaique/" },
+    ],
+  },
+
+  {
+    id: "qh-cassation-annule-jugement-yonyon-nouveau-proces-2026-11-28",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:46:00-05:00",
+    headline: {
+      ht: "Ka Yonyon: Kou kasasyon anile jijman an epi li bay lòd pou yon nouvo pwosè nan Pòtoprens",
+      fr: "Affaire Yonyon : la Cour de cassation annule le jugement et ordonne un nouveau procès à Port-au-Prince",
+    },
+    teaser: {
+      ht: "Chèf 400 Mawozo a te deja kondane ann Etazini, an desanm 2025, a prizon a vi pou kidnapin 17 misyonè.",
+      fr: "Le chef de 400 Mawozo a déjà été condamné aux États-Unis, en décembre 2025, à la prison à vie pour l'enlèvement de 17 missionnaires.",
+    },
+    brief: {
+      ht: "Kou kasasyon an anile jijman ki te kondane Germine Joly, alyas « Yonyon », chèf gang 400 Mawozo, epi li bay lòd pou yo jije l ankò devan tribinal premye enstans Pòtoprens, Le Nouvelliste rapòte vandredi 27 novanm 2026.",
+      fr: "La Cour de cassation a annulé le jugement qui condamnait Germine Joly, dit « Yonyon », chef du gang 400 Mawozo, et ordonné qu'il soit rejugé devant le tribunal de première instance de Port-au-Prince, rapporte Le Nouvelliste vendredi 27 novembre 2026.",
+    },
+    body: {
+      ht: "Desizyon an soti pandan Germine Joly ap peye yon lòt kondanasyon ann Etazini. 3 desanm 2025, yon tribinal federal nan distri Columbia te kondane l a prizon a vi, san posiblite libète kondisyonèl, paske li te òganize kidnapin 17 misyonè, ladan yo 16 sitwayen ameriken ak yon tibebe, Le Nouvelliste raple.\n\nPati atik Le Nouvelliste ki louvri pou tout moun nan pa bay rezon Kou a te genyen pou l anile jijman an, ni dat desizyon an. Lòt medya tankou MAXImini ak ETV te relè nouvèl la jou a menm.",
+      fr: "La décision tombe alors que Germine Joly purge déjà une autre peine aux États-Unis. Le 3 décembre 2025, un tribunal fédéral du district de Columbia l'a condamné à la prison à vie, sans possibilité de libération conditionnelle, pour avoir orchestré l'enlèvement de 17 missionnaires, dont 16 citoyens américains et un bébé, rappelle Le Nouvelliste.\n\nLa partie de l'article du Nouvelliste en accès libre ne donne ni les motifs retenus par la Cour pour annuler le jugement, ni la date de l'arrêt. MAXImini et ETV ont aussi relayé la décision le jour même.",
+    },
+    sources: ["Le Nouvelliste","MAXImini","ETV"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274345/affaire-germine-joly-dit-yonyon-la-cour-de-cassation-annule-le-jugement-et-ordonne-un-nouveau-proces" },
+      { name: "MAXImini", url: "https://www.maximini.com/haiti/la-cour-de-cassation-annule-le-jugement-de-yonyon-et-ordonne-un-nouveau-proces-56702" },
+    ],
+  },
+
+  {
+    id: "qh-sheinbaum-intervention-salvador-tres-discutable-2026-11-28",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:44:00-05:00",
+    headline: {
+      ht: "Sheinbaum jije entèvansyon Salvador ann Ayiti a « trè diskitab » epi li montre wòl Etazini nan listwa",
+      fr: "Sheinbaum juge « très discutable » l'intervention du Salvador en Haïti et pointe le rôle historique des États-Unis",
+    },
+    teaser: {
+      ht: "Prezidan meksiken an di li pa konnen kijan Salvador rive ann Ayiti. Li pwomèt l ap retounen sou sa ak minis Afè etranjè li.",
+      fr: "La présidente mexicaine a dit ne pas savoir comment le Salvador est arrivé en Haïti. Elle promet d'y revenir avec son ministre des Affaires étrangères.",
+    },
+    brief: {
+      ht: "Prezidan Meksik la, Claudia Sheinbaum, di vandredi 27 novanm 2026 entèvansyon gouvènman Nayib Bukele ann Ayiti a « trè diskitab », pandan konferans pou laprès li fè chak maten, dapre El Universal ak Infobae.",
+      fr: "La présidente du Mexique, Claudia Sheinbaum, a qualifié vendredi 27 novembre 2026 de « très discutable » l'intervention du gouvernement de Nayib Bukele en Haïti, lors de sa conférence de presse matinale, rapportent El Universal et Infobae.",
+    },
+    body: {
+      ht: "« Ayiti gen yon pwoblèm ki grav anpil, ki soti tou nan entèvansyon Etazini ann Ayiti nan listwa, sa ki fini pa bay yon gwo pwoblèm kriminalite ak yon Leta ki pa ka fonksyone », Sheinbaum di, dapre El Universal. Li di tou Salvador « sèvi ak taktik ou konnen nou te kritike » nan tan pase, san l pa di ki taktik.\n\n« Mwen pa konnen egzakteman kijan gouvènman Salvador la rive ann Ayiti », li ajoute, dapre El Heraldo de México. Li pwopoze pou l retounen sou sijè a yon lòt jou ak minis Afè etranjè li, Roberto Velasco.\n\nSòlda salvadoryen yo ap rete ann Ayiti jiska oktòb 2027, apre Asanble lejislatif Salvador te bay otorizasyon pou pwolonje patisipasyon peyi a pou 12 mwa, Infobae ak El Diario de Hoy raple. Rezo Nòdwès relè deklarasyon yo ann Ayiti.",
+      fr: "« Haïti a un problème très grave, provoqué historiquement aussi par l'intervention des États-Unis en Haïti, qui a fini par créer un grave problème de délinquance et un État qui ne fonctionne pas », a déclaré Claudia Sheinbaum, selon El Universal. Elle a ajouté que le Salvador « utilise des tactiques que, vous le savez, nous avons critiquées en leur temps », sans préciser lesquelles.\n\n« Je ne sais pas exactement comment le gouvernement du Salvador est arrivé en Haïti », a-t-elle reconnu, d'après El Heraldo de México. Elle a proposé de revenir sur le sujet un autre jour avec son ministre des Affaires étrangères, Roberto Velasco.\n\nLes soldats salvadoriens doivent rester en Haïti jusqu'en octobre 2027, après l'autorisation donnée par l'Assemblée législative du Salvador de prolonger de 12 mois la participation du pays, rappellent Infobae et El Diario de Hoy. Rezo Nòdwès a relayé ces déclarations en Haïti.",
+    },
+    sources: ["El Universal","Infobae","El Heraldo de México","El Diario de Hoy","Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "El Universal", url: "https://www.eluniversal.com.mx/nacion/sheinbaum-cuestiona-intervencion-de-el-salvador-en-haiti-la-califica-como-muy-discutible/" },
+      { name: "Infobae", url: "https://www.infobae.com/mexico/2026/11/27/intervencion-de-el-salvador-en-haiti-es-muy-discutible-sheinbaum-liga-a-eeuu-con-un-problema-muy-grave-en-el-pais-caribeno/" },
+      { name: "El Heraldo de México", url: "https://heraldodemexico.com.mx/nacional/2026/11/27/muy-discutible-ataque-de-el-salvador-en-haiti-claudia-sheinbaum-2924548.html" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/11/haiti-la-presidente-du-mexique-juge-tres-discutable-lintervention-militaire-de-bukele-et-pointe-la-responsabilite-historique-des-etats-unis-dans-la-crise-haitienne/" },
+    ],
+  },
+
+  {
+    id: "qh-cep-30-novembre-claude-joseph-renois-dgi-2026-11-28",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:42:00-05:00",
+    headline: {
+      ht: "Kandidati: CEP kenbe 30 novanm, Claude Joseph ak Clarens Renois depoze pyès yo",
+      fr: "Candidatures : le CEP maintient le 30 novembre, Claude Joseph et Clarens Renois déposent leurs pièces",
+    },
+    teaser: {
+      ht: "DGI ap louvri biwo li yo samdi ak dimanch pou kandida yo ka jwenn dokiman fiskal yo.",
+      fr: "La DGI ouvre ses bureaux samedi et dimanche pour délivrer leurs documents fiscaux aux candidats.",
+    },
+    brief: {
+      ht: "Malgre plent pati ak kandida sou reta pou jwenn dokiman, Konsèy elektoral pwovizwa a refize pou kounye a bay plis tan: dat limit pou depoze pyès kandida prezidansyèl ak lejislatif yo rete 30 novanm, Le Nouvelliste ekri.",
+      fr: "Malgré les plaintes de partis et de candidats sur les retards dans la délivrance de documents, le Conseil électoral provisoire refuse pour l'instant d'accorder un délai : la date butoir du dépôt des pièces pour la présidence et les législatives reste le 30 novembre, écrit Le Nouvelliste.",
+    },
+    body: {
+      ht: "Twa jou anvan dat limit lan, 22 sou 33 kandida te deja depoze pyès yo, Le Nouvelliste aprann.\n\nVandredi 27 novanm, ansyen premye minis Claude Joseph depoze dosye li nan BED Lwès 1 anba banyè pati Engagés pour le développement (EDE), ak yon gwoup patizan, dapre Le Quotidien 509. Le Nouvelliste ekri li prezante tèt li kòm kandida chanjman an e li vle reekilibre relasyon ant Ayiti ak Repiblik dominikèn. Kowòdonatè pati UNIR/Haïti a, Clarens Renois, depoze pa l menm jou a, san foul. « Mwen pa menm konnen si yo pral aksepte kandidati m », li di. Li mande CEP la veye dosye yo byen pou moun ki pa ranpli kondisyon yo pa rive sou pouvwa.\n\nPou ede kandida yo, Direksyon jeneral enpo (DGI) ap louvri biwo li yo toupatou nan peyi a samdi 28 novanm, de 8 è 30 rive 3 è, ak dimanch 29 novanm, de 8 è 30 rive midi, dapre yon avi Juno7 relè. Direksyon gwo kontribyab yo (DGC), Direksyon mwayen kontribyab yo (DMC) ak Direksyon òganis ak antrepriz egzonere yo (DOEE) p ap louvri.",
+      fr: "À trois jours de l'échéance, 22 des 33 candidats avaient déjà déposé leurs pièces, a appris Le Nouvelliste.\n\nVendredi 27 novembre, l'ancien Premier ministre Claude Joseph a déposé son dossier au BED de l'Ouest 1 sous la bannière d'Engagés pour le développement (EDE), entouré de partisans, rapporte Le Quotidien 509. Le Nouvelliste écrit qu'il se présente comme le candidat du changement et veut rééquilibrer les relations entre Haïti et la République dominicaine. Le coordonnateur national d'UNIR/Haïti, Clarens Renois, a déposé le sien le même jour, sans foule. « Je ne sais même pas si ma candidature sera agréée », a-t-il dit, en appelant le CEP à bien examiner les dossiers pour barrer la route à ceux qui ne remplissent pas les conditions.\n\nPour aider les candidats, la Direction générale des impôts (DGI) ouvre exceptionnellement ses bureaux dans tout le pays samedi 28 novembre, de 8 h 30 à 15 h, et dimanche 29 novembre, de 8 h 30 à midi, selon un avis relayé par Juno7. La Direction des grands contribuables (DGC), la Direction des moyens contribuables (DMC) et la Direction des organismes et entreprises exonérés (DOEE) restent fermées.",
+    },
+    sources: ["Le Nouvelliste","Le Quotidien 509","Juno7"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274364/late-documents-anxious-candidates-registrations-end" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/presidentielle-clarens-renois-et-claude-joseph-deposent-leurs-pieces-au-bed-de-louest-1/" },
+      { name: "Juno7", url: "https://www.juno7.ht/bureaux-dgi-ouverture-28-29-novembre-2026/" },
+    ],
+  },
+
+  {
+    id: "qh-alternative-depart-fils-aime-consultations-2026-11-28",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:40:00-05:00",
+    headline: {
+      ht: "L'Alternative mande Fils-Aimé ale « san kondisyon » epi li anonse konsiltasyon pou yon nouvo gouvènman",
+      fr: "L'Alternative réclame le départ « inconditionnel » de Fils-Aimé et annonce des consultations pour un nouveau gouvernement",
+    },
+    teaser: {
+      ht: "Regwoupman an site deklarasyon Olmo Fils-Aimé sou lyen yo di PM nan genyen ak gang, men nòt la pa bay okenn prèv, Rezo Nòdwès note.",
+      fr: "Le regroupement cite les déclarations d'Olmo Fils-Aimé sur des liens présumés du Premier ministre avec des gangs, mais la note n'apporte aucune preuve, relève Rezo Nòdwès.",
+    },
+    brief: {
+      ht: "L'Alternative, yon regwoupman pati politik ak òganizasyon, mande nan yon nòt pou laprès vandredi 27 novanm 2026 pou Premye minis Alix Didier Fils-Aimé ale « san kondisyon », epi li anonse konsiltasyon ijan pou fòme yon nouvo gouvènman, Rezo Nòdwès rapòte.",
+      fr: "L'Alternative, regroupement de partis et d'organisations politiques, a réclamé vendredi 27 novembre 2026, dans une note de presse, le départ « inconditionnel » du Premier ministre Alix Didier Fils-Aimé et annoncé des consultations urgentes pour former un nouveau gouvernement, rapporte Rezo Nòdwès.",
+    },
+    body: {
+      ht: "Nòt la pale de deklarasyon Olmo Fils-Aimé, yo prezante kòm frè Premye minis la, sou lyen yo sipoze li genyen ak katèl gang ame. Rezo Nòdwès presize nòt la pa bay okenn eleman ki pwouve akizasyon sa yo.\n\nL'Alternative di li vle yon gouvènman ki ka redrese tranzisyon an, repare tò viktim ensekirite yo sibi epi mennen pwosesis elektoral la jous nan bout san patipri. Regwoupman an salye fòs nasyonal ak entènasyonal k ap goumen kont gang yo, li voye kondoleyans pou sòlda salvadoryen ki mouri yo, li remèsye prezidan Nayib Bukele, epi li mande popilasyon an mobilize plis toupatou nan peyi a.\n\nNòt la siyen pa reprezantan plizyè estrikti, pami yo Chimen Delivrans, Concertation Nationale, Table Alternative et alliés, Initiative du 24 Avril 2024 ak Faisceau Démocratique Haïtien. Apèl la tonbe alavèy mobilizasyon yo anonse pou dimanch 29 novanm, tankou mach Gonayiv la.",
+      fr: "La note évoque des déclarations d'Olmo Fils-Aimé, présenté comme le frère du Premier ministre, sur des liens présumés de ce dernier avec des cartels de gangs armés. Rezo Nòdwès précise que la note ne fournit aucun élément permettant d'établir ces allégations.\n\nL'Alternative dit vouloir un gouvernement capable de redresser la transition, de réparer les préjudices subis par les victimes de l'insécurité et de mener le processus électoral à terme en toute impartialité. Le regroupement salue les forces nationales et internationales engagées contre les gangs, présente ses condoléances pour les militaires salvadoriens décédés, remercie le président Nayib Bukele et appelle la population à intensifier la mobilisation dans tout le pays.\n\nLa note est signée par des représentants de plusieurs structures, dont Chimen Delivrans, Concertation Nationale, Table Alternative et alliés, l'Initiative du 24 Avril 2024 et le Faisceau Démocratique Haïtien. Cet appel arrive à la veille des mobilisations annoncées pour le dimanche 29 novembre, dont une marche aux Gonaïves.",
+    },
+    sources: ["Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/11/haiti-lalternative-reclame-le-depart-de-fils-aime-et-annonce-des-consultations-pour-un-nouveau-gouvernement/" },
+    ],
+  },
+
+  {
+    id: "qh-frg-bangladesh-cote-ivoire-renforts-2026-11-28",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:38:00-05:00",
+    headline: {
+      ht: "FRG: Bangladèch ak Kòt Divwa ap voye ranfò, dapre pòtpawòl Igor Rugwiza",
+      fr: "FRG : le Bangladesh et la Côte d'Ivoire attendus en renfort, selon le porte-parole Igor Rugwiza",
+    },
+    teaser: {
+      ht: "Fòs la vle rive prèske mwatye efektif yo otorize l nan semèn k ap vini yo. Total la ta dwe 5500 polisye ak militè.",
+      fr: "La force vise près de la moitié de ses effectifs autorisés dans les prochaines semaines, sur 5500 policiers et militaires prévus.",
+    },
+    brief: {
+      ht: "Pòtpawòl Fòs represyon gang yo (FRG), Igor Rugwiza, di Bangladèch ak Kòt Divwa pami kontenjan yo tann pou ranfòse fòs la, nan emisyon Panel Magik sou Magik 9 mèkredi 25 novanm 2026, Vant Bèf Info rapòte.",
+      fr: "Le porte-parole de la Force de répression des gangs (FRG), Igor Rugwiza, a indiqué que le Bangladesh et la Côte d'Ivoire figurent parmi les contingents attendus en renfort, lors de l'émission Panel Magik sur Magik 9 mercredi 25 novembre 2026, rapporte Vant Bèf Info.",
+    },
+    body: {
+      ht: "Dapre Igor Rugwiza, FRG deja resevwa plizyè ranfò an moun ak materyèl depi deplwaman an kòmanse, e li ka mennen operasyon an menm tan nan plizyè depatman. Objektif imedya a se rive prèske mwatye efektif yo otorize nan semèn k ap vini yo. Alafen, fòs la dwe genyen 5500 polisye ak militè.\n\nAnbasadè Lafrans lan, Gautier Lekens, te deja di 22 novanm yo t ap tann kontenjan ivwaryen yo nan mwa desanm. Bò pa l, PNH ap planifye senk baz operasyonèl avanse nan Kenscoff, Tabarre, Arcahaie, Gressier ak Pòtoprens, Vant Bèf Info raple.",
+      fr: "Selon Igor Rugwiza, la FRG a déjà reçu plusieurs renforts humains et matériels depuis le début du déploiement, et elle peut désormais mener des opérations simultanées dans plusieurs départements. L'objectif immédiat est d'atteindre près de la moitié des effectifs autorisés dans les prochaines semaines. À terme, la force doit réunir 5500 policiers et militaires.\n\nL'ambassadeur de France, Gautier Lekens, avait déjà indiqué le 22 novembre que des contingents ivoiriens étaient attendus en décembre. De son côté, la PNH prévoit cinq bases opérationnelles avancées à Kenscoff, Tabarre, Arcahaie, Gressier et Port-au-Prince, rappelle Vant Bèf Info.",
+    },
+    sources: ["Vant Bèf Info","Magik 9"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-le-bangladesh-et-la-cote-divoire-attendus-en-renfort-au-sein-de-la-frg/" },
+    ],
+  },
+
+  {
+    id: "qh-starlink-ile-a-vache-13-ecoles-internet-2026-11-28",
+    tier: "quick-hit",
+    topic: "tech",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:36:00-05:00",
+    headline: {
+      ht: "Lilavach: 13 lekòl jwenn entènèt Starlink gratis pou yon ane",
+      fr: "Île-à-Vache : 13 écoles reçoivent un an d'internet Starlink gratuit",
+    },
+    teaser: {
+      ht: "Apre ane gratis la, koneksyon an ap koute 300 dola pa ane. Senk lòt lekòl sou zile a dwe antre nan pwojè a.",
+      fr: "Après l'année gratuite, la connexion coûtera 300 dollars par an. Cinq autres écoles de l'île doivent rejoindre le projet.",
+    },
+    brief: {
+      ht: "Treize sou dizuit lekòl Lilavach yo, nan Sid, jwenn yon ane koneksyon entènèt gratis gras a Starlink, filyal SpaceX, AyiboPost rapòte. Se òganizasyon Flying High 4 Haiti, Fondasyon EDEM ak 121 Consulting Group ki pote pwojè a.",
+      fr: "Treize des dix-huit écoles de l'Île-à-Vache, dans le Sud, bénéficient d'une année de connexion internet gratuite grâce à Starlink, filiale de SpaceX, rapporte AyiboPost. Le projet est porté par Flying High 4 Haiti, la Fondation EDEM et 121 Consulting Group.",
+    },
+    body: {
+      ht: "Dapre responsab twa òganizasyon yo, senk lòt lekòl sou zile a ap antre nan pwojè a, e koneksyon an ap koute 300 dola ameriken pa ane apre peryòd gratis la, AyiboPost ekri. 121 Consulting Group bay 6000 dola pou ekipman solè, paske pifò lekòl sou zile a pa gen kouran. « San enèji, pwojè a pa t ap ka mache », PDG konpayi an, Christian Tribie, di AyiboPost.\n\nFlying High 4 Haiti, yon òganizasyon ameriken, planifye tou pou l bay òdinatè pòtab ak pwojektè, epi fòme pwofesè yo. Nan lekòl Sen-Antwàn-de-Padou, yon pwofesè ki baze Pòtoprens deja bay kou filozofi li gras a koneksyon an, Le Quotidien 509 note. Dapre AyiboPost, 48 % popilasyon ayisyen an gen aksè a entènèt, kont 91 % nan Repiblik dominikèn.",
+      fr: "Selon les responsables des trois organisations, cinq autres écoles de l'île vont rejoindre le projet, et la connexion coûtera 300 dollars américains par an après la période gratuite, écrit AyiboPost. 121 Consulting Group a donné 6000 dollars pour les équipements solaires, la plupart des écoles de l'île n'ayant pas d'électricité. « Sans énergie, le projet n'aurait pas été viable », a expliqué à AyiboPost son PDG, Christian Tribie.\n\nFlying High 4 Haiti, une organisation américaine, prévoit aussi de fournir des ordinateurs portables et des projecteurs et de former les enseignants. À l'école Saint-Antoine-de-Padoue, un professeur basé à Port-au-Prince donne déjà son cours de philosophie grâce à la connexion, note Le Quotidien 509. D'après AyiboPost, 48 % de la population haïtienne a accès à internet, contre 91 % en République dominicaine.",
+    },
+    sources: ["AyiboPost","Le Quotidien 509","Amitié FM"],
+    sourceLinks: [
+      { name: "AyiboPost", url: "https://backoffice.ayibopost.com/elon-musk-offre-une-annee-dinternet-gratuit-a-des-ecoles-dhaiti/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/actualite-tech-cyber-haiti-monde-27-novembre-2026/" },
+      { name: "Flying High 4 Haiti", url: "https://flyinghigh4haiti.org/internet-in-the-schools-of-ile-a-vache/" },
+    ],
+  },
+
+  {
+    id: "qh-saint-soleil-malraux-quai-branly-2026-11-28",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:32:00-05:00",
+    headline: {
+      ht: "Pari: mize quai Branly resevwa yon rankont sou Saint-Soleil ak André Malraux",
+      fr: "Paris : le musée du quai Branly a accueilli une rencontre sur Saint-Soleil et André Malraux",
+    },
+    teaser: {
+      ht: "Asosyasyon Bohio Ayiti te òganize l 19 novanm, pou 50 an lanmò ekriven fransè a, ki te ekri sou pent Saint-Soleil yo.",
+      fr: "L'Association Bohio Ayiti l'a organisée le 19 novembre, pour le cinquantenaire de la mort de l'écrivain français, qui a écrit sur les peintres de Saint-Soleil.",
+    },
+    brief: {
+      ht: "Asosyasyon Bohio Ayiti te reyini chèchè, atis ak responsab enstitisyon nan mize quai Branly-Jacques Chirac, nan Pari, 19 novanm 2026, pou pale de eritaj mouvman Saint-Soleil la ak plas zèv karayib yo nan koleksyon fransè yo, Le Nouvelliste rapòte.",
+      fr: "L'Association Bohio Ayiti a réuni, le 19 novembre 2026 au musée du quai Branly-Jacques Chirac, à Paris, chercheurs, artistes et responsables institutionnels autour de l'héritage du mouvement Saint-Soleil et de la visibilité des œuvres caribéennes dans les collections françaises, rapporte Le Nouvelliste.",
+    },
+    body: {
+      ht: "Rankont lan te fèt nan kad 50 an lanmò André Malraux, sou tèm « Ayiti, sèl pèp pent », ki te konsakre a Saint-Soleil ak ekriven fransè a. Anbasadè Ayiti an Frans, Louino Volcy, te la, dapre Le Nouvelliste.\n\nPifò atik Le Nouvelliste a rezève pou abone.",
+      fr: "La rencontre s'est tenue à l'occasion du cinquantenaire de la disparition d'André Malraux, sur le thème « Haïti, seul peuple de peintres », consacré à Saint-Soleil et à l'écrivain français. L'ambassadeur d'Haïti en France, Louino Volcy, était présent, selon Le Nouvelliste.\n\nL'essentiel de l'article du Nouvelliste est réservé aux abonnés.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274370/saint-soleil-and-andre-malraux-haitian-art-at-the-musee-du-quai-branly-jacques-chirac-in-paris" },
+    ],
+  },
+
+  {
+    id: "qh-dumornay-joueuse-du-mois-novembre-ol-2026-11-28",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-11-28",
+    publishedTime: "2026-11-28T08:30:00-05:00",
+    headline: {
+      ht: "Melchie Dumornay vin jwè fi mwa novanm nan OL Lyonnes, anvan match Ayiti-Meksik samdi a",
+      fr: "Melchie Dumornay élue joueuse du mois de novembre à l'OL Lyonnes, avant Haïti-Mexique ce samedi",
+    },
+    teaser: {
+      ht: "Fanatik klib la vote pou li: 3 gòl nan 4 match. Grenadyè yo jwe kont Meksik samdi swa nan Texas pou yon plas nan Koup dimonn 2027.",
+      fr: "Les supporters du club l'ont choisie : 3 buts en 4 matchs. Les Grenadières affrontent le Mexique samedi au Texas pour une place au Mondial 2027.",
+    },
+    brief: {
+      ht: "Melchie Dumornay vin jwè fi mwa novanm nan OL Lyonnes apre vòt fanatik yo, klib la anonse vandredi 27 novanm 2026. Li bat Marie-Antoinette Katoto ak Jule Brand.",
+      fr: "Melchie Dumornay a été élue joueuse du mois de novembre de l'OL Lyonnes par les supporters, a annoncé le club vendredi 27 novembre 2026. Elle a devancé Marie-Antoinette Katoto et Jule Brand.",
+    },
+    body: {
+      ht: "Antrenè Jonatan Giráldez fè l jwe kat fwa nan mwa novanm, e li make twa gòl, dapre sit OL Lyonnes. 18 novanm, li te deja genyen Trofe UNFP pou pi bon jwè fi mwa oktòb nan Arkema Première Ligue, dezyèm fwa youn dèyè lòt, ak 47 % vòt yo. Lè sa a, li te an tèt klasman bitè chanpyona a ak 12 gòl, dapre UNFP.\n\nDumornay pami 23 Grenadyè ki ap jwe kont Meksik samdi 28 novanm nan Mansfield, nan Texas, nan ka final chanpyona fanm Concacaf la. Si Ayiti genyen, li kalifye dirèkteman pou Koup dimonn 2027 nan Brezil epi l ap jwe demi-final 1ye desanm, Le Quotidien 509 esplike. Si l pèdi, li ta jwe ankò 2 desanm pou eseye pran youn nan de plas Concacaf nan baraj entèkontinantal la.",
+      fr: "Alignée quatre fois par Jonatan Giráldez en novembre, elle a marqué trois buts, selon le site de l'OL Lyonnes. Le 18 novembre, elle avait déjà remporté le Trophée UNFP de la joueuse du mois d'octobre en Arkema Première Ligue, son deuxième d'affilée, avec 47 % des voix. Elle menait alors le classement des buteuses du championnat avec 12 réalisations, selon l'UNFP.\n\nDumornay fait partie des 23 Grenadières qui affrontent le Mexique samedi 28 novembre à Mansfield, au Texas, en quart de finale du championnat féminin de la Concacaf. Une victoire qualifierait directement Haïti pour la Coupe du monde 2027 au Brésil et l'enverrait en demi-finale le 1er décembre, explique Le Quotidien 509. En cas de défaite, Haïti jouerait encore le 2 décembre pour tenter de décrocher l'une des deux places de la Concacaf en barrage intercontinental.",
+    },
+    sources: ["OL Lyonnes","UNFP","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "OL Lyonnes", url: "https://www.ol-lyonnes.com/actualites/melchie-dumornay-joueuse-du-mois-de-novembre/" },
+      { name: "UNFP", url: "https://www.unfp.org/2026/11/melchie-dumornay-le-double/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-mexique-dumornay-joueuse-du-mois-isidor-meilleur-buteur/" },
+    ],
+  },
+
+  {
     id: "qh-tam1-sites-atterrissement-cap-haitien-2026-11-25",
     tier: "quick-hit",
     topic: "tech",
