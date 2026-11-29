@@ -181,6 +181,211 @@ export const STORIES: Story[] = [
 
 
   {
+    id: "ntk-eveques-ceh-avent-autorite-etat-elections-2026-11-29",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-11-29",
+    publishedTime: "2026-11-29T08:50:00-05:00",
+    headline: {
+      ht: "Evèk yo mande Leta reprann plas li nan katye yo epi prepare eleksyon",
+      fr: "Les évêques demandent à l'État de reprendre sa place dans les quartiers et de préparer les élections",
+    },
+    teaser: {
+      ht: "Nan mesaj Lavan an, CEH rekonèt kèk pwogrè kont gang yo, men li di sekirite a poko tabli. Li mande plis kontwòl sou zam ak minisyon.",
+      fr: "Dans leur message de l'Avent, les évêques saluent des avancées contre les gangs, mais jugent la sécurité loin d'être rétablie. Ils réclament un contrôle accru des armes et des munitions.",
+    },
+    brief: {
+      ht: "Evèk Konferans episkopal Ayiti (CEH) yo, nan mesaj Lavan yo a, mande otorite yo retabli prezans Leta nan katye gang yo frape, ranfòse kontwòl zam ak minisyon, epi kreye kondisyon pou eleksyon, apre prèske dis lane san vòt, dapre Vant Bèf Info ki konsilte mesaj la samdi 28 novanm 2026.",
+      fr: "Les évêques de la Conférence épiscopale d'Haïti (CEH), dans leur message de l'Avent, exhortent les autorités à rétablir la présence de l'État dans les quartiers frappés par les gangs, à renforcer le contrôle des armes et des munitions et à créer les conditions des élections, après près de dix ans sans scrutin, rapporte Vant Bèf Info, qui a consulté le message samedi 28 novembre 2026.",
+    },
+    body: {
+      ht: "Evèk yo salye avansman yo wè nan operasyon kont gwoup ame yo, e yo remèsye fanm ak gason k ap riske lavi yo pou pwoteje peyi a. Men, dapre yo, pwogrè sa yo se « yon ti limyè espwa » sèlman, se pa yon retou sekirite pou tout bon. Yo mande pou yo entansifye efò yo, retabli otorite Leta epi ranfòse lajistis.\n\nCEH di solidarite peyi zanmi yo enpòtan, men se Ayisyen, sitou dirijan yo, ki responsab relèvman peyi a. Li mande pou Leta tounen nan katye yo te abandone yo epi bay moun sèvis debaz. Li mande tou mezi konkrè kont trafik zam ak minisyon, ak plis kontwòl nan pò yo, sou fwontyè a ak nan ladwàn. Evèk yo vle otè ak konplis krim yo reponn devan lajistis.\n\nSou kesyon politik la, CEH estime li lè pou pèp la chwazi dirijan l lib. Li ankouraje sitwayen yo prepare yo pou eleksyon k ap vini yo, men li avèti pwosesis la p ap ka fèt byen san garanti sekirite, sitou san moun pa ka sikile lib sou tout teritwa a. Evèk yo konpare sitiyasyon peyi a ak « yon lannwit ki long », e yo mande Ayisyen pa kite laperèz, rayisman ak vyolans domine yo. Rezo Nòdwès tou pibliye yon analiz sou mesaj la.",
+      fr: "Les évêques saluent les avancées enregistrées dans les opérations contre les groupes armés et remercient les hommes et les femmes qui exposent leur vie pour protéger le pays. Ces progrès, estiment-ils toutefois, ne sont qu'« une lueur d'espoir » et ne valent pas un rétablissement définitif de la sécurité. Ils appellent à intensifier les efforts, à restaurer l'autorité de l'État et à renforcer la justice.\n\nLa CEH reconnaît l'importance de la solidarité des pays amis, mais rappelle que le relèvement du pays relève d'abord des Haïtiens, et surtout de leurs dirigeants. Elle demande à l'État de revenir durablement dans les quartiers abandonnés et d'y garantir l'accès aux services essentiels. Elle réclame aussi des mesures concrètes contre la circulation illégale des armes et des munitions, avec des contrôles renforcés dans les ports, aux frontières et à la douane. Les évêques veulent que les auteurs et les complices des crimes répondent de leurs actes devant la justice.\n\nSur le plan politique, la CEH juge qu'il est plus que temps de permettre à la population de choisir librement ses dirigeants. Elle encourage les citoyens à se préparer aux prochaines échéances, tout en prévenant que le processus ne pourra pas se dérouler correctement sans garanties de sécurité, à commencer par la libre circulation sur tout le territoire. Les évêques comparent la situation du pays à « une longue nuit » et invitent les Haïtiens à ne céder ni à la peur, ni à la haine, ni à la violence. Rezo Nòdwès a également publié une analyse du message.",
+    },
+    sources: ["Vant Bèf Info","Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-les-eveques-reclament-le-retablissement-de-lautorite-de-letat-et-appellent-a-preparer-les-elections/" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/11/ceh-message-de-noel-2026-derriere-lesperance-des-eveques-le-proces-dun-etat-absent/" },
+    ],
+  },
+
+  {
+    id: "ntk-reuters-acled-salvador-un-mois-317-morts-2026-11-29",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-11-29",
+    publishedTime: "2026-11-29T08:48:00-05:00",
+    headline: {
+      ht: "Yon mwa apre deplwaman Salvador a: plis afwontman, plis mò, men poko gen teritwa ki kenbe, dapre ekspè Reuters site",
+      fr: "Un mois de déploiement salvadorien : plus d'affrontements, plus de morts, mais pas encore de territoire tenu, selon des experts cités par Reuters",
+    },
+    teaser: {
+      ht: "ACLED konte 317 mò ant 18 oktòb ak 20 novanm, plis pase de fwa kantite mwa anvan an. Ni Pòtoprens ni San Salvador pa pibliye akò yo a.",
+      fr: "ACLED a recensé 317 morts entre le 18 octobre et le 20 novembre, plus du double du mois précédent. Ni Port-au-Prince ni San Salvador n'ont publié leur accord.",
+    },
+    brief: {
+      ht: "Yon mwa apre prezidan Nayib Bukele voye anviwon 2000 sòlda ann Ayiti, fòs salvadoryen an poko rive pran ak kenbe teritwa, dapre ekspè sekirite ajans Reuters site nan yon analiz samdi 28 novanm 2026. Gwoup ACLED di afwontman ant fòs sekirite yo ak gang yo vin pi souvan e pi mòtèl.",
+      fr: "Un mois après l'envoi par le président Nayib Bukele de quelque 2000 soldats en Haïti, la force salvadorienne n'a pas encore pris et tenu de territoire, selon des experts en sécurité cités par l'agence Reuters dans une analyse publiée samedi 28 novembre 2026. Le groupe ACLED constate que les affrontements entre forces de sécurité et gangs sont devenus plus fréquents et plus meurtriers.",
+    },
+    body: {
+      ht: "Dapre Sandra Pellegrini, ki dirije travay ACLED sou Amerik latin, gwoup la anrejistre 317 mò ant 18 oktòb, jou kat Salvadoryen te disparèt, ak 20 novanm. Se plis pase de fwa 135 mò yo te konte nan menm peryòd mwa anvan an. Omwen 26 viktim se te sivil. ACLED estime tou omwen 10 lòt sivil mouri anba gang nan Kwadèboukè nan mitan novanm.\n\n« Gen yon pati teyat, sa fè pati efè chòk la », Robert Muggah, yon konseye Nasyonzini sou Ayiti, di Reuters. « Men sa poko bay kontwòl ak kenbe teritwa. » Reuters raple ni gouvènman ayisyen an, ni gouvènman salvadoryen an pa pibliye kondisyon akò sekirite yo a, e ni youn ni lòt pa reponn kesyon ajans lan.\n\nAyiti te anonse plan pou konstwi prizon sou modèl Salvador, apre minis Sekirite a te vizite youn nan prizon sa yo semèn pase, dapre Reuters. Men ekspè yo di sistèm jidisyè a pa pare pou jije yon vag sispèk. « Se enpinite ki mennen nou la », Rosy Auguste Ducena, direktris pwogram RNDDH, di ajans lan.",
+      fr: "Selon Sandra Pellegrini, qui dirige les travaux d'ACLED sur l'Amérique latine, le groupe a recensé 317 morts entre le 18 octobre, jour de la disparition de quatre Salvadoriens, et le 20 novembre. C'est plus du double des 135 morts relevés sur la même période le mois précédent. Au moins 26 victimes étaient des civils. ACLED estime aussi qu'au moins 10 autres civils ont été tués par des gangs à Croix-des-Bouquets à la mi-novembre.\n\n« Il y a une dimension théâtrale, cela fait partie de l'effet de choc », a dit à Reuters Robert Muggah, conseiller de l'ONU sur Haïti. « Mais cela ne se traduit pas encore par la prise et le maintien de territoire. » Reuters rappelle que ni le gouvernement haïtien ni le gouvernement salvadorien n'ont rendu publics les termes de leur accord de sécurité, et qu'aucun des deux n'a répondu à ses questions.\n\nHaïti a annoncé un projet de prisons inspirées du modèle salvadorien, après la visite de son ministre de la Sécurité dans l'un de ces établissements la semaine dernière, selon l'agence. Les experts doutent toutefois que l'appareil judiciaire puisse juger une vague de suspects. « C'est l'impunité qui nous a menés là », a déclaré à Reuters Rosy Auguste Ducena, directrice de programmes au RNDDH.",
+    },
+    sources: ["Reuters"],
+    sourceLinks: [
+      { name: "Reuters, via Investing.com", url: "https://www.investing.com/news/world-news/analysisbukele-wins-fans-but-few-results-a-month-into-el-salvadors-deployment-to-haiti-5054285" },
+      { name: "Reuters, via Citizen Digital", url: "https://citizen.digital/article/haiti-welcomes-el-salvadors-military-intervention-to-fight-gangs-n394723" },
+    ],
+  },
+
+  {
+    id: "qh-cscca-hans-joseph-decharge-audience-30-novembre-2026-11-29",
+    tier: "quick-hit",
+    topic: "gossip",
+    publishedAt: "2026-11-29",
+    publishedTime: "2026-11-29T08:46:00-05:00",
+    headline: {
+      ht: "Kou dè kont: yon odyans « eksprès » ta prevwa pou dechaj Hans Joseph, jou dat limit CEP a, dapre Le Quotidien 509",
+      fr: "Cour des comptes : une audience « express » serait prévue pour la décharge de Hans Joseph, le jour de la date butoir du CEP, selon Le Quotidien 509",
+    },
+    teaser: {
+      ht: "Ansyen direktè ULCC a, ki enskri pou prezidans lan, bezwen dechaj sa a pou l depoze dosye l. CSCCA pa vle fè kòmantè.",
+      fr: "L'ancien directeur de l'ULCC, inscrit à la présidentielle, a besoin de cette décharge pour déposer son dossier. La CSCCA n'a pas voulu commenter.",
+    },
+    brief: {
+      ht: "Kou siperyè dè kont (CSCCA) ta dwe egzamine lendi 30 novanm 2026 odit sis lane jesyon Hans Jacques Ludwig Joseph nan tèt Inite lit kont koripsyon (ULCC), dapre Le Quotidien 509, ki site yon sous li pa nonmen. Opak News pa t ka verifye enfòmasyon sa a pou kont li.",
+      fr: "La Cour supérieure des comptes et du contentieux administratif (CSCCA) doit examiner lundi 30 novembre 2026 l'audit des six années de gestion de Hans Jacques Ludwig Joseph à la tête de l'Unité de lutte contre la corruption (ULCC), selon Le Quotidien 509, qui cite une source non identifiée. Opak News n'a pas pu vérifier cette information de façon indépendante.",
+    },
+    body: {
+      ht: "Konsèy minis yo te revoke Hans Joseph nan ULCC sa gen kat mwa, jounal la raple. Li enskri sou entènèt kòm kandida pou prezidans lan, e yon ansyen jeran lajan Leta dwe gen dechaj jesyon li pou l ka kandida. Dat limit CEP bay pou depo pyès yo se 30 novanm. Dapre sous Le Quotidien 509 la, yo ta renmèt li sètifika dechaj la menm jou a, pou l ka depoze l nan BED Lwès la.\n\nJounal la ekri dosye a sanble pase devan tout lòt, alòske ansyen minis, direktè jeneral ak majistra ap tann dechaj yo depi plis pase sis lane, kèk ladan yo depi ven lane. Le Quotidien 509 di li kontakte manm CSCCA yo, men yo pa t vle reponn. Jounal la presize li pa mete entegrite jij yo an kòz.\n\nBò pa l, CSCCA te louvri grefye l eksepsyonèlman samdi 28 novanm, de 9 è a 2 è, pou renmèt arè bay ansyen kontab ak jeran lajan Leta Kou a te deja jije kont yo, dapre yon nòt prezidan li, Rogavil Boisguéné, siyen 26 novanm, Juno7 rapòte.",
+      fr: "Hans Joseph a été évincé de l'ULCC par le Conseil des ministres il y a quatre mois, rappelle le journal. Il est inscrit en ligne comme candidat à la présidence, et un ancien gestionnaire de fonds publics doit avoir obtenu décharge de sa gestion pour se présenter. Le CEP a fixé au 30 novembre la date limite de dépôt des pièces. D'après la source du Quotidien 509, le certificat de décharge lui serait remis le jour même, pour qu'il puisse le déposer au BED de l'Ouest.\n\nLe journal écrit que ce dossier semble avoir doublé tous les autres, alors que d'anciens ministres, directeurs généraux et maires attendent leur décharge depuis plus de six ans, certains depuis vingt ans. Le Quotidien 509 dit avoir contacté des membres de la CSCCA, qui n'ont pas souhaité répondre. Il précise ne pas mettre en cause l'intégrité des magistrats.\n\nDe son côté, la CSCCA a ouvert exceptionnellement son greffe samedi 28 novembre, de 9 h à 14 h, pour remettre leurs arrêts aux anciens comptables et gestionnaires de deniers publics dont elle a déjà jugé les comptes, selon une note de son président, Rogavil Boisguéné, datée du 26 novembre, rapporte Juno7.",
+    },
+    sources: ["Le Quotidien 509","Juno7"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/vitesse-inhabituelle-a-la-cour-des-comptes-une-audience-express-pour-hans-joseph/" },
+      { name: "Juno7", url: "https://www.juno7.ht/greffe-cscca-ouverture-28-novembre-2026/" },
+    ],
+  },
+
+  {
+    id: "qh-afca-marche-memoire-29-novembre-1987-2026-11-29",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-11-29",
+    publishedTime: "2026-11-29T08:44:00-05:00",
+    headline: {
+      ht: "29 novanm 1987: AFC/A rele yon mach jodi a pou viktim masak elektoral la",
+      fr: "29 novembre 1987 : l'AFC/A appelle à une marche ce dimanche pour les victimes du massacre électoral",
+    },
+    teaser: {
+      ht: "Mach la dwe pati Delmas 41 a 10 è. Regwoupman an mande tou yon egzekitif ak de tèt.",
+      fr: "Le départ est prévu à 10 heures à Delmas 41. Le regroupement réclame aussi un exécutif bicéphale.",
+    },
+    brief: {
+      ht: "Regwoupman politik Aktè ki favorab a Kou kasasyon ak Alye (AFC/A) rele yon mach pasifik dimanch 29 novanm 2026, 39 lane apre masak elektoral 29 novanm 1987 la, dapre Vant Bèf Info. Li te fè anons lan vandredi 27 novanm nan yon konferans pou laprès.",
+      fr: "Le regroupement politique des Acteurs favorables à la Cour de cassation et Alliés (AFC/A) appelle à une marche pacifique ce dimanche 29 novembre 2026, 39 ans après le massacre électoral du 29 novembre 1987, rapporte Vant Bèf Info. L'annonce a été faite vendredi 27 novembre lors d'une conférence de presse.",
+    },
+    body: {
+      ht: "Dapre òganizatè yo, mach la ap kòmanse a 10 è nan kafou Delmas 41, l ap monte Petyonvil, epi l ap tounen fini Delmas. 29 novanm 1987, atak ame kont elektè, sitou nan ri Vayan, te fè plizyè dizèn mò e yo te oblije kanpe eleksyon yo, premye apre diktati Duvalier a.\n\nAFC/A di li vle konsève memwa viktim yo, men li konekte mach la ak revandikasyon politik li tou: li mande yon egzekitif ak de tèt alatèt Leta, e li denonse gouvènans aktyèl la. Doktè Fritz Bissereth ak ansyen depite Jean Fenel Thanis ak Serge Jean Louis te pale nan konferans lan.",
+      fr: "Selon les organisateurs, le cortège partira à 10 heures du carrefour de Delmas 41, montera vers Pétion-Ville puis reviendra à Delmas, où la marche prendra fin. Le 29 novembre 1987, des attaques armées contre des électeurs, notamment à la ruelle Vaillant, ont fait plusieurs dizaines de morts et entraîné l'arrêt du premier scrutin organisé après la chute des Duvalier.\n\nL'AFC/A dit vouloir préserver la mémoire des victimes, mais associe aussi la marche à ses revendications politiques : elle réclame un exécutif bicéphale à la tête de l'État et dénonce la gouvernance actuelle. Le docteur Fritz Bissereth et les anciens députés Jean Fenel Thanis et Serge Jean Louis ont pris la parole lors de la conférence.",
+    },
+    sources: ["Vant Bèf Info","Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-lafc-a-annonce-une-marche-en-memoire-des-victimes-du-massacre-electoral-de-1987/" },
+      { name: "Rezo Nòdwès, rappel historique", url: "https://rezonodwes.com/2026/11/haiti-29-novembre-1987-le-courage-dun-cep-face-a-la-terreur-de-larmee-et-le-rendez-vous-manque-de-lhistoire/" },
+    ],
+  },
+
+  {
+    id: "qh-petit-goave-un-an-apres-melissa-pont-la-digue-2026-11-29",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-11-29",
+    publishedTime: "2026-11-29T08:42:00-05:00",
+    headline: {
+      ht: "Ti Gwav: plis pase yon lane apre siklòn Melissa, fanmi yo toujou nan ijans e pon La Digue a toujou domaje",
+      fr: "Petit-Goâve : plus d'un an après l'ouragan Melissa, des familles vivent toujours dans l'urgence et le pont de La Digue reste endommagé",
+    },
+    teaser: {
+      ht: "Gen fanmi k ap dòmi nan sal klas. Yon pwojè 150 kay, se 30 sèlman ki te bati nan mwa septanm, dapre The Haitian Times.",
+      fr: "Des familles dorment dans des salles de classe. Sur 150 maisons prévues par un projet, 30 seulement étaient bâties en septembre, selon The Haitian Times.",
+    },
+    brief: {
+      ht: "Plis pase yon lane apre siklòn Melissa te frape Ti Gwav nan fen oktòb 2025, gen fanmi ki toujou san kay, pon La Digue a sou Wout nasyonal 2 toujou domaje, e larivyè a toujou chaje ak debri, dapre yon repòtaj The Haitian Times pibliye samdi 28 novanm 2026.",
+      fr: "Plus d'un an après le passage de l'ouragan Melissa à Petit-Goâve, fin octobre 2025, des familles restent sans logement, le pont de La Digue, sur la route nationale 2, reste endommagé et les berges de la rivière sont encombrées de débris, rapporte The Haitian Times dans un reportage publié samedi 28 novembre 2026.",
+    },
+    body: {
+      ht: "Chif ofisyèl yo bay 25 mò nan Ti Gwav, ladan yo 10 timoun, ak 15 moun ki disparèt. Siklòn nan te inonde 12000 kay e li te detwi anviwon 200. Gouvènman an te bay 250000 goud chak fanmi ki te pèdi yon moun, epi li te òganize yon finiray kolektif pou 18 viktim, jounal la raple.\n\nPhara Pierre, 37 lane, ap viv ak mari l ak sèt pitit fi l nan de sal klas yon lekòl ki poko fin bati, toupre larivyè a. « Nou toujou la paske nou pa gen okenn lòt kote pou n ale », li di. Rezidan yo di pon an te deja an move eta anvan siklòn nan, e otorite yo te pwomèt pou yo repare l. Yon ansyen manm komisyon minisipal la, Mascary Paulmy, di minis Enteryè a, Paul Antoine Bien-Aimé, te vizite pon an anvan Melissa e li te pwomèt travay. Biwo minis lan pa reponn kesyon jounal la.\n\nFanmi yo konte sitou sou ONG ak ajans Nasyonzini. Òganizasyon Love A Child di li planifye omwen 150 kay pou anviwon 1,06 milyon dola, men se 30 sèlman ki te fin bati nan mwa septanm, dapre konpayi k ap fè travay la.",
+      fr: "Le bilan officiel à Petit-Goâve fait état de 25 morts, dont 10 enfants, et de 15 disparus. L'ouragan a inondé 12000 maisons et en a détruit environ 200. Le gouvernement a versé 250000 gourdes à chaque famille ayant perdu un proche et organisé des funérailles collectives pour 18 victimes, rappelle le journal.\n\nPhara Pierre, 37 ans, vit avec son mari et leurs sept filles dans deux salles de classe d'une école inachevée, près de la rivière. « Nous sommes encore là parce que nous n'avons nulle part où aller », dit-elle. Des habitants affirment que le pont était déjà en mauvais état avant l'ouragan et que les autorités avaient promis de le réparer. Un ancien membre de la commission municipale, Mascary Paulmy, raconte que le ministre de l'Intérieur, Paul Antoine Bien-Aimé, a inspecté le pont avant Melissa et promis des travaux. Le cabinet du ministre n'a pas répondu aux questions du journal.\n\nLes familles comptent surtout sur des ONG et des agences de l'ONU. L'organisation Love A Child prévoit au moins 150 maisons pour environ 1,06 million de dollars, mais 30 seulement étaient terminées en septembre, selon l'entreprise chargée des travaux.",
+    },
+    sources: ["The Haitian Times"],
+    sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/11/28/haiti-petit-goave-vulnerability/" },
+    ],
+  },
+
+  {
+    id: "qh-rd-dye-nou-ejen-arrete-remis-police-haitienne-2026-11-29",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-11-29",
+    publishedTime: "2026-11-29T08:40:00-05:00",
+    headline: {
+      ht: "Repiblik dominikèn: yon Ayisyen yo t ap chèche pou lanmò yon fanm arete epi yo remèt li bay lapolis ayisyen",
+      fr: "République dominicaine : un Haïtien recherché pour la mort d'une femme arrêté puis remis à la police haïtienne",
+    },
+    teaser: {
+      ht: "Yon manda arè te soti 20 novanm. Medya dominiken yo pa dakò sou kantite viktim yo. Li prezime inosan.",
+      fr: "Un mandat d'arrêt avait été émis le 20 novembre. Les médias dominicains divergent sur le nombre de victimes. Il est présumé innocent.",
+    },
+    brief: {
+      ht: "Otorite dominiken yo arete vandredi 27 novanm 2026 nan La Piña, nan komin Villa Los Almácigos, pwovens Santiago Rodríguez, yon Ayisyen 28 lane yo idantifye kòm Dye Nou Ejen, ke lajistis ayisyen ap chèche, dapre Diario Libre, Listín Diario ak Acento. Diario Libre di samdi yo remèt li bay lapolis ayisyen.",
+      fr: "Les autorités dominicaines ont arrêté vendredi 27 novembre 2026 à La Piña, dans la commune de Villa Los Almácigos, province de Santiago Rodríguez, un Haïtien de 28 ans identifié comme Dye Nou Ejen, recherché par la justice haïtienne, selon Diario Libre, Listín Diario et Acento. Diario Libre indique samedi qu'il a été remis à la police haïtienne.",
+    },
+    body: {
+      ht: "Dapre Diario Libre, komisè prensipal Wanament, Ronald Eugene, te avèti otorite dominiken yo 20 novanm gen yon manda arè yon jij depè te bay kont li. Lame dominiken an te remèt li bay lapolis nan pòs militè La Piña, anvan yo transfere l bay Migrasyon, an kowòdinasyon ak Interpol nan Dajabón.\n\nMedya yo pa bay menm vèsyon sou sa yo repwoche l. Listín Diario ak premye atik Diario Libre a pale de lanmò plizyè fanm. Acento pale de lanmò yon fanm toupre mache binasyonal Tiroli, e li di otorite yo gen yon videyo kote li ta parèt bò kote viktim nan. Dezyèm atik Diario Libre a di otorite ayisyen yo lye l ak lanmò yon moun nan sikonstans ki ta gen rapò ak pratik maji. Okenn nan sous sa yo pa bay idantite viktim nan ni dat zak la. Vant Bèf Info relè nouvèl la ann Ayiti. Dye Nou Ejen prezime inosan toutotan lajistis pa jije l.",
+      fr: "Selon Diario Libre, le commissaire principal de Ouanaminthe, Ronald Eugene, avait signalé le 20 novembre aux autorités dominicaines qu'un mandat d'arrêt d'un juge de paix pesait contre lui. L'armée dominicaine l'a remis à la police au poste militaire de La Piña, avant son transfert à la Migration, en coordination avec Interpol à Dajabón.\n\nLes médias ne livrent pas la même version des faits reprochés. Listín Diario et un premier article de Diario Libre évoquent la mort de plusieurs femmes. Acento parle de la mort d'une femme près du marché binational de Tiroli et affirme que les autorités disposent d'une vidéo où il apparaîtrait aux côtés de la victime. Un second article de Diario Libre indique que les autorités haïtiennes le relient à la mort d'une personne dans des circonstances présumées liées à des pratiques de sorcellerie. Aucune de ces sources ne précise l'identité de la victime ni la date des faits. Vant Bèf Info a relayé l'information en Haïti. Dye Nou Ejen est présumé innocent tant qu'il n'a pas été jugé.",
+    },
+    sources: ["Diario Libre","Listín Diario","Acento","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Diario Libre, 28 novembre", url: "https://www.diariolibre.com/actualidad/sucesos/2026/11/28/ciudadano-haitiano-detenido-en-la-pina-por-muerte-en-su-pais/3734552" },
+      { name: "Diario Libre, 27 novembre", url: "https://www.diariolibre.com/actualidad/nacional/2026/11/27/ejercito-de-republica-dominicana-arresta-a-ciudadano-haitiano-buscado/3733759" },
+      { name: "Listín Diario", url: "https://listindiario.com/la-republica/justicia/20261127/apresan-santiago-rodriguez-haitiano-buscado-pais-asesinato-mujeres_931820.html" },
+      { name: "Acento", url: "https://acento.com.do/actualidad/ejercito-entrega-a-la-policia-nacional-a-haitiano-investigado-por-muerte-de-una-mujer-en-haiti-9798210.html" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/un-haitien-recherche-pour-le-meurtre-de-femmes-arrete-en-republique-dominicaine/" },
+    ],
+  },
+
+  {
+    id: "qh-grenadieres-mexique-2-4-barrage-panama-2026-11-29",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-11-29",
+    publishedTime: "2026-11-29T08:38:00-05:00",
+    headline: {
+      ht: "Grenadyè yo pèdi 2-4 devan Meksik; yo pral jwe baraj kont Panama 2 desanm pou Mondyal 2027",
+      fr: "Les Grenadières battues 2-4 par le Mexique ; elles joueront un barrage contre le Panama le 2 décembre pour le Mondial 2027",
+    },
+    teaser: {
+      ht: "Melchie Dumornay rate yon penalti nan 22yèm minit. Kethna Louis make sou yon kout pye fran.",
+      fr: "Melchie Dumornay a manqué un penalty à la 22e minute. Kethna Louis a marqué sur coup franc direct.",
+    },
+    brief: {
+      ht: "Ekip nasyonal fanm Ayiti a pèdi 2-4 devan Meksik samdi 28 novanm 2026 nan Mansfield, Texas, nan katriyèm final eliminatwa Concacaf yo pou Koup dimonn Brezil 2027. Li pèdi chans kalifikasyon dirèk, dapre HaitiLibre ak NAGO.",
+      fr: "L'équipe nationale féminine d'Haïti s'est inclinée 2-4 face au Mexique samedi 28 novembre 2026 à Mansfield, au Texas, en quart de finale des éliminatoires de la Concacaf pour la Coupe du monde Brésil 2027. Elle perd ainsi la qualification directe, rapportent HaitiLibre et NAGO.",
+    },
+    body: {
+      ht: "Diana Ordóñez louvri mak la pou Meksik. Nan 22yèm minit, gadyen meksiken an, Esthefanny Barreras, voye penalti Melchie Dumornay a sou travès la. Brittany Raphino egalize nan 31yèm minit, men Lizbeth Ovalle (42yèm) ak Maricarmen Reyes (45+1) mete Meksik devan 3-1 anvan mitan. Apre poz la, Kethna Louis make sou yon kout pye fran dirèk, anvan Ovalle fèmen match la ak yon dezyèm gòl, dapre HaitiLibre.\n\nEkip Pia Sundhage la ap jwe kont Panama mèkredi 2 desanm 2026 nan baraj Concacaf la. Gayan an ap kalifye pou baraj entèkontinantal FIFA yo an fevriye 2027, dènye chemen pou rive nan Mondyal la.",
+      fr: "Diana Ordóñez a ouvert le score pour le Mexique. À la 22e minute, la gardienne mexicaine Esthefanny Barreras a détourné sur la barre le penalty de Melchie Dumornay. Brittany Raphino a égalisé à la 31e minute, mais Lizbeth Ovalle (42e) et Maricarmen Reyes (45e+1) ont donné deux buts d'avance au Mexique avant la pause. Au retour des vestiaires, Kethna Louis a réduit l'écart sur coup franc direct, avant qu'Ovalle ne scelle le score d'un doublé, selon HaitiLibre.\n\nL'équipe de Pia Sundhage affrontera le Panama mercredi 2 décembre 2026 en barrage de la Concacaf. Le vainqueur ira aux barrages intercontinentaux de la FIFA en février 2027, dernière voie d'accès au Mondial.",
+    },
+    sources: ["HaitiLibre","NAGO"],
+    sourceLinks: [
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-48999-haiti-qualif-coupe-du-monde-bresil-2027-haiti-s-incline-devant-le-mexique-[2-4]-en-1-4-de-finale-video.html" },
+      { name: "NAGO", url: "https://news.nago.tv/fr/mexico-beats-haiti-4-2-as-grenadieres-fall-in-world-cup-qualifier-quar" },
+    ],
+  },
+
+  {
     id: "ntk-martine-moise-depot-pieces-bed-ouest-1-2026-11-28",
     tier: "need-to-know",
     topic: "politics",
