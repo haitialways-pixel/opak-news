@@ -17,6 +17,72 @@ import type { Story, TopicId } from "../types";
 export const STORIES: Story[] = [
 
   {
+    id: "opinion-candidatures-depot-pieces-30-novembre-2026-11-30",
+    tier: "need-to-know",
+    topic: "politics",
+    isOpinion: true,
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:00:00-05:00",
+    headline: {
+      ht: "Kandidati: pòt la fèmen 30 novanm, triyaj la dwe fèt aklè",
+      fr: "Candidatures : la porte se ferme ce 30 novembre, le tri doit se faire en plein jour",
+    },
+    author: { fr: "Par Blaise Antoine Joseph (BAJ)", ht: "Pa Blaise Antoine Joseph (BAJ)" },
+    teaser: {
+      ht: "Depo dokiman kandida pou prezidans ak lejislatif yo fèmen jodi a lendi. Kantite dosye ki depoze, se yon sous anonim ki ba nou l. BAJ mande pou triyaj la fèt devan tout moun.",
+      fr: "Le dépôt des pièces des candidats à la présidence et aux législatives se ferme ce lundi. Le nombre de dossiers déposés, on l'a appris par une source anonyme. BAJ demande que le tri se fasse en public.",
+    },
+    brief: {
+      ht: "Dènye jou pou kandida pou prezidans, Sena ak Chanm depite depoze dokiman yo se jodi a, lendi 30 novanm 2026. CEP pa pibliye ni kantite dosye li resevwa, ni non moun yo. BAJ mande lis non moun ki depoze, rezon chak rejè, ak lòd yo swiv pou bay dechaj yo.",
+      fr: "Le délai de dépôt des pièces des candidats à la présidence, au Sénat et à la députation expire ce lundi 30 novembre 2026. Le CEP n'a publié ni le nombre de dossiers reçus, ni leurs noms. BAJ demande la liste nominative des dépôts, le motif de chaque rejet et l'ordre de traitement des décharges.",
+    },
+    body: {
+      ht: "Jodi a, lendi 30 novanm 2026, se dènye jou pou kandida pou prezidans, Sena ak Chanm depite depoze dokiman yo. CEP te repete sa nan yon nòt 26 novanm, ki te deja ranplase nòt jou anvan an, e li pa t anonse okenn delè anplis. Nan 15 novanm, dapre Konsèy la limenm, 33 moun te enskri sou entènèt pou prezidans, 535 pou Sena ak 1855 pou Chanm depite.\n\nSa nou konnen sou depo yo, sepandan, pa soti nan CEP. Se yon sous anndan Konsèy la ki te di Le Nouvelliste 22 nan 33 kandida pou prezidans yo te gentan depoze dokiman yo nan 27 novanm, ak non yo. Mwen pa repwoche jounal la paske li te pibliye lis sa a, se travay li. Mwen repwoche Konsèy la paske li kite yon flit fè travay yon kominike.\n\nPaske dosye a pa lejè. Atik 153 dekrè elektoral la mande 22 dokiman pou yon kandidati ka resevab, e si yon sèl manke, sa ka sifi pou yo voye l jete, Le Nouvelliste raple. Men plizyè nan dokiman sa yo depann de lòt administrasyon: sètifika lapolis DCPJ, lèt mizan disponiblite MENFP, papye fiskal DGI, epi, pou moun ki te jere lajan leta, dechaj Kou siperyè kont lan. Depi 20 novanm, gwoupman Ayiti Transfòme te denonse lantè nan DCPJ ak nan MENFP, e li te di gen kandida ki jwenn papye yo pi vit pase lòt, Haïti24 te relè. Se akizasyon pa l, e administrasyon sa yo pa t reponn piblikman. DGI, pou pa l, te louvri biwo l samdi ak dimanch pou moun ki an reta yo.\n\nDechaj la rete pwen ki pi sansib la. Samdi, Le Quotidien 509 te ekri, sou baz yon sous li pa nonmen, CSCCA te dwe egzamine jodi a odit yon ansyen gwo fonksyonè ki enskri pou prezidans, pou l ba l sètifika l menm jou a. Jounal la ajoute gen ansyen minis, direktè jeneral ak majistra k ap tann dechaj pa yo depi plis pase sis an, e li presize li pa mete entegrite majistra yo an kesyon. Mwen menm non plis, sitou paske mwen pa konnen si enfòmasyon an egzat, e Kou a pa t vle fè kòmantè. Men yon enstitisyon ki gen siyati l ki deside, nan lavèy yon eleksyon, kiyès ki ka kandida, dwe ka montre nan ki lòd li trete demann yo. Yon lis ase: demann li resevwa, dat yo, ak sa ki abouti.\n\nGen sa dekrè a pa mande ankò tou. Vèsyon ki te parèt nan Monitè 6 oktòb la te desann kantite dokiman yo soti 26 pou rive 22, e li te retire atestasyon BRH ki te pwouve yon kandida pa gen byen jele aletranje, Associated Press ak Miami Herald te rapòte. Depi lè sa a, se sèlman sanksyon Konsèy sekirite Nasyonzini, ki vize nèf moun, ki fèmen pòt la. 25 novanm, kat òganizasyon sektè prive te envite kandida ki sanksyone entènasyonalman yo pou yo konsidere retire kò yo, san yo pa site non pèsonn; gwoupman DEBLOKE te reponn yo menm jou a, dekrè a vize sèlman sanksyon Nasyonzini. Sou lèt tèks la, lekti sa a koresponn ak sa AP ak Miami Herald te dekri. Kesyon an se lòt kote li ye: kiyès ki te pwopoze retire filtè sa a, ak ki jistifikasyon ekri, e kisa ki ranplase l?\n\nMwen pa mande CEP chwazi pou elektè yo. Mwen mande l pibliye, depi semèn sa a, lis non dosye ki depoze yo, pòs pa pòs, epi, pou chak rejè, dokiman ki manke a ak atik yo envoke a. Kalandriye a prevwa lis definitif kandida ki agree yo pou 11 janvye 2027, apre kontestasyon yo. Sis semèn triyaj dèyè pòt fèmen, se lontan pou yon peyi ki pa vote depi 2016.\n\nSe pou nou reponn:\n• Poukisa kantite dosye ki depoze yo rive jwenn nou nan yon sous anonim olye nan yon kominike CEP?\n• Èske CSCCA pral pibliye lis demann dechaj yo, ak dat yo ak sa ki rive yo?\n• Kiyès ki te vle retire atestasyon BRH nan dekrè a, e kisa ki pwoteje eleksyon an kont lajan sal jodi a?\n• Si yo rejte yon dosye pou yon dokiman leta pa t bay alè, fòt kiyès sa ye: kandida a, oswa leta?\n\nOu gen yon sijè ou ta renmen mwen bay opinyon m sou li? Ekri m nan chanèl WhatsApp Opak News la.",
+      fr: "Ce lundi 30 novembre 2026, le délai de dépôt des pièces des candidats à la présidence, au Sénat et à la députation arrive à échéance. Le CEP l'a répété dans une note du 26 novembre, qui remplaçait déjà celle de la veille, et il n'a annoncé aucune rallonge. Au 15 novembre, d'après le Conseil lui-même, 33 personnes s'étaient inscrites en ligne pour la présidence, 535 pour le Sénat et 1855 pour la députation.\n\nCe que l'on sait des dépôts, en revanche, ne vient pas du CEP. C'est une source interne qui a confié au Nouvelliste que 22 des 33 aspirants à la présidence avaient déposé leurs pièces au 27 novembre, noms à l'appui. Je ne reproche pas au journal d'avoir publié cette liste, c'est son travail. Je reproche au Conseil de laisser une fuite faire le travail d'un communiqué.\n\nCar le dossier n'est pas léger. L'article 153 du décret électoral exige 22 pièces pour qu'une candidature soit recevable, et l'absence d'un seul document peut suffire à la faire écarter, rappelle Le Nouvelliste. Or plusieurs de ces pièces dépendent d'autres administrations : le certificat de police de la DCPJ, la lettre de mise en disponibilité du MENFP, les documents fiscaux de la DGI et, pour ceux qui ont géré des fonds publics, la décharge de la Cour supérieure des comptes. Dès le 20 novembre, le groupement Ayiti Transfòme a dénoncé des lenteurs à la DCPJ et au MENFP, en affirmant que certains candidats obtenaient leurs papiers plus vite que d'autres, a relayé Haïti24. Ce sont ses accusations, et ces administrations n'y avaient pas répondu publiquement. La DGI, elle, a ouvert ses bureaux samedi et dimanche pour les retardataires.\n\nLa décharge reste le point le plus sensible. Samedi, Le Quotidien 509 a écrit, sur la foi d'une source qu'il ne nomme pas, que la CSCCA devait examiner ce lundi l'audit d'un ancien haut fonctionnaire inscrit à la présidentielle, pour lui remettre son certificat le jour même. Le journal ajoute que d'anciens ministres, directeurs généraux et maires attendent leur propre décharge depuis plus de six ans, et il précise qu'il ne met pas en cause l'intégrité des magistrats. Je ne la mets pas en cause non plus, d'autant que je ne sais pas si l'information est exacte et que la Cour n'a pas voulu commenter. Mais une institution dont la signature décide, à la veille d'une élection, qui peut être candidat doit pouvoir montrer dans quel ordre elle traite les demandes. Une liste suffit : les demandes reçues, leur date, celles qui ont abouti.\n\nIl y a aussi ce que le décret ne demande plus. La version publiée au Moniteur le 6 octobre a ramené le nombre de pièces de 26 à 22 et supprimé l'attestation de la BRH qui prouvait qu'un candidat n'avait pas d'avoirs gelés à l'étranger, ont rapporté l'Associated Press et le Miami Herald. Depuis, seules les sanctions du Conseil de sécurité de l'ONU, qui visent neuf personnes, ferment la porte. Le 25 novembre, quatre organisations du secteur privé ont invité les candidats sanctionnés à l'international à envisager leur retrait, sans citer de nom ; le groupement DEBLOKE leur a répondu le jour même que le décret ne vise que les sanctions de l'ONU. Sur la lettre du texte, cette lecture correspond à ce qu'ont décrit l'AP et le Miami Herald. La question est donc ailleurs : qui a proposé de retirer ce filtre, avec quelle justification écrite, et qu'est-ce qui le remplace ?\n\nJe ne demande pas au CEP de choisir à la place des électeurs. Je lui demande de publier, dès cette semaine, la liste nominative des dossiers déposés, poste par poste, puis, pour chaque rejet, la pièce manquante et l'article invoqué. Le calendrier prévoit la liste définitive des candidats agréés pour le 11 janvier 2027, après les contestations. Six semaines de tri à huis clos, c'est long pour un pays qui n'a pas voté depuis 2016.\n\nÀ vous de répondre :\n• Pourquoi le nombre de dossiers déposés nous arrive-t-il par une source anonyme plutôt que par un communiqué du CEP ?\n• La CSCCA publiera-t-elle la liste des demandes de décharge, avec leur date et leur sort ?\n• Qui a voulu retirer l'attestation de la BRH du décret, et qu'est-ce qui protège aujourd'hui l'élection contre l'argent sale ?\n• Si un dossier est rejeté pour une pièce que l'État n'a pas délivrée à temps, à qui la faute : au candidat, ou à l'État ?\n\nVous avez un sujet sur lequel vous aimeriez que je donne mon avis ? Écrivez-moi via la chaîne WhatsApp d'Opak News.",
+    },
+    sources: [
+      "CEP, note de presse du 16 novembre 2026 (clôture de l'inscription en ligne : 33, 535 et 1855 candidats)",
+      "CEP, note de presse du 26 novembre 2026 (dépôt des pièces jusqu'au 30 novembre)",
+      "Le Nouvelliste, 27-28 novembre 2026 : 22 dépôts sur 33, article 153 (22 pièces), liste définitive le 11 janvier 2027 (repris par Karibinfo)",
+      "Haïti24 / Planet Press : communiqué d'Ayiti Transfòme, 20 novembre 2026",
+      "Juno7 : avis de la DGI, 28-29 novembre 2026",
+      "Le Quotidien 509 : audience de la CSCCA prévue le 30 novembre, source non identifiée",
+      "Associated Press et Miami Herald : décret électoral du 6 octobre 2026 (attestation BRH supprimée, 26 à 22 pièces)",
+      "Juno7, Le Nouvelliste, NAGO : note du secteur privé et réponse de DEBLOKE, 25-26 novembre 2026"
+],
+    sourceLinks: [
+      {
+            "name": "CEP, note du 26 novembre 2026",
+            "url": "https://cephaiti.ht/depot-des-pieces-des-candidats-a-la-presidence-et-aux-legislatives-et-fin-de-linscription-en-ligne-des-candidats-aux-collectivites-territoriales/"
+      },
+      {
+            "name": "CEP, clôture de l'inscription en ligne",
+            "url": "https://cephaiti.ht/cloture-de-la-periode-denregistrement-en-ligne-des-candidats-a-la-presidence-et-aux-legislatives/"
+      },
+      {
+            "name": "Le Nouvelliste, documents en retard",
+            "url": "https://lenouvelliste.com/article/274364/documents-en-retard-candidats-inquiets-les-inscriptions-sachevent"
+      },
+      {
+            "name": "Miami Herald, décret du 6 octobre",
+            "url": "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article317549168.html"
+      },
+      {
+            "name": "AP, attestation BRH supprimée",
+            "url": "https://apnews.com/article/haiti-elections-sanctions-cep-bank-brh-f230a464fd7abd0addfd560152da11b5"
+      },
+      {
+            "name": "NAGO, réponse de DEBLOKE",
+            "url": "https://news.nago.tv/debloke-demande-au-cep-de-s-en-tenir-a-la-loi-electorale-face-aux-appels-au-retrait-de-candidats-sanctionnes"
+      }
+],
+    readMoreLink: {
+      fr: {"before": "Pour lire notre compte rendu sur les dépôts de candidature, ", "link": "cliquez ici", "after": ".", "href": "/story/qh-cep-30-novembre-claude-joseph-renois-dgi-2026-11-28"},
+      ht: {"before": "Pou li kont rann nou sou depo kandidati yo, ", "link": "klike la a", "after": ".", "href": "/ht/story/qh-cep-30-novembre-claude-joseph-renois-dgi-2026-11-28"},
+    },
+  },
+
+  {
     id: "opinion-detention-avocats-defense-2026-11-25",
     tier: "need-to-know",
     topic: "justice",
