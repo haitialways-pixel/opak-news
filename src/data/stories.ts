@@ -81,6 +81,38 @@ export const STORIES: Story[] = [
       ht: {"before": "Pou li kont rann nou sou depo kandidati yo, ", "link": "klike la a", "after": ".", "href": "/ht/story/qh-cep-30-novembre-claude-joseph-renois-dgi-2026-11-28"},
     },
   },
+  {
+    id: "ntk-gran-ravin-bilan-pnh-maranatha-ti-lapli-2026-11-30",
+    tier: "need-to-know",
+    topic: "security",
+    isFollowUp: true,
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T12:20:00-05:00",
+    headline: {
+      ht: "Gran Ravin: PNH sezi 25 zam ak prèske 4 500 katouch nan fyèf Ti Lapli",
+      fr: "Grand-Ravine : la PNH saisit 25 armes et près de 4 500 cartouches dans le fief de Ti Lapli",
+    },
+    teaser: {
+      ht: "Yon premye bilan operasyon ki te kòmanse vè 3 è nan maten nan Maranata. Lapolis pale de plizyè moun ame ki blese mòtèlman, san li pa di konbyen.",
+      fr: "Un premier bilan de l'opération lancée vers 3 heures du matin à Maranatha. La police fait état de plusieurs individus armés mortellement blessés, sans en préciser le nombre.",
+    },
+    brief: {
+      ht: "PNH pibliye lendi 30 novanm 2026 yon premye bilan operasyon li te lanse depi 3 è nan maten nan lekòl Maranata, nan Gran Ravin, nan fyèf Renel Destina, ki rele Ti Lapli. Kominike Direksyon kominikasyon lapolis (DICOP) la pale de 25 zam yo sezi, prèske 4 500 katouch, ak plizyè sipoze manm gang ki blese mòtèlman, san li pa bay kantite a.",
+      fr: "La PNH a publié lundi 30 novembre 2026 un premier bilan de l'opération menée dès 3 heures du matin à l'école Maranatha, à Grand-Ravine, dans le fief de Renel Destina, alias Ti Lapli. Le communiqué de la Direction de la communication de la police (DICOP) fait état de 25 armes saisies, de près de 4 500 cartouches et de plusieurs présumés membres du gang mortellement blessés, sans en donner le nombre.",
+    },
+    body: {
+      ht: "Polis nasyonal Ayiti pibliye lendi 30 novanm 2026 yon premye bilan operasyon yo te lanse vè 3 è nan maten nan lekòl Maranata, sou avni Bòlòs, nan Gran Ravin, nan fyèf Renel Destina, ki rele Ti Lapli. Kominike Direksyon kominikasyon lapolis (DICOP) la, ke Le Nouvelliste ak Haïti Infos Pro relè, e ke PNH mete sou kont X li, bay lis sa yo sezi e li pale de echanj kout bal. Nou te deja relè operasyon an maten an, lè pa t gen bilan ofisyèl ankò.\n\nDapre kominike sa a, fòs yo sezi 22 zam manch long, twa zam manch kout, 31 chajè fizi, 27 chajè pistolèt, 4 499 katouch divès kalib, de gaz lakrimojèn, de longvi ak yon mask gaz. Detay minisyon yo, jan DICOP bay li, se 2 556 katouch kalib 7,62 × 30, 1 115 kalib 7,62 × 51, 465 kalib 5,56, 233 kalib 38 espesyal, 125 kalib 9 mm ak senk kalib 50.\n\nPNH di plizyè sipoze manm gang blese mòtèlman, e gen lòt ki blese grav nan echanj kout bal yo. Kominike a pa di konbyen, e bilan sa a poko verifye pou kont li. Lapolis di tou li te rankontre gwo rezistans, anvan li kraze yon chanm fòt chèf gang lan te konstwi, dapre li, pou pwoteje tèt li.\n\nOperasyon an, inite espesyalize PNH yo ak Task Force la ki mennen l, se komisè divizyonè Yvon Cantave, direktè depatmantal Lwès 1, k ap kowòdone l. Premye minis Alix Didier Fils-Aimé, ki te deja anonse maten an ke fòs yo pran kontwòl « Blòk Maranata », pibliye apre sa sou X foto materyèl yo prezante kòm sa yo sezi. Pou kounye a, yo pa di si Ti Lapli te sou plas, e otorite yo pa pale de arestasyon.\n\nOperasyon sa a vini 11 jou apre ofansiv 19 novanm nan Matisan, kote PNH te anonse lanmò omwen 34 sipoze manm menm gang lan.",
+      fr: "La Police nationale d'Haïti a publié lundi 30 novembre 2026 un premier bilan de l'opération lancée vers 3 heures du matin à l'école Maranatha, sur l'avenue Bolosse, à Grand-Ravine, dans le fief de Renel Destina, alias Ti Lapli. Le communiqué de la Direction de la communication de la police (DICOP), relayé notamment par Le Nouvelliste et Haïti Infos Pro, et publié sur le compte X de la PNH, dresse l'inventaire des saisies et évoque des échanges de tirs. Nous avions déjà relaté cette opération ce matin, alors qu'aucun bilan officiel n'avait encore été publié.\n\nSelon ce communiqué, les forces ont saisi 22 armes longues, trois armes de poing, 31 chargeurs de fusil, 27 chargeurs de pistolet, 4 499 cartouches de différents calibres, deux gaz lacrymogènes, deux longues-vues et un masque à gaz. Le détail des munitions, tel que le donne la DICOP, comprend 2 556 cartouches de calibre 7,62 × 30, 1 115 de 7,62 × 51, 465 de 5,56, 233 de calibre 38 spécial, 125 de 9 mm et cinq de calibre 50.\n\nLa PNH affirme que plusieurs présumés membres du gang ont été mortellement blessés et d'autres grièvement atteints lors des échanges de tirs. Le communiqué n'en précise pas le nombre, et ce bilan n'a pas été vérifié de manière indépendante. La police indique aussi avoir rencontré une forte résistance, avant de détruire une chambre forte que le chef de gang avait, selon elle, fait construire pour se protéger.\n\nL'opération, menée par des unités spécialisées de la PNH et la Task Force, est coordonnée par le commissaire divisionnaire Yvon Cantave, directeur départemental de l'Ouest 1. Le Premier ministre Alix Didier Fils-Aimé, qui avait annoncé dès le matin la prise de contrôle du « bloc Maranatha », a ensuite publié sur X des images du matériel présenté comme saisi. On ignore pour l'instant si Ti Lapli se trouvait sur place, et les autorités n'ont pas fait état d'arrestations.\n\nCette opération intervient onze jours après l'offensive du 19 novembre à Martissant, où la PNH avait annoncé la mort d'au moins 34 membres présumés du même gang.",
+    },
+    sources: ["PNH","Le Nouvelliste","Haïti Infos Pro","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "PNH", url: "https://x.com/pnh_officiel/status/2127423246173872393" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274390/plusieurs-individus-armes-tues-et-un-important-arsenal-saisi-lors-dune-operation-des-forces-de-lordre-a-gran-ravin" },
+      { name: "Haïti Infos Pro", url: "https://haitiinfospro.com/offensive-contre-ti-lapli-a-grand-ravine-la-pnh-saisit-25-armes-et-pres-de-4-500-cartouches/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/blok-maranata-pm-fils-aime-affiche-un-important-arsenal-saisi-dans-le-fief-du-gang-ti-lapli/" },
+    ],
+  },
+
 
   {
     id: "opinion-detention-avocats-defense-2026-11-25",
