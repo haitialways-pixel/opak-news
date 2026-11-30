@@ -247,6 +247,296 @@ export const STORIES: Story[] = [
 
 
   {
+    id: "ntk-gran-ravin-operation-maranatha-ti-lapli-2026-11-30",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:50:00-05:00",
+    headline: {
+      ht: "Gran Ravin: fòs lòd yo antre Maranata, nan fyèf Ti Lapli, depi 3 è dimanch rive lendi",
+      fr: "Grand-Ravine : les forces de l'ordre entrent à Maranatha, dans le fief de Ti Lapli",
+    },
+    teaser: {
+      ht: "Premye minis la di fòs yo pran kontwòl « Blòk Maranata » depi 3 è nan maten. Pa gen okenn bilan ofisyèl ankò.",
+      fr: "Le Premier ministre affirme que les forces ont pris le contrôle du « bloc Maranatha » depuis 3 heures du matin. Aucun bilan officiel pour l'instant.",
+    },
+    brief: {
+      ht: "PNH ak Task Force la lanse yon operasyon lendi 30 novanm 2026 anvan solèy leve nan Maranata, Gran Ravin, nan fyèf Renel Destina, ki rele Ti Lapli, chèf gang Gran Ravin, dapre Le Nouvelliste, Juno7, Le Quotidien 509 ak Vant Bèf Info. Premye minis Alix Didier Fils-Aimé konfime operasyon an sou X.",
+      fr: "La PNH et la Task Force ont lancé à l'aube du lundi 30 novembre 2026 une opération à Maranatha, à Grand-Ravine, dans le fief de Renel Destina, alias Ti Lapli, chef du gang de Grand-Ravine, rapportent Le Nouvelliste, Juno7, Le Quotidien 509 et Vant Bèf Info. Le Premier ministre Alix Didier Fils-Aimé a confirmé l'opération sur X.",
+    },
+    body: {
+      ht: "« Fòs lòd yo lanse yon gwo operasyon maten an. Depi 3zè Nou pran kontwòl Blòk Maranata anndan fyèf Chèf Gang Ti Lapli. Operasyon yo pap kanpe », Premye minis la ekri sou X yon ti tan apre 7 è, dapre Le Quotidien 509. Li site Lapolis, Lame, FRG ak militè salvadoryen yo nan mesaj la.\n\nOperasyon an vize kolèj Maranata, gang lan ta itilize pou kenbe moun li kidnape, dapre Le Nouvelliste. Juno7 di dènye fwa lapolis te prezan sou sit sa a ta remonte an 2017, e li presize antre fòs yo pa vle di yo reprann zòn nan pou de bon. Vant Bèf Info rapòte inite Direksyon depatmantal Lwès 1 PNH la patisipe ak Task Force la.\n\nOtorite yo poko pibliye okenn bilan sou viktim, arestasyon oswa sezi. Le Quotidien 509 di yo pa konnen si chèf gang lan te sou plas. Operasyon sa a vini 11 jou apre ofansiv 19 novanm nan Matisan, kote PNH te anonse lanmò omwen 34 manm gang lan, dapre menm jounal la. Dapre Nasyonzini, gang Gran Ravin lan gen anviwon 300 manm.",
+      fr: "« Fòs lòd yo lanse yon gwo operasyon maten an. Depi 3zè Nou pran kontwòl Blòk Maranata anndan fyèf Chèf Gang Ti Lapli. Operasyon yo pap kanpe », a écrit le Premier ministre sur X peu après 7 heures, selon Le Quotidien 509. Son message cite la police, l'armée, la FRG et les militaires salvadoriens.\n\nL'opération vise le collège Maranatha, que le gang utiliserait pour séquestrer des victimes d'enlèvement, d'après Le Nouvelliste. Juno7 indique que la dernière présence policière sur ce site remonterait à 2017, et précise que l'entrée des forces ne permet pas encore de parler d'une reprise durable du secteur. Vant Bèf Info rapporte que des unités de la Direction départementale de l'Ouest 1 de la PNH accompagnent la Task Force.\n\nLes autorités n'ont publié aucun bilan sur d'éventuelles victimes, arrestations ou saisies. Le Quotidien 509 ignore si le chef de gang se trouvait sur place. Cette opération intervient onze jours après l'offensive du 19 novembre à Martissant, où la PNH avait annoncé la mort d'au moins 34 membres présumés du gang, rappelle le journal. Selon l'ONU, le gang de Grand-Ravine compte environ 300 membres.",
+    },
+    sources: ["Le Nouvelliste","Juno7","Le Quotidien 509","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274387/operation-in-the-stronghold-of-gang-leader-ti-lapli" },
+      { name: "Juno7", url: "https://www.juno7.ht/gran-ravin-pnh-task-force-maranatha/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/operation-de-la-task-force-et-de-la-pnh-dans-le-fief-de-ti-lapli-a-maranatha/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/securite-la-task-force-et-plusieurs-unites-de-la-pnh-lancent-une-nouvelle-offensive-a-grand-ravine/" },
+    ],
+  },
+
+  {
+    id: "ntk-bukele-ultimatum-gangs-techniciens-2026-11-30",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:48:00-05:00",
+    headline: {
+      ht: "Bukele bay gang yo yon nouvo ultimatòm: depoze zam, remèt teknisyen yo vivan, « n ap ale »",
+      fr: "Bukele lance un nouvel ultimatum aux gangs : déposer les armes et rendre les techniciens vivants, « et nous partirons »",
+    },
+    teaser: {
+      ht: "Nan yon mesaj an kreyòl sou X, prezidan salvadoryen an menase: « Sinon, sa k ap vini apre a p ap bèl. » Li pa bay okenn delè.",
+      fr: "Dans un message en créole sur X, le président salvadorien menace : « Sinon, ce qui vient après ne sera pas beau. » Il ne fixe aucun délai.",
+    },
+    brief: {
+      ht: "Prezidan Salvador a, Nayib Bukele, mande manm gang ayisyen yo dimanch 29 novanm 2026 pou yo depoze zam, kite gang yo epi remèt kat teknisyen salvadoryen ki disparèt depi 18 oktòb yo vivan, an echanj pou sòlda l yo kite Ayiti, dapre Juno7 ak Al Jazeera.",
+      fr: "Le président salvadorien Nayib Bukele a demandé dimanche 29 novembre 2026 aux membres des gangs haïtiens de déposer les armes, de quitter leurs groupes et de rendre vivants les quatre techniciens salvadoriens disparus depuis le 18 octobre, en échange du départ de ses soldats, rapportent Juno7 et Al Jazeera.",
+    },
+    body: {
+      ht: "« Gang yo ann Ayiti sanble se yon bann kapon ki goumen sèlman ak sivil inosan, timoun ak granmoun », Bukele ekri sou X, dapre Al Jazeera. Li akize yo kache pou tann sòlda salvadoryen yo pati.\n\nMesaj la pa anonse okenn retrè touswit, ni okenn akò ak gang yo, Juno7 souliye. Kat teknisyen yo te disparèt apre yon atak nan Kwadèboukè 18 oktòb. Yo te nan Fòs pou reprime gang yo (FRG). Apre sa, Salvador voye plis pase 2000 sòlda ki opere pi souvan andeyò FRG. Poko gen okenn konfimasyon yo vivan.\n\nPandan mwa sa a, twa sòlda salvadoryen mouri nan sa Bukele rele yon « eksplozyon aksidantèl », Al Jazeera raple. Gwoup dwa moun yo ak Nasyonzini enkyete pou sivil yo, e kondisyon akò ant Ayiti ak Salvador poko piblik.",
+      fr: "« Les gangs en Haïti ne semblent être qu'une bande de lâches qui ne s'en prennent qu'aux civils innocents, aux enfants et aux personnes âgées », a écrit Bukele sur X, selon Al Jazeera. Il les accuse de se cacher en attendant le départ des soldats salvadoriens.\n\nLe message n'annonce ni retrait immédiat ni accord avec les gangs, souligne Juno7. Les quatre techniciens ont disparu après une attaque à Croix-des-Bouquets le 18 octobre. Ils étaient affectés à la Force de répression des gangs (FRG). Le Salvador a ensuite envoyé plus de 2000 soldats, qui opèrent pour la plupart en dehors de la FRG. Rien ne confirme à ce jour que les techniciens sont en vie.\n\nCe mois-ci, trois soldats salvadoriens sont morts dans ce que Bukele a qualifié d'« explosion accidentelle », rappelle Al Jazeera. Des organisations de défense des droits humains et l'ONU s'inquiètent pour les civils, et les termes de l'accord entre Haïti et le Salvador n'ont pas été rendus publics.",
+    },
+    sources: ["Juno7","Al Jazeera","Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/nayib-bukele-conditions-retrait-soldats-haiti/" },
+      { name: "Al Jazeera", url: "https://www.aljazeera.com/news/2026/11/29/bukele-threatens-haitian-gang-members-if-they-do-not-surrender" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274384/salvadoran-president-bukele-issues-new-warning-to-haitian-gangs" },
+    ],
+  },
+
+  {
+    id: "qh-washington-post-salvadoriens-frg-incident-2026-11-30",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:46:00-05:00",
+    headline: {
+      ht: "Washington Post: yon ensidan ant sòlda salvadoryen ak FRG revele pwoblèm kowòdinasyon",
+      fr: "Washington Post : un incident entre soldats salvadoriens et FRG révèle des problèmes de coordination",
+    },
+    teaser: {
+      ht: "Dapre yon diplomat jounal la site, bal elikoptè salvadoryen yo tonbe a anviwon 200 yad de fòs FRG yo pandan yon atak kont yon baz.",
+      fr: "Selon un diplomate cité par le journal, des tirs d'hélicoptères salvadoriens sont tombés à environ 200 yards de la FRG lors d'une attaque contre une base.",
+    },
+    brief: {
+      ht: "Yon repòtaj Washington Post pibliye dimanch 29 novanm 2026 rakonte yon ensidan ant militè salvadoryen ak Fòs pou reprime gang yo (FRG). Dapre jounal la, anviwon 2500 sòlda salvadoryen opere anba yon kòmandman apa.",
+      fr: "Un reportage du Washington Post publié dimanche 29 novembre 2026 décrit un incident entre militaires salvadoriens et Force de répression des gangs (FRG). Selon le journal, quelque 2500 soldats salvadoriens opèrent sous un commandement distinct.",
+    },
+    body: {
+      ht: "Lè gang ame te atake yon baz avanse FRG nan nò ayewopò prensipal la, FRG te mande sipò dwòn pou idantifye kote tir yo soti, yon gwo diplomat di Washington Post. Salvadoryen yo pito voye elikoptè pou tire sou pozisyon yo te kwè se pou gang, e bal yo tonbe a anviwon 200 yad de fòs FRG yo, dapre menm sous la.\n\nRezo Nòdwès, ki rezime repòtaj la, di jounal la evoke tou yon ensidan ak militè tchadyen ki ta rive jiska yon konfwontasyon ame ant fòs alye yo. « Kiyès ki responsab? », Romain Le Cour Grandmaison, chèchè nan GI-TOC, mande. Damian Merlo, lobiyis Bukele nan Washington, defann otonomi militè salvadoryen yo ak kowòdinasyon yo ak PNH. Biwo Bukele ak biwo Premye minis Fils-Aimé pa t reponn jounal la.",
+      fr: "Lorsque des gangs lourdement armés ont attaqué une base avancée de la FRG au nord du principal aéroport, la FRG a demandé un appui de drones pour localiser l'origine des tirs, a confié un haut responsable diplomatique au Washington Post. Les Salvadoriens ont préféré lancer des hélicoptères et tirer sur des positions présumées des gangs, et leurs tirs sont tombés à environ 200 yards des troupes de la FRG, selon la même source.\n\nD'après Rezo Nòdwès, qui résume le reportage, le journal évoque aussi un incident impliquant des militaires tchadiens qui aurait débouché sur une confrontation armée entre forces alliées. « Qui est responsable ? », s'interroge Romain Le Cour Grandmaison, chercheur à la GI-TOC. Damian Merlo, lobbyiste de Bukele à Washington, défend l'autonomie opérationnelle des militaires salvadoriens et leur coordination avec la PNH. Les bureaux de Bukele et du Premier ministre Fils-Aimé n'ont pas répondu au journal.",
+    },
+    sources: ["The Washington Post","Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "The Washington Post", url: "https://www.washingtonpost.com/world/2026/11/29/el-salvadors-bukele-exports-gang-fight-haiti-popular-acclaim-concern/" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/11/haiti-le-washington-post-rapporte-des-tensions-entre-les-troupes-salvadoriennes-et-la-force-internationale-frg/" },
+    ],
+  },
+
+  {
+    id: "qh-ue-320-millions-euros-coordination-frg-2026-11-30",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:44:00-05:00",
+    headline: {
+      ht: "Inyon ewopeyen: 320 milyon ewo don pou Ayiti, epi li mande Salvadoryen yo travay ak FRG",
+      fr: "L'Union européenne cite 320 millions d'euros de dons à Haïti et demande aux Salvadoriens de se coordonner avec la FRG",
+    },
+    teaser: {
+      ht: "Plis pase 50 milyon ewo èd imanitè ajoute sou sa. Anbasadè UE a mande tou pou operasyon yo respekte dwa moun.",
+      fr: "Plus de 50 millions d'euros d'aide humanitaire s'y ajoutent. L'ambassadeur de l'UE insiste aussi sur le respect des droits humains.",
+    },
+    brief: {
+      ht: "Anbasadè Inyon ewopeyen an nan Repiblik dominikèn, Raúl Fuentes Milani, di blòk la bay 320 milyon ewo don pou Ayiti, plis pase 50 milyon ewo èd imanitè anplis, dapre iciHaïti ak Vant Bèf Info.",
+      fr: "L'ambassadeur de l'Union européenne en République dominicaine, Raúl Fuentes Milani, a indiqué que le bloc a consacré 320 millions d'euros de dons à Haïti, auxquels s'ajoutent plus de 50 millions d'euros d'aide humanitaire, rapportent iciHaïti et Vant Bèf Info.",
+    },
+    body: {
+      ht: "Dapre iciHaïti, lajan sa a se don ki pa gen pou remèt, depi 2021, pou pwojè nan edikasyon, sekirite alimantè, gouvènans, sipò pou lapolis ak eleksyon yo. Vant Bèf Info prezante menm kantite lajan an kòm yon anvlòp ki kouri jiska 2027. Diplomat la te pale pandan yon resepsyon ak medya ak anbasadè ewopeyen nan Sendomeng.\n\nFuentes Milani di UE a sipòte FRG dirèkteman, e li mande sòlda Salvador yo kowòdone nèt ak fòs sa a. Li di tou operasyon militè yo dwe efikas, men yo dwe respekte diyite moun ak dwa fondamantal yo.",
+      fr: "Selon iciHaïti, il s'agit de dons non remboursables accordés depuis 2021 pour des projets dans l'éducation, la sécurité alimentaire, la gouvernance, l'appui à la police et aux élections. Vant Bèf Info présente le même montant comme une enveloppe courant jusqu'en 2027. Le diplomate s'exprimait lors d'une réception avec des médias et des ambassadeurs européens à Saint-Domingue.\n\nFuentes Milani a affirmé que l'UE soutient directement la FRG, et il a demandé aux troupes du Salvador de se coordonner pleinement avec cette force. Les opérations militaires doivent allier efficacité et respect de la dignité humaine et des droits fondamentaux, a-t-il ajouté.",
+    },
+    sources: ["iciHaïti","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "iciHaïti", url: "https://www.icihaiti.com/article-49000-icihaiti-stabilisation-d-haiti-l-union-europeenne-a-alloue-320-millions-d-euros-a-haiti.html" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/lunion-europeenne-annonce-320-millions-deuros-daide-a-haiti-jusquen-2027/" },
+    ],
+  },
+
+  {
+    id: "qh-duval-ducasse-retrouve-mort-thomonde-2026-11-30",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:42:00-05:00",
+    headline: {
+      ht: "Plato santral: Duval Ducasse, responsab DGI Tomond, jwenn mouri apre twa jou disparisyon",
+      fr: "Plateau central : Duval Ducasse, responsable de la DGI à Thomonde, retrouvé mort après trois jours de disparition",
+    },
+    teaser: {
+      ht: "Pitit gason l, jounalis Djimy Ducasse, dekonfime enfòmasyon ki t ap pale de kou koupe. Yo antere l lendi a Ench.",
+      fr: "Son fils, le journaliste Djimy Ducasse, a démenti les informations évoquant une décapitation. Les funérailles ont lieu lundi à Hinche.",
+    },
+    brief: {
+      ht: "Duval Ducasse, ki te dirije biwo Direksyon jeneral enpo (DGI) nan Tomond, jwenn mouri samdi 28 novanm 2026, twa jou apre li te disparèt, dapre Juno7. Pitit gason l, jounalis Djimy Ducasse, anonse nouvèl la sou Facebook.",
+      fr: "Duval Ducasse, qui dirigeait le bureau de la Direction générale des impôts (DGI) à Thomonde, a été retrouvé mort samedi 28 novembre 2026, trois jours après sa disparition, rapporte Juno7. Son fils, le journaliste Djimy Ducasse, a annoncé la nouvelle sur Facebook.",
+    },
+    body: {
+      ht: "Mèkredi 25 novanm, vè 4 è nan aprèmidi, Duval Ducasse te kite lakay li pou l al nan jaden l, nan zòn Rodé. Fanmi l te eseye rele l, telefòn nan t ap sonnen, men li pa t reponn, dapre pitit gason l.\n\nDimanch 29 novanm, Djimy Ducasse korije enfòmasyon plizyè medya te bay sou eta kò a: papa l pa t gen kou koupe. Li di kò a te gen blesi nan tèt ak nan figi, e li kwè se ta zam tranchan ki fè yo, san li pa ka di sa avèk sètitid. Otorite yo poko fè okenn deklarasyon piblik sou sikonstans lanmò a. Fineray la fèt lendi 30 novanm a 8 è nan legliz batis Maranata nan Ench.",
+      fr: "Mercredi 25 novembre, vers 16 heures, Duval Ducasse avait quitté son domicile pour se rendre à son jardin, dans la zone de Rhodé. Ses proches ont tenté de le joindre, son téléphone sonnait, mais il ne répondait pas, selon son fils.\n\nDimanche 29 novembre, Djimy Ducasse a corrigé les informations relayées par plusieurs médias sur l'état du corps : son père n'a pas été décapité. Il a indiqué que le corps présentait des blessures à la tête et au visage, que des armes tranchantes pourraient avoir causées, sans pouvoir l'affirmer. Les autorités n'ont fait aucune déclaration publique sur les circonstances du décès. Les funérailles ont lieu lundi 30 novembre à 8 heures à l'église baptiste Maranatha de Hinche.",
+    },
+    sources: ["Juno7"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/duval-ducasse-retrouve-mort-disparition/" },
+    ],
+  },
+
+  {
+    id: "qh-rd-dgm-297-haitiens-antecedents-2026-11-30",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:40:00-05:00",
+    headline: {
+      ht: "Repiblik dominikèn: Migrasyon di li entèsepte 297 Ayisyen ki gen dosye kriminèl an de lane",
+      fr: "République dominicaine : la Migration dit avoir intercepté 297 Haïtiens aux antécédents criminels en deux ans",
+    },
+    teaser: {
+      ht: "DGM a remèt yo bay sèvis sekirite ayisyen yo. Li anonse plis kontwòl pou fèt yo, sitou pou moun ki sove nan prizon Ayiti.",
+      fr: "La DGM les a remis aux services de sécurité haïtiens. Elle annonce des contrôles renforcés pour les fêtes, visant notamment les évadés des prisons haïtiennes.",
+    },
+    brief: {
+      ht: "Direksyon jeneral migrasyon dominikèn (DGM) di li arete epi remèt bay sèvis sekirite ayisyen yo 297 Ayisyen ki gen antesedan kriminèl, ki te eseye antre nan peyi a an 2025 ak 2026, dapre Vant Bèf Info.",
+      fr: "La Direction générale des migrations (DGM) dominicaine affirme avoir arrêté et remis aux services de sécurité haïtiens 297 Haïtiens ayant des antécédents criminels, qui avaient tenté d'entrer dans le pays en 2025 et 2026, rapporte Vant Bèf Info.",
+    },
+    body: {
+      ht: "Dapre DGM, yo konfime dosye moun sa yo nan echanj enfòmasyon ak otorite ayisyen yo ak òganizasyon entènasyonal. Li di tou li arete 13 Chinwa ki te antre ilegalman pa fwontyè a.\n\nDirektè jeneral migrasyon an, vis-amiral Luis Rafael Lee Ballester, anonse plis siveyans nan ayewopò, pò ak pwen pasaj fwontyè yo pou fèt yo, kont moun lajistis ap chèche, moun ki gen dosye ak moun yo sispekte ki fè pati gang oswa rezo kriminèl. Yo pral veye sitou moun ki sove nan prizon ann Ayiti. DGM pa di ki krim yo repwoche 297 moun yo.",
+      fr: "Selon la DGM, les antécédents de ces personnes ont été confirmés par des échanges d'informations avec les autorités haïtiennes et des organisations internationales. Elle signale aussi l'arrestation de 13 ressortissants chinois entrés irrégulièrement par la frontière terrestre.\n\nLe directeur général des migrations, le vice-amiral Luis Rafael Lee Ballester, annonce une surveillance renforcée dans les aéroports, les ports et aux points de passage pendant les fêtes, contre les fugitifs, les personnes ayant des antécédents judiciaires et celles soupçonnées d'appartenir à des bandes ou à des réseaux criminels. Une attention particulière sera portée aux évadés des prisons haïtiennes. La DGM ne précise pas les délits reprochés aux 297 Haïtiens.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/republique-dominicaine-297-haitiens-avec-antecedents-criminels-interceptes-en-deux-ans/" },
+    ],
+  },
+
+  {
+    id: "qh-jamaique-13-haitiens-arretes-trelawny-2026-11-30",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:38:00-05:00",
+    headline: {
+      ht: "Jamayik: lapolis arete 13 Ayisyen nan Trelawny, ladan yo yon minè",
+      fr: "Jamaïque : 13 Haïtiens, dont un mineur, arrêtés dans la paroisse de Trelawny",
+    },
+    teaser: {
+      ht: "Yo sispekte yo antre nan peyi a ilegalman pa bato. Pa gen anyen nan rapò lapolis la ki lye yo ak gang.",
+      fr: "Ils seraient entrés illégalement par bateau. Rien dans le compte rendu de la police ne les relie à des gangs.",
+    },
+    brief: {
+      ht: "Lapolis jamayiken arete 13 Ayisyen, ladan yo yon minè, pou vyolasyon prezime Lwa sou etranje yo, pandan operasyon ant samdi 28 novanm a 9 è diswa ak dimanch 29 novanm a 2 è nan maten nan pawas Trelawny, dapre Jamaica Observer ak Jamaica Gleaner.",
+      fr: "La police jamaïcaine a arrêté 13 Haïtiens, dont un mineur, pour des violations présumées de la loi sur les étrangers (Aliens Act), lors d'opérations menées entre samedi 28 novembre à 21 heures et dimanche 29 novembre à 2 heures dans la paroisse de Trelawny, rapportent le Jamaica Observer et le Jamaica Gleaner.",
+    },
+    body: {
+      ht: "Vè 12 è 30 nan mitan lannwit, nan zòn Rock, nan Falmouth, ajan Divizyon envestigasyon sou zam ak dwòg (FNID) yo kontwole yon gwoup gason nan yon ba. Twa ladan yo se te Ayisyen ki ta antre nan peyi a ilegalman pa bato, epi ankèt la mennen yo jwenn 10 lòt. Yo mete granmoun yo nan prizon, e yo voye minè a nan yon sant pou jèn.\n\nVis-komisè Richard Stewart di operasyon an voye yon mesaj klè: imigrasyon ilegal p ap pase san reyaksyon. Arestasyon sa a vini nan menm moman Jamayik ap ranfòse sekirite sou kòt li, apre minis Horace Chang te pale de gang ayisyen ki ta vle kache sou zile a. Rapò lapolis la pa lye 13 moun sa yo ak okenn gang.",
+      fr: "Vers 0 h 30, dans le district de Rock, à Falmouth, des agents de la division des enquêtes sur les armes et les stupéfiants (FNID) ont contrôlé un groupe d'hommes dans un bar. Trois étaient des Haïtiens qui seraient entrés illégalement par bateau, et l'enquête a permis d'en retrouver dix autres. Les adultes ont été placés en détention et le mineur confié à un centre pour jeunes.\n\nLe commissaire adjoint Richard Stewart affirme que l'opération envoie un message clair : l'immigration illégale ne restera pas sans réponse. Ces arrestations surviennent alors que la Jamaïque renforce la sécurité de ses côtes, après les propos du ministre Horace Chang sur des gangsters haïtiens qui chercheraient refuge sur l'île. Le compte rendu de la police ne relie aucune de ces 13 personnes à un gang.",
+    },
+    sources: ["Jamaica Observer","Jamaica Gleaner"],
+    sourceLinks: [
+      { name: "Jamaica Observer", url: "https://www.jamaicaobserver.com/2026/11/29/13-haitians-arrested-trelawny/" },
+      { name: "Jamaica Gleaner", url: "https://jamaica-gleaner.com/article/news/20261130/news-briefs" },
+    ],
+  },
+
+  {
+    id: "qh-daphy-michel-ice-new-york-times-2026-11-30",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:36:00-05:00",
+    headline: {
+      ht: "Etazini: New York Times fouye lanmò Daphy Michel, yon Ayisyèn ICE te lage san pwoteksyon",
+      fr: "États-Unis : le New York Times revient sur la mort de Daphy Michel, une Haïtienne relâchée par l'ICE sans garde-fous",
+    },
+    teaser: {
+      ht: "Fanm 31 an sa a, ki te malad mantal, te mouri frèt nan yon abri otobis nan Pittsburgh an mas. Legis te klase lanmò a omisid.",
+      fr: "Cette femme de 31 ans, atteinte de troubles mentaux, est morte de froid dans un abribus de Pittsburgh en mars. Le médecin légiste a conclu à un homicide.",
+    },
+    brief: {
+      ht: "New York Times pibliye lendi 30 novanm 2026 yon ankèt sou lanmò Daphy Michel, yon Ayisyèn 31 an ki te mande azil, ki te gen eskizofreni. Dapre jounal la, lanmò l te lakòz yon bouskilad anndan ICE pou eksplike poukisa yo te lage l san okenn pwoteksyon.",
+      fr: "Le New York Times a publié lundi 30 novembre 2026 une enquête sur la mort de Daphy Michel, une demandeuse d'asile haïtienne de 31 ans atteinte de schizophrénie. Selon le journal, sa mort a provoqué une course interne à l'ICE pour expliquer pourquoi elle avait été relâchée sans aucune précaution.",
+    },
+    body: {
+      ht: "Daphy Michel te rive Ozetazini an 2022, dapre The Guardian. Apre sis mwa nan prizon, yon jij te anile akizasyon kriminèl yo te fè kont li, epi ICE te lage l 27 fevriye 2026 nan Pittsburgh. Yo jwenn li mouri 2 mas nan yon abri otobis. Biwo legis Allegheny a te konkli se ipotèmi ki touye l, e li te klase lanmò a omisid, sa ki vle di lanmò a soti nan aksyon yon lòt moun, san sa pa yon deklarasyon kilpabilite kriminèl, dapre Associated Press.\n\nAvoka fanmi an te di AP li panse fanmi an pral pouswiv ICE.",
+      fr: "Daphy Michel était arrivée aux États-Unis en 2022, selon The Guardian. Après six mois de détention, un juge avait abandonné les poursuites pénales contre elle, et l'ICE l'a relâchée le 27 février 2026 à Pittsburgh. Elle a été retrouvée morte le 2 mars dans un abribus. Le bureau du médecin légiste du comté d'Allegheny a conclu à une hypothermie et classé le décès en homicide, ce qui signifie que la mort résulte de l'action d'autrui, sans valoir déclaration de culpabilité pénale, a rapporté l'Associated Press.\n\nL'avocat de la famille a dit à l'AP s'attendre à ce que les proches poursuivent l'ICE en justice.",
+    },
+    sources: ["The New York Times","Associated Press","The Guardian"],
+    sourceLinks: [
+      { name: "The New York Times", url: "https://www.nytimes.com/2026/11/30/us/daphy-michel-death-ice-haitian-immigrant.html" },
+      { name: "Associated Press", url: "https://apnews.com/article/haiti-woman-homicide-ice-e31e7109eba053b41f6b0319640df042" },
+      { name: "The Guardian", url: "https://www.theguardian.com/us-news/2026/aug/02/ice-death-daphy-michel-pittsburgh-haiti" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-75-2026-11-30",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:34:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan desann a 130,75 goud pou 1 dola lendi a",
+      fr: "BRH : le taux de référence descend à 130,75 gourdes pour 1 dollar lundi",
+    },
+    teaser: {
+      ht: "Vandredi 27 novanm, to a te 130,84 goud.",
+      fr: "Le vendredi 27 novembre, il était de 130,84 gourdes.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) fikse to referans lendi 30 novanm 2026 la a 130,75 goud pou 1 dola ameriken, dapre Juno7.",
+      fr: "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du lundi 30 novembre 2026 à 130,75 gourdes pour 1 dollar américain, rapporte Juno7.",
+    },
+    body: {
+      ht: "BRH kalkile to sa a apati tranzaksyon achte deviz yo anrejistre jou anvan sou mache echanj lan. Li sèvi referans ofisyèl pou enstitisyon finansye yo. Vandredi 27 novanm, to a te 130,84 goud pou 1 dola.",
+      fr: "La BRH calcule ce taux à partir des transactions d'achat de devises enregistrées la veille sur le marché des changes. Il sert de référence officielle aux institutions financières. Le vendredi 27 novembre, il s'établissait à 130,84 gourdes pour 1 dollar.",
+    },
+    sources: ["Juno7"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/haiti-taux-de-reference-brh-lundi-30-novembre-2026/" },
+    ],
+  },
+
+  {
+    id: "qh-d1-serie-ouverture-5e-journee-racing-fc-2026-11-30",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-11-30",
+    publishedTime: "2026-11-30T08:32:00-05:00",
+    headline: {
+      ht: "D1, 5yèm jounen: Racing FC pran tèt Gwoup A apre viktwa 2-0 sou AS Capoise",
+      fr: "D1, 5e journée : le Racing FC prend la tête du groupe A après sa victoire 2-0 chez l'AS Capoise",
+    },
+    teaser: {
+      ht: "Don Bosco jwenn premye viktwa l nan sezon an. Match Violette-América ranvwaye ankò.",
+      fr: "Don Bosco signe sa première victoire de la saison. Le match Violette-América est de nouveau reporté.",
+    },
+    brief: {
+      ht: "Racing FC bat AS Capoise 2-0 nan Pak Saint-Victor epi li pran tèt Gwoup A ak 9 pwen apre senk match nan seri ouvèti D1 la, dapre iciHaïti.",
+      fr: "Le Racing FC s'est imposé 2-0 au parc Saint-Victor face à l'AS Capoise et prend la tête du groupe A avec 9 points après cinq matchs de la série d'ouverture de D1, rapporte iciHaïti.",
+    },
+    body: {
+      ht: "Nan Gwoup A, FICA genyen 2-0 lakay Ouanaminthe FC, ki poko genyen okenn match (4 pwen), e Tempête FC bat Réal Hope FA 1-0 ak yon gòl Boutros Orélus nan 48yèm minit. Real Hope ak FICA gen 7 pwen chak.\n\nNan Gwoup B, Racing CH genyen 2-0 lakay FC Juventus, e Don Bosco bat Cavaly AS 2-0 pou premye viktwa l. Yo ranvwaye match Violette AC ak America FC ankò. Violette rete premye ak 12 pwen nan kat match, devan America FC (10 pwen).",
+      fr: "Dans le groupe A, le FICA s'est imposé 2-0 chez Ouanaminthe FC, toujours sans victoire (4 points), et le Tempête FC a battu le Réal Hope FA 1-0 sur un but de Boutros Orélus à la 48e minute. Le Réal Hope et le FICA comptent 7 points chacun.\n\nDans le groupe B, le Racing CH a gagné 2-0 chez le FC Juventus, et Don Bosco a battu Cavaly AS 2-0 pour sa première victoire. Le match Violette AC-America FC a de nouveau été reporté. Violette reste en tête avec 12 points en quatre matchs, devant America FC (10 points).",
+    },
+    sources: ["iciHaïti"],
+    sourceLinks: [
+      { name: "iciHaïti", url: "https://www.icihaiti.com/article-49006-icihaiti-serie-d-ouverture-d1-2026-2027-resultats-de-la-5eme-journee-du-championnat-et-classement.html" },
+    ],
+  },
+
+  {
     id: "ntk-eveques-ceh-avent-autorite-etat-elections-2026-11-29",
     tier: "need-to-know",
     topic: "politics",
@@ -308,26 +598,28 @@ export const STORIES: Story[] = [
     id: "qh-cscca-hans-joseph-decharge-audience-30-novembre-2026-11-29",
     tier: "quick-hit",
     topic: "gossip",
+    isFollowUp: true,
     publishedAt: "2026-11-29",
-    publishedTime: "2026-11-29T08:46:00-05:00",
+    publishedTime: "2026-11-30T08:28:00-05:00",
     headline: {
-      ht: "Kou dè kont: yon odyans « eksprès » ta prevwa pou dechaj Hans Joseph, jou dat limit CEP a, dapre Le Quotidien 509",
-      fr: "Cour des comptes : une audience « express » serait prévue pour la décharge de Hans Joseph, le jour de la date butoir du CEP, selon Le Quotidien 509",
+      ht: "Kou dè kont: CSCCA konfime yon odyans lendi a sou odit ULCC nan epòk Hans Joseph",
+      fr: "Cour des comptes : la CSCCA confirme une audience ce lundi sur l'audit de l'ULCC sous Hans Joseph",
     },
     teaser: {
-      ht: "Ansyen direktè ULCC a, ki enskri pou prezidans lan, bezwen dechaj sa a pou l depoze dosye l. CSCCA pa vle fè kòmantè.",
-      fr: "L'ancien directeur de l'ULCC, inscrit à la présidentielle, a besoin de cette décharge pour déposer son dossier. La CSCCA n'a pas voulu commenter.",
+      ht: "Avi Kou a mete dosye ULCC a nan mitan sis dosye, ansanm ak lòt ki ap tann depi sis ak douz lane.",
+      fr: "L'avis de la Cour inscrit l'ULCC parmi six dossiers, aux côtés d'autres qui attendent depuis six et douze ans.",
     },
     brief: {
-      ht: "Kou siperyè dè kont (CSCCA) ta dwe egzamine lendi 30 novanm 2026 odit sis lane jesyon Hans Jacques Ludwig Joseph nan tèt Inite lit kont koripsyon (ULCC), dapre Le Quotidien 509, ki site yon sous li pa nonmen. Opak News pa t ka verifye enfòmasyon sa a pou kont li.",
-      fr: "La Cour supérieure des comptes et du contentieux administratif (CSCCA) doit examiner lundi 30 novembre 2026 l'audit des six années de gestion de Hans Jacques Ludwig Joseph à la tête de l'Unité de lutte contre la corruption (ULCC), selon Le Quotidien 509, qui cite une source non identifiée. Opak News n'a pas pu vérifier cette information de façon indépendante.",
+      ht: "CSCCA pibliye yon avi pou anonse yon odyans lendi 30 novanm 2026 a 10 è nan biwo l nan Petyonvil, ak odit jesyon finansye ULCC a soti 27 jiyè 2020 rive 2 jiyè 2026, peryòd Hans Jacques Ludwig Joseph te alatèt li, dapre Le Quotidien 509.",
+      fr: "La CSCCA a publié un avis annonçant une audience lundi 30 novembre 2026 à 10 heures à son siège de Pétion-Ville, avec l'audit de la gestion financière de l'ULCC du 27 juillet 2020 au 2 juillet 2026, période où Hans Jacques Ludwig Joseph la dirigeait, rapporte Le Quotidien 509.",
     },
     body: {
-      ht: "Konsèy minis yo te revoke Hans Joseph nan ULCC sa gen kat mwa, jounal la raple. Li enskri sou entènèt kòm kandida pou prezidans lan, e yon ansyen jeran lajan Leta dwe gen dechaj jesyon li pou l ka kandida. Dat limit CEP bay pou depo pyès yo se 30 novanm. Dapre sous Le Quotidien 509 la, yo ta renmèt li sètifika dechaj la menm jou a, pou l ka depoze l nan BED Lwès la.\n\nJounal la ekri dosye a sanble pase devan tout lòt, alòske ansyen minis, direktè jeneral ak majistra ap tann dechaj yo depi plis pase sis lane, kèk ladan yo depi ven lane. Le Quotidien 509 di li kontakte manm CSCCA yo, men yo pa t vle reponn. Jounal la presize li pa mete entegrite jij yo an kòz.\n\nBò pa l, CSCCA te louvri grefye l eksepsyonèlman samdi 28 novanm, de 9 è a 2 è, pou renmèt arè bay ansyen kontab ak jeran lajan Leta Kou a te deja jije kont yo, dapre yon nòt prezidan li, Rogavil Boisguéné, siyen 26 novanm, Juno7 rapòte.",
-      fr: "Hans Joseph a été évincé de l'ULCC par le Conseil des ministres il y a quatre mois, rappelle le journal. Il est inscrit en ligne comme candidat à la présidence, et un ancien gestionnaire de fonds publics doit avoir obtenu décharge de sa gestion pour se présenter. Le CEP a fixé au 30 novembre la date limite de dépôt des pièces. D'après la source du Quotidien 509, le certificat de décharge lui serait remis le jour même, pour qu'il puisse le déposer au BED de l'Ouest.\n\nLe journal écrit que ce dossier semble avoir doublé tous les autres, alors que d'anciens ministres, directeurs généraux et maires attendent leur décharge depuis plus de six ans, certains depuis vingt ans. Le Quotidien 509 dit avoir contacté des membres de la CSCCA, qui n'ont pas souhaité répondre. Il précise ne pas mettre en cause l'intégrité des magistrats.\n\nDe son côté, la CSCCA a ouvert exceptionnellement son greffe samedi 28 novembre, de 9 h à 14 h, pour remettre leurs arrêts aux anciens comptables et gestionnaires de deniers publics dont elle a déjà jugé les comptes, selon une note de son président, Rogavil Boisguéné, datée du 26 novembre, rapporte Juno7.",
+      ht: "SWIVI, 30 novanm: Dapre Le Quotidien 509, sis dosye sou wòl odyans lan: ULCC, meri Sodo, meri Limonad (twa jesyon ki fini an jiyè 2026), delegasyon Nò a, meri Kayjakmèl (fini an 2020) ak yon ansyen DAF ministè Defans (fini an 2014). Jounal la mande kijan yo te ka fè odit sis lane jesyon ULCC a, ak lajan Kanada ak ONUDC, nan mwens pase senk mwa. Kou a pa reponn piblikman kesyon sa yo. Opak News pa ka di si sètifika dechaj la pral bay menm jou a.\n\nKonsèy minis yo te revoke Hans Joseph nan ULCC sa gen kat mwa, jounal la raple. Li enskri sou entènèt kòm kandida pou prezidans lan, e yon ansyen jeran lajan Leta dwe gen dechaj jesyon li pou l ka kandida. Dat limit CEP bay pou depo pyès yo se 30 novanm. Dapre sous Le Quotidien 509 la, yo ta renmèt li sètifika dechaj la menm jou a, pou l ka depoze l nan BED Lwès la.\n\nJounal la ekri dosye a sanble pase devan tout lòt, alòske ansyen minis, direktè jeneral ak majistra ap tann dechaj yo depi plis pase sis lane, kèk ladan yo depi ven lane. Le Quotidien 509 di li kontakte manm CSCCA yo, men yo pa t vle reponn. Jounal la presize li pa mete entegrite jij yo an kòz.\n\nBò pa l, CSCCA te louvri grefye l eksepsyonèlman samdi 28 novanm, de 9 è a 2 è, pou renmèt arè bay ansyen kontab ak jeran lajan Leta Kou a te deja jije kont yo, dapre yon nòt prezidan li, Rogavil Boisguéné, siyen 26 novanm, Juno7 rapòte.",
+      fr: "SUIVI, 30 novembre : Selon Le Quotidien 509, six dossiers figurent au placet : l'ULCC, les mairies de Saut-d'Eau et de Limonade (trois gestions terminées en juillet 2026), la délégation départementale du Nord, la mairie de Cayes-Jacmel (gestion achevée en 2020) et un ancien DAF du ministère de la Défense (gestion achevée en 2014). Le journal se demande comment six années de gestion de l'ULCC, avec des fonds du Canada et de l'ONUDC, ont pu être auditées en moins de cinq mois. La Cour n'a pas répondu publiquement à ces questions. Rien ne permet de dire à ce stade si un certificat de décharge sera délivré le jour même.\n\nHans Joseph a été évincé de l'ULCC par le Conseil des ministres il y a quatre mois, rappelle le journal. Il est inscrit en ligne comme candidat à la présidence, et un ancien gestionnaire de fonds publics doit avoir obtenu décharge de sa gestion pour se présenter. Le CEP a fixé au 30 novembre la date limite de dépôt des pièces. D'après la source du Quotidien 509, le certificat de décharge lui serait remis le jour même, pour qu'il puisse le déposer au BED de l'Ouest.\n\nLe journal écrit que ce dossier semble avoir doublé tous les autres, alors que d'anciens ministres, directeurs généraux et maires attendent leur décharge depuis plus de six ans, certains depuis vingt ans. Le Quotidien 509 dit avoir contacté des membres de la CSCCA, qui n'ont pas souhaité répondre. Il précise ne pas mettre en cause l'intégrité des magistrats.\n\nDe son côté, la CSCCA a ouvert exceptionnellement son greffe samedi 28 novembre, de 9 h à 14 h, pour remettre leurs arrêts aux anciens comptables et gestionnaires de deniers publics dont elle a déjà jugé les comptes, selon une note de son président, Rogavil Boisguéné, datée du 26 novembre, rapporte Juno7.",
     },
     sources: ["Le Quotidien 509","Juno7"],
     sourceLinks: [
+      { name: "Le Quotidien 509, l'avis de la CSCCA", url: "https://lequotidien509.com/six-ans-a-lulcc-des-fonds-du-canada-et-de-lonudc-la-cour-confirme-hans-joseph-passe-ce-lundi/" },
       { name: "Le Quotidien 509", url: "https://lequotidien509.com/vitesse-inhabituelle-a-la-cour-des-comptes-une-audience-express-pour-hans-joseph/" },
       { name: "Juno7", url: "https://www.juno7.ht/greffe-cscca-ouverture-28-novembre-2026/" },
     ],
@@ -337,26 +629,29 @@ export const STORIES: Story[] = [
     id: "qh-afca-marche-memoire-29-novembre-1987-2026-11-29",
     tier: "quick-hit",
     topic: "politics",
+    isFollowUp: true,
     publishedAt: "2026-11-29",
-    publishedTime: "2026-11-29T08:44:00-05:00",
+    publishedTime: "2026-11-30T08:30:00-05:00",
     headline: {
-      ht: "29 novanm 1987: AFC/A rele yon mach jodi a pou viktim masak elektoral la",
-      fr: "29 novembre 1987 : l'AFC/A appelle à une marche ce dimanche pour les victimes du massacre électoral",
+      ht: "29 novanm 1987: lapolis gaye mach AFC/A a nan Delmas ak gaz lakrimojèn",
+      fr: "29 novembre 1987 : la police disperse au gaz lacrymogène la marche de l'AFC/A à Delmas",
     },
     teaser: {
-      ht: "Mach la dwe pati Delmas 41 a 10 è. Regwoupman an mande tou yon egzekitif ak de tèt.",
-      fr: "Le départ est prévu à 10 heures à Delmas 41. Le regroupement réclame aussi un exécutif bicéphale.",
+      ht: "Manifestan yo te mande yon egzekitif ak de tèt e yo te sipòte operasyon Bukele yo. Yo pa t ka kontinye wout yo.",
+      fr: "Les manifestants réclamaient un exécutif bicéphale et soutenaient les opérations de Bukele. Ils n'ont pas pu poursuivre leur parcours.",
     },
     brief: {
-      ht: "Regwoupman politik Aktè ki favorab a Kou kasasyon ak Alye (AFC/A) rele yon mach pasifik dimanch 29 novanm 2026, 39 lane apre masak elektoral 29 novanm 1987 la, dapre Vant Bèf Info. Li te fè anons lan vandredi 27 novanm nan yon konferans pou laprès.",
-      fr: "Le regroupement politique des Acteurs favorables à la Cour de cassation et Alliés (AFC/A) appelle à une marche pacifique ce dimanche 29 novembre 2026, 39 ans après le massacre électoral du 29 novembre 1987, rapporte Vant Bèf Info. L'annonce a été faite vendredi 27 novembre lors d'une conférence de presse.",
+      ht: "Lapolis gaye mach komemorasyon 29 novanm 1987 la dimanch 29 novanm 2026 sou wout Delmas, ak gaz lakrimojèn nan kafou Delmas 40B ak Delmas 48, dapre Vant Bèf Info. Mach la te dwe monte Petyonvil epi rive Primati, dapre NAGO.",
+      fr: "La police a dispersé dimanche 29 novembre 2026 sur la route de Delmas la marche commémorative du 29 novembre 1987, avec des gaz lacrymogènes au carrefour de Delmas 40B et de Delmas 48, rapporte Vant Bèf Info. Le cortège devait monter à Pétion-Ville puis se diriger vers la Primature, selon NAGO.",
     },
     body: {
-      ht: "Dapre òganizatè yo, mach la ap kòmanse a 10 è nan kafou Delmas 41, l ap monte Petyonvil, epi l ap tounen fini Delmas. 29 novanm 1987, atak ame kont elektè, sitou nan ri Vayan, te fè plizyè dizèn mò e yo te oblije kanpe eleksyon yo, premye apre diktati Duvalier a.\n\nAFC/A di li vle konsève memwa viktim yo, men li konekte mach la ak revandikasyon politik li tou: li mande yon egzekitif ak de tèt alatèt Leta, e li denonse gouvènans aktyèl la. Doktè Fritz Bissereth ak ansyen depite Jean Fenel Thanis ak Serge Jean Louis te pale nan konferans lan.",
-      fr: "Selon les organisateurs, le cortège partira à 10 heures du carrefour de Delmas 41, montera vers Pétion-Ville puis reviendra à Delmas, où la marche prendra fin. Le 29 novembre 1987, des attaques armées contre des électeurs, notamment à la ruelle Vaillant, ont fait plusieurs dizaines de morts et entraîné l'arrêt du premier scrutin organisé après la chute des Duvalier.\n\nL'AFC/A dit vouloir préserver la mémoire des victimes, mais associe aussi la marche à ses revendications politiques : elle réclame un exécutif bicéphale à la tête de l'État et dénonce la gouvernance actuelle. Le docteur Fritz Bissereth et les anciens députés Jean Fenel Thanis et Serge Jean Louis ont pris la parole lors de la conférence.",
+      ht: "SWIVI, 30 novanm: Mach la te reyini aktè ki favorab a Kou kasasyon, alye yo ak plizyè dizèn sitwayen, dapre Vant Bèf Info. Manifestan yo te denonse yon konplisite prezime otorite yo ak gang yo, yo te mande yon egzekitif ak de tèt, e yo te sipòte operasyon prezidan salvadoryen Nayib Bukele ann Ayiti. Kèk ladan yo te boule kawoutchou sou wout la. NAGO te ekri anvan mach la li te gen pou objektif mande depa Premye minis Alix Didier Fils-Aimé, e yo te anonse yon lòt mobilizasyon Gonayiv. Lapolis pa t fè okenn kòmantè piblik sou entèvansyon an.\n\nDapre òganizatè yo, mach la ap kòmanse a 10 è nan kafou Delmas 41, l ap monte Petyonvil, epi l ap tounen fini Delmas. 29 novanm 1987, atak ame kont elektè, sitou nan ri Vayan, te fè plizyè dizèn mò e yo te oblije kanpe eleksyon yo, premye apre diktati Duvalier a.\n\nAFC/A di li vle konsève memwa viktim yo, men li konekte mach la ak revandikasyon politik li tou: li mande yon egzekitif ak de tèt alatèt Leta, e li denonse gouvènans aktyèl la. Doktè Fritz Bissereth ak ansyen depite Jean Fenel Thanis ak Serge Jean Louis te pale nan konferans lan.",
+      fr: "SUIVI, 30 novembre : La marche a réuni des acteurs favorables à la Cour de cassation, leurs alliés et plusieurs dizaines de citoyens, selon Vant Bèf Info. Les manifestants ont dénoncé une présumée complicité des autorités avec les gangs, réclamé un exécutif bicéphale et soutenu les opérations du président salvadorien Nayib Bukele en Haïti. Des participants ont incendié des pneus sur la chaussée. NAGO avait écrit avant la marche qu'elle visait à réclamer le départ du Premier ministre Alix Didier Fils-Aimé, et une mobilisation était aussi annoncée aux Gonaïves. La police n'a pas commenté publiquement son intervention.\n\nSelon les organisateurs, le cortège partira à 10 heures du carrefour de Delmas 41, montera vers Pétion-Ville puis reviendra à Delmas, où la marche prendra fin. Le 29 novembre 1987, des attaques armées contre des électeurs, notamment à la ruelle Vaillant, ont fait plusieurs dizaines de morts et entraîné l'arrêt du premier scrutin organisé après la chute des Duvalier.\n\nL'AFC/A dit vouloir préserver la mémoire des victimes, mais associe aussi la marche à ses revendications politiques : elle réclame un exécutif bicéphale à la tête de l'État et dénonce la gouvernance actuelle. Le docteur Fritz Bissereth et les anciens députés Jean Fenel Thanis et Serge Jean Louis ont pris la parole lors de la conférence.",
     },
-    sources: ["Vant Bèf Info","Rezo Nòdwès"],
+    sources: ["Vant Bèf Info","Rezo Nòdwès", "NAGO"],
     sourceLinks: [
+      { name: "Vant Bèf Info, la marche dispersée", url: "https://vantbefinfo.com/haiti-la-police-disperse-une-marche-pacifique-a-delmas/" },
+      { name: "NAGO", url: "https://news.nago.tv/en/november-29-supporters-of-the-court-of-cassation-call-a-march-on-the-prime" },
       { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-lafc-a-annonce-une-marche-en-memoire-des-victimes-du-massacre-electoral-de-1987/" },
       { name: "Rezo Nòdwès, rappel historique", url: "https://rezonodwes.com/2026/11/haiti-29-novembre-1987-le-courage-dun-cep-face-a-la-terreur-de-larmee-et-le-rendez-vous-manque-de-lhistoire/" },
     ],
