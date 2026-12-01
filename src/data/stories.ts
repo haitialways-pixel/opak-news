@@ -82,6 +82,352 @@ export const STORIES: Story[] = [
     },
   },
   {
+    id: "ntk-cep-prolonge-depot-pieces-10-decembre-2026-12-01",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:50:00-05:00",
+    headline: {
+      ht: "KEP la bay kandida pou prezidans ak Palman yo jiska 10 desanm pou depoze dosye yo",
+      fr: "Le CEP prolonge au 10 décembre le dépôt des pièces des candidats à la présidence et au Parlement",
+    },
+    teaser: {
+      ht: "Desizyon an tonbe kèk èdtan anvan dat limit 30 novanm lan. Kandida pou kolektivite teritoryal yo gen jiska 30 desanm.",
+      fr: "La décision est tombée quelques heures avant la date butoir du 30 novembre. Les candidats aux collectivités territoriales ont jusqu'au 30 décembre.",
+    },
+    brief: {
+      ht: "Konsèy elektoral pwovizwa (KEP) a bay jiska 10 desanm 2026 pou kandida pou prezidans, Sena ak Chanm depite yo depoze papye kandidati yo, dapre yon nòt pou laprès li pibliye lendi 30 novanm (ref. CEP/DC/107-2526), Juno7, Le Quotidien 509 ak Le Nouvelliste rapòte.",
+      fr: "Le Conseil électoral provisoire (CEP) a prolongé jusqu'au 10 décembre 2026 le délai de dépôt des pièces de candidature à la présidence, au Sénat et à la députation, dans une note de presse publiée lundi 30 novembre (réf. CEP/DC/107-2526), rapportent Juno7, Le Quotidien 509 et Le Nouvelliste.",
+    },
+    body: {
+      ht: "KEP la di li reponn demann plizyè pati ak gwoupman politik ki te di yo gen difikilte pou jwenn kèk papye nan enstitisyon ki konsène yo, dapre Juno7. Delè a te dwe fini menm jou a. Jiska wikenn nan, enstitisyon an te refize bay plis tan, malgre plent pati yo ak kandida yo.\n\nNòt la bay yon dat tou pou eleksyon lokal yo. Kandida pou kolektivite teritoryal yo gen jiska 30 desanm 2026 pou fin enskri sou entènèt epi depoze papye yo nan Biwo elektoral kominal (BEC) ki konpetan an, Le Quotidien 509 presize.\n\nKEP la pa di si l ap deplase lòt etap nan kalandriye elektoral la ki te depann de fen depo dosye yo, Le Nouvelliste fè remake.",
+      fr: "Le CEP dit répondre aux demandes de plusieurs partis et groupements politiques, qui affirmaient avoir du mal à obtenir certaines pièces auprès des institutions concernées, écrit Juno7. Le délai devait expirer le jour même. Jusqu'au week-end, l'institution refusait d'accorder un sursis, malgré les plaintes des partis et des candidats.\n\nLa note fixe aussi une échéance pour les élections locales. Les candidats aux collectivités territoriales ont jusqu'au 30 décembre 2026 pour finaliser leur inscription en ligne et déposer leurs pièces au Bureau électoral communal (BEC) compétent, précise Le Quotidien 509.\n\nLe CEP n'a pas dit s'il comptait déplacer les autres étapes du calendrier électoral qui dépendaient de la clôture du dépôt des pièces, relève Le Nouvelliste.",
+    },
+    sources: ["Juno7","Le Quotidien 509","Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/cep-depot-pieces-candidature-10-decembre-2026/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/elections-2026-le-cep-accorde-un-delai-supplementaire-aux-candidats/" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274418/the-deadline-for-candidate-paperwork-extended-to-december-10" },
+    ],
+  },
+
+  {
+    id: "ntk-salvador-96-soldats-rentres-5119-volontaires-2026-12-01",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:48:00-05:00",
+    headline: {
+      ht: "96 sòlda salvadoryen retounen lakay yo, yo ranplase yo ak volontè yo chwazi pami 5119 militè",
+      fr: "96 soldats salvadoriens rentrent chez eux, remplacés par des volontaires choisis parmi 5119 militaires",
+    },
+    teaser: {
+      ht: "Nayib Bukele di kontenjan an, anviwon 2500 sòlda, kenbe menm kantite moun. Depa yo vini apre lanmò twa sòlda mwa sa a.",
+      fr: "Nayib Bukele assure que le contingent d'environ 2500 hommes garde le même effectif. Les départs suivent la mort de trois soldats ce mois-ci.",
+    },
+    brief: {
+      ht: "Prezidan salvadoryen an, Nayib Bukele, anonse sou X lendi 30 novanm 2026 ke 96 nan anviwon 2500 militè salvadoryen ki ann Ayiti yo chwazi retounen Salvador, e yo deja ranplase yo, dapre Le Quotidien 509 ak Vant Bèf Info.",
+      fr: "Le président salvadorien Nayib Bukele a annoncé lundi 30 novembre 2026 sur X que 96 des quelque 2500 militaires salvadoriens déployés en Haïti ont choisi de rentrer au Salvador, et qu'ils ont déjà été remplacés, rapportent Le Quotidien 509 et Vant Bèf Info.",
+    },
+    body: {
+      ht: "Dapre Bukele, otorite militè yo raple tout sòlda yo patisipasyon yo se volontè, e sa k retounen yo p ap jwenn okenn sanksyon ni okenn konsekans sou karyè yo. Li di li bay lòd pou sanksyone nenpòt chèf ki ta pini yon sòlda pou chwa sa a, dapre Vant Bèf Info.\n\nYon apèl pou volontè rasanble 5119 militè nan tout branch fòs ame yo. Se 96 sèlman yo kenbe, selon eksperyans ak konpetans yo, e yo deja rejwenn kontenjan an ann Ayiti, Le Quotidien 509 ekri. Depa yo reprezante anviwon 3,8 % efektif la.\n\nApre lanmò twa militè salvadoryen ki t ap manyen eksplozif ann Ayiti, lame salvadoryen an te konfime 20 novanm, Bukele te anonse sa ki pa vle rete yo te ka retounen, Vant Bèf Info raple. Salvador gen yon otorizasyon Palman l pou 12 mwa, apati 2 oktòb 2026, pou l patisipe nan misyon sekirite a ann Ayiti.",
+      fr: "Selon Bukele, les autorités militaires ont rappelé à tous les soldats que leur participation était volontaire, et ceux qui rentrent ne subiront ni sanction ni conséquence sur leur carrière. Il dit avoir ordonné de sanctionner tout supérieur qui punirait un soldat pour ce choix, d'après Vant Bèf Info.\n\nUn appel aux volontaires a réuni 5119 militaires de toutes les branches des forces armées. Seuls 96 ont été retenus, sur la base de leur expérience et de leurs compétences, et ils ont déjà rejoint le contingent en Haïti, écrit Le Quotidien 509. Les départs représentent environ 3,8 % de l'effectif.\n\nAprès la mort de trois militaires salvadoriens qui manipulaient des explosifs en Haïti, confirmée le 20 novembre par l'armée salvadorienne, Bukele avait annoncé que ceux qui ne voulaient pas rester pourraient rentrer, rappelle Vant Bèf Info. Le Salvador dispose d'une autorisation législative de 12 mois, à compter du 2 octobre 2026, pour participer à la mission de sécurité en Haïti.",
+    },
+    sources: ["Le Quotidien 509","Vant Bèf Info","Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-securite-96-militaires-salvadoriens-quittent-la-mission-96-autres-envoyes-en-renfort/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-96-militaires-salvadoriens-rentrent-chez-eux-5-119-se-portent-volontaires-pour-les-remplacer/" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/11/haiti-5-119-militaires-salvadoriens-volontaires-pour-remplacer-96-soldats-rentres-au-pays-selon-bukele/" },
+    ],
+  },
+
+  {
+    id: "qh-fadh-665-soldats-unite-choc-108-2026-12-01",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:46:00-05:00",
+    headline: {
+      ht: "FAd'H: 665 nouvo sòlda, lame a gen 2866 militè aktif kounye a",
+      fr: "FAd'H : 665 nouveaux soldats, l'armée compte désormais 2866 militaires en activité",
+    },
+    teaser: {
+      ht: "Gouvènman an vize 15000 sòlda nan twa lane. Jeneral Derby Guerrier anonse yon inite chòk 108 sòlda ki fòme nan Meksik.",
+      fr: "Le gouvernement vise 15000 soldats en trois ans. Le général Derby Guerrier annonce une unité de choc de 108 soldats formés au Mexique.",
+    },
+    brief: {
+      ht: "Senkyèm pwomosyon Fòs ame d Ayiti a, ki rele « Nicolas Geffrard », gradye lendi 30 novanm 2026: 665 sòlda, ladan yo 99 fanm, dapre Juno7, Le Quotidien 509 ak Vant Bèf Info.",
+      fr: "La cinquième promotion des Forces armées d'Haïti, baptisée « Nicolas Geffrard », a été graduée lundi 30 novembre 2026 : 665 soldats, dont 99 femmes, rapportent Juno7, Le Quotidien 509 et Vant Bèf Info.",
+    },
+    body: {
+      ht: "Avèk pwomosyon sa a, lame a gen 2866 militè aktif, minis Defans lan, Mario Andrésol, di, dapre Juno7. Gouvènman an vle rive nan 15000 sòlda nan twa lane k ap vini yo.\n\nPandan seremoni an, jeneral Derby Guerrier anonse kreyasyon yon inite chòk 108 sòlda ki fè de mwa fòmasyon nan Meksik, Vant Bèf Info rapòte. Premye minis Alix Didier Fils-Aimé, ki te la, pwomèt pou l ogmante operasyon kont gang yo ansanm ak PNH, Fòs pou reprime gang yo (FRG) ak militè salvadoryen yo.",
+      fr: "Avec cette promotion, l'armée compte 2866 militaires en activité, a indiqué le ministre de la Défense, Mario Andrésol, selon Juno7. Le gouvernement veut atteindre 15000 soldats au cours des trois prochaines années.\n\nPendant la cérémonie, le général Derby Guerrier a annoncé la création d'une unité de choc de 108 soldats, qui ont suivi deux mois de formation au Mexique, rapporte Vant Bèf Info. Présent, le Premier ministre Alix Didier Fils-Aimé a promis d'intensifier les opérations contre les gangs avec la PNH, la Force de répression des gangs (FRG) et les militaires salvadoriens.",
+    },
+    sources: ["Juno7","Le Quotidien 509","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/haiti-665-nouveaux-soldats-fadh/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/fadh-665-nouveaux-militaires-rejoignent-larmee-le-gouvernement-promet-de-renforcer-les-capacites-de-defense-du-pays/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/securite-une-unite-choc-de-108-soldats-annoncee-au-sein-des-forces-armees-dhaiti/" },
+    ],
+  },
+
+  {
+    id: "qh-msf-suspend-centre-urgence-carrefour-2026-12-01",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:44:00-05:00",
+    headline: {
+      ht: "Ensekirite: MSF sispann aktivite sant ijans li nan Kafou",
+      fr: "Insécurité : MSF suspend son centre d'urgence de Carrefour",
+    },
+    teaser: {
+      ht: "Òganizasyon an di li pa ka garanti ekip li yo ka rive la san danje ankò. Pa gen dat pou relouvri.",
+      fr: "L'organisation dit ne plus pouvoir garantir un accès sûr à ses équipes. Aucune date de réouverture.",
+    },
+    brief: {
+      ht: "Doktè san frontyè (MSF) anonse lendi 30 novanm 2026 li sispann pou yon tan aktivite Sant ijans li nan Kafou, akoz sekirite a vin pi mal nan zòn nan, dapre Juno7.",
+      fr: "Médecins sans frontières (MSF) a annoncé lundi 30 novembre 2026 la suspension temporaire des activités de son Centre d'urgence de Carrefour, en raison de la dégradation de la sécurité aux alentours, rapporte Juno7.",
+    },
+    body: {
+      ht: "Dapre MSF, enstabilite nan katye ki toupre yo pa pèmèt li garanti pèsonèl li ka rive la san danje ankò. Òganizasyon an di l ap swiv sitiyasyon an pou l rekòmanse bay swen pi vit posib, men li pa bay okenn dat.\n\nDesizyon an konsène sèlman sant Kafou a; lòt sant MSF yo kontinye fonksyone Pòtoprens ak nan rès peyi a, Juno7 presize. Menm jou a, ansyen minis Lajistis Lucmane Delille, ki se kandida pou prezidans, di sou Radio Kiskeya li enkyete pou sa yo di sou manm gang k ap deplase al Kafou, dapre Rezo Nòdwès.",
+      fr: "Selon MSF, l'instabilité dans les quartiers voisins ne permet plus de garantir un accès sécurisé à son personnel. L'organisation dit suivre la situation pour reprendre les soins dès que possible, sans fixer de date.\n\nLa décision ne concerne que le centre de Carrefour ; les autres structures de MSF continuent de fonctionner à Port-au-Prince et dans le reste du pays, précise Juno7. Le même jour, l'ancien ministre de la Justice Lucmane Delille, candidat à la présidence, s'est inquiété sur Radio Kiskeya du déplacement présumé de membres de gangs vers Carrefour, selon Rezo Nòdwès.",
+    },
+    sources: ["Juno7","Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/msf-carrefour-suspension-activites-insecurite/" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/11/telephone-de-ti-lapli-me-lucmane-delille-attend-des-revelations-sur-les-commanditaires-des-gangs/" },
+    ],
+  },
+
+  {
+    id: "qh-immigration-petion-ville-arret-passeports-2026-12-01",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:42:00-05:00",
+    headline: {
+      ht: "Paspò: anplwaye Imigrasyon Petyonvil yo kanpe travay apre twa mwa pann",
+      fr: "Passeports : les employés de l'Immigration à Pétion-Ville arrêtent le travail après trois mois de pannes",
+    },
+    teaser: {
+      ht: "Sistèm enfòmatik la pa mache byen, ologram fini, pran foto ak anprent pran plis pase inèdtan.",
+      fr: "Système informatique défaillant, rupture d'hologrammes, saisie biométrique de plus d'une heure.",
+    },
+    brief: {
+      ht: "Anplwaye biwo Imigrasyon ak Emigrasyon Petyonvil yo kanpe travay lendi 30 novanm 2026 pou denonse pwoblèm teknik ki bloke sèvis la depi plis pase twa mwa, dapre Vant Bèf Info ak Le Quotidien 509.",
+      fr: "Les employés du bureau de l'Immigration et de l'Émigration de Pétion-Ville ont suspendu leurs activités lundi 30 novembre 2026 pour dénoncer des problèmes techniques qui paralysent le service depuis plus de trois mois, rapportent Vant Bèf Info et Le Quotidien 509.",
+    },
+    body: {
+      ht: "Dapre anplwaye yo, sistèm enfòmatik ak koneksyon entènèt biwo a ap tonbe depi plis pase twa mwa. Gen paspò ki enprime men ki ap tann ologram ki gen so Repiblik la, paske stòk la fini, Le Quotidien 509 ekri. Yon jounalis jounal la wè sou plas pran foto ak anprent, ki ta dwe dire senk minit, pran plis pase inèdtan.\n\nAnplwaye yo di okenn responsab pa reyaji, e yo poze kesyon sou kòb Leta kontinye ap touche pandan sèvis la paralize, Vant Bèf Info rapòte. Yo mande pou yo repare materyèl la ak bay yon koneksyon ki estab, e yo di mouvman an ap kontinye jiskaske gen yon solisyon dirab. Direksyon imigrasyon ak emigrasyon an poko reyaji piblikman.",
+      fr: "D'après les employés, le système informatique et la connexion Internet du bureau tombent régulièrement depuis plus de trois mois. Des passeports sont imprimés mais attendent les hologrammes au sceau de la République, en rupture de stock, écrit Le Quotidien 509, dont un journaliste a constaté sur place que la saisie biométrique, qui devrait prendre cinq minutes, dure plus d'une heure.\n\nLes protestataires disent n'avoir reçu aucune réaction des responsables et s'interrogent sur les recettes que l'État continue de percevoir alors que le service est paralysé, rapporte Vant Bèf Info. Ils réclament la réparation du matériel et une connexion stable, et préviennent que le mouvement durera jusqu'à une solution durable. La Direction de l'immigration et de l'émigration n'a pas réagi publiquement.",
+    },
+    sources: ["Vant Bèf Info","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/petion-ville-les-employes-de-limmigration-suspendent-leurs-activites-apres-trois-mois-de-dysfonctionnement/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/immigration-a-larret-la-machine-a-passeports-est-en-panne-pas-dhologrammes-pas-de-systeme-pas-de-reponse/" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-84-2026-12-01",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:40:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan remonte a 130,84 goud pou 1 dola madi a",
+      fr: "BRH : le taux de référence remonte à 130,84 gourdes pour 1 dollar mardi",
+    },
+    teaser: {
+      ht: "Lendi 30 novanm, to a te 130,75 goud.",
+      fr: "Le lundi 30 novembre, il était de 130,75 gourdes.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) fikse to referans madi 1e desanm 2026 la a 130,84 goud pou 1 dola ameriken, dapre Juno7.",
+      fr: "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du mardi 1er décembre 2026 à 130,84 gourdes pour 1 dollar américain, rapporte Juno7.",
+    },
+    body: {
+      ht: "BRH kalkile to sa a apati tranzaksyon achte deviz yo anrejistre jou anvan sou mache echanj lan. Li sèvi referans ofisyèl pou enstitisyon finansye yo. Lendi 30 novanm, to a te 130,75 goud pou 1 dola.",
+      fr: "La BRH calcule ce taux à partir des transactions d'achat de devises enregistrées la veille sur le marché des changes. Il sert de référence officielle aux institutions financières. Le lundi 30 novembre, il s'établissait à 130,75 gourdes pour 1 dollar.",
+    },
+    sources: ["Juno7"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/haiti-taux-de-reference-brh-lundi-1er-decembre-2026/" },
+    ],
+  },
+
+  {
+    id: "qh-fer-decoupe-registre-unesco-2026-12-01",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:38:00-05:00",
+    headline: {
+      ht: "Fè koupe ayisyen an antre nan Rejis bon pratik pou sove eritaj UNESCO a",
+      fr: "Le fer découpé haïtien entre au Registre des bonnes pratiques de sauvegarde de l'UNESCO",
+    },
+    teaser: {
+      ht: "UNESCO rekonèt yon pwojè ki ede yon kominote atizan ki deplase kontinye travay metal koupe a, dapre ministè Kilti a.",
+      fr: "L'UNESCO retient un projet qui aide une communauté d'artisans déplacée à poursuivre la pratique du métal découpé, selon le ministère de la Culture.",
+    },
+    brief: {
+      ht: "Fè koupe a antre nan Rejis bon pratik pou sove eritaj kiltirèl imateryèl UNESCO a, ak inisyativ « Soutenir une communauté déplacée et sa capacité de création pour assurer la continuité de la pratique du métal découpé en Haïti », ministè Kilti ak Kominikasyon (MCC) anonse nan yon kominike lendi 30 novanm 2026, dapre Le Nouvelliste.",
+      fr: "Le fer découpé fait son entrée au Registre des bonnes pratiques de sauvegarde du patrimoine culturel immatériel de l'UNESCO, avec l'initiative « Soutenir une communauté déplacée et sa capacité de création pour assurer la continuité de la pratique du métal découpé en Haïti », a annoncé le ministère de la Culture et de la Communication (MCC) dans un communiqué publié lundi 30 novembre 2026, rapporte Le Nouvelliste.",
+    },
+    body: {
+      ht: "Rejis sa a pa fè lis tradisyon yo kòm tradisyon: li chwazi pwogram ak pwojè yo jije ki se bon egzanp pou pwoteje yon eritaj vivan. MCC a di li kontan, paske rekonesans sa a montre efò yo fè pou prezève pratik sa a, dapre Le Nouvelliste.\n\nAtizan fè koupe yo, ki travay ak vye doum, gen yon gwo tradisyon nan Noailles, Kwadèboukè, yon zòn vyolans gang yo frape.",
+      fr: "Ce registre de l'UNESCO ne recense pas des traditions en tant que telles : il retient des programmes et des projets jugés exemplaires pour sauvegarder un patrimoine vivant. Le MCC s'est réjoui de cette inscription, qui met selon lui « en lumière les efforts déployés pour préserver » cette pratique, d'après Le Nouvelliste.\n\nLe métal découpé, travaillé à partir de vieux fûts, a l'un de ses foyers historiques à Noailles, à Croix-des-Bouquets, une zone frappée par la violence des gangs.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274427/cut-iron-inscribed-in-the-unesco-register-of-good-safeguarding-practices" },
+    ],
+  },
+
+  {
+    id: "qh-cws-parrainage-familles-haitiennes-tps-2026-12-01",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:36:00-05:00",
+    headline: {
+      ht: "Etazini: Church World Service ap chèche 80 parenn pou ede fanmi ayisyen ki pèdi TPS",
+      fr: "États-Unis : Church World Service cherche 80 parrains pour aider des familles haïtiennes touchées par la fin du TPS",
+    },
+    teaser: {
+      ht: "Lajan an ale dirèk bay fanmi yo pou lwaye, manje, swen ak èd jiridik, dapre The Haitian Times.",
+      fr: "L'argent va directement aux familles pour le loyer, la nourriture, les soins et l'aide juridique, selon The Haitian Times.",
+    },
+    brief: {
+      ht: "Church World Service (CWS), yon òganizasyon charitab ki baze New York, lanse yon pwogram ki mete fanmi ayisyen ki nan difikilte lajan Ozetazini, sitou apre fen Estati pwoteksyon tanporè (TPS), an kontak ak parenn, dapre The Haitian Times.",
+      fr: "Church World Service (CWS), une organisation caritative basée à New York, a lancé un programme qui met en relation des familles haïtiennes en difficulté financière aux États-Unis, notamment après la fin du statut de protection temporaire (TPS), avec des parrains, rapporte The Haitian Times.",
+    },
+    body: {
+      ht: "Pwogram CWS Haitian Community Sponsorship la, ki kòmanse fen septanm, vle jwenn 80 parenn, moun oswa gwoup tankou legliz, jiska fevriye 2027. Lajan an ale dirèk bay fanmi yo, sitou sa ki pèdi pèmi travay yo lè TPS fini, pou lojman, manje, frè medikal ak èd jiridik. CWS di kantite benefisyè yo ak dire pwogram nan ka ogmante selon resous yo.\n\n« Lè TPS fini, nou konprann anpil Ayisyen pa t ap ka okipe fanmi yo ankò », Dahene Gustave, ki kowòdone pwogram nan, di jounal la. Fen TPS la touche anviwon 300000 Ayisyen Ozetazini, dapre The Haitian Times, ki di se premye inisyativ yo konnen ki mete donatè an kontak ak fanmi ki nan bezwen.",
+      fr: "Lancé fin septembre, le CWS Haitian Community Sponsorship veut recruter 80 parrains, individus ou groupes comme des églises, d'ici février 2027. L'argent va directement aux familles, surtout celles qui ont perdu leur permis de travail à la fin du TPS, pour le logement, l'alimentation, les frais médicaux et l'aide juridique. CWS dit que le nombre de bénéficiaires et la durée du programme pourraient augmenter selon les ressources.\n\n« Quand le TPS a pris fin, nous avons compris que beaucoup d'Haïtiens ne pourraient plus subvenir aux besoins de leur famille », a déclaré au journal Dahene Gustave, qui coordonne le programme. La fin du TPS touche environ 300000 Haïtiens aux États-Unis, d'après The Haitian Times, qui présente ce programme comme la première initiative connue à jumeler donateurs et familles dans le besoin.",
+    },
+    sources: ["The Haitian Times"],
+    sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/12/01/cws-sponsorship-program-haitian-immigrant-families-after-tps/" },
+    ],
+  },
+
+  {
+    id: "qh-dignity-act-congres-statut-legal-2026-12-01",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:34:00-05:00",
+    headline: {
+      ht: "Kongrè ameriken: Dignity Act la, ki ta bay yon estati legal renouvlab, retounen sou tab la",
+      fr: "Congrès américain : le Dignity Act, qui offrirait un statut légal renouvelable aux sans-papiers, revient sur la table",
+    },
+    teaser: {
+      ht: "Tèks la prevwa yon pwogram sèt lane ak pèmi travay, men pa gen chemen dirèk pou sitwayènte.",
+      fr: "Le texte prévoit un programme de sept ans avec permis de travail, mais pas de voie directe vers la citoyenneté.",
+    },
+    brief: {
+      ht: "Yon pwojè lwa de pati yo sipòte, Dignity Act (H.R. 4393), ki ta kreye yon pwogram sèt lane ak yon estati legal renouvlab ak pèmi travay pou moun ki san papye, men san chemen dirèk pou sitwayènte, ap pran plis sipò nan Kongrè a, dapre The Haitian Times.",
+      fr: "Un projet de loi bipartisan, le Dignity Act (H.R. 4393), qui créerait un programme de sept ans offrant un statut légal renouvelable et un permis de travail aux sans-papiers, mais pas de voie directe vers la citoyenneté, gagne des soutiens au Congrès, rapporte The Haitian Times.",
+    },
+    body: {
+      ht: "Repibliken Florid María Elvira Salazar ak demokrat Texas Veronica Escobar te depoze tèks la an 2025. Li touche sekirite fwontyè, tretman demann azil, estati legal pou san papye ki kalifye, pwoteksyon travayè ameriken ak imigrasyon legal. Tèks la te dòmi, men kèk eli relanse l anvan nouvo Kongrè a antre an janvye, jounal la ekri.\n\nGen anviwon 15 milyon moun san papye Ozetazini, ladan yo plizyè milye Ayisyen ki pèdi TPS yo an jiyè, dapre The Haitian Times.",
+      fr: "Le texte a été déposé en 2025 par la républicaine de Floride María Elvira Salazar et la démocrate du Texas Veronica Escobar. Il porte sur la sécurité des frontières, le traitement des demandes d'asile, le statut légal des sans-papiers éligibles, la protection des travailleurs américains et l'immigration légale. Resté en sommeil, il est relancé par certains élus avant l'arrivée du nouveau Congrès en janvier, écrit le journal.\n\nLes États-Unis comptent environ 15 millions de sans-papiers, dont des milliers d'Haïtiens qui ont perdu leur TPS en juillet, selon The Haitian Times.",
+    },
+    sources: ["The Haitian Times"],
+    sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/11/30/dignity-act-green-card-for-haitian-immigrantsdignity-act-green-card-for-haitian-immigrants/" },
+    ],
+  },
+
+  {
+    id: "qh-jamaique-holness-gangs-haitiens-jdf-2026-12-01",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:32:00-05:00",
+    headline: {
+      ht: "Jamayik: Andrew Holness avèti gangstè ayisyen yo, « pa vin Jamayik »",
+      fr: "Jamaïque : Andrew Holness avertit les gangsters haïtiens, « ne venez pas en Jamaïque »",
+    },
+    teaser: {
+      ht: "Lame jamayiken an deplwaye nan tout zile a. Lapolis chèche Jimmy Cherizier, yo rele Barbecue, nan Old Harbour, men li pa jwenn li.",
+      fr: "L'armée jamaïcaine est déployée dans toute l'île. La police a cherché en vain Jimmy Cherizier, dit Barbecue, à Old Harbour.",
+    },
+    brief: {
+      ht: "Premye minis jamayiken an, Andrew Holness, avèti dimanch 29 novanm 2026 ke Jamayik p ap yon kachèt pou manm gang ayisyen, apre yon reyinyon Konsèy nasyonal sekirite a, dapre Jamaica Observer ak AP.",
+      fr: "Le Premier ministre jamaïcain Andrew Holness a prévenu dimanche 29 novembre 2026 que la Jamaïque ne serait pas un refuge pour les membres de gangs haïtiens, après une réunion du Conseil national de sécurité, rapportent le Jamaica Observer et AP.",
+    },
+    body: {
+      ht: "« Nenpòt manm gang ayisyen ki kwè Jamayik se yon kachèt pou li ap fè yon gwo erè », Holness di, dapre Jamaica Observer. Li konfime Fòs defans Jamayik (JDF) deplwaye sòlda nan tout zile a, e lapolis rete an alèt. « Gangstè etranje, nou avèti nou: pa vin Jamayik! », li ajoute.\n\nAvètisman an vini apre lapolis jamayiken anonse l ap mennen ankèt sou enfòmasyon ki sikile sou entènèt sou gangstè ayisyen ame ki ta kache Amity Hall, nan pawas St Thomas. Lapolis fè fouy tou Old Harbour apre rimè di Jimmy Cherizier, chèf kowalisyon Viv Ansanm, te la; yo pa jwenn li, jounal la presize. AP rapòte laperèz pou gang yo pa kouri vin sou zile a pran plas konpasyon pou migran ayisyen k ap rive nan bato.",
+      fr: "« Tout membre de gang haïtien qui croit que la Jamaïque lui offre un refuge commet une grave erreur », a déclaré Holness, selon le Jamaica Observer. Il a confirmé que la Force de défense de la Jamaïque (JDF) a déployé des militaires dans toute l'île et que la police reste en alerte. « Gangsters étrangers, vous êtes prévenus : ne venez pas en Jamaïque ! », a-t-il ajouté.\n\nCet avertissement suit l'annonce par la police jamaïcaine d'une enquête sur des informations publiées en ligne, selon lesquelles des hommes armés haïtiens se cacheraient à Amity Hall, dans la paroisse de St Thomas. Des recherches ont aussi été menées à Old Harbour après des rumeurs sur la présence de Jimmy Cherizier, chef de la coalition Viv Ansanm ; il n'a pas été trouvé, précise le journal. D'après AP, la peur d'une fuite des gangs vers l'île a pris le pas sur la compassion envers les migrants haïtiens qui arrivent par bateau.",
+    },
+    sources: ["Jamaica Observer","AP"],
+    sourceLinks: [
+      { name: "Jamaica Observer", url: "https://www.jamaicaobserver.com/2026/11/30/jamaica-not-safe-haven-haitian-gang-members-holness-warns/" },
+      { name: "AP", url: "https://apnews.com/article/jamaica-haiti-gangs-migration-coast-border-crime-2a25c2ad80b25b708baa0158425829c8" },
+    ],
+  },
+
+  {
+    id: "qh-ue-4-5-millions-aide-humanitaire-2026-12-01",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:30:00-05:00",
+    headline: {
+      ht: "Inyon ewopeyen an debloke 4,5 milyon ero anplis an èd imanitè pou Ayiti",
+      fr: "L'UE débloque 4,5 millions d'euros d'aide humanitaire supplémentaire pour Haïti",
+    },
+    teaser: {
+      ht: "Kòb la vin ajoute sou 23,5 milyon ero ki deja bay an 2026. Dlo, swen, lekòl ak pwoteksyon viktim vyolans.",
+      fr: "La somme s'ajoute aux 23,5 millions d'euros déjà accordés en 2026. Eau, soins, éducation et protection des victimes de violences.",
+    },
+    brief: {
+      ht: "Inyon ewopeyen (UE) anonse madi 1e desanm 2026 yon èd imanitè anplis 4,5 milyon ero pou moun vyolans gang yo frape ann Ayiti, dapre Komisyon ewopeyen an ak EFE.",
+      fr: "L'Union européenne a annoncé mardi 1er décembre 2026 une aide humanitaire supplémentaire de 4,5 millions d'euros pour les populations touchées par la violence des gangs en Haïti, selon la Commission européenne et l'agence EFE.",
+    },
+    body: {
+      ht: "Kòb la ap pase nan men patnè imanitè UE yo pou dlo potab ak twalèt, swen sante, edikasyon ak sèvis pwoteksyon, tankou èd pou viktim vyolans, Komisyon an presize. Yon pati ap sèvi pou prepare pou katastwòf, paske fenomèn El Niño a ka mennen plis move tan e agrave grangou.\n\nÈd sa a vin ajoute sou 23,5 milyon ero UE deja bay Ayiti an 2026. « Ann Ayiti, gang yo ap vide kay ak sal klas », komisè ewopeyen Hadja Lahbib di. Dapre Komisyon an, anviwon 1 Ayisyen sou 10 deplase anndan peyi a.",
+      fr: "Les fonds passeront par les partenaires humanitaires de l'UE pour l'accès à l'eau potable et à l'assainissement, aux soins, à l'éducation et à des services de protection, dont l'aide aux victimes de violences, précise la Commission. Une partie servira à la préparation aux catastrophes, car le phénomène El Niño pourrait multiplier les événements météorologiques extrêmes et aggraver l'insécurité alimentaire.\n\nCette enveloppe s'ajoute aux 23,5 millions d'euros d'aide humanitaire déjà accordés à Haïti en 2026. « En Haïti, les gangs vident les maisons et les salles de classe », a déclaré la commissaire européenne Hadja Lahbib. Selon la Commission, environ un Haïtien sur dix est déplacé à l'intérieur du pays.",
+    },
+    sources: ["Commission européenne","EFE"],
+    sourceLinks: [
+      { name: "Commission européenne", url: "https://civil-protection-humanitarian-aid.ec.europa.eu/news-stories/news/eu-releases-eur45-million-more-humanitarian-aid-haiti-2026-12-01_en" },
+      { name: "EFE", url: "https://efe.com/euro-efe/2026-12-01/ue-haiti-solidaridad/" },
+    ],
+  },
+
+  {
+    id: "qh-copa-duodecima-etoile-brillante-2026-12-01",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-01",
+    publishedTime: "2026-12-01T08:28:00-05:00",
+    headline: {
+      ht: "Foutbòl: 12yèm Copa Duodécima a ap reyini dis ekip jèn soti 19 rive 22 desanm",
+      fr: "Football : la 12e Copa Duodécima réunira dix équipes de jeunes du 19 au 22 décembre",
+    },
+    teaser: {
+      ht: "FC Étoile Brillante òganize tounwa a sou teren Union School, nan senk kategori.",
+      fr: "Le FC Étoile Brillante organise le tournoi sur le terrain d'Union School, dans cinq catégories.",
+    },
+    brief: {
+      ht: "FC Étoile Brillante ap òganize 12yèm edisyon Copa Duodécima a soti 19 rive 22 desanm 2026, yon tounwa foutbòl pou jèn ki ap reyini dis ekip sou teren Union School, dapre Vant Bèf Info.",
+      fr: "Le FC Étoile Brillante organisera du 19 au 22 décembre 2026 la 12e édition de la Copa Duodécima, un tournoi de football pour jeunes qui réunira dix équipes sur le terrain d'Union School, rapporte Vant Bèf Info.",
+    },
+    body: {
+      ht: "Tiraj osò a fèt fen novanm pandan yon seremoni nan Union School. Jwè yo ap separe nan senk kategori, e divizyon U-15 la poukont li gen kat ekip. Gen twofe ak meday pou chanpyon yo ak finalis yo, dapre òganizatè yo.\n\nPou premye fwa, yon seremoni ouvèti ap fèt anvan tounwa a. Prezidan klib la, Pudens Saint-Louis, vle yon konpetisyon ki pi byen òganize pou make douz lane Étoile Brillante.",
+      fr: "Le tirage au sort a eu lieu fin novembre lors d'une cérémonie à Union School. Les joueurs seront répartis dans cinq catégories, et la division U-15 comptera à elle seule quatre équipes. Trophées et médailles récompenseront les champions et les finalistes, selon les organisateurs.\n\nNouveauté cette année, une cérémonie d'ouverture précédera le tournoi. Le président du club, Pudens Saint-Louis, veut une compétition mieux structurée pour marquer les douze ans de l'Étoile Brillante.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/football-dix-equipes-attendues-a-la-12e-edition-de-la-copa-duodecima-en-decembre/" },
+    ],
+  },
+
+  {
     id: "ntk-gran-ravin-bilan-pnh-maranatha-ti-lapli-2026-11-30",
     tier: "need-to-know",
     topic: "security",
