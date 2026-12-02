@@ -82,29 +82,321 @@ export const STORIES: Story[] = [
     },
   },
   {
+    id: "ntk-fils-aime-candidats-karibe-constitution-2026-12-02",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:50:00-05:00",
+    headline: {
+      ht: "Fils-Aimé chita ak 13 kandida pou prezidans sou revizyon Konstitisyon an, Martelly ak Privert te la",
+      fr: "Fils-Aimé réunit 13 candidats à la présidence sur la révision constitutionnelle, Martelly et Privert présents",
+    },
+    teaser: {
+      ht: "Mwens pase mwatye nan 33 kandida ki enskri yo te vini nan otèl Karibe. Plizyè dosye poko valide pa KEP la.",
+      fr: "Moins de la moitié des 33 inscrits ont fait le déplacement à l'hôtel Karibe. Plusieurs dossiers ne sont pas encore validés par le CEP.",
+    },
+    brief: {
+      ht: "Premye minis Alix Didier Fils-Aimé resevwa madi 1e desanm 2026 nan otèl Karibe, Petyonvil, yon gwoup kandida pou prezidans pou pale sou « ajisteman sible » nan Konstitisyon an, dapre Le Nouvelliste. Se 13 sou 33 kandida ki enskri sou platfòm KEP la ki te la, dapre jounal la ak Rezo Nòdwès.",
+      fr: "Le Premier ministre Alix Didier Fils-Aimé a reçu mardi 1er décembre 2026 à l'hôtel Karibe, à Pétion-Ville, des candidats à la présidence pour discuter d'« ajustements ciblés » à la Constitution, rapporte Le Nouvelliste. Treize des 33 candidats inscrits sur la plateforme du CEP étaient présents, selon le journal et Rezo Nòdwès.",
+    },
+    body: {
+      ht: "Rankont lan fè pati konsiltasyon nasyonal gouvènman an ap mennen sou pwojè revizyon konstitisyonèl la. Pami moun ki te la, Rezo Nòdwès site Michel Martelly, Jocelerme Privert, Claude Joseph, Jerry Tardieu, Olivier Barreau, Jean Junior Salomon, Wilner Joseph, Michelet Nestor, Gandy Dorfeuille, Joanas Gué, Garry Bodeau ak Wilson Jeudy. Lè l t ap louvri reyinyon an, Premye minis la mande kandida yo antann yo malgre divizyon politik yo, dapre menm sit la.\n\nVant Bèf Info fè remake KEP la poko fin egzamine dosye kandida yo, e lefèt yon non parèt sou lis preliminè yo pa vle di kandidati a valide. Dosye Martelly, Claude Joseph ak Wilner Joseph rete anba verifikasyon. Rezo Nòdwès poze kesyon si gouvènman an pa t prese twòp, lè l rankontre kandida yo anvan peryòd validasyon an.\n\nEtzer Emile, kandida mouvman Solèy la, te patisipe tou, men li di prezans li « pa ni yon validasyon tèks, ni yon kosyon pou pwosedi a, ni yon akò politik », dapre Juno7. Li mande pou desizyon yo pran nan transparans e ak tout moun.",
+      fr: "La rencontre s'inscrit dans les consultations nationales que mène le gouvernement autour du projet de révision constitutionnelle. Parmi les participants, Rezo Nòdwès cite Michel Martelly, Jocelerme Privert, Claude Joseph, Jerry Tardieu, Olivier Barreau, Jean Junior Salomon, Wilner Joseph, Michelet Nestor, Gandy Dorfeuille, Joanas Gué, Garry Bodeau et Wilson Jeudy. En ouvrant les échanges, le Premier ministre a demandé aux candidats de s'entendre malgré leurs divergences politiques, selon le même site.\n\nVant Bèf Info rappelle que le CEP n'a pas encore terminé l'examen des dossiers et que l'inscription sur les listes préliminaires ne vaut pas validation. Les dossiers de Michel Martelly, de Claude Joseph et de Wilner Joseph restent soumis aux vérifications de l'organisme électoral. Rezo Nòdwès, de son côté, se demande si le gouvernement ne met pas la charrue avant les bœufs en recevant des candidats avant la période de validation.\n\nCandidat du mouvement Solèy, Etzer Emile a lui aussi participé, tout en précisant que sa présence n'était « ni une validation d'un texte, ni une caution d'une procédure, ni un accord politique », écrit Juno7. Il réclame un processus transparent et inclusif.",
+    },
+    sources: ["Le Nouvelliste","Rezo Nòdwès","Vant Bèf Info","Juno7"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274465/le-premier-ministre-rencontre-des-candidats-a-la-presidence-sur-des-ajustements-cibles-a-la-constitution" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/rencontre-entre-fils-aime-et-des-candidats-martelly-privert-salomon-barreau-tardieu-les-premiers-arrives-2/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-alix-didier-fils-aime-consulte-douze-pretendants-a-la-presidence-sur-la-reforme-constitutionnelle/" },
+      { name: "Juno7", url: "https://www.juno7.ht/etzer-emile-constitution-participation-sans-approbation/" },
+    ],
+  },
+
+  {
+    id: "ntk-oim-280000-rapatries-1-5-million-deplaces-2026-12-02",
+    tier: "need-to-know",
+    topic: "society",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:46:00-05:00",
+    headline: {
+      ht: "OIM: plis pase 280000 Ayisyen rapatriye pa fòs depi janvye, kantite deplase rive 1,5 milyon",
+      fr: "OIM : plus de 280000 Haïtiens renvoyés de force depuis janvier, un record de 1,5 million de déplacés",
+    },
+    teaser: {
+      ht: "Repiblik dominikèn fè 98% retou yo. Nan Pòtoprens, 2021 moun kouri kite Bas-Martissant ak Village-de-Dieu an dis jou.",
+      fr: "La République dominicaine est à l'origine de 98% des retours. À Port-au-Prince, 2021 personnes ont fui Bas-Martissant et Village-de-Dieu en dix jours.",
+    },
+    brief: {
+      ht: "Plis pase 280000 Ayisyen rapatriye pa fòs depi kòmansman ane a, sitou soti Repiblik dominikèn, Òganizasyon entènasyonal pou migrasyon (OIM) anonse madi 1e desanm nan Jenèv, dapre Vant Bèf Info ak ONU Info. Vyolans gang yo deplase anviwon 1,5 milyon moun anndan peyi a, pi gwo chif ajans lan janm konte.",
+      fr: "Plus de 280000 Haïtiens ont été renvoyés de force depuis le début de l'année, surtout depuis la République dominicaine, a annoncé mardi 1er décembre à Genève l'Organisation internationale pour les migrations (OIM), rapportent Vant Bèf Info et ONU Info. Dans le pays, la violence des gangs a déplacé environ 1,5 million de personnes, le chiffre le plus élevé jamais enregistré par l'agence.",
+    },
+    body: {
+      ht: "Repiblik dominikèn fè 98% nan retou sa yo. Lòt yo soti Etazini, Jamayik, Bahamas ak Zile Tik ak Kayik, dapre Grégoire Goodstein, chèf misyon OIM ann Ayiti. Li di Leta yo gen dwa voye moun ki pa gen papye tounen, men li mande pou sa fèt « yon fason imen e diy, dapre dwa entènasyonal ». Pandan nèf premye mwa ane a, plis pase 171000 moun retounen lakay yo, sitou nan Pòtoprens, men retou sa yo rete frajil, dapre li.\n\nNan kapital la, yon lòt rapò OIM montre vyolans lan pa kanpe. Ant 16 ak 25 novanm 2026, 2021 moun, nan 585 kay, kouri kite Bas-Martissant, Cité de l'Éternel ak Village-de-Dieu, Vant Bèf Info rapòte. 75% ladan yo al kay fanmi, lòt yo al nan senk sit espontane. Komin Kafou resevwa 63% moun sa yo.",
+      fr: "La République dominicaine est à l'origine de 98% de ces retours. Les autres ont été effectués par les États-Unis, la Jamaïque, les Bahamas et les îles Turques-et-Caïques, a précisé Grégoire Goodstein, chef de mission de l'OIM en Haïti. Les États peuvent renvoyer les personnes en situation irrégulière, a-t-il rappelé, mais ces opérations doivent se dérouler « de manière humaine et digne, conformément au droit international ». Au cours des neuf premiers mois de l'année, plus de 171000 personnes sont rentrées chez elles, surtout à Port-au-Prince, des retours qu'il juge fragiles.\n\nDans la capitale, un autre rapport de l'OIM montre que la violence ne faiblit pas. Entre le 16 et le 25 novembre 2026, 2021 personnes issues de 585 ménages ont fui Bas-Martissant, Cité de l'Éternel et Village-de-Dieu, rapporte Vant Bèf Info. Les trois quarts ont trouvé refuge dans des familles d'accueil, les autres dans cinq sites spontanés. La commune de Carrefour accueille 63% des personnes recensées.",
+    },
+    sources: ["OIM","Vant Bèf Info","ONU Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-plus-de-280-000-haitiens-renvoyes-de-force-depuis-janvier-selon-loim/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/port-au-prince-plus-de-2-000-personnes-deplacees-par-les-violences-armees-en-dix-jours/" },
+    ],
+  },
+
+  {
+    id: "qh-fadh-575-millions-dollars-trois-ans-2026-12-02",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:44:00-05:00",
+    headline: {
+      ht: "FAd'H: Andrésol di lame a bezwen 575 milyon dola sou twa an",
+      fr: "FAd'H : Andrésol chiffre à 575 millions de dollars sur trois ans le coût de l'armée",
+    },
+    teaser: {
+      ht: "Lame a gen 2867 militè kounye a. Dapre HaitiLibre, rekri yo ap tann zam toujou.",
+      fr: "L'armée compte désormais 2867 militaires. Selon HaitiLibre, les recrues attendent encore leurs armes.",
+    },
+    brief: {
+      ht: "Minis Defans lan, Mario Andrésol, di konstriksyon lame a ap mande « yon envestisman istorik 575 milyon dola, prèske 78 milya goud, sou twa an », pandan gradyasyon militè lendi 30 novanm 2026 ki fè efektif la rive 2867, dapre Le Nouvelliste.",
+      fr: "Le ministre de la Défense, Mario Andrésol, a estimé que la construction de l'armée exigera « un investissement historique de 575 millions de dollars, près de 78 milliards de gourdes sur trois ans », lors de la graduation de militaires du lundi 30 novembre 2026, qui a porté l'effectif à 2867, rapporte Le Nouvelliste.",
+    },
+    body: {
+      ht: "Men sòlda yo, menm jèn rekri yo, ap tann zam anvan yo ka patisipe nan konsolidasyon zòn tankou Gran Ravin, dapre HaitiLibre. Yon kontra pou achte anviwon 1000 fizi ak minisyon ap analize nan Kou siperyè kont yo (CSCCA), sit la ajoute.\n\nNan menm moman an, Komisyon nasyonal dezameman (CNDDR) demanti enfòmasyon ki t ap sikile sou rezo sosyo yo, ki di 50 jèn ki soti nan gwoup ame te kanpe bò kote Premye minis la nan seremoni an. CNDDR di jèn sa yo soti nan katye vilnerab, kèk ladan yo t ap viv nan kan deplase, e yo pa gen okenn lyen ak gang, dapre Le Nouvelliste.",
+      fr: "Les soldats, y compris les jeunes recrues, attendent toutefois d'être armés avant de participer à la consolidation de zones comme Grand-Ravine, selon HaitiLibre. Un contrat pour l'acquisition d'environ 1000 fusils et de munitions est en cours d'analyse à la Cour supérieure des comptes et du contentieux administratif (CSCCA), ajoute le site.\n\nParallèlement, la Commission nationale de désarmement, de démantèlement et de réinsertion (CNDDR) a démenti les informations diffusées sur les réseaux sociaux selon lesquelles 50 jeunes issus de groupes armés entouraient le Premier ministre lors de la cérémonie. Ces jeunes viennent de quartiers vulnérables, certains vivaient dans des camps de déplacés, et ils n'ont aucun lien avec les gangs, affirme la CNDDR, citée par Le Nouvelliste.",
+    },
+    sources: ["Le Nouvelliste","HaitiLibre"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274453/575-millions-de-dollars-sur-trois-ans-pour-les-forces-armees-dhaiti" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274436/la-cnddr-dement-la-presence-de-jeunes-issus-de-groupes-armes-a-la-graduation-des-nouveaux-soldats" },
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49019-haiti-actualite-zapping.html" },
+    ],
+  },
+
+  {
+    id: "qh-evergreen-frontiere-operations-tests-2026-12-02",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:40:00-05:00",
+    headline: {
+      ht: "Fwontyè: konpayi Evergreen lan kòmanse « operasyon tès » sou fwontyè ak Repiblik dominikèn",
+      fr: "Frontière : la firme Evergreen lance des « opérations tests » à la frontière dominicaine",
+    },
+    teaser: {
+      ht: "Ajan konpayi an deplwaye Wanament. Kontra a vize sekirite, ladwàn ak kontrebann.",
+      fr: "Des agents de la firme sont déployés à Ouanaminthe. Le contrat vise la sécurité, la douane et la contrebande.",
+    },
+    brief: {
+      ht: "« Operasyon tès » nan pòs ofisyèl yo ak patwouy nan pwen pasaj ilegal yo kòmanse sou fwontyè tè a ak Repiblik dominikèn, nan kad kontra Leta ayisyen siyen ak konpayi Evergreen Trading System Limited LLC, dapre Le Nouvelliste.",
+      fr: "Des « opérations tests » aux points officiels et des patrouilles aux points de passage illégaux ont commencé sur la frontière terrestre avec la République dominicaine, dans le cadre du contrat entre l'État haïtien et la firme Evergreen Trading System Limited LLC, rapporte Le Nouvelliste.",
+    },
+    body: {
+      ht: "Dapre jounal la, kontra a vle ranfòse sekirite nasyonal sou fwontyè yo, ogmante resèt fiskal ak ladwàn, epi ede Leta goumen kont kriminalite transnasyonal, fwod fiskal ak kontrebann. Le Nouvelliste pibliye foto ajan Evergreen deplwaye Wanament.\n\nKontra sa a te deja fè anpil moun pale. Le Nouvelliste te ekri anvan sa ke Evergreen te bay Leta yon garanti 13,6 milyon dola, e jounal la te dekri l kòm yon kontra sekirite ki gen gwo risk. Otorite yo poko bay detay sou dire faz tès la.",
+      fr: "Selon le journal, le contrat vise à renforcer la sécurité nationale aux frontières, à optimiser les recettes fiscales et douanières et à accroître la capacité de l'État à lutter contre la criminalité transnationale, la fraude fiscale et la contrebande. Le Nouvelliste a publié des images d'agents d'Evergreen déployés à Ouanaminthe.\n\nCe contrat fait débat depuis sa signature. Le Nouvelliste avait déjà rapporté qu'Evergreen avait fourni une garantie de 13,6 millions de dollars à l'État haïtien, et le quotidien l'avait qualifié de contrat de sécurité à haut risque. Les autorités n'ont pas précisé la durée de la phase de test.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274461/contrat-pour-securiser-la-frontiere-debut-des-operations-tests" },
+    ],
+  },
+
+  {
+    id: "qh-blts-richard-duval-marijuana-petion-ville-2026-12-02",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:38:00-05:00",
+    headline: {
+      ht: "Petyonvil: BLTS arete yon sipoze trafikan dwòg, li sezi 12 kilo mariwana ak plis pase 3,5 milyon goud",
+      fr: "Pétion-Ville : le BLTS arrête un présumé trafiquant et saisit 12 kilos de marijuana et plus de 3,5 millions de gourdes",
+    },
+    teaser: {
+      ht: "Richard Duval, yo rele « Dwòg Dilè », nan gadavi nan DCPJ. Lapolis sezi tou yon pistolè ak minisyon.",
+      fr: "Richard Duval, surnommé « Dwòg Dilè », est en garde à vue à la DCPJ. La police a aussi saisi un pistolet et des munitions.",
+    },
+    brief: {
+      ht: "PNH konfime arestasyon Richard Duval, yo rele « Dwòg Dilè », 17 novanm 2026 lakay li nan Vivy Mitchell, Petyonvil, pa Biwo lit kont trafik dwòg (BLTS), dapre Le Nouvelliste ak Le Quotidien 509. Li nan gadavi nan Direksyon santral lapolis jidisyè (DCPJ), pandan l ap tann swit jidisyè yo.",
+      fr: "La PNH a confirmé l'arrestation, le 17 novembre 2026, de Richard Duval, surnommé « Dwòg Dilè », à son domicile de Vivy Mitchell, à Pétion-Ville, par le Bureau de lutte contre le trafic de stupéfiants (BLTS), rapportent Le Nouvelliste et Le Quotidien 509. Il est en garde à vue à la Direction centrale de la police judiciaire (DCPJ) en attendant les suites judiciaires.",
+    },
+    body: {
+      ht: "Dapre Direksyon kominikasyon lapolis (DICOP), ajan yo jwenn 12 kilo mariwana, 3551600 goud, 1579 dola ameriken, 4930 dola kanadyen ak 9150 peso dominiken, Le Quotidien 509 rapòte. Yo sezi tou yon pistolè Beretta kalib 40 ak plizyè dizèn katouch. Yon pati nan lajan an te nan yon kofrefò lakay sispèk la. Operasyon an te fèt apre enfòmasyon sèvis ransèyman BLTS la. Richard Duval pa fè okenn deklarasyon piblik, e se lajistis ki pou deside sou dosye a.",
+      fr: "Selon la Direction de la communication de la police (DICOP), les agents ont découvert 12 kilogrammes de marijuana, 3551600 gourdes, 1579 dollars américains, 4930 dollars canadiens et 9150 pesos dominicains, détaille Le Quotidien 509. Ils ont aussi saisi un pistolet Beretta de calibre 40 et plusieurs dizaines de cartouches. Une partie de l'argent se trouvait dans un coffre-fort au domicile du suspect. L'opération a été menée sur la base de renseignements du BLTS. Richard Duval ne s'est pas exprimé publiquement, et il revient à la justice de se prononcer sur le dossier.",
+    },
+    sources: ["PNH","Le Nouvelliste","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274467/petion-ville-le-blts-arrete-un-presume-trafiquant-de-drogue-et-saisit-plus-de-35-millions-de-gourdes" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-securite-arrestation-de-richard-duval-12-kilogrammes-de-marijuana-et-plus-de-35-millions-de-gourdes-saisis/" },
+    ],
+  },
+
+  {
+    id: "qh-nord-ouest-inscription-electeurs-candidats-2026-12-02",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:36:00-05:00",
+    headline: {
+      ht: "Nòdwès: moun akize kandida yo peye pou enfliyanse enskripsyon elektè yo",
+      fr: "Nord-Ouest : des habitants accusent des candidats de payer pour influencer l'inscription des électeurs",
+    },
+    teaser: {
+      ht: "Ajan enskripsyon di yo refize kòb. Se sèlman anviwon 16% elektè nan depatman an ki enskri.",
+      fr: "Des agents d'inscription disent avoir refusé de l'argent. Seuls 16% environ des électeurs du département sont inscrits.",
+    },
+    brief: {
+      ht: "Plizyè abitan nan depatman Nòdwès akize kandida ak reprezantan pati politik yo ofri kòb ak transpò pou enfliyanse enskripsyon elektè yo, e kèk ladan yo ta ranmase kat idantifikasyon an gwo kantite pou enskri moun ki pa la, dapre yon ankèt The Haitian Times. Kèk nan akizasyon sa yo pa t ka verifye.",
+      fr: "Des habitants du département du Nord-Ouest accusent des candidats et des représentants de partis d'avoir offert de l'argent et du transport pour influencer l'inscription des électeurs, certains ramassant même des cartes d'identité en lot pour inscrire des absents, selon une enquête du Haitian Times. Certaines de ces accusations n'ont pas pu être vérifiées.",
+    },
+    body: {
+      ht: "Plizyè ajan enskripsyon di jounal la kèk kandida te eseye ba yo kòb pou enskri moun ki pa prezan. « Lè nou refize travay ak kandida sa yo, yo eseye koronpi nou », youn nan yo di, san li pa bay non l. Yon abitan Jan Rabèl di yon kandida pou depite te peye transpò moun yo pou al enskri, epi li mande yo vote pou li.\n\nSe sèlman anviwon 16% moun ki gen laj pou vote nan Nòdwès ki enskri depi pwosesis la kòmanse 20 jiyè. Prezidan Biwo elektoral depatmantal (BED) Nòdwès la, Kerry Hyppolite, pa t reponn jounal la, e otorite elektoral yo poko pale piblikman sou akizasyon yo.",
+      fr: "Plusieurs agents d'inscription ont affirmé au journal que des candidats avaient tenté de les payer pour inscrire des personnes absentes. « Quand nous avons refusé de travailler avec ces candidats, ils ont essayé de nous corrompre », a déclaré l'un d'eux sous couvert d'anonymat. Un habitant de Jean-Rabel raconte qu'un candidat à la députation a payé le transport des habitants vers les centres d'inscription, avant de leur demander de voter pour lui.\n\nSeuls 16% environ des électeurs potentiels du Nord-Ouest se sont inscrits depuis le début de l'opération, le 20 juillet. Le président du Bureau électoral départemental (BED) du Nord-Ouest, Kerry Hyppolite, n'a pas répondu au journal, et les autorités électorales ne se sont pas exprimées publiquement sur ces accusations.",
+    },
+    sources: ["The Haitian Times"],
+    sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/12/01/haitis-northwest-residents-accuse-candidates-of-trying-to-sway-voter-registration/" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-80-2026-12-02",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:34:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan desann a 130,80 goud pou 1 dola mèkredi a",
+      fr: "BRH : le taux de référence recule à 130,80 gourdes pour 1 dollar mercredi",
+    },
+    teaser: {
+      ht: "Madi 1e desanm, to a te 130,84 goud.",
+      fr: "Le mardi 1er décembre, il était de 130,84 gourdes.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) fikse to referans mèkredi 2 desanm 2026 la a 130,80 goud pou 1 dola ameriken, dapre sit entènèt bank santral la.",
+      fr: "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du mercredi 2 décembre 2026 à 130,80 gourdes pour 1 dollar américain, selon le site de la banque centrale.",
+    },
+    body: {
+      ht: "To a bese 0,03% konpare ak jou anvan an, lè l te 130,84 goud. Sou mache bankè a, bank yo achte dola a 130,57 goud e yo vann li 131,72 goud, dapre BRH. Sou mache enfòmèl la, to yo ye 131,15 goud pou achte ak 136 goud pou vann.",
+      fr: "Le taux a reculé de 0,03% par rapport à la veille, où il s'établissait à 130,84 gourdes. Sur le marché bancaire, le dollar s'achète à 130,57 gourdes et se vend à 131,72 gourdes, selon la BRH. Sur le marché informel, les taux sont de 131,15 gourdes à l'achat et de 136 gourdes à la vente.",
+    },
+    sources: ["BRH"],
+    sourceLinks: [
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+    ],
+  },
+
+  {
+    id: "qh-usda-68-millions-aide-alimentaire-2026-12-02",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:32:00-05:00",
+    headline: {
+      ht: "Etazini bay Ayiti 68,4 milyon dola èd alimantè, dapre HaitiLibre",
+      fr: "Les États-Unis accordent 68,4 millions de dollars d'aide alimentaire à Haïti, selon HaitiLibre",
+    },
+    teaser: {
+      ht: "Anviwon 19000 tòn manje ap pase nan PAM, UNICEF ak Aksyon kont grangou.",
+      fr: "Environ 19000 tonnes de denrées passeront par le PAM, l'UNICEF et Action contre la faim.",
+    },
+    brief: {
+      ht: "Depatman agrikilti ameriken (USDA) bay Ayiti yon èd alimantè ijans 68,4 milyon dola, sa ki reprezante anviwon 19000 tòn manje kiltivatè ameriken pwodui, dapre HaitiLibre.",
+      fr: "Le département américain de l'Agriculture (USDA) fournit à Haïti une aide alimentaire d'urgence de 68,4 millions de dollars, soit environ 19000 tonnes de denrées produites par des agriculteurs américains, rapporte HaitiLibre.",
+    },
+    body: {
+      ht: "Se Pwogram alimantè mondyal (PAM), UNICEF ak Aksyon kont grangou (ACF) ki pral distribye èd la bay fanmi k ap soufri grangou, dapre sit la. HaitiLibre pa di kilè manje yo ap rive, ni nan ki depatman yo pral distribye yo.",
+      fr: "L'aide sera mise en œuvre par le Programme alimentaire mondial (PAM), l'UNICEF et Action contre la faim (ACF) au profit de familles confrontées à la faim, précise le site. HaitiLibre n'indique ni le calendrier des livraisons ni les départements visés.",
+    },
+    sources: ["HaitiLibre"],
+    sourceLinks: [
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49019-haiti-actualite-zapping.html" },
+    ],
+  },
+
+  {
+    id: "qh-dalembert-academie-goncourt-2026-12-02",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:30:00-05:00",
+    headline: {
+      ht: "Louis-Philippe Dalembert antre nan Akademi Goncourt",
+      fr: "Louis-Philippe Dalembert élu à l'Académie Goncourt",
+    },
+    teaser: {
+      ht: "Ekriven ayisyen an pran plas Didier Decoin, ki mouri nan mwa out.",
+      fr: "L'écrivain haïtien succède à Didier Decoin, mort en août.",
+    },
+    brief: {
+      ht: "Akademi Goncourt eli ekriven ayisyen Louis-Philippe Dalembert, san okenn vwa kont, madi 1e desanm 2026 Pari, dapre Le Nouvelliste ak Vant Bèf Info. Li pran plas ekriven fransè Didier Decoin, ki mouri 5 out.",
+      fr: "L'Académie Goncourt a élu à l'unanimité l'écrivain haïtien Louis-Philippe Dalembert, mardi 1er décembre 2026 à Paris, rapportent Le Nouvelliste et Vant Bèf Info. Il succède à l'écrivain français Didier Decoin, mort le 5 août.",
+    },
+    body: {
+      ht: "Avèk eleksyon sa a, Dalembert antre nan jiri youn nan enstitisyon literè ki pi koni nan mond edisyon franse a, sa ki chwazi gayan pri Goncourt chak ane. Ekriven an te deja resevwa pri Goncourt pwezi an 2024, Le Nouvelliste raple.",
+      fr: "Cette élection fait entrer Dalembert dans le jury de l'une des institutions littéraires les plus connues du monde éditorial français, celle qui décerne chaque année le prix Goncourt. L'écrivain avait déjà reçu le prix Goncourt de la poésie en 2024, rappelle Le Nouvelliste.",
+    },
+    sources: ["Le Nouvelliste","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274458/louis-philippe-dalembert-elu-membre-de-lacademie-goncourt" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/louis-philippe-dalembert-fait-son-entree-a-lacademie-goncourt/" },
+    ],
+  },
+
+  {
+    id: "qh-grenadieres-panama-barrage-mansfield-2026-12-02",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-02",
+    publishedTime: "2026-12-02T08:28:00-05:00",
+    headline: {
+      ht: "Grenadyèz yo jwe kont Panama jodi a pou yon plas nan baraj Koup dimonn lan",
+      fr: "Les Grenadières affrontent le Panama ce mercredi pour une place en barrage mondial",
+    },
+    teaser: {
+      ht: "Match la kòmanse a 4 è 30 apremidi (lè Nouyòk) nan Mansfield, Teksas. Moun ki pèdi a elimine.",
+      fr: "Coup d'envoi à 16 h 30 (heure de New York) à Mansfield, au Texas. Le perdant sera éliminé.",
+    },
+    brief: {
+      ht: "Seleksyon fanm Ayiti a jwe kont Panama mèkredi 2 desanm 2026 a 4 è 30 apremidi, lè Nouyòk, nan estad Texas Health Mansfield, nan Mansfield, nan match « Play-In » chanpyona fanm Concacaf la, dapre Concacaf. Ekip ki genyen an ap jwe tounwa baraj entèkontinantal FIFA a an fevriye 2027.",
+      fr: "La sélection féminine haïtienne affronte le Panama mercredi 2 décembre 2026 à 16 h 30, heure de New York, au Texas Health Mansfield Stadium de Mansfield, en match de « Play-In » du Championnat féminin de la Concacaf, selon la Concacaf. Le vainqueur disputera le tournoi de barrage intercontinental de la FIFA, prévu en février 2027.",
+    },
+    body: {
+      ht: "Grenadyèz yo te pèdi 4-2 kont Meksik samdi 28 novanm nan ka final, alòske Panama te pèdi 4-0 kont Kanada, dapre Radio Télé Caramel. Ekip ki pèdi match jodi a ap elimine nan kous pou Koup dimonn fanm 2027 la, nan Brezil. Menm jou a, Salvador ak Kosta Rika jwe lòt match Play-In nan.",
+      fr: "Les Grenadières se sont inclinées 4-2 face au Mexique samedi 28 novembre en quart de finale, tandis que le Panama a perdu 4-0 contre le Canada, rappelle Radio Télé Caramel. Le perdant du jour sera éliminé de la course à la Coupe du monde féminine 2027, au Brésil. Le même jour, El Salvador et le Costa Rica disputent l'autre match de Play-In.",
+    },
+    sources: ["Concacaf","Radio Télé Caramel"],
+    sourceLinks: [
+      { name: "Concacaf", url: "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-semifinal-and-play-in-matchups-confirmed" },
+      { name: "Radio Télé Caramel", url: "https://caramelhaiti.com/grenadieres-barrage-decisif-panama-mercredi/" },
+    ],
+  },
+
+  {
     id: "ntk-cep-prolonge-depot-pieces-10-decembre-2026-12-01",
     tier: "need-to-know",
     topic: "politics",
+    isFollowUp: true,
     publishedAt: "2026-12-01",
-    publishedTime: "2026-12-01T08:50:00-05:00",
+    publishedTime: "2026-12-02T08:42:00-05:00",
     headline: {
-      ht: "KEP la bay kandida pou prezidans ak Palman yo jiska 10 desanm pou depoze dosye yo",
-      fr: "Le CEP prolonge au 10 décembre le dépôt des pièces des candidats à la présidence et au Parlement",
+      ht: "KEP la pibliye nouvo dat yo: kontestasyon 26 desanm, odyans 2 ak 3 janvye 2027",
+      fr: "Le CEP publie ses nouvelles dates : contestations dès le 26 décembre, audiences les 2 et 3 janvier 2027",
     },
     teaser: {
-      ht: "Desizyon an tonbe kèk èdtan anvan dat limit 30 novanm lan. Kandida pou kolektivite teritoryal yo gen jiska 30 desanm.",
-      fr: "La décision est tombée quelques heures avant la date butoir du 30 novembre. Les candidats aux collectivités territoriales ont jusqu'au 30 décembre.",
+      ht: "Apre li bay jiska 10 desanm pou depo dosye yo, KEP la deplase plizyè etap. Kandida lokal yo gen jiska 30 desanm.",
+      fr: "Après avoir prolongé le dépôt des pièces au 10 décembre, le CEP a déplacé plusieurs étapes. Les candidats locaux ont jusqu'au 30 décembre.",
     },
     brief: {
-      ht: "Konsèy elektoral pwovizwa (KEP) a bay jiska 10 desanm 2026 pou kandida pou prezidans, Sena ak Chanm depite yo depoze papye kandidati yo, dapre yon nòt pou laprès li pibliye lendi 30 novanm (ref. CEP/DC/107-2526), Juno7, Le Quotidien 509 ak Le Nouvelliste rapòte.",
-      fr: "Le Conseil électoral provisoire (CEP) a prolongé jusqu'au 10 décembre 2026 le délai de dépôt des pièces de candidature à la présidence, au Sénat et à la députation, dans une note de presse publiée lundi 30 novembre (réf. CEP/DC/107-2526), rapportent Juno7, Le Quotidien 509 et Le Nouvelliste.",
+      ht: "Konsèy elektoral pwovizwa (KEP) a pibliye madi 1e desanm 2026 yon nòt (ref. CEP/DC/109/26-27) ak nouvo dat kalandriye elektoral la, apre li te bay kandida yo jiska 10 desanm pou depoze papye yo, dapre Le Quotidien 509 ak Le Nouvelliste. Kontestasyon yo ap fèt 26 rive 28 desanm, e odyans ak desizyon yo 2 ak 3 janvye 2027.",
+      fr: "Le Conseil électoral provisoire (CEP) a publié mardi 1er décembre 2026 une note (réf. CEP/DC/109/26-27) fixant les nouvelles dates du calendrier électoral, après avoir prolongé au 10 décembre le dépôt des pièces, rapportent Le Quotidien 509 et Le Nouvelliste. Les contestations se tiendront du 26 au 28 décembre, les audiences et décisions les 2 et 3 janvier 2027.",
     },
     body: {
-      ht: "KEP la di li reponn demann plizyè pati ak gwoupman politik ki te di yo gen difikilte pou jwenn kèk papye nan enstitisyon ki konsène yo, dapre Juno7. Delè a te dwe fini menm jou a. Jiska wikenn nan, enstitisyon an te refize bay plis tan, malgre plent pati yo ak kandida yo.\n\nNòt la bay yon dat tou pou eleksyon lokal yo. Kandida pou kolektivite teritoryal yo gen jiska 30 desanm 2026 pou fin enskri sou entènèt epi depoze papye yo nan Biwo elektoral kominal (BEC) ki konpetan an, Le Quotidien 509 presize.\n\nKEP la pa di si l ap deplase lòt etap nan kalandriye elektoral la ki te depann de fen depo dosye yo, Le Nouvelliste fè remake.",
-      fr: "Le CEP dit répondre aux demandes de plusieurs partis et groupements politiques, qui affirmaient avoir du mal à obtenir certaines pièces auprès des institutions concernées, écrit Juno7. Le délai devait expirer le jour même. Jusqu'au week-end, l'institution refusait d'accorder un sursis, malgré les plaintes des partis et des candidats.\n\nLa note fixe aussi une échéance pour les élections locales. Les candidats aux collectivités territoriales ont jusqu'au 30 décembre 2026 pour finaliser leur inscription en ligne et déposer leurs pièces au Bureau électoral communal (BEC) compétent, précise Le Quotidien 509.\n\nLe CEP n'a pas dit s'il comptait déplacer les autres étapes du calendrier électoral qui dépendaient de la clôture du dépôt des pièces, relève Le Nouvelliste.",
+      ht: "SWIVI, 2 desanm: Dapre nòt KEP la, Le Quotidien 509 rapòte, kandida ki konteste yo ap resevwa notifikasyon 27 rive 29 desanm, defans yo ap resevwa dosye a 28 rive 31 desanm, e odyans ak desizyon yo ap fèt 2 ak 3 janvye 2027. Se BCEC ki pral deside pou depite, e BCED pou prezidans ak Sena. Pou kolektivite teritoryal yo, enskripsyon sou entènèt ak depo papye yo ap kontinye jiska 30 desanm, e analiz dosye yo ap fèt 1e desanm 2026 rive 14 janvye 2027. Premye tou eleksyon yo rete fikse pou 18 jiyè 2027.\n\nKEP la di li reponn demann plizyè pati ak gwoupman politik ki te di yo gen difikilte pou jwenn kèk papye nan enstitisyon ki konsène yo, dapre Juno7. Delè a te dwe fini menm jou a. Jiska wikenn nan, enstitisyon an te refize bay plis tan, malgre plent pati yo ak kandida yo.\n\nNòt la bay yon dat tou pou eleksyon lokal yo. Kandida pou kolektivite teritoryal yo gen jiska 30 desanm 2026 pou fin enskri sou entènèt epi depoze papye yo nan Biwo elektoral kominal (BEC) ki konpetan an, Le Quotidien 509 presize.\n\nKEP la pa di si l ap deplase lòt etap nan kalandriye elektoral la ki te depann de fen depo dosye yo, Le Nouvelliste fè remake.",
+      fr: "SUIVI, 2 décembre : selon la note du CEP, détaille Le Quotidien 509, les candidats contestés seront notifiés du 27 au 29 décembre, la défense recevra les pièces du 28 au 31 décembre, et les audiences et décisions auront lieu les 2 et 3 janvier 2027. Le BCEC statuera pour la députation, le BCED pour la présidentielle et les sénatoriales. Pour les collectivités territoriales, l'inscription en ligne et le dépôt des pièces se poursuivent jusqu'au 30 décembre, et l'analyse des dossiers s'étendra du 1er décembre 2026 au 14 janvier 2027. Le premier tour reste fixé au 18 juillet 2027.\n\nLe CEP dit répondre aux demandes de plusieurs partis et groupements politiques, qui affirmaient avoir du mal à obtenir certaines pièces auprès des institutions concernées, écrit Juno7. Le délai devait expirer le jour même. Jusqu'au week-end, l'institution refusait d'accorder un sursis, malgré les plaintes des partis et des candidats.\n\nLa note fixe aussi une échéance pour les élections locales. Les candidats aux collectivités territoriales ont jusqu'au 30 décembre 2026 pour finaliser leur inscription en ligne et déposer leurs pièces au Bureau électoral communal (BEC) compétent, précise Le Quotidien 509.\n\nLe CEP n'a pas dit s'il comptait déplacer les autres étapes du calendrier électoral qui dépendaient de la clôture du dépôt des pièces, relève Le Nouvelliste.",
     },
     sources: ["Juno7","Le Quotidien 509","Le Nouvelliste"],
     sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/elections-en-haiti-le-cep-retouche-encore-son-calendrier-inscription-en-ligne-au-30-decembre-pour-les-collectivites/" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274480/le-cep-modifie-le-calendrier-electoral" },
       { name: "Juno7", url: "https://www.juno7.ht/cep-depot-pieces-candidature-10-decembre-2026/" },
       { name: "Le Quotidien 509", url: "https://lequotidien509.com/elections-2026-le-cep-accorde-un-delai-supplementaire-aux-candidats/" },
       { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274418/the-deadline-for-candidate-paperwork-extended-to-december-10" },
@@ -433,25 +725,27 @@ export const STORIES: Story[] = [
     topic: "security",
     isFollowUp: true,
     publishedAt: "2026-11-30",
-    publishedTime: "2026-11-30T12:20:00-05:00",
+    publishedTime: "2026-12-02T08:48:00-05:00",
     headline: {
-      ht: "Gran Ravin: PNH sezi 25 zam ak prèske 4 500 katouch nan fyèf Ti Lapli",
-      fr: "Grand-Ravine : la PNH saisit 25 armes et près de 4 500 cartouches dans le fief de Ti Lapli",
+      ht: "Gran Ravin: bilan ki pa ofisyèl yo pale de 31 a 40 mò, PNH poko bay chif",
+      fr: "Grand-Ravine : des bilans non officiels évoquent 31 à 40 morts, la PNH n'a toujours pas donné de chiffre",
     },
     teaser: {
-      ht: "Yon premye bilan operasyon ki te kòmanse vè 3 è nan maten nan Maranata. Lapolis pale de plizyè moun ame ki blese mòtèlman, san li pa di konbyen.",
-      fr: "Un premier bilan de l'opération lancée vers 3 heures du matin à Maranatha. La police fait état de plusieurs individus armés mortellement blessés, sans en préciser le nombre.",
+      ht: "Sous lapolis pale de omwen 31 mò, yon lig dwa moun pale de anviwon 40. Fils-Aimé konfime sòlda salvadoryen te nan operasyon an.",
+      fr: "Des sources policières parlent d'au moins 31 morts, une ligue de droits humains d'une quarantaine. Fils-Aimé confirme la participation de soldats salvadoriens.",
     },
     brief: {
-      ht: "PNH pibliye lendi 30 novanm 2026 yon premye bilan operasyon li te lanse depi 3 è nan maten nan lekòl Maranata, nan Gran Ravin, nan fyèf Renel Destina, ki rele Ti Lapli. Kominike Direksyon kominikasyon lapolis (DICOP) la pale de 25 zam yo sezi, prèske 4 500 katouch, ak plizyè sipoze manm gang ki blese mòtèlman, san li pa bay kantite a.",
-      fr: "La PNH a publié lundi 30 novembre 2026 un premier bilan de l'opération menée dès 3 heures du matin à l'école Maranatha, à Grand-Ravine, dans le fief de Renel Destina, alias Ti Lapli. Le communiqué de la Direction de la communication de la police (DICOP) fait état de 25 armes saisies, de près de 4 500 cartouches et de plusieurs présumés membres du gang mortellement blessés, sans en donner le nombre.",
+      ht: "De bilan ki pa ofisyèl sikile apre operasyon 30 novanm nan Maranata, nan fyèf Ti Lapli. Sous lapolis ki pa bay non yo pale de omwen 31 sipoze manm gang mouri, dapre HaitiLibre. Lig ayisyen pou defans dwa moun pale de anviwon 40 mò, yon chif ki poko verifye, dapre Vant Bèf Info. PNH poko bay pwòp bilan pa l.",
+      fr: "Deux bilans non officiels circulent après l'opération du 30 novembre à Maranatha, dans le fief de Ti Lapli. Des sources policières anonymes font état d'au moins 31 présumés membres du gang tués, selon HaitiLibre. La Ligue haïtienne de défense des droits humains avance une quarantaine de morts, un chiffre non corroboré, rapporte Vant Bèf Info. La PNH n'a pas publié son propre décompte.",
     },
     body: {
-      ht: "Polis nasyonal Ayiti pibliye lendi 30 novanm 2026 yon premye bilan operasyon yo te lanse vè 3 è nan maten nan lekòl Maranata, sou avni Bòlòs, nan Gran Ravin, nan fyèf Renel Destina, ki rele Ti Lapli. Kominike Direksyon kominikasyon lapolis (DICOP) la, ke Le Nouvelliste ak Haïti Infos Pro relè, e ke PNH mete sou kont X li, bay lis sa yo sezi e li pale de echanj kout bal. Nou te deja relè operasyon an maten an, lè pa t gen bilan ofisyèl ankò.\n\nDapre kominike sa a, fòs yo sezi 22 zam manch long, twa zam manch kout, 31 chajè fizi, 27 chajè pistolèt, 4 499 katouch divès kalib, de gaz lakrimojèn, de longvi ak yon mask gaz. Detay minisyon yo, jan DICOP bay li, se 2 556 katouch kalib 7,62 × 30, 1 115 kalib 7,62 × 51, 465 kalib 5,56, 233 kalib 38 espesyal, 125 kalib 9 mm ak senk kalib 50.\n\nPNH di plizyè sipoze manm gang blese mòtèlman, e gen lòt ki blese grav nan echanj kout bal yo. Kominike a pa di konbyen, e bilan sa a poko verifye pou kont li. Lapolis di tou li te rankontre gwo rezistans, anvan li kraze yon chanm fòt chèf gang lan te konstwi, dapre li, pou pwoteje tèt li.\n\nOperasyon an, inite espesyalize PNH yo ak Task Force la ki mennen l, se komisè divizyonè Yvon Cantave, direktè depatmantal Lwès 1, k ap kowòdone l. Premye minis Alix Didier Fils-Aimé, ki te deja anonse maten an ke fòs yo pran kontwòl « Blòk Maranata », pibliye apre sa sou X foto materyèl yo prezante kòm sa yo sezi. Pou kounye a, yo pa di si Ti Lapli te sou plas, e otorite yo pa pale de arestasyon.\n\nOperasyon sa a vini 11 jou apre ofansiv 19 novanm nan Matisan, kote PNH te anonse lanmò omwen 34 sipoze manm menm gang lan.",
-      fr: "La Police nationale d'Haïti a publié lundi 30 novembre 2026 un premier bilan de l'opération lancée vers 3 heures du matin à l'école Maranatha, sur l'avenue Bolosse, à Grand-Ravine, dans le fief de Renel Destina, alias Ti Lapli. Le communiqué de la Direction de la communication de la police (DICOP), relayé notamment par Le Nouvelliste et Haïti Infos Pro, et publié sur le compte X de la PNH, dresse l'inventaire des saisies et évoque des échanges de tirs. Nous avions déjà relaté cette opération ce matin, alors qu'aucun bilan officiel n'avait encore été publié.\n\nSelon ce communiqué, les forces ont saisi 22 armes longues, trois armes de poing, 31 chargeurs de fusil, 27 chargeurs de pistolet, 4 499 cartouches de différents calibres, deux gaz lacrymogènes, deux longues-vues et un masque à gaz. Le détail des munitions, tel que le donne la DICOP, comprend 2 556 cartouches de calibre 7,62 × 30, 1 115 de 7,62 × 51, 465 de 5,56, 233 de calibre 38 spécial, 125 de 9 mm et cinq de calibre 50.\n\nLa PNH affirme que plusieurs présumés membres du gang ont été mortellement blessés et d'autres grièvement atteints lors des échanges de tirs. Le communiqué n'en précise pas le nombre, et ce bilan n'a pas été vérifié de manière indépendante. La police indique aussi avoir rencontré une forte résistance, avant de détruire une chambre forte que le chef de gang avait, selon elle, fait construire pour se protéger.\n\nL'opération, menée par des unités spécialisées de la PNH et la Task Force, est coordonnée par le commissaire divisionnaire Yvon Cantave, directeur départemental de l'Ouest 1. Le Premier ministre Alix Didier Fils-Aimé, qui avait annoncé dès le matin la prise de contrôle du « bloc Maranatha », a ensuite publié sur X des images du matériel présenté comme saisi. On ignore pour l'instant si Ti Lapli se trouvait sur place, et les autorités n'ont pas fait état d'arrestations.\n\nCette opération intervient onze jours après l'offensive du 19 novembre à Martissant, où la PNH avait annoncé la mort d'au moins 34 membres présumés du même gang.",
+      ht: "SWIVI, 2 desanm: Lig ayisyen pou defans dwa moun di pami anviwon 40 moun ki ta mouri yo, gen yon ventèn jèn fi ak uit adolesan li prezante kòm moun ki te mele nan aktivite gang lan, dapre Vant Bèf Info. Chif sa a poko verifye pa okenn lòt sous. Lig la di tou yon sousòl nan batiman an te sèvi pou kenbe moun yo kidnape. Sò Renel Destina rete enkoni: kèk nan moun li yo ta fè l chape, e pa gen anyen ki konfime rimè ki di li mouri.\n\nPremye minis Alix Didier Fils-Aimé konfime ofisyèlman sòlda salvadoryen te fè pati inite ki te antre Maranata depi 3 è nan maten, ansanm ak PNH, FAd'H ak Task Force la, dapre HaitiLibre. Sit la di tou telefòn Ti Lapli ta nan men lapolis, e Direksyon santral lapolis jidisyè (DCPJ) ta ap analize l. PNH pa fè okenn kòmantè sou sa.\n\nPolis nasyonal Ayiti pibliye lendi 30 novanm 2026 yon premye bilan operasyon yo te lanse vè 3 è nan maten nan lekòl Maranata, sou avni Bòlòs, nan Gran Ravin, nan fyèf Renel Destina, ki rele Ti Lapli. Kominike Direksyon kominikasyon lapolis (DICOP) la, ke Le Nouvelliste ak Haïti Infos Pro relè, e ke PNH mete sou kont X li, bay lis sa yo sezi e li pale de echanj kout bal. Nou te deja relè operasyon an maten an, lè pa t gen bilan ofisyèl ankò.\n\nDapre kominike sa a, fòs yo sezi 22 zam manch long, twa zam manch kout, 31 chajè fizi, 27 chajè pistolèt, 4 499 katouch divès kalib, de gaz lakrimojèn, de longvi ak yon mask gaz. Detay minisyon yo, jan DICOP bay li, se 2 556 katouch kalib 7,62 × 30, 1 115 kalib 7,62 × 51, 465 kalib 5,56, 233 kalib 38 espesyal, 125 kalib 9 mm ak senk kalib 50.\n\nPNH di plizyè sipoze manm gang blese mòtèlman, e gen lòt ki blese grav nan echanj kout bal yo. Kominike a pa di konbyen, e bilan sa a poko verifye pou kont li. Lapolis di tou li te rankontre gwo rezistans, anvan li kraze yon chanm fòt chèf gang lan te konstwi, dapre li, pou pwoteje tèt li.\n\nOperasyon an, inite espesyalize PNH yo ak Task Force la ki mennen l, se komisè divizyonè Yvon Cantave, direktè depatmantal Lwès 1, k ap kowòdone l. Premye minis Alix Didier Fils-Aimé, ki te deja anonse maten an ke fòs yo pran kontwòl « Blòk Maranata », pibliye apre sa sou X foto materyèl yo prezante kòm sa yo sezi. Pou kounye a, yo pa di si Ti Lapli te sou plas, e otorite yo pa pale de arestasyon.\n\nOperasyon sa a vini 11 jou apre ofansiv 19 novanm nan Matisan, kote PNH te anonse lanmò omwen 34 sipoze manm menm gang lan.",
+      fr: "SUIVI, 2 décembre : parmi la quarantaine de morts qu'elle avance, la Ligue haïtienne de défense des droits humains compte une vingtaine de jeunes femmes et huit adolescents, présentés comme impliqués dans les activités du gang, rapporte Vant Bèf Info. Ce bilan n'a été corroboré par aucune autre source. La Ligue affirme aussi qu'un sous-sol du bâtiment servait de lieu de détention pour des personnes enlevées. Le sort de Renel Destina reste incertain : plusieurs de ses hommes l'auraient exfiltré, et rien ne confirme les rumeurs sur sa mort.\n\nLe Premier ministre Alix Didier Fils-Aimé a officiellement confirmé que des militaires salvadoriens faisaient partie des unités engagées dès 3 heures du matin à Maranatha, aux côtés de la PNH, des FAd'H et de la Task Force, selon HaitiLibre. Le site ajoute que le téléphone de Ti Lapli serait entre les mains de la police et analysé par la Direction centrale de la police judiciaire (DCPJ). La PNH ne l'a pas commenté.\n\nLa Police nationale d'Haïti a publié lundi 30 novembre 2026 un premier bilan de l'opération lancée vers 3 heures du matin à l'école Maranatha, sur l'avenue Bolosse, à Grand-Ravine, dans le fief de Renel Destina, alias Ti Lapli. Le communiqué de la Direction de la communication de la police (DICOP), relayé notamment par Le Nouvelliste et Haïti Infos Pro, et publié sur le compte X de la PNH, dresse l'inventaire des saisies et évoque des échanges de tirs. Nous avions déjà relaté cette opération ce matin, alors qu'aucun bilan officiel n'avait encore été publié.\n\nSelon ce communiqué, les forces ont saisi 22 armes longues, trois armes de poing, 31 chargeurs de fusil, 27 chargeurs de pistolet, 4 499 cartouches de différents calibres, deux gaz lacrymogènes, deux longues-vues et un masque à gaz. Le détail des munitions, tel que le donne la DICOP, comprend 2 556 cartouches de calibre 7,62 × 30, 1 115 de 7,62 × 51, 465 de 5,56, 233 de calibre 38 spécial, 125 de 9 mm et cinq de calibre 50.\n\nLa PNH affirme que plusieurs présumés membres du gang ont été mortellement blessés et d'autres grièvement atteints lors des échanges de tirs. Le communiqué n'en précise pas le nombre, et ce bilan n'a pas été vérifié de manière indépendante. La police indique aussi avoir rencontré une forte résistance, avant de détruire une chambre forte que le chef de gang avait, selon elle, fait construire pour se protéger.\n\nL'opération, menée par des unités spécialisées de la PNH et la Task Force, est coordonnée par le commissaire divisionnaire Yvon Cantave, directeur départemental de l'Ouest 1. Le Premier ministre Alix Didier Fils-Aimé, qui avait annoncé dès le matin la prise de contrôle du « bloc Maranatha », a ensuite publié sur X des images du matériel présenté comme saisi. On ignore pour l'instant si Ti Lapli se trouvait sur place, et les autorités n'ont pas fait état d'arrestations.\n\nCette opération intervient onze jours après l'offensive du 19 novembre à Martissant, où la PNH avait annoncé la mort d'au moins 34 membres présumés du même gang.",
     },
-    sources: ["PNH","Le Nouvelliste","Haïti Infos Pro","Le Quotidien 509"],
+    sources: ["PNH","Le Nouvelliste","Haïti Infos Pro","Le Quotidien 509", "HaitiLibre", "Vant Bèf Info"],
     sourceLinks: [
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49015-haiti-flash-attaque-du-fief-de-ti-lapli-au-moins-30-terroristes-tues-importante-saisie-d-armes-et-de-munitions.html" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/grand-ravine-la-ligue-de-defense-des-droits-humains-evoque-une-quarantaine-de-morts-dans-loperation-contre-le-gang-ti-lapli/" },
       { name: "PNH", url: "https://x.com/pnh_officiel/status/2127423246173872393" },
       { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274390/plusieurs-individus-armes-tues-et-un-important-arsenal-saisi-lors-dune-operation-des-forces-de-lordre-a-gran-ravin" },
       { name: "Haïti Infos Pro", url: "https://haitiinfospro.com/offensive-contre-ti-lapli-a-grand-ravine-la-pnh-saisit-25-armes-et-pres-de-4-500-cartouches/" },
