@@ -131,6 +131,238 @@ export const STORIES: Story[] = [
     },
   },
   {
+    id: "ntk-carrefour-offensive-salvadoriens-amiral-killick-2026-12-03",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-03",
+    publishedTime: "2026-12-03T08:50:00-05:00",
+    headline: {
+      ht: "PNH, FAD'H ak sòlda salvadoryen yo lanse yon ofansiv nan Kafou, zòn gang yo kontwole depi twa lane",
+      fr: "PNH, FAd'H et soldats salvadoriens lancent une offensive à Carrefour, aux mains des gangs depuis trois ans",
+    },
+    teaser: {
+      ht: "Gang yo te boule komisarya Kafou a. Plizyè bandi ta kouri al nan Gresye ak Kenskòf, dapre otorite lokal yo.",
+      fr: "Les gangs ont incendié le commissariat de Carrefour. Des bandits fuiraient vers Gressier et Kenscoff, selon des élus locaux.",
+    },
+    brief: {
+      ht: "Lapolis nasyonal (PNH) di li transpòte sòlda salvadoryen yo mèkredi 2 desanm 2026 soti nan Otorite pòtyè nasyonal (APN) rive nan baz Amiral Killick, nan Kafou, kote Gad kòt la ap kowòdone enstalasyon yo. Premye minis Alix Didier Fils-Aimé ekri sou X ke PNH, lame a, Fòs travay la ak sòlda salvadoryen yo « ap travay di kont bandi yo nan Kafou ». « Batay la antre nan yon nouvo faz », li di.",
+      fr: "La Police nationale d'Haïti (PNH) a assuré mercredi 2 décembre 2026 le transport de soldats salvadoriens de l'Autorité portuaire nationale (APN) jusqu'à la base Amiral Killick, à Carrefour, où la Garde côtière coordonne leur installation. Le Premier ministre Alix Didier Fils-Aimé a écrit sur X que la PNH, l'armée, la Task Force et les soldats salvadoriens « sont à pied d'œuvre contre les bandits à Carrefour ». « La bataille est entrée dans une nouvelle phase », a-t-il ajouté.",
+    },
+    body: {
+      ht: "PNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
+      fr: "La PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
+    },
+    sources: ["PNH","France 24","Le Nouvelliste","Vant Bèf Info","Le Quotidien 509","Infobae"],
+    sourceLinks: [
+      { name: "France 24", url: "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274524/les-forces-de-lordre-font-leur-retour-a-carrefour" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-panique-totale-a-carrefour-apres-lincendie-de-commissariats-et-le-deploiement-des-blindes/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-securite-des-bandits-fuient-la-commune-de-carrefour-et-se-replient-vers-gressier-et-kenscoff/" },
+      { name: "Infobae", url: "https://www.infobae.com/el-salvador/2026/12/02/tropas-salvadorenas-llegan-a-carrefour-para-apoyar-las-operaciones-contra-las-bandas-armadas-en-haiti/" },
+    ],
+  },
+
+  {
+    id: "qh-frg-sarthe-un-mort-40-interpelles-2026-12-03",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-03",
+    publishedTime: "2026-12-03T08:44:00-05:00",
+    headline: {
+      ht: "Operasyon FRG nan Sarthe: yon mò, de zam sezi, 40 moun arete",
+      fr: "Opération de la FRG à Sarthe : un mort, deux armes saisies, 40 interpellations",
+    },
+    teaser: {
+      ht: "Yon sòlda Fòs la blese. Yon minè te remèt bay sèvis pwoteksyon timoun.",
+      fr: "Un soldat de la Force a été blessé. Un mineur a été remis aux services de protection de l'enfance.",
+    },
+    brief: {
+      ht: "Fòs pou reprime gang yo (FRG) di li mennen yon operasyon sible mèkredi 2 desanm 2026 bonè nan maten nan Sarthe, nan nò ayewopò entènasyonal Toussaint Louverture. Yon manm gang te mouri, de zam a fe te sezi e 40 moun yo sispèk nan aktivite gang te arete, dapre yon kominike FRG Le Nouvelliste pibliye.",
+      fr: "La Force de répression des gangs (FRG) a mené tôt mercredi 2 décembre 2026 une opération ciblée à Sarthe, au nord de l'aéroport international Toussaint Louverture. Un membre de gang a été tué, deux armes à feu ont été saisies et 40 personnes soupçonnées d'activités de gangs ont été interpellées, selon un communiqué de la FRG relayé par Le Nouvelliste.",
+    },
+    body: {
+      ht: "Yon sòlda Fòs la blese pandan operasyon an, e yo remèt yon minè ki te pami moun yo arete bay otorite ayisyen ki responsab pwoteksyon timoun, toujou dapre kominike a. Vant Bèf Info raple FRG gen plizyè semèn depi l ap fè operasyon nan zòn alantou ayewopò a. Kominike a pa bay idantite moun ki mouri a ni moun yo arete yo.",
+      fr: "Un soldat de la Force a été blessé pendant l'intervention, et un mineur figurant parmi les personnes interpellées a été remis aux autorités haïtiennes chargées de la protection de l'enfance, poursuit le communiqué. Vant Bèf Info rappelle que la FRG maintient depuis plusieurs semaines une présence opérationnelle autour de l'aéroport. Le communiqué ne donne l'identité ni de la personne tuée ni des personnes interpellées.",
+    },
+    sources: ["FRG","Le Nouvelliste","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274519/operation-de-la-frg-a-sarthe-un-mort-deux-fusils-saisis-et-environ-40-individus-interpelles" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/operation-a-sarthe-un-soldat-de-la-gsf-blesse-40-personnes-arretees/" },
+    ],
+  },
+
+  {
+    id: "qh-jim-paye-gran-grif-11-morts-marchand-dessalines-2026-12-03",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-03",
+    publishedTime: "2026-12-03T08:38:00-05:00",
+    headline: {
+      ht: "Atak Gran Grif nan Jim Payé: omwen 11 mò, dapre yon otorite lokal",
+      fr: "Attaque de Gran Grif à Jim Payé : au moins 11 morts, selon un responsable local",
+    },
+    teaser: {
+      ht: "Masak la te fèt samdi swa nan Marchand-Dessalines. Bilan an ka rive 15 mò.",
+      fr: "Le massacre a eu lieu samedi soir à Marchand-Dessalines. Le bilan pourrait atteindre 15 morts.",
+    },
+    brief: {
+      ht: "Omwen 11 moun mouri e 10 lòt blese nan yon atak otorite yo mete sou do gang Gran Grif samdi swa 28 novanm 2026 nan Jim Payé, yon lokalite agrikòl nan komin Marchand-Dessalines, nan Atibonit, dapre ajans EFE. « Ant 11 ak 15 moun mouri », vis-delege distri Marchand-Dessalines lan, Dunelson Duval, di EFE.",
+      fr: "Au moins 11 personnes ont été tuées et 10 autres blessées dans une attaque attribuée par les autorités au gang Gran Grif, samedi soir 28 novembre 2026, à Jim Payé, localité agricole de la commune de Marchand-Dessalines, dans l'Artibonite, rapporte l'agence EFE. « Entre 11 et 15 personnes sont mortes », a déclaré à EFE le vice-délégué de l'arrondissement de Marchand-Dessalines, Dunelson Duval.",
+    },
+    body: {
+      ht: "Dapre Duval, se nan lopital Senmak, kote sòlda FRG yo deplwaye, blese yo te jwenn swen. « Nou te mande otorite yo 25 polisye, yo te pwomèt nou 15, yo pa janm voye yo », li di, e li ajoute komisarya vil la, ki te boule, repare men li rete abandone. Li di bandi yo kontwole sis sou nèf komin nan Ba Atibonit.\n\nAtak la fèt 72 èdtan apre yon kontenjan sòlda afriken FRG rive Pont-Sondé, EFE raple. Dapre Konsèy sekirite ONU, Gran Grif responsab 80% lanmò vyolan sivil nan Atibonit depi 2022. PNH pa t bay bilan pa li.",
+      fr: "Selon Dunelson Duval, les blessés ont été soignés à Saint-Marc, où sont déployés des soldats de la FRG. « Nous avons demandé 25 policiers aux autorités, on nous en a promis 15, qui n'ont jamais été déployés », a-t-il dit, ajoutant que le commissariat de la ville, incendié puis réparé, reste abandonné. Il affirme que les bandits contrôlent six des neuf communes du Bas-Artibonite.\n\nL'attaque a eu lieu 72 heures après l'arrivée à Pont-Sondé d'un contingent de soldats africains de la FRG, rappelle EFE. Selon le Conseil de sécurité de l'ONU, Gran Grif est responsable de 80% des morts violentes de civils dans l'Artibonite depuis 2022. La PNH n'a pas communiqué son propre bilan.",
+    },
+    sources: ["EFE"],
+    sourceLinks: [
+      { name: "EFE / El Nacional", url: "https://elnacional.com.do/mundo/11-muertos-nuevo-ataque-banda-armada-centro-haiti_587752.html" },
+    ],
+  },
+
+  {
+    id: "qh-revision-constitution-tardieu-unir-gousse-2026-12-03",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-03",
+    publishedTime: "2026-12-03T08:36:00-05:00",
+    headline: {
+      ht: "Revizyon Konstitisyon an: Tardieu mande pou yo pibliye pwopozisyon yo, UNIR AYITI ak Bernard Gousse kritike pwosesis la",
+      fr: "Révision constitutionnelle : Tardieu réclame la publication des propositions, UNIR AYITI et Bernard Gousse contestent la démarche",
+    },
+    teaser: {
+      ht: "Dapre Tardieu, chanjman yo ta limite a sis domèn, tankou pou prezidan an chwazi premye minis li.",
+      fr: "Selon Tardieu, les changements se limiteraient à six champs, dont le choix du Premier ministre par le président élu.",
+    },
+    brief: {
+      ht: "Kandida pou prezidans Jerry Tardieu (EAPH), ki te patisipe nan reyinyon Primati a ak kandida yo madi 1e desanm 2026, mande otorite yo pibliye pwopozisyon revizyon yo nan yon delè rezonab, dapre yon kominike gwoupman li a Juno7 pibliye. Pati UNIR AYITI, li menm, refize patisipe, li denonse yon konsiltasyon « selektif », dapre Vant Bèf Info.",
+      fr: "Le candidat à la présidence Jerry Tardieu (EAPH), présent à la réunion de la Primature avec les candidats le mardi 1er décembre 2026, demande aux autorités de rendre publiques les propositions de révision dans un délai raisonnable, selon un communiqué de son groupement publié par Juno7. Le parti UNIR AYITI a, lui, refusé d'y participer en dénonçant une consultation « sélective », rapporte Vant Bèf Info.",
+    },
+    body: {
+      ht: "Dapre kominike EAPH la, pwopozisyon yo gen ladan yo amonizasyon manda yo pou evite eleksyon chak de lane, dechaj òdonatè yo, yon prezidan eli ki chwazi premye minis li ki antre an fonksyon touswit, ekilib ant pouvwa yo, kolektivite teritoryal yo ak yon pwosedi revizyon ki pi senp. Tardieu, ki te prezide komisyon espesyal sou amandman Konstitisyon an nan 50e lejislati a, di chanjman sa yo pa touche achitekti Konstitisyon 1987 la.\n\nUNIR AYITI di yo te envite l nan yon senp apèl telefòn, sa li jije pa respekte règ pwotokòl yo. Sou bò pa l, avoka Bernard Gousse raple Fils-Aimé ke Konstitisyon an gen pwòp pwosedi revizyon pa l e « pèsonn pa gen dwa retire yon vigil ladan l », dapre Rezo Nòdwès, ki site avètisman Bawo Pòtoprens lan te bay deja kont pwosesis referandòm nan.",
+      fr: "D'après le communiqué de l'EAPH, les propositions portent sur l'harmonisation et la succession des mandats pour éviter des élections tous les deux ans, la décharge des ordonnateurs, un président élu qui choisirait son Premier ministre avec entrée en fonction immédiate, l'équilibre des pouvoirs, les collectivités territoriales et la simplification de la procédure de révision. Tardieu, ancien président de la Commission spéciale sur l'amendement constitutionnel de la 50e législature, estime que ces changements ne touchent pas à l'architecture de la Constitution de 1987.\n\nUNIR AYITI affirme avoir été invité par un simple appel téléphonique, ce qu'il juge contraire aux règles protocolaires. De son côté, Me Bernard Gousse a rappelé à Fils-Aimé que la Constitution impose sa propre procédure de révision et que « personne n'a le droit d'en retirer une virgule », rapporte Rezo Nòdwès, qui cite aussi les mises en garde déjà formulées par le Barreau de Port-au-Prince contre le processus référendaire.",
+    },
+    sources: ["Juno7","Vant Bèf Info","Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/jerry-tardieu-publication-propositions-amendement/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/revision-constitutionnelle-unir-ayiti-denonce-une-consultation-selective/" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/personne-na-le-droit-den-retirer-une-virgule-bernard-gousse-renvoie-fils-aime-a-la-constitution-et-aux-avertissements-du-barreau/" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-83-2026-12-03",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-03",
+    publishedTime: "2026-12-03T08:34:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan monte a 130,83 goud pou 1 dola jedi a",
+      fr: "BRH : le taux de référence remonte à 130,83 gourdes pour 1 dollar jeudi",
+    },
+    teaser: {
+      ht: "Mèkredi 2 desanm, to a te 130,80 goud.",
+      fr: "Le mercredi 2 décembre, il était de 130,80 gourdes.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) fikse to referans jedi 3 desanm 2026 la a 130,83 goud pou 1 dola ameriken, dapre sit entènèt bank santral la.",
+      fr: "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du jeudi 3 décembre 2026 à 130,83 gourdes pour 1 dollar américain, selon le site de la banque centrale.",
+    },
+    body: {
+      ht: "To a monte 0,02% konpare ak jou anvan an, lè l te 130,80 goud. Sou mache bankè a, bank yo achte dola a 130,62 goud e yo vann li 131,63 goud, dapre BRH. Sou mache enfòmèl la, to yo ye 131,15 goud pou achte ak 136 goud pou vann.",
+      fr: "Le taux a progressé de 0,02% par rapport à la veille, où il s'établissait à 130,80 gourdes. Sur le marché bancaire, le dollar s'achète à 130,62 gourdes et se vend à 131,63 gourdes, selon la BRH. Sur le marché informel, les taux sont de 131,15 gourdes à l'achat et de 136 gourdes à la vente.",
+    },
+    sources: ["BRH"],
+    sourceLinks: [
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+    ],
+  },
+
+  {
+    id: "qh-malpasse-commercants-mobilisation-7-decembre-2026-12-03",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-03",
+    publishedTime: "2026-12-03T08:32:00-05:00",
+    headline: {
+      ht: "Malpasse: komèsan yo menase mobilize apati 7 desanm sou kesyon tranzit machandiz",
+      fr: "Malpasse : les commerçants menacent de se mobiliser dès le 7 décembre sur le transit des marchandises",
+    },
+    teaser: {
+      ht: "ACAAM akize AGD pa respekte pwomès li e li favorize kèk operatè.",
+      fr: "L'ACAAM accuse l'AGD de ne pas tenir ses promesses et de favoriser certains opérateurs.",
+    },
+    brief: {
+      ht: "Asosyasyon komèsan ak ajan swivi Malpasse (ACAAM) anonse yon mobilizasyon sou fwontyè a apati lendi 7 desanm 2026 si li pa jwenn repons konkrè sou tranzit machandiz yo, dapre Vant Bèf Info. Nan yon lèt ouvè 30 novanm, asosyasyon an reproche direktè jeneral Ladwàn (AGD), Walter Gabellus, paske li pa respekte pwomès li te fè lè l te vizite pòs fwontyè a.",
+      fr: "L'Association des commerçants et des agents de suivi de Malpasse (ACAAM) annonce une mobilisation à la frontière à partir du lundi 7 décembre 2026 faute de réponse concrète sur le transit des marchandises, rapporte Vant Bèf Info. Dans une lettre ouverte datée du 30 novembre, l'association reproche au directeur général de l'Administration générale des douanes (AGD), Walter Gabellus, de ne pas avoir donné suite aux promesses faites lors de sa visite au poste frontalier.",
+    },
+    body: {
+      ht: "ACAAM denonse desizyon administratif li jije opak e li akize AGD favorize kèk operatè ekonomik sou do lòt yo. Lèt la voye bay premye minis Alix Didier Fils-Aimé, minis Finans Gabriel Colin ak direktè AGD a. Asosyasyon an raple tranzit la fè komèsan, chofè ak travayè viv, e li di li toujou ouvè pou dyalòg. « Pèp la ap tann aksyon, pa diskou! », lèt la fini. AGD pa t reyaji piblikman.",
+      fr: "L'ACAAM dénonce des décisions administratives qu'elle juge opaques et accuse l'AGD de privilégier certains opérateurs économiques au détriment des autres. La lettre est adressée au Premier ministre Alix Didier Fils-Aimé, au ministre de l'Économie et des Finances, Gabriel Colin, et au directeur général de l'AGD. L'association rappelle que commerçants, transporteurs et travailleurs dépendent du transit, et se dit ouverte au dialogue. « Le peuple attend des actes, pas des discours ! », conclut-elle. L'AGD n'avait pas réagi publiquement.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/malpasse-les-commercants-menacent-de-se-mobiliser-des-le-7-decembre-faute-de-reponse-sur-le-transit/" },
+    ],
+  },
+
+  {
+    id: "qh-daniel-elie-architecte-ancien-ministre-deces-2026-12-03",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-03",
+    publishedTime: "2026-12-03T08:30:00-05:00",
+    headline: {
+      ht: "Achitèk ak ansyen minis Kilti Daniel Élie mouri a 72 an",
+      fr: "L'architecte et ancien ministre de la Culture Daniel Élie est mort à 72 ans",
+    },
+    teaser: {
+      ht: "Li te travay sou Sitadèl la ak Palè nasyonal la. Li te defann patrimwan ayisyen an.",
+      fr: "Il a travaillé sur la Citadelle et le Palais national. Il défendait le patrimoine haïtien.",
+    },
+    brief: {
+      ht: "Ansyen minis Kilti ak Kominikasyon an, enjenyè-achitèk Daniel Élie, mouri a 72 an apre plizyè mwa maladi, dapre Le Nouvelliste, ki anonse lanmò a mèkredi 2 desanm 2026. Le Quotidien 509 di li mouri madi 1e desanm nan Repiblik dominikèn.",
+      fr: "L'ancien ministre de la Culture et de la Communication, l'ingénieur-architecte Daniel Élie, est mort à 72 ans après plusieurs mois de maladie, rapporte Le Nouvelliste, qui a annoncé le décès mercredi 2 décembre 2026. Selon Le Quotidien 509, il s'est éteint mardi 1er décembre en République dominicaine.",
+    },
+    body: {
+      ht: "Daniel Élie te etidye nan Inivèsite Leta d Ayiti (UEH) anvan l espesyalize nan konsèvasyon achitekti nan ICCROM, Wòm, dapre Le Nouvelliste. Ansyen responsab ISPAN Patrick Durandis, ki konfime nouvèl la bay Le Quotidien 509, raple travay li sou Sitadèl Laferrière, sou Palè nasyonal la ak refleksyon li sou sant istorik Pòtoprens. « Se te yon defansè patrimwan, yon pent, yon nonm ki te gen anpil kilti », Durandis di. Minis Kilti a, Emmanuel Ménard, salye memwa l sou rezo sosyal yo.",
+      fr: "Formé à l'Université d'État d'Haïti (UEH), Daniel Élie s'était spécialisé en conservation architecturale à l'ICCROM, à Rome, précise Le Nouvelliste. L'ancien responsable de l'ISPAN Patrick Durandis, qui a confirmé la nouvelle au Quotidien 509, a rappelé ses travaux sur la Citadelle Laferrière, sur le Palais national et ses réflexions sur le centre historique de Port-au-Prince. « C'était un défenseur du patrimoine, un peintre, un homme d'une très grande culture », a-t-il dit. Le ministre de la Culture, Emmanuel Ménard, a salué sa mémoire sur les réseaux sociaux.",
+    },
+    sources: ["Le Nouvelliste","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274505/daniel-elie-larchitecte-qui-voulait-preserver-la-memoire-dhaiti-nest-plus" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-culture-larchitecte-et-ancien-ministre-daniel-elie-est-decede-en-republique-dominicaine/" },
+    ],
+  },
+
+  {
+    id: "qh-mildor-chevalier-luxembourg-art-prize-2026-12-03",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-03",
+    publishedTime: "2026-12-03T08:28:00-05:00",
+    headline: {
+      ht: "Pent ayisyen Mildor Chevalier genyen premye pri Luxembourg Art Prize 2026 la",
+      fr: "Le peintre haïtien Mildor Chevalier remporte le premier prix du Luxembourg Art Prize 2026",
+    },
+    teaser: {
+      ht: "Atis ki fèt Ayiti e ki rete Brooklyn nan resevwa 20000 euro.",
+      fr: "L'artiste né en Haïti et installé à Brooklyn reçoit 20000 euros.",
+    },
+    brief: {
+      ht: "Mildor Chevalier, yon pent ki fèt Ayiti an 1982 e ki rete Brooklyn, genyen premye pri Luxembourg Art Prize 2026 la, yon konkou entènasyonal mize prive Pinacothèque nan Liksanbou òganize, dapre The Haitian Times. Jiri a chwazi tablo li « Solitude in the Crowd 1 », yon akrilik sou twal.",
+      fr: "Mildor Chevalier, peintre né en Haïti en 1982 et installé à Brooklyn, a remporté le premier prix du Luxembourg Art Prize 2026, concours international organisé par le musée privé Pinacothèque au Luxembourg, rapporte The Haitian Times. Le jury a retenu son tableau « Solitude in the Crowd 1 », une acrylique sur toile.",
+    },
+    body: {
+      ht: "Mize a te chwazi 24 finalis anvan yon jiri endepandan nonmen twa gayan. Chevalier resevwa 20000 euro, sou yon total 35000 euro pou twa gayan yo, dapre jounal la. Travay li pale sou memwa, migrasyon ak idantite, apre yon vi ant Ayiti, Repiblik dominikèn ak Etazini.",
+      fr: "Le musée avait sélectionné 24 finalistes avant qu'un jury indépendant désigne trois lauréats. Chevalier reçoit 20000 euros, sur une dotation totale de 35000 euros pour les trois lauréats, précise le journal. Son travail porte sur la mémoire, la migration et l'identité, nourri par une vie partagée entre Haïti, la République dominicaine et les États-Unis.",
+    },
+    sources: ["The Haitian Times"],
+    sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/12/03/mildor-chevalier-wins-top-luxembourg-art-prize/" },
+    ],
+  },
+
+  {
     id: "ntk-fils-aime-candidats-karibe-constitution-2026-12-02",
     tier: "need-to-know",
     topic: "politics",
@@ -394,26 +626,29 @@ export const STORIES: Story[] = [
     id: "qh-grenadieres-panama-barrage-mansfield-2026-12-02",
     tier: "quick-hit",
     topic: "sports",
+    isFollowUp: true,
     publishedAt: "2026-12-02",
-    publishedTime: "2026-12-02T08:28:00-05:00",
+    publishedTime: "2026-12-03T08:40:00-05:00",
     headline: {
-      ht: "Grenadyèz yo jwe kont Panama jodi a pou yon plas nan baraj Koup dimonn lan",
-      fr: "Les Grenadières affrontent le Panama ce mercredi pour une place en barrage mondial",
+      ht: "SWIVI: Grenadyèz yo kraze Panama 6-0 e yo kalifye pou baraj Koup dimonn lan",
+      fr: "SUIVI : les Grenadières écrasent le Panama 6-0 et filent en barrage mondial",
     },
     teaser: {
-      ht: "Match la kòmanse a 4 è 30 apremidi (lè Nouyòk) nan Mansfield, Teksas. Moun ki pèdi a elimine.",
-      fr: "Coup d'envoi à 16 h 30 (heure de New York) à Mansfield, au Texas. Le perdant sera éliminé.",
+      ht: "Brittany Raphino make twa gòl. Baraj entèkontinantal la ap jwe an fevriye 2027.",
+      fr: "Triplé de Brittany Raphino. Le barrage intercontinental se jouera en février 2027.",
     },
     brief: {
-      ht: "Seleksyon fanm Ayiti a jwe kont Panama mèkredi 2 desanm 2026 a 4 è 30 apremidi, lè Nouyòk, nan estad Texas Health Mansfield, nan Mansfield, nan match « Play-In » chanpyona fanm Concacaf la, dapre Concacaf. Ekip ki genyen an ap jwe tounwa baraj entèkontinantal FIFA a an fevriye 2027.",
-      fr: "La sélection féminine haïtienne affronte le Panama mercredi 2 décembre 2026 à 16 h 30, heure de New York, au Texas Health Mansfield Stadium de Mansfield, en match de « Play-In » du Championnat féminin de la Concacaf, selon la Concacaf. Le vainqueur disputera le tournoi de barrage intercontinental de la FIFA, prévu en février 2027.",
+      ht: "Seleksyon fanm Ayiti a bat Panama 6-0 mèkredi 2 desanm 2026 nan Mansfield, Teksas, nan match « Play-In » chanpyona fanm Concacaf la, dapre Concacaf. Grenadyèz yo jwenn dezyèm plas Concacaf la nan tounwa baraj entèkontinantal FIFA a, an fevriye 2027.",
+      fr: "La sélection féminine haïtienne a battu le Panama 6-0 mercredi 2 décembre 2026 à Mansfield, au Texas, en match de « Play-In » du Championnat féminin de la Concacaf, selon la Concacaf. Les Grenadières décrochent la deuxième place de la Concacaf pour le tournoi de barrage intercontinental de la FIFA, en février 2027.",
     },
     body: {
-      ht: "Grenadyèz yo te pèdi 4-2 kont Meksik samdi 28 novanm nan ka final, alòske Panama te pèdi 4-0 kont Kanada, dapre Radio Télé Caramel. Ekip ki pèdi match jodi a ap elimine nan kous pou Koup dimonn fanm 2027 la, nan Brezil. Menm jou a, Salvador ak Kosta Rika jwe lòt match Play-In nan.",
-      fr: "Les Grenadières se sont inclinées 4-2 face au Mexique samedi 28 novembre en quart de finale, tandis que le Panama a perdu 4-0 contre le Canada, rappelle Radio Télé Caramel. Le perdant du jour sera éliminé de la course à la Coupe du monde féminine 2027, au Brésil. Le même jour, El Salvador et le Costa Rica disputent l'autre match de Play-In.",
+      ht: "SWIVI, 3 desanm: Brittany Raphino make twa gòl (45+1, 69e, 72e) e li bay yon pas desizif. Batcheba Louis (45+3), Kethna Louis (65e) ak Melchie Dumornay (90+1) make lòt gòl yo, dapre Concacaf. Se pi gwo viktwa Ayiti nan istwa chanpyona fanm Concacaf la, pi gwo pase 4-0 kont Kosta Rika an 1991. Se dezyèm fwa Grenadyèz yo ap jwe baraj entèkontinantal la, apre 2023. Sis ekip ap goumen pou twa dènye plas nan Koup dimonn 2027 la, nan Brezil, dapre Le Quotidien 509.\n\nGrenadyèz yo te pèdi 4-2 kont Meksik samdi 28 novanm nan ka final, alòske Panama te pèdi 4-0 kont Kanada, dapre Radio Télé Caramel. Ekip ki pèdi match jodi a ap elimine nan kous pou Koup dimonn fanm 2027 la, nan Brezil. Menm jou a, Salvador ak Kosta Rika jwe lòt match Play-In nan.",
+      fr: "SUIVI, 3 décembre : Brittany Raphino a inscrit un triplé (45e+1, 69e, 72e) et délivré une passe décisive. Batcheba Louis (45e+3), Kethna Louis (65e) et Melchie Dumornay (90e+1) ont marqué les autres buts, selon la Concacaf. C'est la plus large victoire d'Haïti dans l'histoire du Championnat féminin de la Concacaf, devant le 4-0 contre le Costa Rica en 1991. Les Grenadières disputeront le barrage intercontinental pour la deuxième fois, après 2023. Six équipes s'y disputeront les trois dernières places pour la Coupe du monde 2027, au Brésil, précise Le Quotidien 509.\n\nLes Grenadières se sont inclinées 4-2 face au Mexique samedi 28 novembre en quart de finale, tandis que le Panama a perdu 4-0 contre le Canada, rappelle Radio Télé Caramel. Le perdant du jour sera éliminé de la course à la Coupe du monde féminine 2027, au Brésil. Le même jour, El Salvador et le Costa Rica disputent l'autre match de Play-In.",
     },
-    sources: ["Concacaf","Radio Télé Caramel"],
+    sources: ["Concacaf","Radio Télé Caramel", "Le Quotidien 509"],
     sourceLinks: [
+      { name: "Concacaf", url: "https://www.concacaf.com/competitions/w-championship/news/haiti-secures-win-against-panama-in-w-championship-play-in" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-se-qualifie-pour-la-phase-finale-des-barrages-de-la-coupe-du-monde-feminine-2027/" },
       { name: "Concacaf", url: "https://www.concacaf.com/competitions/w-championship/news/2026-concacaf-w-championship-semifinal-and-play-in-matchups-confirmed" },
       { name: "Radio Télé Caramel", url: "https://caramelhaiti.com/grenadieres-barrage-decisif-panama-mercredi/" },
     ],
@@ -2273,26 +2508,31 @@ export const STORIES: Story[] = [
     id: "qh-hueh-hopital-general-reouverture-2026-11-26",
     tier: "quick-hit",
     topic: "society",
+    isFollowUp: true,
     publishedAt: "2026-11-26",
-    publishedTime: "2026-11-26T08:38:00-05:00",
+    publishedTime: "2026-12-03T08:46:00-05:00",
     headline: {
-      ht: "Minis Sante a anonse Lopital jeneral la pral relouvri, menm si se a 50 oswa 60 %",
-      fr: "Le ministre de la Santé annonce la réouverture de l'Hôpital général, même « à 50 ou 60 % »",
+      ht: "SWIVI: Lopital jeneral la relouvri an pati nan lokal ansyen Lopital militè a",
+      fr: "SUIVI : l'Hôpital général rouvre partiellement dans les locaux de l'ancien Hôpital militaire",
     },
     teaser: {
-      ht: "Vant Bèf Info bay dat 2 desanm. NAGO ekri minis la pa bay okenn dat egzak. Lopital la fèmen depi fevriye 2024.",
-      fr: "Vant Bèf Info avance la date du 2 décembre. Selon NAGO, le ministre n'a pas donné de date précise. L'hôpital est fermé depuis février 2024.",
+      ht: "Se sèlman konsiltasyon ekstèn ki rekòmanse. Ijans ak sal operasyon poko fonksyone.",
+      fr: "Seules les consultations externes ont repris. Urgences et blocs opératoires restent fermés.",
     },
     brief: {
-      ht: "Minis Sante piblik la, Dr Sinal Bertrand, anonse mèkredi 25 novanm 2026 Lopital Inivèsite Leta d Ayiti (HUEH) pral relouvri byento, apre prèske de an nèf mwa fèmen akoz atak gang nan sant vil Pòtoprens.",
-      fr: "Le ministre de la Santé publique, le Dr Sinal Bertrand, a annoncé mercredi 25 novembre 2026 la réouverture prochaine de l'Hôpital de l'Université d'État d'Haïti (HUEH), fermé depuis près de deux ans et neuf mois à cause des attaques de gangs au centre-ville de Port-au-Prince.",
+      ht: "Lopital Inivèsite Leta d Ayiti (HUEH), ki fèmen depi 29 fevriye 2024 akoz atak gang nan sant vil Pòtoprens, rekòmanse travay an pati mèkredi 2 desanm 2026 nan lokal ansyen Lopital militè a, dapre Le Nouvelliste ak AP. Se sèlman konsiltasyon ekstèn ki disponib pou kounye a.",
+      fr: "L'Hôpital de l'Université d'État d'Haïti (HUEH), fermé depuis le 29 février 2024 à cause des attaques de gangs au centre-ville de Port-au-Prince, a partiellement repris ses activités mercredi 2 décembre 2026 dans les locaux de l'ancien Hôpital militaire, rapportent Le Nouvelliste et AP. Seules les consultations externes sont disponibles pour l'instant.",
     },
     body: {
-      ht: "Minis la pale nan yon pwen pou laprès mèkredi swa nan otèl Karibe, ansanm ak direktè jeneral Òganizasyon mondyal lasante (OMS), Dr Tedros Adhanom Ghebreyesus, ki an Ayiti. Vant Bèf Info ekri lopital la ap rekòmanse travay apati 2 desanm 2026. NAGO, li menm, ekri minis la di lopital la ap relouvri « trè byento » e li pa bay dat egzak. Li rekonèt lopital la p ap fonksyone a plen kapasite touswit: menm si se a « 50 % oswa 60 % », se « yon bon pa », li di.\n\nDr Bertrand mete delè a sou kont amelyorasyon sekirite nan zòn nan, e li di li antre andedan lopital la pou l wè eta l. Lopital la te fèmen apre atak gang 29 fevriye 2024 yo. Lendi 23 novanm, yon delegasyon gouvènman an, kote minis la te ye, te vizite sant vil la, pandan PNH ak FAd'H, ak sipò fòs etranje, ap reprann katye a, NAGO ekri. An janvye 2026, ministè a te anonse prèske 15 milyon goud pou lwe e amenaje yon lokal pwovizwa, men pwojè sa a pa janm fini, e etidyan Fakilte medsin ak famasi yo ap denonse pwomès ki pa kenbe depi plizyè mwa.",
-      fr: "Le ministre s'est exprimé mercredi soir lors d'un point de presse à l'hôtel Karibe, aux côtés du directeur général de l'Organisation mondiale de la santé (OMS), le Dr Tedros Adhanom Ghebreyesus, en visite en Haïti. Vant Bèf Info écrit que l'hôpital reprendra ses activités à partir du 2 décembre 2026. NAGO rapporte de son côté que le ministre a parlé d'une réouverture « très prochaine », sans date précise. Il a reconnu que l'établissement ne fonctionnera pas tout de suite à plein régime : même à « 50 % ou 60 % », ce sera « un bon pas », a-t-il dit.\n\nLe Dr Bertrand a justifié cette échéance par une amélioration de la sécurité dans le secteur et a dit être entré dans l'hôpital pour constater son état. L'établissement a fermé après les attaques de gangs du 29 février 2024. Lundi 23 novembre, une délégation gouvernementale dont il faisait partie a visité le centre-ville, que la PNH et les FAd'H, appuyées par des contingents étrangers, commencent à reprendre, écrit NAGO. En janvier 2026, le ministère avait annoncé près de 15 millions de gourdes pour louer et aménager un local provisoire, mais cette relocalisation est restée inachevée, et les étudiants de la Faculté de médecine et de pharmacie dénoncent depuis des mois des promesses non tenues.",
+      ht: "SWIVI, 3 desanm: Dapre L'Observatoire, gen konsiltasyon nan medsin entèn, òtopedi, ORL, dèmatoloji ak medsin jeneral, ansanm ak laboratwa, radyoloji ak yon famasi debaz. Ijans, sal operasyon ak plizyè sèvis espesyalize poko disponib, e anpil doktè ap travay benevòl, direktè egzekitif la, Dr Lunick Santiague, di. Minis Sante a, Dr Sinal Bertrand, di objektif la se pou tout sèvis retounen, tankou sal operasyon ak dyaliz, dapre NAGO. Premye minis Fils-Aimé te la. AP ekri pa t gen okenn kout zam pandan seremoni an, ki fèt anfas ansyen lopital la.\n\nMinis la pale nan yon pwen pou laprès mèkredi swa nan otèl Karibe, ansanm ak direktè jeneral Òganizasyon mondyal lasante (OMS), Dr Tedros Adhanom Ghebreyesus, ki an Ayiti. Vant Bèf Info ekri lopital la ap rekòmanse travay apati 2 desanm 2026. NAGO, li menm, ekri minis la di lopital la ap relouvri « trè byento » e li pa bay dat egzak. Li rekonèt lopital la p ap fonksyone a plen kapasite touswit: menm si se a « 50 % oswa 60 % », se « yon bon pa », li di.\n\nDr Bertrand mete delè a sou kont amelyorasyon sekirite nan zòn nan, e li di li antre andedan lopital la pou l wè eta l. Lopital la te fèmen apre atak gang 29 fevriye 2024 yo. Lendi 23 novanm, yon delegasyon gouvènman an, kote minis la te ye, te vizite sant vil la, pandan PNH ak FAd'H, ak sipò fòs etranje, ap reprann katye a, NAGO ekri. An janvye 2026, ministè a te anonse prèske 15 milyon goud pou lwe e amenaje yon lokal pwovizwa, men pwojè sa a pa janm fini, e etidyan Fakilte medsin ak famasi yo ap denonse pwomès ki pa kenbe depi plizyè mwa.",
+      fr: "SUIVI, 3 décembre : selon L'Observatoire, des consultations sont offertes en médecine interne, orthopédie, ORL, dermatologie et médecine générale, avec un laboratoire, la radiologie et une pharmacie de base. Les urgences, les salles d'opération et plusieurs services spécialisés ne sont pas encore disponibles, et de nombreux médecins travaillent sur une base volontaire, a reconnu le directeur exécutif, le Dr Lunick Santiague. Le ministre de la Santé, le Dr Sinal Bertrand, vise le retour de tous les services, dont le bloc opératoire et la dialyse, selon NAGO. Le Premier ministre Fils-Aimé était présent. Aucun coup de feu n'a été entendu pendant la cérémonie, tenue en face de l'ancien hôpital, note AP.\n\nLe ministre s'est exprimé mercredi soir lors d'un point de presse à l'hôtel Karibe, aux côtés du directeur général de l'Organisation mondiale de la santé (OMS), le Dr Tedros Adhanom Ghebreyesus, en visite en Haïti. Vant Bèf Info écrit que l'hôpital reprendra ses activités à partir du 2 décembre 2026. NAGO rapporte de son côté que le ministre a parlé d'une réouverture « très prochaine », sans date précise. Il a reconnu que l'établissement ne fonctionnera pas tout de suite à plein régime : même à « 50 % ou 60 % », ce sera « un bon pas », a-t-il dit.\n\nLe Dr Bertrand a justifié cette échéance par une amélioration de la sécurité dans le secteur et a dit être entré dans l'hôpital pour constater son état. L'établissement a fermé après les attaques de gangs du 29 février 2024. Lundi 23 novembre, une délégation gouvernementale dont il faisait partie a visité le centre-ville, que la PNH et les FAd'H, appuyées par des contingents étrangers, commencent à reprendre, écrit NAGO. En janvier 2026, le ministère avait annoncé près de 15 millions de gourdes pour louer et aménager un local provisoire, mais cette relocalisation est restée inachevée, et les étudiants de la Faculté de médecine et de pharmacie dénoncent depuis des mois des promesses non tenues.",
     },
-    sources: ["Vant Bèf Info","NAGO"],
+    sources: ["Vant Bèf Info","NAGO", "Le Nouvelliste", "AP", "L'Observatoire"],
     sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274513/reouverture-partielle-de-lhueh-apres-plus-de-deux-ans-de-fermeture" },
+      { name: "AP", url: "https://apnews.com/article/haiti-general-hospital-opening-gangs-ae4833e0fd7c8284e96c81624b88af6f" },
+      { name: "L'Observatoire", url: "https://www.lobservatoire.info/hopital-general-le-retour-timide-dun-symbole-de-la-sante-publique-haitienne/" },
+      { name: "NAGO", url: "https://news.nago.tv/en/general-hospital-resumes-outpatient-consultations-in-downtown-port-au-prince" },
       { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-sante-lhopital-general-rouvrira-ses-portes-le-2-decembre-annonce-le-ministre-sinal-bertrand/" },
       { name: "NAGO", url: "https://news.nago.tv/hopital-general-le-ministre-sinal-bertrand-annonce-une-reouverture-prochaine-meme-a-50-ou-60" },
     ],
