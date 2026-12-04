@@ -131,29 +131,325 @@ export const STORIES: Story[] = [
     },
   },
   {
+    id: "ntk-fadh-penitencier-national-poste-avance-2026-12-04",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:50:00-05:00",
+    headline: {
+      ht: "FAD'H yo pran kontwòl Penitansye nasyonal la, 21 mwa apre gang yo te kraze l",
+      fr: "Les FAd'H reprennent le Pénitencier national, 21 mois après sa chute",
+    },
+    teaser: {
+      ht: "Lame a enstale yon « pòs avanse » nan pi gwo prizon peyi a. Pa gen okenn dat pou prizon an relouvri.",
+      fr: "L'armée installe un « poste avancé » dans la plus grande prison du pays. Aucune date de réouverture n'est annoncée.",
+    },
+    brief: {
+      ht: "Fòs Ame d Ayiti (FAD'H) anonse jedi 3 desanm 2026 yo pran kontwòl Penitansye nasyonal la, nan sant vil Pòtoprens, pou yo enstale yon « pòs avanse » ladan l. Operasyon an te fèt mèkredi 2 desanm, dapre Vant Bèf Info. Prizon an te abandone depi atak gang yo 2 mas 2024, lè plis pase 3000 prizonye te sove.",
+      fr: "Les Forces armées d'Haïti (FAd'H) ont annoncé jeudi 3 décembre 2026 avoir pris le contrôle du Pénitencier national, au centre-ville de Port-au-Prince, pour y établir un « poste avancé ». L'opération a eu lieu mercredi 2 décembre, selon Vant Bèf Info. La prison était à l'abandon depuis l'attaque des gangs du 2 mars 2024, qui avait provoqué l'évasion de plus de 3000 détenus.",
+    },
+    body: {
+      ht: "« Fòs Ame d Ayiti pran kontwòl Penitansye nasyonal la pou yo etabli yon pòs avanse », lame a ekri nan yon videyo li pibliye sou X, dapre Le Nouvelliste ak AFP. Sòlda yo rete sou plas pou kontinye travay sekirizasyon yo. Imaj yo montre machin blende ak sòlda nan lakou prizon an, batiman kraze, mak dife sou mi yo ak raje ki anvayi tout kote, L'Observatoire rapòte. Dapre jounal la, se meri Pòtoprens ki ta dwe netwaye sit la.\n\nReprann sit la pa vle di prizon an ap relouvri touswit. Okenn dat pa anonse pou aktivite penitansye yo rekòmanse, Vant Bèf Info souliye. Le Nouvelliste ak AFP raple otorite yo vle konstwi prizon ak Salvadò. Operasyon sa a fèt nan menm semèn ak ofansiv nan Kafou a ak relouvèti pasyèl Lopital jeneral la, de lòt sit nan zòn metwopoliten an.",
+      fr: "« Les Forces armées d'Haïti ont pris le contrôle du Pénitencier national pour y établir un poste avancé », a écrit l'armée dans une vidéo publiée sur X, selon Le Nouvelliste et l'AFP. Les soldats restent sur place pour poursuivre les travaux de sécurisation. Les images montrent des blindés et des militaires dans l'enceinte, des bâtiments en ruine, des traces d'incendie sur les murs et une végétation envahissante, rapporte L'Observatoire. Selon le journal, la mairie de Port-au-Prince devrait se charger du nettoyage du site.\n\nCette reprise ne signifie pas une réouverture immédiate de la prison. Aucune date n'a été annoncée pour une reprise des activités carcérales, souligne Vant Bèf Info. Le Nouvelliste et l'AFP rappellent que les autorités veulent désormais construire des prisons avec le Salvador. L'opération est intervenue la même semaine que l'offensive à Carrefour et la réouverture partielle de l'Hôpital général, deux autres sites clés de la zone métropolitaine.",
+    },
+    sources: ["FAd'H","Le Nouvelliste","AFP","L'Observatoire","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Nouvelliste (AFP)", url: "https://lenouvelliste.com/article/274545/haiti-authorities-invest-in-national-penitentiary-left-in-ruins" },
+      { name: "L'Observatoire", url: "https://www.lobservatoire.info/le-penitencier-national-sous-controle-un-symbole-fort-un-defi-encore-entier/" },
+      { name: "L'Observatoire, poste avancé", url: "https://www.lobservatoire.info/les-fadh-etablissent-un-poste-avance-au-penitencier-national/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/les-forces-armees-dhaiti-reprennent-le-controle-du-penitencier-national-21-mois-apres-sa-chute/" },
+    ],
+  },
+
+  {
+    id: "qh-tg1-stefania-battistini-enlevee-carrefour-liberee-2026-12-04",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:46:00-05:00",
+    headline: {
+      ht: "Kafou: yon gang kenbe yon jounalis televizyon italyen TG1 pandan tout yon nwit, li lage l nan maten",
+      fr: "Carrefour : une journaliste de la télévision italienne TG1 retenue toute une nuit par un gang, puis relâchée",
+    },
+    teaser: {
+      ht: "Gang lan te kwè Stefania Battistini ak ekip li a se fòs espesyal. Yo lage yo nan granmaten.",
+      fr: "Le gang croyait avoir affaire à des forces spéciales. L'équipe a été relâchée à l'aube.",
+    },
+    brief: {
+      ht: "Jounalis Stefania Battistini, ki voye nan Ayiti pou jounal TG1 televizyon piblik italyen an (RAI), ak kameraman li Badreddine Naceur ak de jounalis ayisyen, te sekestre pa yon gang nan Kafou mèkredi 2 desanm 2026, pandan yo t ap kouvri ofansiv kont gang yo. Yo lage yo nan granmaten jedi, dapre Corriere della Sera, LaPresse ak RaiNews.",
+      fr: "L'envoyée spéciale du journal télévisé TG1 de la RAI, Stefania Battistini, son caméraman Badreddine Naceur et deux journalistes haïtiens ont été retenus par un gang à Carrefour mercredi 2 décembre 2026, alors qu'ils couvraient l'offensive contre les gangs. Ils ont été relâchés à l'aube jeudi, rapportent le Corriere della Sera, LaPresse et RaiNews.",
+    },
+    body: {
+      ht: "« Yo te pè nou te ajan fòs espesyal, yo pran telefòn ak paspò nou pou yo fè verifikasyon », Battistini rakonte nan TG1 jedi swa. Ekip la te rive toupre barikad yo lè manm gang lan kanpe yo, mete yo sou moto e mennen yo nan yon lakou kote gason ame t ap veye yo. Yo pase nwit lan la, pandan elikoptè t ap tire sou pozisyon gang yo kèk santèn mèt pi lwen, dapre RaiNews. Nan granmaten, gang lan lage yo lè l fin konprann se jounalis yo te ye.\n\nSendika jounalis RAI a, Usigrai, voye solidarite bay Battistini. Pa gen okenn kòmantè otorite ayisyen sou ka sa a.",
+      fr: "« Ils craignaient que nous soyons des agents des forces spéciales et nous ont confisqué téléphones et passeports pour faire des vérifications », a raconté Battistini jeudi soir au TG1. L'équipe s'était approchée des barricades quand des membres du gang l'ont arrêtée, fait monter sur des motos et conduite dans une cour gardée par des hommes armés. Elle y a passé la nuit, alors que des hélicoptères mitraillaient des positions de gangs à quelques centaines de mètres, selon RaiNews. À l'aube, le gang l'a relâchée après avoir conclu qu'il s'agissait bien de journalistes.\n\nLe syndicat des journalistes de la RAI, Usigrai, a exprimé sa solidarité avec Battistini. Les autorités haïtiennes n'avaient pas commenté l'affaire.",
+    },
+    sources: ["Corriere della Sera","LaPresse","RaiNews","Sky TG24"],
+    sourceLinks: [
+      { name: "Corriere della Sera", url: "https://roma.corriere.it/notizie/politica/26_dicembre_03/inviata-tg1-stefania-battistini-rapita-haiti-72b6e723-6161-4739-b3a8-3376fd949xlk.shtml" },
+      { name: "LaPresse", url: "https://www.lapresse.it/esteri/2026/12/03/linviata-del-tg1-stefania-battistini-rapita-da-una-gang-ad-haiti-rilasciata-sta-bene/" },
+      { name: "RaiNews", url: "https://www.rainews.it/video/2026/12/stefania-battistinitg1-293fedb3-3e96-4c2d-a28a-ecf4cfbec486.html" },
+      { name: "Sky TG24", url: "https://tg24.sky.it/cronaca/2026/12/04/stefania-battistini-haiti-sequestro" },
+    ],
+  },
+
+  {
+    id: "qh-frg-base-avancee-pont-sonde-artibonite-2026-12-04",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:42:00-05:00",
+    headline: {
+      ht: "FRG a ap enstale yon baz avanse nan Pon Sonde, nan Latibonit",
+      fr: "La FRG installe une base avancée à Pont-Sondé, dans l'Artibonite",
+    },
+    teaser: {
+      ht: "Yon lòt baz ap monte nan Sarthe. Fòs la di l ap ka entèveni pi vit.",
+      fr: "Une autre base est en chantier à Sarthe. La Force dit pouvoir intervenir plus vite.",
+    },
+    brief: {
+      ht: "Kòmandan Fòs pou reprime gang yo (FRG), majò jeneral B. Erdenebat, vizite de nouvo baz operasyon avanse k ap konstwi, youn nan Pon Sonde, nan Latibonit, lòt la nan Sarthe, nan zòn Pòtoprens, dapre FRG, Le Quotidien 509 relè. Dapre Fòs la, baz sa yo ap pèmèt li reyaji pi vit e travay ak kominote ki sibi vyolans gang yo depi lontan.",
+      fr: "Le commandant de la Force de répression des gangs (FRG), le major général B. Erdenebat, a visité deux nouvelles bases d'opérations avancées en construction, l'une à Pont-Sondé, dans l'Artibonite, l'autre à Sarthe, dans la région de Port-au-Prince, selon la FRG, relayée par Le Quotidien 509. D'après la Force, ces bases lui permettront d'intervenir plus vite et de travailler avec des communautés qui subissent la violence des gangs depuis longtemps.",
+    },
+    body: {
+      ht: "FRG di li ap elaji prezans li nan Ba Latibonit. Kòmandan an rankontre Lapolis nasyonal (PNH) pou yo kowòdone pi byen. Apre sa, Premye minis Alix Didier Fils-Aimé prezide yon reyinyon nan Pon Sonde ak reprezantan FRG ak PNH pou fè bilan operasyon yo, dapre yon nòt gouvènman an. Pon Sonde, ant Sen Mak ak rès Latibonit, te sibi yon masak yo atribiye a gang Gran Grif an oktòb 2024.",
+      fr: "La FRG dit étendre sa présence au Bas-Artibonite. Le commandant a rencontré la Police nationale d'Haïti (PNH) pour mieux coordonner les deux forces. Le Premier ministre Alix Didier Fils-Aimé a ensuite présidé à Pont-Sondé une réunion avec des représentants de la FRG et de la PNH pour faire le bilan des opérations, selon une note du gouvernement. Pont-Sondé, entre Saint-Marc et le reste de l'Artibonite, a été le théâtre d'un massacre attribué au gang Gran Grif en octobre 2024.",
+    },
+    sources: ["FRG","Le Quotidien 509","Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/artibonite-la-frg-sinstalle-a-pont-sonde-le-premier-ministre-fait-le-point-sur-la-securite/" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274552/visit-of-prime-minister-alix-didier-fils-aime-to-the-military-base-of-the-gang-suppression-force-frg-in-lower-artibonite" },
+    ],
+  },
+
+  {
+    id: "qh-afc-cassation-conteste-revision-constitution-2026-12-04",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:38:00-05:00",
+    headline: {
+      ht: "Revizyon Konstitisyon: patizan solisyon Kasasyon an di gouvènman an pa gen lejitimite",
+      fr: "Révision constitutionnelle : les partisans de la Cour de cassation contestent la légitimité du gouvernement",
+    },
+    teaser: {
+      ht: "Yo site atik 282 ak 284.3 Konstitisyon 1987 la, ki entèdi referandòm pou chanje l.",
+      fr: "Ils invoquent les articles 282 et 284.3 de la Constitution de 1987, qui interdit le référendum pour l'amender.",
+    },
+    brief: {
+      ht: "Gwoup Aktè ki favorab a Kou kasasyon an (AFC) rejte jedi 3 desanm 2026, nan Delmas 75, demach gouvènman Alix Didier Fils-Aimé a pou chanje Konstitisyon 1987 la. Yo di pouvwa a pa gen lejitimite pou sa, Vant Bèf Info rapòte. Yo kritike patisipasyon plizyè kandida ak ansyen chèf Leta nan reyinyon 1e desanm nan otèl Karibe a.",
+      fr: "Le regroupement des Acteurs favorables à la Cour de cassation (AFC) a rejeté jeudi 3 décembre 2026, à Delmas 75, la démarche du gouvernement d'Alix Didier Fils-Aimé visant à modifier la Constitution de 1987. Selon lui, le pouvoir n'a pas la légitimité nécessaire, rapporte Vant Bèf Info. Il a critiqué la participation de plusieurs candidats et anciens chefs d'État à la réunion du 1er décembre à l'hôtel Karibe.",
+    },
+    body: {
+      ht: "Ansyen depite Serge Jean-Louis di plizyè nan moun ki te nan reyinyon an, tankou ansyen prezidan Jocelerme Privert ak Michel Martelly ak ansyen premye minis Claude Joseph, ta dwe konnen gouvènman an pa ka lanse yon pwosesis konsa poukont li. Gwoup la raple atik 282 la bay Pouvwa lejislatif la wòl pou deklare gen lye pou amande Konstitisyon an, avèk de tyè vòt nan chak Chanm, e atik 284.3 a entèdi tout amannman pa referandòm.\n\nAnsyen senatè Francisco De La Cruz pale tou sou mach 29 novanm nan. Gwoup la denonse jan polisye ta maltrete de manifestan, Daniel Charles ak Alex Belony, e li di li deja pote ka a devan lajistis.",
+      fr: "L'ancien député Serge Jean-Louis a estimé que plusieurs participants, dont les anciens présidents Jocelerme Privert et Michel Martelly et l'ancien Premier ministre Claude Joseph, devraient savoir que le gouvernement ne peut engager seul un tel processus. Le regroupement rappelle que l'article 282 confie au pouvoir législatif le soin de déclarer qu'il y a lieu d'amender la Constitution, avec un vote des deux tiers de chaque Chambre, et que l'article 284.3 interdit toute modification par voie référendaire.\n\nL'ancien sénateur Francisco De La Cruz est aussi revenu sur la marche du 29 novembre. Le groupe a dénoncé les mauvais traitements que deux manifestants, Daniel Charles et Alex Belony, auraient subis de la part de policiers, et dit avoir saisi la justice.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-constitution-des-partisans-de-la-cour-de-cassation-contestent-la-demarche-dalix-didier-fils-aime/" },
+    ],
+  },
+
+  {
+    id: "qh-maec-rappels-rotation-diplomates-2026-12-04",
+    tier: "quick-hit",
+    topic: "governance",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:36:00-05:00",
+    headline: {
+      ht: "Afè etranjè: ministè a anonse rapèl ak mouvman nan anbasad ak konsila yo",
+      fr: "Affaires étrangères : le ministère annonce rappels et mutations dans les ambassades et consulats",
+    },
+    teaser: {
+      ht: "Ministè a pa di konbyen diplomat ki konsène ni ki lè chanjman yo ap fèt.",
+      fr: "Le ministère n'a précisé ni le nombre d'agents concernés ni le calendrier.",
+    },
+    brief: {
+      ht: "Ministè Afè etranjè ak Kilt (MAEC) anonse jedi 3 desanm 2026 li ap kontinye evalye misyon diplomatik ak pòs konsilè Ayiti yo, ak rapèl ak mouvman pèsonèl, nan yon nòt enfòmasyon Le Nouvelliste ak RHINEWS site. Li envoke « enperatif oterite bidjetè » ak woulman pèsonèl diplomatik la.",
+      fr: "Le ministère des Affaires étrangères et des Cultes (MAEC) a annoncé jeudi 3 décembre 2026 la poursuite de l'évaluation des missions diplomatiques et des postes consulaires d'Haïti, assortie de rappels et de mouvements de personnel, dans une note d'information citée par Le Nouvelliste et RHINEWS. Il invoque des « impératifs d'austérité budgétaire » et la rotation du personnel.",
+    },
+    body: {
+      ht: "MAEC di li pral tcheke dire chak afektasyon e respekte règ akreditasyon peyi ki resevwa diplomat yo. Jèn kad nan Chanselri a, sitou sa ki fèk fè yon fòmasyon nan administrasyon, ap rantre nan sèvis eksteryè a. Ministè a pa di ki kritè li pral itilize ni ki pòs ki konsène, RHINEWS ekri.\n\nMisyon diplomatik ayisyen yo souvan resevwa kritik sou kantite anplwaye, sou rekritman pa pwoteksyon politik ak sou kalite sèvis la, jounal la raple. Ministè a pa di si mouvman yo ap fè kantite anplwaye yo bese.",
+      fr: "Le MAEC dit tenir compte de la durée des affectations et respecter les règles d'accréditation des pays hôtes. De jeunes cadres de la Chancellerie, notamment ceux qui ont récemment suivi une formation en administration, rejoindront le service extérieur. Le ministère n'a précisé ni les critères de sélection ni les postes visés, note RHINEWS.\n\nLes missions diplomatiques haïtiennes sont régulièrement critiquées pour des effectifs jugés pléthoriques, des recrutements attribués à des parrainages politiques et la qualité du service, rappelle le média. Le ministère n'a pas indiqué si ces mouvements réduiront les effectifs.",
+    },
+    sources: ["Le Nouvelliste","RHINEWS","Gazette Haïti"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://www.lenouvelliste.com/article/274565/le-ministere-des-affaires-etrangeres-engage-une-rotation-du-personnel-diplomatique-et-consulaire" },
+      { name: "RHINEWS", url: "https://www.rhinews.com/politique/haiti-le-ministere-des-affaires-etrangeres-poursuit-les-rappels-et-les-reaffectations-dans-ses-ambassades-et-consulats/" },
+      { name: "Gazette Haïti", url: "https://www.gazettehaiti.com/node/14632" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-91-2026-12-04",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:34:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan monte a 130,91 goud pou 1 dola vandredi a",
+      fr: "BRH : le taux de référence monte à 130,91 gourdes pour 1 dollar vendredi",
+    },
+    teaser: {
+      ht: "Yon ogmantasyon 0,06% sou yon jou. To mwayen akizisyon an rive 131,77 goud.",
+      fr: "Hausse de 0,06% sur un jour. Le taux moyen d'acquisition atteint 131,77 gourdes.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) fikse to referans vandredi 4 desanm 2026 la a 130,91 goud pou 1 dola ameriken, dapre sit entènèt bank santral la.",
+      fr: "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du vendredi 4 décembre 2026 à 130,91 gourdes pour 1 dollar américain, selon le site de la banque centrale.",
+    },
+    body: {
+      ht: "To a monte 0,06% konpare ak jou anvan an, lè l te 130,83 goud. Sou yon lane, li monte 0,13%, paske 3 desanm 2025 li te 130,75 goud. To mwayen akizisyon (TMA) a se 131,77 goud, dapre BRH.",
+      fr: "Le taux a progressé de 0,06% par rapport à la veille, où il s'établissait à 130,83 gourdes. Sur un an, la hausse est de 0,13%, contre 130,75 gourdes le 3 décembre 2025. Le taux moyen d'acquisition (TMA) s'élève à 131,77 gourdes, selon la BRH.",
+    },
+    sources: ["BRH"],
+    sourceLinks: [
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+    ],
+  },
+
+  {
+    id: "qh-brh-finscope-mpme-femmes-67-pourcent-2026-12-04",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:32:00-05:00",
+    headline: {
+      ht: "BRH: 67% pwopriyetè ti antrepriz se fanm, men 1 sou 10 sèlman sèvi ak bank",
+      fr: "BRH : 67% des propriétaires de MPME sont des femmes, mais une sur dix seulement utilise la banque",
+    },
+    teaser: {
+      ht: "Prèske mwatye nan yo depann sèlman sou sòl ak tontin. BRH ap lanse yon platfòm peman enstantane 21 janvye.",
+      fr: "Près de la moitié dépendent uniquement du sol et de la tontine. La BRH lance un paiement instantané le 21 janvier.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) di 67% pwopriyetè mikwo, ti ak mwayen antrepriz (MPME) nan peyi a se fanm, men se 10% sèlman ki sèvi ak sèvis bank pou biznis yo, kont 22% pou gason, dapre ankèt FinScope MPME Ayiti 2023, Le Quotidien 509 rapòte.",
+      fr: "La Banque de la République d'Haïti (BRH) indique que 67% des propriétaires de micro, petites et moyennes entreprises (MPME) du pays sont des femmes, mais que 10% seulement utilisent des services bancaires pour leur activité, contre 22% des hommes, selon l'enquête FinScope MPME Haïti 2023, rapporte Le Quotidien 509.",
+    },
+    body: {
+      ht: "48% fanm antreprenè yo depann sèlman sou mekanis enfòmèl tankou sòl, tontin oswa gwoup epay, e 30% pa sèvi ak okenn sèvis finansye. Fanm yo posede 87% mikwoantrepriz yo. Ankèt la, ki fèt sou 5310 chèf antrepriz, konte apeprè 710337 MPME ki bay plis pase 1,1 milyon moun travay e ki fè yon chif afè 485 milya goud chak ane. Se 11% sèlman ki anrejistre, e kredi bank touche apeprè 5% nan yo.\n\nBRH di li pral lanse premye faz Platfòm peman enstantane Ayiti (PPIH) a 21 janvye 2027, nan Nò, Sid ak Lwès, pou moun ka voye, resevwa ak peye an kèk segonn ant bank, kooperativ ak pòtfèy mobil, menm ak kòd QR nan mache.",
+      fr: "Près de la moitié (48%) des entrepreneures s'en remettent exclusivement aux mécanismes informels comme le sol, la tontine ou les groupes d'épargne, et 30% n'utilisent aucun service financier. Les femmes possèdent 87% des microentreprises. Menée auprès de 5310 chefs d'entreprise, l'enquête recense environ 710337 MPME, qui emploient plus de 1,1 million de personnes et génèrent un chiffre d'affaires annuel estimé à 485 milliards de gourdes. Seules 11% sont enregistrées, et le crédit bancaire n'en touche qu'environ 5%.\n\nLa BRH annonce le lancement, le 21 janvier 2027, de la première phase de sa Plateforme de paiement instantané Haïti (PPIH), dans le Nord, le Sud et l'Ouest, pour envoyer, recevoir et payer en quelques secondes entre banques, coopératives et portefeuilles mobiles, y compris par code QR sur les marchés.",
+    },
+    sources: ["BRH","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/brh-67-des-mpme-en-haiti-appartiennent-a-des-femmes-mais-10-seulement-utilisent-la-banque/" },
+    ],
+  },
+
+  {
+    id: "qh-sommation-digicel-natcom-conatel-8-jours-2026-12-04",
+    tier: "quick-hit",
+    topic: "tech",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:30:00-05:00",
+    headline: {
+      ht: "Rezo ki pa mache: òganizasyon dwa moun bay Digicel, Natcom ak CONATEL 8 jou pou reponn",
+      fr: "Réseaux défaillants : des organisations de droits humains donnent 8 jours à Digicel, Natcom et au CONATEL",
+    },
+    teaser: {
+      ht: "Yo mande dedomajman pou koupi yo ak plis transparans sou fakti yo.",
+      fr: "Elles réclament des compensations pour les coupures et plus de transparence sur la facturation.",
+    },
+    brief: {
+      ht: "Plizyè òganizasyon dwa moun voye yon somasyon ak kòmandman bay Konsèy nasyonal telekominikasyon (CONATEL), Digicel ak Natcom, akoz move kalite sèvis telefòn ak entènèt, Vant Bèf Info rapòte jedi 3 desanm 2026. Yo bay konpayi yo uit jou fran pou reponn.",
+      fr: "Plusieurs organisations de défense des droits humains ont adressé une sommation assortie d'un commandement au Conseil national des télécommunications (CONATEL), à Digicel et à Natcom pour la mauvaise qualité des services de téléphone et d'Internet, rapporte Vant Bèf Info jeudi 3 décembre 2026. Elles accordent huit jours francs aux entreprises pour répondre.",
+    },
+    body: {
+      ht: "Òganizasyon yo denonse koupi rezo souvan, apèl ki pa pase, koneksyon entènèt ki enstab, plan ki fini san moun pa sèvi ak yo, difikilte pou jwenn ranbousman ak yon sèvis kliyan ki pa efikas. Yo mande dedomajman pou peryòd sèvis la te koupe oswa te mal mache, plis transparans nan fakti yo, yon dyagnostik detaye sou rezo a ak yon kalandriye amelyorasyon, yon sèvis kliyan gratis ak plis kouvèti nan zòn riral yo.\n\nYo voye notifikasyon tou bay ministè Lajistis. Si yo pa jwenn repons ki satisfè yo nan delè a, yo di y ap pote ka a devan enstans nasyonal ak entènasyonal. Digicel, Natcom ak CONATEL poko reyaji piblikman.",
+      fr: "Les organisations dénoncent des interruptions fréquentes du réseau, des appels qui échouent, des connexions instables, des forfaits consommés sans usage normal, des difficultés à obtenir des remboursements et un service à la clientèle inefficace. Elles réclament des compensations pour les périodes de service interrompu ou dégradé, plus de transparence dans la facturation, un diagnostic détaillé du réseau avec un calendrier d'amélioration, un service à la clientèle gratuit et une meilleure couverture des zones rurales.\n\nDes notifications ont aussi été adressées au ministère de la Justice. Faute de réponse satisfaisante dans le délai, elles disent envisager de saisir les instances nationales et internationales. Digicel, Natcom et le CONATEL n'avaient pas réagi publiquement.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/reseaux-defaillants-des-organisations-de-defense-des-droits-humains-passent-a-loffensive-contre-digicel-et-natcom/" },
+    ],
+  },
+
+  {
+    id: "qh-fond-des-negres-double-meurtre-suspect-arrete-2026-12-04",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:28:00-05:00",
+    headline: {
+      ht: "Fon DèNèg: lapolis arete yon jèn gason yo sispèk nan asasina de moun",
+      fr: "Fond-des-Nègres : un jeune homme arrêté, soupçonné du meurtre de deux personnes",
+    },
+    teaser: {
+      ht: "Yo arete sispèk la nan Pommier, nan komin Kòt de Fè, kote li ta kache.",
+      fr: "Le suspect a été interpellé à Pommier, à Côte-de-Fer, où il se serait réfugié.",
+    },
+    brief: {
+      ht: "Lapolis nasyonal (PNH) arete mèkredi 2 desanm 2026 Lovinsky Darisna, 20 an, yo sispèk nan asasina Enèse, 37 an, ak Amésia Boziane, 40 an, 27 novanm nan Fon DèNèg, L'Observatoire rapòte, dapre lapolis.",
+      fr: "La Police nationale d'Haïti (PNH) a arrêté mercredi 2 décembre 2026 Lovinsky Darisna, 20 ans, soupçonné d'avoir tué Enèse, 37 ans, et Amésia Boziane, 40 ans, le 27 novembre à Fond-des-Nègres, rapporte L'Observatoire, citant la police.",
+    },
+    body: {
+      ht: "Yo arete l nan lokalite Pommier, nan komin Kòt de Fè (Sidès), kote li ta kache apre zak la. Konpay li, Rodline Normil, te avè l lè yo arete l, dapre PNH. Otorite yo pa di nan ki sikonstans de moun yo mouri. Sispèk la prezime inosan jiskaske yon tribinal deside, e se ankèt la ki pou etabli responsablite chak moun.",
+      fr: "Il a été interpellé dans la localité de Pommier, commune de Côte-de-Fer (Sud-Est), où il se serait réfugié après les faits. Sa compagne, Rodline Normil, l'accompagnait au moment de l'arrestation, selon la PNH. Les autorités n'ont pas précisé les circonstances du double meurtre. Le suspect est présumé innocent jusqu'à une décision de justice, et l'enquête devra établir les responsabilités.",
+    },
+    sources: ["PNH","L'Observatoire"],
+    sourceLinks: [
+      { name: "L'Observatoire", url: "https://www.lobservatoire.info/sud-est-un-suspect-arrete-apres-le-meurtre-de-deux-personnes-a-fond-des-negres/" },
+    ],
+  },
+
+  {
+    id: "qh-violette-club-sando-3-0-caribbean-cup-2026-12-04",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-04",
+    publishedTime: "2026-12-04T08:26:00-05:00",
+    headline: {
+      ht: "Koup Karayib Concacaf: Violette bat Club Sando 3-0, li a 90 minit yon plas nan Champions Cup 2027",
+      fr: "Coupe caribéenne Concacaf : Violette bat Club Sando 3-0 et se rapproche de la Champions Cup 2027",
+    },
+    teaser: {
+      ht: "Match retou a samdi 5 desanm a 4 è nan Pòdespay. Gayan an ale nan Champions Cup Concacaf 2027.",
+      fr: "Retour samedi 5 décembre à 16 h à Port-d'Espagne. Le vainqueur ira en Champions Cup Concacaf 2027.",
+    },
+    brief: {
+      ht: "Violette AC bat Club Sando FC 3-0 madi 1e desanm 2026 nan Couva, Trinidad e Tobago, nan match ale seri pou twazyèm plas Koup Karayib Concacaf la, dapre Concacaf. Gayan seri a jwenn yon plas nan Champions Cup Concacaf 2027, dapre klib la.",
+      fr: "Violette AC a battu Club Sando FC 3-0 mardi 1er décembre 2026 à Couva, à Trinité-et-Tobago, en match aller de la série pour la troisième place de la Coupe caribéenne de la Concacaf, selon la Concacaf. Le vainqueur de la série obtient une place en Champions Cup de la Concacaf 2027, selon le club.",
+    },
+    body: {
+      ht: "Maxime Jeanty louvri mak la nan 9yèm minit, Roberto Louima double avantaj la sou penalti nan 84yèm minit, e Jean-Louis Clifford make twazyèm gòl la nan 90+3. Violette genyen sis nan sèt match li jwe nan konpetisyon an, ak kat match san li pa pran gòl, dapre Concacaf. An semifinal, Portmore United te elimine l 4-3 sou de match.\n\nMatch retou a ap jwe samdi 5 desanm a 4 è (lè Ayiti) nan estad Hasely Crawford, nan Pòdespay. Nan chanpyona nasyonal D1 a, 6yèm jounen an kòmanse vandredi 4 desanm ak FICA kont Tempête FC nan Pak Félix Saint-Victor, Okap.",
+      fr: "Maxime Jeanty a ouvert le score à la 9e minute, Roberto Louima a doublé la mise sur penalty à la 84e, et Jean-Louis Clifford a inscrit le troisième but à la 90e+3. Violette a remporté six de ses sept matchs dans la compétition, avec quatre rencontres sans encaisser de but, selon la Concacaf. En demi-finale, il avait été éliminé par Portmore United, 4-3 sur l'ensemble des deux matchs.\n\nLe match retour se jouera samedi 5 décembre à 16 h (heure d'Haïti) au stade Hasely Crawford, à Port-d'Espagne. En championnat national de D1, la 6e journée s'ouvre vendredi 4 décembre avec FICA-Tempête FC au parc Félix Saint-Victor, au Cap-Haïtien.",
+    },
+    sources: ["Concacaf","Violette AC","Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Concacaf", url: "https://www.concacaf.com/competitions/caribbean-cup/news/violette-ac-tops-club-sando-in-first-leg-of-caribbean-cup-third-place-series" },
+      { name: "Violette AC", url: "https://violette.ht/en/actualites/vac-3e-place-club-sando-1er-5-decembre" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274570/championnat-national-programmation-de-la-6-journee-une-allechante-real-hope-racing-fc" },
+    ],
+  },
+
+  {
     id: "ntk-carrefour-offensive-salvadoriens-amiral-killick-2026-12-03",
     tier: "need-to-know",
     topic: "security",
+    isFollowUp: true,
     publishedAt: "2026-12-03",
-    publishedTime: "2026-12-03T08:50:00-05:00",
+    publishedTime: "2026-12-04T08:48:00-05:00",
     headline: {
-      ht: "PNH, FAD'H ak sòlda salvadoryen yo lanse yon ofansiv nan Kafou, zòn gang yo kontwole depi twa lane",
-      fr: "PNH, FAd'H et soldats salvadoriens lancent une offensive à Carrefour, aux mains des gangs depuis trois ans",
+      ht: "SWIVI: Kafou, fòs yo reprann santral elektrik la ak katye jeneral Gad kòt la",
+      fr: "SUIVI : à Carrefour, les forces reprennent la centrale électrique et le QG de la Garde côtière",
     },
     teaser: {
-      ht: "Gang yo te boule komisarya Kafou a. Plizyè bandi ta kouri al nan Gresye ak Kenskòf, dapre otorite lokal yo.",
-      fr: "Les gangs ont incendié le commissariat de Carrefour. Des bandits fuiraient vers Gressier et Kenscoff, selon des élus locaux.",
+      ht: "Bukele di « nou fèk kòmanse ». PNH ap patwouye ant Lamanten ak Pòtay Leyogàn, kote li kraze peyaj ilegal yo.",
+      fr: "Bukele promet que « ce n'est qu'un début ». La PNH patrouille entre Lamentin et Portail Léogâne et dit avoir démantelé les péages illégaux.",
     },
     brief: {
-      ht: "Lapolis nasyonal (PNH) di li transpòte sòlda salvadoryen yo mèkredi 2 desanm 2026 soti nan Otorite pòtyè nasyonal (APN) rive nan baz Amiral Killick, nan Kafou, kote Gad kòt la ap kowòdone enstalasyon yo. Premye minis Alix Didier Fils-Aimé ekri sou X ke PNH, lame a, Fòs travay la ak sòlda salvadoryen yo « ap travay di kont bandi yo nan Kafou ». « Batay la antre nan yon nouvo faz », li di.",
-      fr: "La Police nationale d'Haïti (PNH) a assuré mercredi 2 décembre 2026 le transport de soldats salvadoriens de l'Autorité portuaire nationale (APN) jusqu'à la base Amiral Killick, à Carrefour, où la Garde côtière coordonne leur installation. Le Premier ministre Alix Didier Fils-Aimé a écrit sur X que la PNH, l'armée, la Task Force et les soldats salvadoriens « sont à pied d'œuvre contre les bandits à Carrefour ». « La bataille est entrée dans une nouvelle phase », a-t-il ajouté.",
+      ht: "Fòs ayisyen ak salvadoryen reprann santral elektrik Kafou a ak katye jeneral Gad kòt ayisyen an, apre yon atak ki kòmanse mèkredi 2 desanm 2026 e ki kontinye tout nwit lan, dapre AP. « Lènmi an tire sou nou, men nou netralize tout menas yo », prezidan salvadoryen Nayib Bukele ekri sou X jedi a. « Nou fèk kòmanse », li ajoute.",
+      fr: "Les forces haïtiennes et salvadoriennes ont repris la centrale électrique de Carrefour et le quartier général de la Garde côtière haïtienne, au terme d'un assaut lancé mercredi 2 décembre 2026 et poursuivi toute la nuit, selon AP. « L'ennemi a ouvert le feu sur nous, mais nous avons neutralisé toutes les menaces », a écrit jeudi sur X le président salvadorien Nayib Bukele. « Nous ne faisons que commencer », a-t-il ajouté.",
     },
     body: {
-      ht: "PNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
-      fr: "La PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
+      ht: "SWIVI, 4 desanm: Dapre Bukele, operasyon an, ki fèt pa lanmè, mete ansanm PNH, Gad kòt la, sòlda salvadoryen ak Vectus Global, konpayi sekirite prive Erik Prince te fonde, AP rapòte. Jedi apremidi, fòs lòd yo lanse yon gwo operasyon nan Fontamara ak Bizoton ak plis pase dis machin blende, elikoptè ak dwòn eksplozif, dapre Vant Bèf Info. Okenn bilan ofisyèl pa pibliye. Jedi a tou, PNH ak Task Force la mete patwouy blende ant Lamanten ak Pòtay Leyogàn, e lapolis di li kraze peyaj ilegal yo sou wout sa a. Li mande moun Kafou yo evite pran wout la pou kounye a. Yon gang te kenbe yon ekip jounalis televizyon italyen TG1 pandan nwit 2 pou 3 desanm nan, anvan li lage l.\n\nPNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
+      fr: "SUIVI, 4 décembre : selon Bukele, l'opération, menée par la mer, a mobilisé la PNH, la Garde côtière, des soldats salvadoriens et Vectus Global, société de sécurité privée fondée par Erik Prince, rapporte AP. Jeudi après-midi, les forces de l'ordre ont lancé une importante opération à Fontamara et Bizoton avec plus d'une dizaine de blindés, des hélicoptères et des drones explosifs, selon Vant Bèf Info. Aucun bilan officiel n'a été publié. Le même jour, la PNH et la Task Force ont installé des patrouilles blindées entre Lamentin et Portail Léogâne, et la police dit avoir neutralisé les péages illégaux sur cet axe. Elle recommande aux habitants de Carrefour d'éviter momentanément cette route. Une équipe de la télévision italienne TG1 a été retenue par un gang dans la nuit du 2 au 3 décembre, avant d'être relâchée.\n\nLa PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
     },
-    sources: ["PNH","France 24","Le Nouvelliste","Vant Bèf Info","Le Quotidien 509","Infobae"],
+    sources: ["PNH","France 24","Le Nouvelliste","Vant Bèf Info","Le Quotidien 509","Infobae", "AP", "L'Observatoire"],
     sourceLinks: [
+      { name: "AP (via ABC News)", url: "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005" },
+      { name: "L'Observatoire", url: "https://www.lobservatoire.info/nayib-bukele-annonce-la-reprise-de-la-centrale-electrique-et-du-quartier-general-des-garde-cotes-de-carrefour/" },
+      { name: "Vant Bèf Info, Fontamara et Bizoton", url: "https://vantbefinfo.com/haiti-fortes-tensions-a-fontamara-et-bizoton-une-importante-operation-policiere-en-cours/" },
+      { name: "Vant Bèf Info, patrouilles", url: "https://vantbefinfo.com/carrefour-la-pnh-et-la-task-force-renforcent-les-patrouilles-entre-lamantin-et-la-porte-de-leogane/" },
       { name: "France 24", url: "https://www.france24.com/en/americas/20261203-haiti-deploys-salvadoran-soldiers-in-push-to-retake-gang-controlled-territory" },
       { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274524/les-forces-de-lordre-font-leur-retour-a-carrefour" },
       { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-panique-totale-a-carrefour-apres-lincendie-de-commissariats-et-le-deploiement-des-blindes/" },
@@ -2417,26 +2713,29 @@ export const STORIES: Story[] = [
     id: "ntk-deputes-francais-rancon-1825-commission-2026-11-26",
     tier: "need-to-know",
     topic: "politics",
+    isFollowUp: true,
     publishedAt: "2026-11-26",
-    publishedTime: "2026-11-26T08:44:00-05:00",
+    publishedTime: "2026-12-04T08:44:00-05:00",
     headline: {
-      ht: "Depite fransè yo louvri pòt pou yo evalye e remèt Ayiti « ranson » 1825 la",
-      fr: "Rançon de 1825 : des députés français ouvrent la voie à une évaluation des sommes dues à Haïti",
+      ht: "SWIVI: Ranson 1825 la, Asanble nasyonal fransè a vote tèks la, 134 vwa pou, okenn kont",
+      fr: "SUIVI : rançon de 1825, l'Assemblée nationale française adopte le texte par 134 voix contre zéro",
     },
     teaser: {
-      ht: "Komisyon lwa Asanble nasyonal la vote tèks Steevy Gustave a mèkredi. Deba nan sal la fikse pou 3 desanm.",
-      fr: "La commission des lois de l'Assemblée nationale a adopté mercredi le texte de Steevy Gustave. Le débat en séance est prévu le 3 décembre.",
+      ht: "Sena a dwe vote tou. Fils-Aimé salye yon « siyal politik » e li mande mezi konkrè.",
+      fr: "Le Sénat doit encore se prononcer. Fils-Aimé salue un « signal politique » et réclame des mesures concrètes.",
     },
     brief: {
-      ht: "Komisyon lwa Asanble nasyonal Lafrans adopte mèkredi 25 novanm 2026 yon pwopozisyon lwa sou reparasyon trèt ak esklavaj. Atik 2 li a kreye yon komite fransè ak ayisyen pou evalye sa Lafrans dwe Ayiti pou ranson 150 milyon fran-lò 1825 la, Le Nouvelliste ak sit Asanble a montre.",
-      fr: "La commission des lois de l'Assemblée nationale française a adopté mercredi 25 novembre 2026 une proposition de loi sur la réparation de la traite et de l'esclavage. Son article 2 crée un comité franco-haïtien chargé d'évaluer ce que la France doit à Haïti au titre de la rançon de 150 millions de francs-or de 1825, selon Le Nouvelliste et le site de l'Assemblée.",
+      ht: "Asanble nasyonal Lafrans adopte jedi 3 desanm 2026, an premye lekti, pwopozisyon lwa depite Steevy Gustave sou reparasyon trèt ak esklavaj, ak 134 vwa pou, okenn kont ak 49 abstansyon, dapre Haitian Times ak Vant Bèf Info. Tèks la kreye yon komite fransè ak ayisyen pou evalye ranson 150 milyon fran-lò 1825 la e etidye jan pou remèt lajan an.",
+      fr: "L'Assemblée nationale française a adopté jeudi 3 décembre 2026, en première lecture, la proposition de loi du député Steevy Gustave sur la réparation de la traite et de l'esclavage, par 134 voix pour, aucune contre et 49 abstentions, selon The Haitian Times et Vant Bèf Info. Le texte crée un comité franco-haïtien chargé d'évaluer la rançon de 150 millions de francs-or de 1825 et d'étudier les modalités de restitution.",
     },
     body: {
-      ht: "Se depite ekolojis Steevy Gustave, nan gwoup Écologiste et social, ki pote pwopozisyon lwa « pou reparasyon prejidis ki soti nan trèt ak esklavaj » la. Li te depoze l 9 jen 2026 ak 35 lòt depite. Mèkredi 25 novanm, komisyon lwa a adopte tèks la, ak twa amandman, dapre sit Asanble nasyonal la. Le Nouvelliste ekri tèks la ap pase nan deba nan sal pleyen an 3 desanm.\n\nDapre tèks komisyon an pibliye a, atik 2 a kreye yon komite pèsonalite fransè ak ayisyen ki pral « evalye lajan Lafrans dwe Ayiti » pou ranson 150 milyon fran-lò yo te enpoze 1825 pou rekonèt endepandans lan, epi etidye kijan Lafrans ta ka remèt pèp ayisyen an lajan sa a. Travay komite a dwe chita sou rekòmandasyon komisyon mikstè istoryen fransè ak ayisyen an, ki te kreye an 2025. Se yon dekrè ki pral fikse kijan komite a ap konpoze ak kijan l ap fonksyone.\n\nAtik 1 lan kreye yon lòt komite pou evalye domaj patisipasyon Lafrans nan trèt ak esklavaj te koze, e li dwe remèt yon rapò piblik nan 18 mwa apre lwa a pwomilge. Pou kounye a, se yon vòt komisyon sèlman: tèks la poko vote nan sal la, ni pa Sena a, e li poko lwa.",
-      fr: "La proposition de loi « visant à la réparation des préjudices résultant de la traite et de l'esclavage » est portée par le député Steevy Gustave, du groupe Écologiste et social. Il l'a déposée le 9 juin 2026 avec 35 cosignataires. Mercredi 25 novembre, la commission des lois l'a adoptée, avec trois amendements, d'après le site de l'Assemblée nationale. Le texte sera débattu dans l'hémicycle le 3 décembre, précise Le Nouvelliste.\n\nSelon le texte adopté en commission, l'article 2 institue un comité de personnalités qualifiées françaises et haïtiennes chargé « d'évaluer les sommes dues par la France à Haïti » au titre de la rançon de 150 millions de francs-or imposée en 1825 pour la reconnaissance de l'indépendance, et d'étudier les modalités possibles de leur restitution au peuple haïtien. Ses travaux doivent s'appuyer sur les recommandations de la commission mixte franco-haïtienne d'historiens, constituée en 2025. Sa composition et son fonctionnement seront fixés par décret.\n\nL'article 1er crée un autre comité, chargé d'évaluer les préjudices liés à la participation de la France à la traite et à l'esclavage, avec un rapport public dans les 18 mois suivant la promulgation. À ce stade, il s'agit d'un vote en commission : le texte n'a été adopté ni en séance ni par le Sénat, et il n'a pas force de loi.",
+      ht: "SWIVI, 4 desanm: Vòt la pa oblije gouvènman fransè a peye touswit, e fò Sena a vote tèks la tou pou pwosesis lejislatif la fini, Haitian Times souliye. Depite Gabrielle Cathala, ki te prezide seyans lan, kritike dwat la ak Rassemblement national ki te abstni. Nan yon kominike, gouvènman ayisyen an di vòt la se yon « siyal politik » nan batay pou verite, jistis ak reparasyon. Premye minis Alix Didier Fils-Aimé vle pwofite komisyon mikst franko-ayisyen ki te kreye ak prezidan Emmanuel Macron, e li mande pou vòt la tounen desizyon konkrè, dapre Vant Bèf Info.\n\nSe depite ekolojis Steevy Gustave, nan gwoup Écologiste et social, ki pote pwopozisyon lwa « pou reparasyon prejidis ki soti nan trèt ak esklavaj » la. Li te depoze l 9 jen 2026 ak 35 lòt depite. Mèkredi 25 novanm, komisyon lwa a adopte tèks la, ak twa amandman, dapre sit Asanble nasyonal la. Le Nouvelliste ekri tèks la ap pase nan deba nan sal pleyen an 3 desanm.\n\nDapre tèks komisyon an pibliye a, atik 2 a kreye yon komite pèsonalite fransè ak ayisyen ki pral « evalye lajan Lafrans dwe Ayiti » pou ranson 150 milyon fran-lò yo te enpoze 1825 pou rekonèt endepandans lan, epi etidye kijan Lafrans ta ka remèt pèp ayisyen an lajan sa a. Travay komite a dwe chita sou rekòmandasyon komisyon mikstè istoryen fransè ak ayisyen an, ki te kreye an 2025. Se yon dekrè ki pral fikse kijan komite a ap konpoze ak kijan l ap fonksyone.\n\nAtik 1 lan kreye yon lòt komite pou evalye domaj patisipasyon Lafrans nan trèt ak esklavaj te koze, e li dwe remèt yon rapò piblik nan 18 mwa apre lwa a pwomilge. Pou kounye a, se yon vòt komisyon sèlman: tèks la poko vote nan sal la, ni pa Sena a, e li poko lwa.",
+      fr: "SUIVI, 4 décembre : le vote n'oblige pas le gouvernement français à payer immédiatement, et le Sénat doit aussi adopter le texte pour achever le processus législatif, souligne The Haitian Times. La députée Gabrielle Cathala, qui présidait la séance, a critiqué la droite et le Rassemblement national, qui se sont abstenus. Dans un communiqué, le gouvernement haïtien a qualifié le vote de « signal politique » dans la quête de vérité, de justice et de réparation. Le Premier ministre Alix Didier Fils-Aimé entend s'appuyer sur la commission mixte franco-haïtienne mise en place avec le président Emmanuel Macron et demande que ce vote se traduise en décisions concrètes, selon Vant Bèf Info.\n\nLa proposition de loi « visant à la réparation des préjudices résultant de la traite et de l'esclavage » est portée par le député Steevy Gustave, du groupe Écologiste et social. Il l'a déposée le 9 juin 2026 avec 35 cosignataires. Mercredi 25 novembre, la commission des lois l'a adoptée, avec trois amendements, d'après le site de l'Assemblée nationale. Le texte sera débattu dans l'hémicycle le 3 décembre, précise Le Nouvelliste.\n\nSelon le texte adopté en commission, l'article 2 institue un comité de personnalités qualifiées françaises et haïtiennes chargé « d'évaluer les sommes dues par la France à Haïti » au titre de la rançon de 150 millions de francs-or imposée en 1825 pour la reconnaissance de l'indépendance, et d'étudier les modalités possibles de leur restitution au peuple haïtien. Ses travaux doivent s'appuyer sur les recommandations de la commission mixte franco-haïtienne d'historiens, constituée en 2025. Sa composition et son fonctionnement seront fixés par décret.\n\nL'article 1er crée un autre comité, chargé d'évaluer les préjudices liés à la participation de la France à la traite et à l'esclavage, avec un rapport public dans les 18 mois suivant la promulgation. À ce stade, il s'agit d'un vote en commission : le texte n'a été adopté ni en séance ni par le Sénat, et il n'a pas force de loi.",
     },
-    sources: ["Le Nouvelliste","Assemblée nationale"],
+    sources: ["Le Nouvelliste","Assemblée nationale", "The Haitian Times", "Vant Bèf Info"],
     sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/12/03/french-lawmakers-approve-haiti-indemnity-restitution-bill/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-france-lassemblee-nationale-francaise-adopte-un-texte-sur-la-reparation-de-lesclavage-fils-aime-salue-le-vote/" },
       { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274279/les-deputes-francais-ouvrent-la-porte-a-une-restitution-de-la-rancon-dhaiti" },
       { name: "Assemblée nationale, texte de la commission n° 3526", url: "https://www.assemblee-nationale.fr/dyn/opendata/PIONANR5L17BTC3526.html" },
       { name: "Assemblée nationale, amendement CL9", url: "https://www.assemblee-nationale.fr/dyn/17/amendements/2895/CION_LOIS/CL9" },
