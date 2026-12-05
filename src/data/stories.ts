@@ -131,6 +131,265 @@ export const STORIES: Story[] = [
     },
   },
   {
+    id: "ntk-casimir-ex-policier-140-armes-quatre-ans-2026-12-05",
+    tier: "need-to-know",
+    topic: "justice",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:48:00-05:00",
+    headline: {
+      ht: "Trafik zam: yon ansyen polisye ayisyen pran 4 an prizon Ozetazini pou 140 zam li voye Ayiti",
+      fr: "Trafic d'armes : un ex-policier haïtien condamné à 4 ans de prison aux États-Unis pour 140 armes envoyées en Haïti",
+    },
+    teaser: {
+      ht: "Omwen de fizi li te voye te nan men Barbecue depi jen 2024, dapre Depatman Jistis ameriken an.",
+      fr: "Au moins deux fusils de ce trafic étaient aux mains de « Barbecue » dès juin 2024, selon le département américain de la Justice.",
+    },
+    brief: {
+      ht: "Jean Robert Casimir, 53 an, yon ansyen ofisye Polis nasyonal d Ayiti ki abite Lauderhill, Florid, pran kat an prizon vandredi 4 desanm 2026 pou konplo, kontrebann ak vyolasyon lwa ameriken sou ekspòtasyon, dapre Depatman Jistis ameriken an. Li te voye omwen 140 zam Ayiti san lisans ant out 2020 ak desanm 2024.",
+      fr: "Jean Robert Casimir, 53 ans, ancien officier de la Police nationale d'Haïti installé à Lauderhill, en Floride, a été condamné vendredi 4 décembre 2026 à quatre ans de prison pour complot, contrebande et violation des lois américaines sur l'exportation, selon le département américain de la Justice. Il a exporté sans licence au moins 140 armes vers Haïti entre août 2020 et décembre 2024.",
+    },
+    body: {
+      ht: "Dapre dokiman tribinal yo, Casimir te achte omwen 108 zam nan men machann ki gen lisans federal ak 30 a 35 lòt nan men yon moun nan Florid. Se te fizi, pistolè ak fizi kalib. Konplis li yo te demonte zam yo, mete yo nan konpresè lè endistriyèl yo te koupe e soude ankò, epi voye yo sou bato ki soti zòn Miami. Lè zam yo rive Ayiti, yo te pote yo nan biwo konpayi sekirite Casimir nan Pòtoprens. Li te sèvi ak aplikasyon mesaj chifre pou pale ak achtè ak vandè.\n\nEnkètè yo di omwen de fizi semi-otomatik li te achte Ozetazini te nan men Jimmy « Barbecue » Chérizier depi jen 2024. Chérizier dirije koalisyon gang Viv Ansanm, Washington te mete sou lis òganizasyon teworis an me 2025. « Si w bay zam ki tonbe nan men gang vyolan ak teworis, n ap jwenn ou, n ap pousuiv ou e n ap fè w rann kont », pwokirè federal Jeanine Pirro di, dapre Rezo Nòdwès. Yo te arete Casimir 16 desanm 2024, li te plede koupab 4 out 2026. L ap fè twazan liberasyon siveye apre prizon an.",
+      fr: "Selon les documents judiciaires, Casimir a acheté au moins 108 armes auprès de vendeurs agréés au niveau fédéral et 30 à 35 autres auprès d'un particulier en Floride. Il s'agissait de fusils, de pistolets et de fusils de chasse. Ses complices démontaient les armes, les cachaient dans des compresseurs d'air industriels découpés puis ressoudés, et les expédiaient par bateau depuis la région de Miami. Une fois en Haïti, les armes étaient acheminées vers le bureau de la compagnie de sécurité de Casimir à Port-au-Prince. Il communiquait avec vendeurs et acheteurs par messagerie chiffrée.\n\nLes enquêteurs affirment qu'au moins deux fusils semi-automatiques achetés par Casimir aux États-Unis étaient en possession de Jimmy « Barbecue » Chérizier dès juin 2024. Chérizier dirige la coalition de gangs Viv Ansanm, désignée organisation terroriste par Washington en mai 2025. « Si vous fournissez des armes qui tombent entre les mains de gangs violents et de terroristes, nous vous retrouverons, nous vous poursuivrons et nous vous demanderons des comptes », a déclaré la procureure fédérale Jeanine Pirro, rapporte Rezo Nòdwès. Arrêté le 16 décembre 2024, Casimir avait plaidé coupable le 4 août 2026. Sa peine sera suivie de trois ans de liberté surveillée.",
+    },
+    sources: ["Département américain de la Justice","Rezo Nòdwès","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Département américain de la Justice", url: "https://www.justice.gov/opa/pr/south-florida-resident-sentenced-smuggling-firearms-florida-haiti-part-homeland-security" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/trafic-darmes-de-miami-vers-haiti-un-ex-policier-condamne-a-quatre-ans-de-prison-deux-fusils-entre-les-mains-de-barbecue-des-juin-2024/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/trafic-darmes-vers-haiti-quatre-ans-de-prison-pour-un-ancien-policier-haitien-installe-en-floride/" },
+    ],
+  },
+
+  {
+    id: "qh-presidentielle-sanon-hans-joseph-bed-ouest-1-2026-12-05",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:46:00-05:00",
+    headline: {
+      ht: "Prezidansyèl: Walsonn Sanon ak Hans Joseph depoze kandidati yo nan BED Lwès 1",
+      fr: "Présidentielle : Walsonn Sanon et Hans Joseph déposent leur candidature au BED Ouest 1",
+    },
+    teaser: {
+      ht: "CEP a bay jiska 10 desanm pou depoze dosye yo. Michelet Nestor, kandida Debout patriotes, di li vle chanje jan pouvwa a egzèse.",
+      fr: "Le CEP accepte les dossiers jusqu'au 10 décembre. Michelet Nestor, candidat de Debout patriotes, veut « changer la façon dont le pouvoir s'exerce ».",
+    },
+    brief: {
+      ht: "De kandida pou prezidans lan depoze dosye yo vandredi 4 desanm 2026 nan Biwo elektoral depatmantal (BED) Lwès 1: Walsonn Sanon, pou gwoupman ANFÒS Pou Sove Lonè, nan Frè, dapre Vant Bèf Info, ak Hans Joseph, pou ESCANP, vè 9è nan maten, dapre Le Nouvelliste.",
+      fr: "Deux candidats à la présidence ont déposé leur dossier vendredi 4 décembre 2026 au Bureau électoral départemental (BED) de l'Ouest 1 : Walsonn Sanon, pour le groupement ANFÒS Pou Sove Lonè, à Frères, selon Vant Bèf Info, et Hans Joseph, pour l'ESCANP, vers 9 heures, selon Le Nouvelliste.",
+    },
+    body: {
+      ht: "« Lè Leta echwe, patriyòt yo dwe pran relèv la », Walsonn Sanon di laprès, akote madanm li. Li denonse santralizasyon Leta a e li mete fanmi an nan mitan pwojè sosyete li a. Hans Joseph, Konsèy minis yo te revoke nan ULCC, chita kandidati l sou twa angajman: sekirite, eta de dwa ak batay kont koripsyon. ESCANP mande moun ki gen laj vote yo enskri sou lis elektoral yo.\n\nYon lòt kandida, avoka Michelet Nestor, pou Debout patriotes, di Le Nouvelliste kandidati l se « pwojè tout yon vi ». Li vle chanje jan pouvwa a egzèse, karantan apre diktati Duvalier a. Konsèy elektoral pwovizwa (CEP) a te pwolonje dat limit pou depoze dosye kandida yo jiska 10 desanm.",
+      fr: "« Lorsque l'État faillit, les patriotes doivent prendre la relève », a déclaré Walsonn Sanon devant la presse, son épouse à ses côtés. Il dénonce la centralisation de l'État et place la famille au cœur de son projet de société. Hans Joseph, évincé de l'ULCC par le Conseil des ministres, fonde sa candidature sur trois engagements : sécurité, État de droit et lutte contre la corruption. L'ESCANP invite les citoyens en âge de voter à s'inscrire sur les listes électorales.\n\nUn autre candidat, le juriste Michelet Nestor, de Debout patriotes, a confié au Nouvelliste que sa candidature est « le projet d'une vie ». Il veut changer la façon dont le pouvoir s'exerce, plus de quarante ans après la chute de la dictature des Duvalier. Le Conseil électoral provisoire (CEP) a prolongé jusqu'au 10 décembre le dépôt des dossiers de candidature.",
+    },
+    sources: ["Vant Bèf Info","Le Nouvelliste","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/presidentielle-walsonn-sanon-officialise-sa-candidature-et-appelle-au-rassemblement-des-patriotes/" },
+      { name: "Le Nouvelliste, Hans Joseph", url: "https://lenouvelliste.com/en/article/274603/hans-joseph-officially-submits-his-candidacy-for-the-presidency" },
+      { name: "Le Nouvelliste, Michelet Nestor", url: "https://lenouvelliste.com/en/article/274604/i-want-to-change-the-way-power-is-exercised-declares-michelet-nestor-preside" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/presidentielle-walsonn-sanon-a-cote-de-sa-femme-officialise-sa-candidature-et-appelle-au-rassemblement-des-patriotes/" },
+    ],
+  },
+
+  {
+    id: "qh-tabou-combo-trois-timbres-poste-2026-12-05",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:44:00-05:00",
+    headline: {
+      ht: "Tabou Combo pral gen twa tenb pòs pa l, apre 58 an karyè",
+      fr: "Tabou Combo aura ses trois timbres-poste après 58 ans de carrière",
+    },
+    teaser: {
+      ht: "100 000 tenb nan valè 250, 500 ak 1000 goud. Pa gen dat pou yo sòti.",
+      fr: "100 000 timbres de 250, 500 et 1000 gourdes. Aucune date de mise en circulation.",
+    },
+    brief: {
+      ht: "Yon arete ki parèt nan Le Moniteur nimewo espesyal 60-A, 30 novanm 2026, otorize Leta mete twa tenb pòs komemoratif sou gwoup konpa Tabou Combo, pou 58 an karyè l, dapre Rezo Nòdwès ak Le Nouvelliste.",
+      fr: "Un arrêté publié dans le numéro spécial 60-A du Moniteur, daté du 30 novembre 2026, autorise l'émission de trois timbres-poste commémoratifs consacrés au groupe de konpa Tabou Combo, pour ses 58 ans de carrière, rapportent Rezo Nòdwès et Le Nouvelliste.",
+    },
+    body: {
+      ht: "Premye tenb lan vo 250 goud, y ap enprime 40 000; dezyèm lan vo 500 goud, 40 000 tou; twazyèm lan vo 1000 goud, 20 000 sèlman. Sa fè 100 000 tenb an tout. Konsèy minis yo adopte mezi a sou rapò minis Komès ak Endistri a, apre rekòmandasyon Ofis pòs d Ayiti. Arete a, ki siyen 17 novanm nan Palè nasyonal, pa di ki lè tenb yo ap sòti.\n\nAlbert Chancy ak Herman Nau te fonde gwoup la Petyonvil an 1967 sou non Los Incognitos. Li pran non Tabou Combo an 1968, ane li genyen yon konkou talan nan televizyon, epi li rekonstitye Nouyòk an 1971.",
+      fr: "Le premier timbre, de 250 gourdes, sera tiré à 40 000 exemplaires, le deuxième, de 500 gourdes, aussi à 40 000, et le troisième, de 1000 gourdes, à 20 000. Au total, 100 000 timbres sont prévus. Le Conseil des ministres a adopté la mesure sur rapport du ministre du Commerce et de l'Industrie, à la suite des recommandations de l'Office des postes d'Haïti. Signé le 17 novembre au Palais national, l'arrêté ne précise pas la date de mise en circulation.\n\nFondé à Pétion-Ville en 1967 par Albert Chancy et Herman Nau sous le nom de Los Incognitos, le groupe a pris le nom de Tabou Combo en 1968, l'année où il a remporté un concours de talents télévisé, avant de se reconstituer à New York en 1971.",
+    },
+    sources: ["Le Moniteur","Rezo Nòdwès","Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/haiti-trois-timbres-poste-pour-rendre-hommage-au-legendaire-groupe-tabou-combo/" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274615/tabou-combo-is-honored-with-postage-stamps" },
+    ],
+  },
+
+  {
+    id: "qh-fadh-contingent-martinique-33e-rima-2026-12-05",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:42:00-05:00",
+    headline: {
+      ht: "FAD'H: yon nouvo kontenjan sòlda ale fè fòmasyon Matinik",
+      fr: "FAd'H : un nouveau contingent de soldats part se former en Martinique",
+    },
+    teaser: {
+      ht: "Plis pase 200 sòlda ayisyen deja pase nan pwogram SABRE ak Lafrans lan.",
+      fr: "Plus de 200 militaires haïtiens sont déjà passés par le programme SABRE avec la France.",
+    },
+    brief: {
+      ht: "Yon nouvo kontenjan Fòs Ame d Ayiti (FAD'H) pati vandredi 4 desanm 2026 pou Matinik, pou yon fòmasyon entansif ak 33e rejiman enfantri marin (33e RIMa) franse a, dapre anbasad Lafrans an Ayiti, L'Observatoire ak Vant Bèf Info rapòte.",
+      fr: "Un nouveau contingent des Forces armées d'Haïti (FAd'H) est parti vendredi 4 décembre 2026 pour la Martinique, pour une formation intensive auprès du 33e régiment d'infanterie de marine (33e RIMa) français, selon l'ambassade de France en Haïti, citée par L'Observatoire et Vant Bèf Info.",
+    },
+    body: {
+      ht: "Fòmasyon an fèt nan kad patenarya militè SABRE ant de peyi yo. Depi pwogram nan kòmanse, plis pase 200 sòlda FAD'H deja benefisye l, dapre anbasad la. Anbasad la pa di konbyen sòlda ki nan kontenjan sa a ni konbyen tan fòmasyon an ap dire.\n\nDepa a fèt nan yon semèn kote lame a enstale yon pòs avanse nan Penitansye nasyonal la e kote fòs ayisyen yo ap mennen operasyon kont gang yo nan Kafou ak nan Atibonit.",
+      fr: "La formation s'inscrit dans le partenariat militaire SABRE entre les deux pays. Depuis le lancement du programme, plus de 200 militaires des FAd'H en ont bénéficié, selon l'ambassade, qui n'a précisé ni l'effectif de ce contingent ni la durée de la formation.\n\nCe départ intervient la semaine où l'armée a installé un poste avancé au Pénitencier national et où les forces haïtiennes mènent des opérations contre les gangs à Carrefour et dans l'Artibonite.",
+    },
+    sources: ["Ambassade de France en Haïti","L'Observatoire","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "L'Observatoire", url: "https://www.lobservatoire.info/haiti-france-un-nouveau-contingent-des-fadh-envoye-en-formation-militaire-en-martinique/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/fadh-un-nouveau-contingent-envoye-en-martinique-dans-le-cadre-de-la-cooperation-militaire-avec-la-france/" },
+    ],
+  },
+
+  {
+    id: "qh-mjsp-85-detenus-liberes-cayes-jacmel-2026-12-05",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:36:00-05:00",
+    headline: {
+      ht: "Gran Sid: 85 prizonye libere apre odyans espesyal Ministè Jistis la",
+      fr: "Grand Sud : 85 détenus libérés lors d'audiences spéciales du ministère de la Justice",
+    },
+    teaser: {
+      ht: "76 Okay, 9 Jakmèl. Lòt odyans ap vini pou bese detansyon preventif pwolonje.",
+      fr: "76 aux Cayes, 9 à Jacmel. D'autres audiences sont prévues contre la détention préventive prolongée.",
+    },
+    brief: {
+      ht: "Ministè Jistis ak Sekirite piblik (MJSP) di 85 prizonye soti anba kòd apre odyans espesyal Okay ak Jakmèl, nan kanpay li kont detansyon preventif pwolonje nan Gran Sid la, dapre L'Observatoire.",
+      fr: "Le ministère de la Justice et de la Sécurité publique (MJSP) indique que 85 détenus ont été remis en liberté à l'issue d'audiences spéciales aux Cayes et à Jacmel, dans le cadre de sa campagne contre la détention préventive prolongée dans le Grand Sud, rapporte L'Observatoire.",
+    },
+    body: {
+      ht: "Okay, tribinal la egzamine 93 dosye e 76 prizonye soti; Jakmèl, 9 lòt moun libere. Pami yo gen minè, granmoun aje, prizonye malad ak moun ki te deja fin fè tan yo, dapre ministè a. PNUD finanse odyans mobil sa yo, pandan minis Jistis la, Patrick Pélissier, ap fè yon tounen nan Gran Sid la.\n\nMJSP di lòt odyans ap fèt nan rejyon an pou kontinye egzamine dosye yo e bese twòp moun nan prizon yo. Ministè a pa pibliye kantite moun ki toujou nan detansyon preventif nan de prizon sa yo.",
+      fr: "Aux Cayes, 93 dossiers ont été examinés et 76 détenus libérés ; à Jacmel, neuf autres personnes ont bénéficié de la mesure. Parmi elles figurent des mineurs, des personnes âgées, des détenus malades et des personnes ayant déjà purgé leur peine, selon le ministère. Ces audiences mobiles sont financées par le PNUD, alors que le ministre de la Justice, Patrick Pélissier, est en tournée dans le Grand Sud.\n\nLe MJSP annonce d'autres audiences dans la région pour poursuivre l'examen des dossiers et réduire la surpopulation carcérale. Le ministère n'a pas publié le nombre de personnes encore en détention préventive dans ces deux prisons.",
+    },
+    sources: ["MJSP","L'Observatoire"],
+    sourceLinks: [
+      { name: "L'Observatoire", url: "https://www.lobservatoire.info/85-detenus-liberes-lors-daudiences-speciales-du-ministere-de-la-justice-dans-le-grand-sud/" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-95-2026-12-05",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:34:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan monte a 130,95 goud pou 1 dola samdi a",
+      fr: "BRH : le taux de référence monte à 130,95 gourdes pour 1 dollar samedi",
+    },
+    teaser: {
+      ht: "Yon ogmantasyon 0,03% sou yon jou. To mwayen akizisyon an tonbe a 131,67 goud.",
+      fr: "Hausse de 0,03% sur un jour. Le taux moyen d'acquisition recule à 131,67 gourdes.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) fikse to referans samdi 5 desanm 2026 la a 130,95 goud pou 1 dola ameriken, dapre sit entènèt bank santral la.",
+      fr: "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du samedi 5 décembre 2026 à 130,95 gourdes pour 1 dollar américain, selon le site de la banque centrale.",
+    },
+    body: {
+      ht: "To a monte 0,03% konpare ak jou anvan an, lè l te 130,91 goud, e 0,15% sou yon semèn. Sou yon lane, li monte 0,24%, paske 4 desanm 2025 li te 130,63 goud. To mwayen akizisyon (TMA) a desann 0,08% pou l rive 131,67 goud. Bank yo fè $19,8M tranzaksyon lachte e $20,2M lavant, dapre BRH.",
+      fr: "Le taux a progressé de 0,03% par rapport à la veille, où il s'établissait à 130,91 gourdes, et de 0,15% sur une semaine. Sur un an, la hausse est de 0,24%, contre 130,63 gourdes le 4 décembre 2025. Le taux moyen d'acquisition (TMA) a reculé de 0,08% à 131,67 gourdes. Les banques ont enregistré 19,8 M$ de transactions à l'achat et 20,2 M$ à la vente, selon la BRH.",
+    },
+    sources: ["BRH"],
+    sourceLinks: [
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+    ],
+  },
+
+  {
+    id: "qh-fifa-fhf-normalisation-31-mai-2027-2026-12-05",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:32:00-05:00",
+    headline: {
+      ht: "FIFA pwolonje manda komite nòmalizasyon FHF la jiska 31 me 2027",
+      fr: "La FIFA prolonge le comité de normalisation de la FHF jusqu'au 31 mai 2027",
+    },
+    teaser: {
+      ht: "Manm komite a ka kandida nan eleksyon federasyon an, men yo dwe kite pòs yo anvan pwosesis la kòmanse.",
+      fr: "Les membres du comité pourront se présenter aux élections de la fédération, à condition de quitter leurs fonctions avant le processus électoral.",
+    },
+    brief: {
+      ht: "Biwo Konsèy FIFA a pwolonje jiska 31 me 2027 pi ta manda Komite nòmalizasyon Federasyon ayisyen foutbòl (FHF) la, nan yon desizyon li pran 2 desanm 2026, FHF anonse vandredi a, dapre Rezo Nòdwès.",
+      fr: "Le Bureau du Conseil de la FIFA a prolongé jusqu'au 31 mai 2027 au plus tard le mandat du Comité de normalisation de la Fédération haïtienne de football (FHF), par une décision prise le 2 décembre 2026, a annoncé vendredi la FHF, selon Rezo Nòdwès.",
+    },
+    body: {
+      ht: "Yon esepsyon pèmèt manm komite a poze kandidati yo nan pwochen eleksyon federasyon an. Men nenpòt kandida dwe « kite fonksyon l anvan pwosesis elektoral la kòmanse » e pa pran okenn desizyon ki ka kreye konfli enterè, FHF presize. Komite a dwe fin adopte yon nouvo kòd elektoral, òganize eleksyon yon komite egzekitif e akonpaye tranzisyon an. Kongrè FHF la ap eli yon komisyon elektoral endepandan twa manm.\n\nFIFA salye pwogrè yo, tankou nouvo estati yo ak rekòmansman chanpyona lokal yo, malgre yon kontèks « sekirite, politik ak imanitè ki difisil anpil », dapre FHF. FIFA te mete komite a an plas an desanm 2020. Se Monique André ki prezide l.",
+      fr: "Une dérogation autorise les membres du comité à se porter candidats aux prochaines élections de la fédération. Tout candidat devra toutefois « quitter ses fonctions avant le début du processus électoral » et s'abstenir de toute décision susceptible de créer un conflit d'intérêts, précise la FHF. Le comité doit achever l'adoption d'un nouveau code électoral, organiser l'élection d'un comité exécutif et accompagner la transition. Une commission électorale indépendante de trois membres sera élue par le Congrès de la FHF.\n\nLa FIFA a salué les progrès accomplis, dont les nouveaux statuts et la reprise des compétitions locales, « malgré un contexte sécuritaire, politique et humanitaire particulièrement difficile », selon la FHF. Le comité, institué par la FIFA en décembre 2020, est présidé par Monique André.",
+    },
+    sources: ["FHF","Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/haiti-football-la-fifa-prolonge-le-mandat-du-comite-de-normalisation-de-la-fhf-jusquen-mai-2027/" },
+    ],
+  },
+
+  {
+    id: "qh-saison-cyclonique-2026-bilan-uhm-2026-12-05",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:30:00-05:00",
+    headline: {
+      ht: "Sezon siklòn 2026 fini: 10 sistèm nonmen, okenn pa frape Ayiti dirèkteman",
+      fr: "Saison cyclonique 2026 : 10 systèmes nommés, aucun n'a frappé Haïti directement",
+    },
+    teaser: {
+      ht: "Men de epizòd move tan te lakòz inondasyon nan Sid, Atibonit ak Nòdwès.",
+      fr: "Deux épisodes de mauvais temps ont toutefois provoqué des inondations dans le Sud, l'Artibonite et le Nord-Ouest.",
+    },
+    brief: {
+      ht: "Sezon siklòn 2026 la fini lendi 30 novanm nan basen Atlantik Nò a ak 10 sistèm ki te resevwa non: 8 tanpèt twopikal, yon gwo siklòn, Isaias, ak yon tanpèt sibtwopikal, Josephine, dapre Inite idwometeyowolojik (UHM) Ayiti, HaitiLibre rapòte. Se mwens pase mwayèn nòmal la.",
+      fr: "La saison cyclonique 2026 s'est achevée lundi 30 novembre dans le bassin de l'Atlantique Nord avec 10 systèmes nommés : 8 tempêtes tropicales, un ouragan majeur, Isaias, et une tempête subtropicale, Josephine, selon l'Unité hydrométéorologique d'Haïti (UHM), citée par HaitiLibre. C'est nettement moins que la moyenne climatologique.",
+    },
+    body: {
+      ht: "Okenn nan sistèm sa yo pa t gen efè dirèk ni endirèk sou Ayiti, dapre UHM. Men peyi a te konnen de epizòd move tan, ak lapli fò, inondasyon brid sou kou ak glisman tè. Penensil Sid la, Atibonit ak Nòdwès se zòn ki te pi frape. El Niño ak pousyè Sahara te jwe yon wòl nan aktivite siklonik ki te fèb la.\n\nDireksyon jeneral Pwoteksyon sivil (DGPC) te fè yon rankont menm jou a pou fè bilan sezon an e prezante yon pwojè pou ranfòse kapasite entèvansyon l. Le Nouvelliste raple risk yo rete, menm lè gen mwens siklòn.",
+      fr: "Aucun de ces systèmes n'a eu d'impact direct ou indirect sur Haïti, selon l'UHM. Le pays a néanmoins connu deux épisodes de mauvais temps, avec des pluies intenses, des inondations soudaines et des glissements de terrain. La péninsule Sud, l'Artibonite et le Nord-Ouest ont été les zones les plus touchées. El Niño et les brumes de sable du Sahara ont pesé sur cette faible activité cyclonique.\n\nLa Direction générale de la Protection civile (DGPC) a tenu le même jour une rencontre pour faire le bilan et présenter un projet de renforcement de ses capacités d'intervention. Le Nouvelliste rappelle que les risques persistent, même avec peu de cyclones.",
+    },
+    sources: ["UHM","HaitiLibre","Le Nouvelliste"],
+    sourceLinks: [
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49042-haiti-environnement-cloture-de-la-saison-des-ouragans-2026.html" },
+    ],
+  },
+
+  {
+    id: "qh-prix-henri-deschamps-margelly-danaev-jean-2026-12-05",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-05",
+    publishedTime: "2026-12-05T08:28:00-05:00",
+    headline: {
+      ht: "Pri literè Henri Deschamps 2026 la ale bay Margelly Danaëv Jean pou « Harlenne »",
+      fr: "Prix littéraire Henri Deschamps 2026 : Margelly Danaëv Jean sacré avec « Harlenne »",
+    },
+    teaser: {
+      ht: "Jèn ekriven an genyen premye pri 51e edisyon an.",
+      fr: "Le jeune écrivain remporte le premier prix de la 51e édition.",
+    },
+    brief: {
+      ht: "Jèn ekriven ayisyen Margelly Danaëv Jean genyen premye pri 51e edisyon Pri literè Henri Deschamps la ak rekèy li a, Harlenne. Yo anonse rezilta a jedi 3 desanm 2026 nan otèl El Rancho, Petyonvil, dapre Le Nouvelliste.",
+      fr: "Le jeune écrivain haïtien Margelly Danaëv Jean a remporté le premier prix de la 51e édition du Prix littéraire Henri Deschamps avec son recueil Harlenne. Les résultats ont été annoncés jeudi 3 décembre 2026 à l'hôtel El Rancho, à Pétion-Ville, selon Le Nouvelliste.",
+    },
+    body: {
+      ht: "Anviwon ven moun te la, pami yo manm jiri a, zanmi laureya a ak reprezantan Fondasyon Lucienne Deschamps, ki òganize pri a. Paran ekriven an te la tou pou felisite l, jounal la rapòte.",
+      fr: "Une vingtaine de personnes assistaient à l'annonce, dont des membres du jury, des proches du lauréat et des représentants de la Fondation Lucienne Deschamps, qui organise le prix. Les parents de l'écrivain étaient aussi présents pour le féliciter, rapporte le journal.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274567/henri-deschamps-literary-prize-2026-margelly-danaev-jean-crowned-laureate-with-h" },
+    ],
+  },
+
+  {
     id: "ntk-fadh-penitencier-national-poste-avance-2026-12-04",
     tier: "need-to-know",
     topic: "security",
@@ -427,25 +686,31 @@ export const STORIES: Story[] = [
     topic: "security",
     isFollowUp: true,
     publishedAt: "2026-12-03",
-    publishedTime: "2026-12-04T08:48:00-05:00",
+    publishedTime: "2026-12-05T08:50:00-05:00",
     headline: {
-      ht: "SWIVI: Kafou, fòs yo reprann santral elektrik la ak katye jeneral Gad kòt la",
-      fr: "SUIVI : à Carrefour, les forces reprennent la centrale électrique et le QG de la Garde côtière",
+      ht: "SWIVI: Kafou, lapolis ap avanse sou wout nasyonal 2 e pri pwodwi yo ap monte",
+      fr: "SUIVI : à Carrefour, la police avance sur la route nationale 2 et les prix flambent",
     },
     teaser: {
-      ht: "Bukele di « nou fèk kòmanse ». PNH ap patwouye ant Lamanten ak Pòtay Leyogàn, kote li kraze peyaj ilegal yo.",
-      fr: "Bukele promet que « ce n'est qu'un début ». La PNH patrouille entre Lamentin et Portail Léogâne et dit avoir démantelé les péages illégaux.",
+      ht: "Lapolis di li konekte Pòtoprens ak Tò e Tò ak Mariani. Dlo, gaz ak diri monte Kafou.",
+      fr: "La police dit avoir relié Port-au-Prince à Thor, puis Thor à Mariani. L'eau, le propane et le riz grimpent à Carrefour.",
     },
     brief: {
-      ht: "Fòs ayisyen ak salvadoryen reprann santral elektrik Kafou a ak katye jeneral Gad kòt ayisyen an, apre yon atak ki kòmanse mèkredi 2 desanm 2026 e ki kontinye tout nwit lan, dapre AP. « Lènmi an tire sou nou, men nou netralize tout menas yo », prezidan salvadoryen Nayib Bukele ekri sou X jedi a. « Nou fèk kòmanse », li ajoute.",
-      fr: "Les forces haïtiennes et salvadoriennes ont repris la centrale électrique de Carrefour et le quartier général de la Garde côtière haïtienne, au terme d'un assaut lancé mercredi 2 décembre 2026 et poursuivi toute la nuit, selon AP. « L'ennemi a ouvert le feu sur nous, mais nous avons neutralisé toutes les menaces », a écrit jeudi sur X le président salvadorien Nayib Bukele. « Nous ne faisons que commencer », a-t-il ajouté.",
+      ht: "Fòs lòd yo ap fè tout sa yo kapab pou relouvri wout nasyonal 2 a ant Pòtoprens ak Gresye, yon sous byen enfòme di Le Nouvelliste vandredi 4 desanm 2026. Ekip PNH yo konekte Pòtoprens ak Tò, epi Tò ak Mariani. Pandan sa a, pri pwodwi debaz yo monte Kafou, dapre Vant Bèf Info.",
+      fr: "Les forces de l'ordre mettent tout en œuvre pour rouvrir la route nationale 2 entre Port-au-Prince et Gressier, a appris Le Nouvelliste d'une source bien informée vendredi 4 décembre 2026. Les équipes de la PNH ont établi la jonction entre Port-au-Prince et Thor, puis entre Thor et Mariani. Pendant ce temps, les prix des produits de base grimpent à Carrefour, selon Vant Bèf Info.",
     },
     body: {
-      ht: "SWIVI, 4 desanm: Dapre Bukele, operasyon an, ki fèt pa lanmè, mete ansanm PNH, Gad kòt la, sòlda salvadoryen ak Vectus Global, konpayi sekirite prive Erik Prince te fonde, AP rapòte. Jedi apremidi, fòs lòd yo lanse yon gwo operasyon nan Fontamara ak Bizoton ak plis pase dis machin blende, elikoptè ak dwòn eksplozif, dapre Vant Bèf Info. Okenn bilan ofisyèl pa pibliye. Jedi a tou, PNH ak Task Force la mete patwouy blende ant Lamanten ak Pòtay Leyogàn, e lapolis di li kraze peyaj ilegal yo sou wout sa a. Li mande moun Kafou yo evite pran wout la pou kounye a. Yon gang te kenbe yon ekip jounalis televizyon italyen TG1 pandan nwit 2 pou 3 desanm nan, anvan li lage l.\n\nPNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
-      fr: "SUIVI, 4 décembre : selon Bukele, l'opération, menée par la mer, a mobilisé la PNH, la Garde côtière, des soldats salvadoriens et Vectus Global, société de sécurité privée fondée par Erik Prince, rapporte AP. Jeudi après-midi, les forces de l'ordre ont lancé une importante opération à Fontamara et Bizoton avec plus d'une dizaine de blindés, des hélicoptères et des drones explosifs, selon Vant Bèf Info. Aucun bilan officiel n'a été publié. Le même jour, la PNH et la Task Force ont installé des patrouilles blindées entre Lamentin et Portail Léogâne, et la police dit avoir neutralisé les péages illégaux sur cet axe. Elle recommande aux habitants de Carrefour d'éviter momentanément cette route. Une équipe de la télévision italienne TG1 a été retenue par un gang dans la nuit du 2 au 3 décembre, avant d'être relâchée.\n\nLa PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
+      ht: "SWIVI, 5 desanm: Fòs ki deplwaye Gresye yo ta dwe avanse sou Mariani pou fè jonksyon an, dapre sous Le Nouvelliste la. « N ap travay san rete pou louvri wout nasyonal nimewo 2, jan Premye minis la mande l », sous la di. Li site pèsonèl salvadoryen ki deplwaye nan baz naval Gad kòt la, nan tèminal petwòl Tò a ak nan santral elektrik Kafou a. PNH di inite l yo, ak Task Force la, avanse nan Lamanten e kraze barikad ak tout peyaj ilegal sou wout Pòtoprens-Kafou a, dapre Juno7 ak HaitiLibre. Li mande moun evite zòn kote gen fiyad.\n\nKafou, pri dlo trete, gaz pwopàn, gazolin, diri, pwa, lwil, ze ak espageti monte depi vandredi maten, e kèk pwodwi kòmanse ra, Vant Bèf Info rapòte. Moun ap fè liy devan pwen vant dlo ak gaz pou fè rezèv. Jounal la site plizyè viktim bal pèdi jedi apremidi, san bilan presi, e li di gang yo ap touye, bat moun e fòse kèk rezidan fouye tranche pou bloke lapolis. Pierre Espérance, direktè RNDDH, salye operasyon yo men li mande yon plan pou konsolide zòn yo reprann yo. Garry Jean-Baptiste, kowòdonatè SPNH-17, avèti sitiyasyon an ka vin pi grav apre depa sòlda salvadoryen yo si pa gen yon vrè estrateji kontwòl teritwa, dapre Le Quotidien 509.\n\nSWIVI, 4 desanm: Dapre Bukele, operasyon an, ki fèt pa lanmè, mete ansanm PNH, Gad kòt la, sòlda salvadoryen ak Vectus Global, konpayi sekirite prive Erik Prince te fonde, AP rapòte. Jedi apremidi, fòs lòd yo lanse yon gwo operasyon nan Fontamara ak Bizoton ak plis pase dis machin blende, elikoptè ak dwòn eksplozif, dapre Vant Bèf Info. Okenn bilan ofisyèl pa pibliye. Jedi a tou, PNH ak Task Force la mete patwouy blende ant Lamanten ak Pòtay Leyogàn, e lapolis di li kraze peyaj ilegal yo sou wout sa a. Li mande moun Kafou yo evite pran wout la pou kounye a. Yon gang te kenbe yon ekip jounalis televizyon italyen TG1 pandan nwit 2 pou 3 desanm nan, anvan li lage l.\n\nPNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
+      fr: "SUIVI, 5 décembre : les forces déployées à Gressier devraient avancer sur Mariani pour faire la jonction, selon la source du Nouvelliste. « Nous travaillons sans relâche pour ouvrir la route nationale numéro 2, conformément aux instructions du Premier ministre », a-t-elle dit, en citant le personnel salvadorien déployé à la base navale de la Garde côtière, au terminal pétrolier de Thor et à la centrale électrique de Carrefour. La PNH affirme que ses unités, avec la Task Force, ont progressé à Lamentin et démantelé les barricades et tous les péages illégaux sur la route Port-au-Prince-Carrefour, selon Juno7 et HaitiLibre. Elle demande à la population d'éviter les zones d'affrontements.\n\nÀ Carrefour, les prix de l'eau traitée, du propane, de la gazoline, du riz, des pois, de l'huile, des œufs et des spaghettis ont augmenté depuis vendredi matin, et certains produits se raréfient, rapporte Vant Bèf Info. Des files se forment devant les points de vente d'eau et de propane. Le site signale plusieurs victimes de balles perdues jeudi après-midi, sans bilan précis, et affirme que les gangs tuent, battent des habitants et en forcent certains à creuser des tranchées pour freiner la police. Pierre Espérance, directeur exécutif du RNDDH, salue les opérations mais réclame une stratégie de consolidation des zones reprises. Garry Jean-Baptiste, coordonnateur du SPNH-17, prévient que la situation pourrait s'aggraver après le départ des soldats salvadoriens sans véritable stratégie de contrôle du territoire, selon Le Quotidien 509.\n\nSUIVI, 4 décembre : selon Bukele, l'opération, menée par la mer, a mobilisé la PNH, la Garde côtière, des soldats salvadoriens et Vectus Global, société de sécurité privée fondée par Erik Prince, rapporte AP. Jeudi après-midi, les forces de l'ordre ont lancé une importante opération à Fontamara et Bizoton avec plus d'une dizaine de blindés, des hélicoptères et des drones explosifs, selon Vant Bèf Info. Aucun bilan officiel n'a été publié. Le même jour, la PNH et la Task Force ont installé des patrouilles blindées entre Lamentin et Portail Léogâne, et la police dit avoir neutralisé les péages illégaux sur cet axe. Elle recommande aux habitants de Carrefour d'éviter momentanément cette route. Une équipe de la télévision italienne TG1 a été retenue par un gang dans la nuit du 2 au 3 décembre, avant d'être relâchée.\n\nLa PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
     },
-    sources: ["PNH","France 24","Le Nouvelliste","Vant Bèf Info","Le Quotidien 509","Infobae", "AP", "L'Observatoire"],
+    sources: ["PNH","France 24","Le Nouvelliste","Vant Bèf Info","Le Quotidien 509","Infobae", "AP", "L'Observatoire", "Juno7", "HaitiLibre", "Le Quotidien 509"],
     sourceLinks: [
+      { name: "Le Nouvelliste, route nationale 2", url: "https://lenouvelliste.com/en/article/274616/the-pnh-goes-all-out-to-open-the-southern-exit-of-port-au-prince" },
+      { name: "Vant Bèf Info, prix à Carrefour", url: "https://vantbefinfo.com/carrefour-les-prix-des-produits-de-premiere-necessite-augmentent-apres-les-operations-contre-les-groupes-armes/" },
+      { name: "Vant Bèf Info, appel de la PNH", url: "https://vantbefinfo.com/carrefour-face-a-la-pression-policiere-la-pnh-appelle-la-population-a-evacuer-les-zones-daffrontements/" },
+      { name: "Juno7", url: "https://www.juno7.ht/pnh-patrouilles-a-carrefour-prudence/" },
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49043-haiti-actualite-zapping.html" },
+      { name: "Le Quotidien 509, RNDDH et SPNH-17", url: "https://lequotidien509.com/le-rnddh-salue-les-operations-contre-les-gangs-et-reclame-la-consolidation-des-espaces-recuperes/" },
       { name: "AP (via ABC News)", url: "https://abcnews.com/International/wireStory/forces-snatch-critical-territory-back-haitian-gangs-celebrate-138634005" },
       { name: "L'Observatoire", url: "https://www.lobservatoire.info/nayib-bukele-annonce-la-reprise-de-la-centrale-electrique-et-du-quartier-general-des-garde-cotes-de-carrefour/" },
       { name: "Vant Bèf Info, Fontamara et Bizoton", url: "https://vantbefinfo.com/haiti-fortes-tensions-a-fontamara-et-bizoton-une-importante-operation-policiere-en-cours/" },
@@ -752,26 +1017,28 @@ export const STORIES: Story[] = [
     id: "qh-evergreen-frontiere-operations-tests-2026-12-02",
     tier: "quick-hit",
     topic: "security",
+    isFollowUp: true,
     publishedAt: "2026-12-02",
-    publishedTime: "2026-12-02T08:40:00-05:00",
+    publishedTime: "2026-12-05T08:40:00-05:00",
     headline: {
-      ht: "Fwontyè: konpayi Evergreen lan kòmanse « operasyon tès » sou fwontyè ak Repiblik dominikèn",
-      fr: "Frontière : la firme Evergreen lance des « opérations tests » à la frontière dominicaine",
+      ht: "SWIVI: Fwontyè, Evergreen ap enstale ekipman siveyans pèmanan e l ap fòme ajan Polifront ak AGD",
+      fr: "SUIVI : frontière, Evergreen installe une surveillance permanente et forme Polifront et l'AGD",
     },
     teaser: {
-      ht: "Ajan konpayi an deplwaye Wanament. Kontra a vize sekirite, ladwàn ak kontrebann.",
-      fr: "Des agents de la firme sont déployés à Ouanaminthe. Le contrat vise la sécurité, la douane et la contrebande.",
+      ht: "Konpayi an vizite 3 sou 5 pwen fwontyè yo konnen. Li di ajan yo pa travay pou Vectus Global.",
+      fr: "La firme a visité 3 des 5 points frontaliers connus. Elle dément que ses agents relèvent de Vectus Global.",
     },
     brief: {
-      ht: "« Operasyon tès » nan pòs ofisyèl yo ak patwouy nan pwen pasaj ilegal yo kòmanse sou fwontyè tè a ak Repiblik dominikèn, nan kad kontra Leta ayisyen siyen ak konpayi Evergreen Trading System Limited LLC, dapre Le Nouvelliste.",
-      fr: "Des « opérations tests » aux points officiels et des patrouilles aux points de passage illégaux ont commencé sur la frontière terrestre avec la République dominicaine, dans le cadre du contrat entre l'État haïtien et la firme Evergreen Trading System Limited LLC, rapporte Le Nouvelliste.",
+      ht: "Ajan konpayi Evergreen Trading System LLC ap travay sou liy fwontyè ak Repiblik dominikèn nan pou enstale ekipman siveyans pèmanan, e yo kòmanse fòme ajan Polifront ak Administrasyon jeneral ladwàn (AGD), yon sous toupre Ministè Ekonomi ak Finans di Le Nouvelliste vandredi 4 desanm 2026.",
+      fr: "Les agents de la firme Evergreen Trading System LLC travaillent le long de la frontière avec la République dominicaine pour déployer des équipements de surveillance permanente et ont commencé à former des agents de Polifront et de l'Administration générale des douanes (AGD), a confié au Nouvelliste une source proche du ministère de l'Économie et des Finances vendredi 4 décembre 2026.",
     },
     body: {
-      ht: "Dapre jounal la, kontra a vle ranfòse sekirite nasyonal sou fwontyè yo, ogmante resèt fiskal ak ladwàn, epi ede Leta goumen kont kriminalite transnasyonal, fwod fiskal ak kontrebann. Le Nouvelliste pibliye foto ajan Evergreen deplwaye Wanament.\n\nKontra sa a te deja fè anpil moun pale. Le Nouvelliste te ekri anvan sa ke Evergreen te bay Leta yon garanti 13,6 milyon dola, e jounal la te dekri l kòm yon kontra sekirite ki gen gwo risk. Otorite yo poko bay detay sou dire faz tès la.",
-      fr: "Selon le journal, le contrat vise à renforcer la sécurité nationale aux frontières, à optimiser les recettes fiscales et douanières et à accroître la capacité de l'État à lutter contre la criminalité transnationale, la fraude fiscale et la contrebande. Le Nouvelliste a publié des images d'agents d'Evergreen déployés à Ouanaminthe.\n\nCe contrat fait débat depuis sa signature. Le Nouvelliste avait déjà rapporté qu'Evergreen avait fourni une garantie de 13,6 millions de dollars à l'État haïtien, et le quotidien l'avait qualifié de contrat de sécurité à haut risque. Les autorités n'ont pas précisé la durée de la phase de test.",
+      ht: "SWIVI, 5 desanm: Konpayi an vizite twa sou senk pwen fwontyè yo konnen, e Leta « ap fè presyon » pou l kòmanse travay nèt, sous la di. Se lè siveyans lan fin enstale, e si lajan ladwàn ogmante anpil, Leta ap ka di konpayi an kontribye, li ajoute. Yon reprezantan Evergreen di Le Nouvelliste 3 desanm ajan ki t ap fè « operasyon tès » yo pa anplwaye Vectus Global, kontrèman ak sa korespondan jounal la te ekri 1e desanm. Li di deplwaman an te prepare nan reyinyon ak Ladwàn, Polifront ak FAD'H, ki tout chita nan Komite teknik swivi (CTS) a.\n\nDapre jounal la, kontra a vle ranfòse sekirite nasyonal sou fwontyè yo, ogmante resèt fiskal ak ladwàn, epi ede Leta goumen kont kriminalite transnasyonal, fwod fiskal ak kontrebann. Le Nouvelliste pibliye foto ajan Evergreen deplwaye Wanament.\n\nKontra sa a te deja fè anpil moun pale. Le Nouvelliste te ekri anvan sa ke Evergreen te bay Leta yon garanti 13,6 milyon dola, e jounal la te dekri l kòm yon kontra sekirite ki gen gwo risk. Otorite yo poko bay detay sou dire faz tès la.",
+      fr: "SUIVI, 5 décembre : la firme a visité trois des cinq points frontaliers connus, et l'État « fait pression » pour qu'elle soit opérationnelle, selon la source. C'est une fois la surveillance installée, et si les recettes augmentent nettement, que l'État pourra conclure à l'apport de la firme, a-t-elle ajouté. Une représentante d'Evergreen a affirmé au Nouvelliste le 3 décembre que les agents chargés des « opérations tests » ne sont pas des employés de Vectus Global, contrairement à ce qu'avait rapporté le correspondant du journal le 1er décembre. Elle assure que le déploiement a été préparé lors de réunions avec la Douane, Polifront et les FAd'H, tous représentés au Comité technique de suivi (CTS).\n\nSelon le journal, le contrat vise à renforcer la sécurité nationale aux frontières, à optimiser les recettes fiscales et douanières et à accroître la capacité de l'État à lutter contre la criminalité transnationale, la fraude fiscale et la contrebande. Le Nouvelliste a publié des images d'agents d'Evergreen déployés à Ouanaminthe.\n\nCe contrat fait débat depuis sa signature. Le Nouvelliste avait déjà rapporté qu'Evergreen avait fourni une garantie de 13,6 millions de dollars à l'État haïtien, et le quotidien l'avait qualifié de contrat de sécurité à haut risque. Les autorités n'ont pas précisé la durée de la phase de test.",
     },
     sources: ["Le Nouvelliste"],
     sourceLinks: [
+      { name: "Le Nouvelliste, surveillance permanente", url: "https://lenouvelliste.com/en/article/274596/border-surveillance-is-being-established-the-haitian-government-is-monitoring" },
       { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274461/contrat-pour-securiser-la-frontiere-debut-des-operations-tests" },
     ],
   },
@@ -2809,25 +3076,26 @@ export const STORIES: Story[] = [
     topic: "society",
     isFollowUp: true,
     publishedAt: "2026-11-26",
-    publishedTime: "2026-12-03T08:46:00-05:00",
+    publishedTime: "2026-12-05T08:38:00-05:00",
     headline: {
-      ht: "SWIVI: Lopital jeneral la relouvri an pati nan lokal ansyen Lopital militè a",
-      fr: "SUIVI : l'Hôpital général rouvre partiellement dans les locaux de l'ancien Hôpital militaire",
+      ht: "SWIVI: Lopital jeneral, direktè a di chantye gang yo kraze a se « yon gwo pèt pou nasyon an »",
+      fr: "SUIVI : Hôpital général, le chantier vandalisé est « une grande perte pour la nation », selon son directeur",
     },
     teaser: {
-      ht: "Se sèlman konsiltasyon ekstèn ki rekòmanse. Ijans ak sal operasyon poko fonksyone.",
-      fr: "Seules les consultations externes ont repris. Urgences et blocs opératoires restent fermés.",
+      ht: "Prèske pa gen lajan ki rete pou rekonstriksyon an, e bayè yo ap ezite.",
+      fr: "Il ne reste presque rien des fonds de reconstruction, et les bailleurs hésitent.",
     },
     brief: {
-      ht: "Lopital Inivèsite Leta d Ayiti (HUEH), ki fèmen depi 29 fevriye 2024 akoz atak gang nan sant vil Pòtoprens, rekòmanse travay an pati mèkredi 2 desanm 2026 nan lokal ansyen Lopital militè a, dapre Le Nouvelliste ak AP. Se sèlman konsiltasyon ekstèn ki disponib pou kounye a.",
-      fr: "L'Hôpital de l'Université d'État d'Haïti (HUEH), fermé depuis le 29 février 2024 à cause des attaques de gangs au centre-ville de Port-au-Prince, a partiellement repris ses activités mercredi 2 décembre 2026 dans les locaux de l'ancien Hôpital militaire, rapportent Le Nouvelliste et AP. Seules les consultations externes sont disponibles pour l'instant.",
+      ht: "Chantye Lopital Inivèsite d Eta d Ayiti (HUEH) gang yo te kraze a se « yon gwo pèt pou nasyon an », direktè a, Dr Lunick Santiague, di vandredi 4 desanm 2026 nan emisyon Panel Magik, dapre Le Nouvelliste. Lopital la te rouvri an pati 2 desanm.",
+      fr: "Le chantier de l'Hôpital de l'Université d'État d'Haïti (HUEH) vandalisé par les gangs est « une grande perte pour la nation », a déclaré son directeur, le Dr Lunick Santiague, vendredi 4 décembre 2026 à l'émission Panel Magik, rapporte Le Nouvelliste. L'hôpital a rouvert partiellement le 2 décembre.",
     },
     body: {
-      ht: "SWIVI, 3 desanm: Dapre L'Observatoire, gen konsiltasyon nan medsin entèn, òtopedi, ORL, dèmatoloji ak medsin jeneral, ansanm ak laboratwa, radyoloji ak yon famasi debaz. Ijans, sal operasyon ak plizyè sèvis espesyalize poko disponib, e anpil doktè ap travay benevòl, direktè egzekitif la, Dr Lunick Santiague, di. Minis Sante a, Dr Sinal Bertrand, di objektif la se pou tout sèvis retounen, tankou sal operasyon ak dyaliz, dapre NAGO. Premye minis Fils-Aimé te la. AP ekri pa t gen okenn kout zam pandan seremoni an, ki fèt anfas ansyen lopital la.\n\nMinis la pale nan yon pwen pou laprès mèkredi swa nan otèl Karibe, ansanm ak direktè jeneral Òganizasyon mondyal lasante (OMS), Dr Tedros Adhanom Ghebreyesus, ki an Ayiti. Vant Bèf Info ekri lopital la ap rekòmanse travay apati 2 desanm 2026. NAGO, li menm, ekri minis la di lopital la ap relouvri « trè byento » e li pa bay dat egzak. Li rekonèt lopital la p ap fonksyone a plen kapasite touswit: menm si se a « 50 % oswa 60 % », se « yon bon pa », li di.\n\nDr Bertrand mete delè a sou kont amelyorasyon sekirite nan zòn nan, e li di li antre andedan lopital la pou l wè eta l. Lopital la te fèmen apre atak gang 29 fevriye 2024 yo. Lendi 23 novanm, yon delegasyon gouvènman an, kote minis la te ye, te vizite sant vil la, pandan PNH ak FAd'H, ak sipò fòs etranje, ap reprann katye a, NAGO ekri. An janvye 2026, ministè a te anonse prèske 15 milyon goud pou lwe e amenaje yon lokal pwovizwa, men pwojè sa a pa janm fini, e etidyan Fakilte medsin ak famasi yo ap denonse pwomès ki pa kenbe depi plizyè mwa.",
-      fr: "SUIVI, 3 décembre : selon L'Observatoire, des consultations sont offertes en médecine interne, orthopédie, ORL, dermatologie et médecine générale, avec un laboratoire, la radiologie et une pharmacie de base. Les urgences, les salles d'opération et plusieurs services spécialisés ne sont pas encore disponibles, et de nombreux médecins travaillent sur une base volontaire, a reconnu le directeur exécutif, le Dr Lunick Santiague. Le ministre de la Santé, le Dr Sinal Bertrand, vise le retour de tous les services, dont le bloc opératoire et la dialyse, selon NAGO. Le Premier ministre Fils-Aimé était présent. Aucun coup de feu n'a été entendu pendant la cérémonie, tenue en face de l'ancien hôpital, note AP.\n\nLe ministre s'est exprimé mercredi soir lors d'un point de presse à l'hôtel Karibe, aux côtés du directeur général de l'Organisation mondiale de la santé (OMS), le Dr Tedros Adhanom Ghebreyesus, en visite en Haïti. Vant Bèf Info écrit que l'hôpital reprendra ses activités à partir du 2 décembre 2026. NAGO rapporte de son côté que le ministre a parlé d'une réouverture « très prochaine », sans date précise. Il a reconnu que l'établissement ne fonctionnera pas tout de suite à plein régime : même à « 50 % ou 60 % », ce sera « un bon pas », a-t-il dit.\n\nLe Dr Bertrand a justifié cette échéance par une amélioration de la sécurité dans le secteur et a dit être entré dans l'hôpital pour constater son état. L'établissement a fermé après les attaques de gangs du 29 février 2024. Lundi 23 novembre, une délégation gouvernementale dont il faisait partie a visité le centre-ville, que la PNH et les FAd'H, appuyées par des contingents étrangers, commencent à reprendre, écrit NAGO. En janvier 2026, le ministère avait annoncé près de 15 millions de gourdes pour louer et aménager un local provisoire, mais cette relocalisation est restée inachevée, et les étudiants de la Faculté de médecine et de pharmacie dénoncent depuis des mois des promesses non tenues.",
+      ht: "SWIVI, 5 desanm: Yon gwo pati batiman ki t ap konstwi lè atak yo te fèt yo pa ka fonksyone, e yo pa p ka fonksyone talè, dapre Le Nouvelliste. Prèske pa gen anyen ki rete nan lajan, sitou lajan etranje, ki te la pou rekonstriksyon an: sa ki pa t depanse te sèvi pou dedomaje konpayi konstriksyon panyòl la. « Gen trè piti [ki rete]. E patnè yo ap ezite mete plis resous. Gen twòp ensètitid », Dr Santiague di. Relouvèti a te fèt anba gwo eskòt polis ak militè, e aktivite nan lari ki antoure lopital la toujou kanpe.\n\nSWIVI, 3 desanm: Dapre L'Observatoire, gen konsiltasyon nan medsin entèn, òtopedi, ORL, dèmatoloji ak medsin jeneral, ansanm ak laboratwa, radyoloji ak yon famasi debaz. Ijans, sal operasyon ak plizyè sèvis espesyalize poko disponib, e anpil doktè ap travay benevòl, direktè egzekitif la, Dr Lunick Santiague, di. Minis Sante a, Dr Sinal Bertrand, di objektif la se pou tout sèvis retounen, tankou sal operasyon ak dyaliz, dapre NAGO. Premye minis Fils-Aimé te la. AP ekri pa t gen okenn kout zam pandan seremoni an, ki fèt anfas ansyen lopital la.\n\nMinis la pale nan yon pwen pou laprès mèkredi swa nan otèl Karibe, ansanm ak direktè jeneral Òganizasyon mondyal lasante (OMS), Dr Tedros Adhanom Ghebreyesus, ki an Ayiti. Vant Bèf Info ekri lopital la ap rekòmanse travay apati 2 desanm 2026. NAGO, li menm, ekri minis la di lopital la ap relouvri « trè byento » e li pa bay dat egzak. Li rekonèt lopital la p ap fonksyone a plen kapasite touswit: menm si se a « 50 % oswa 60 % », se « yon bon pa », li di.\n\nDr Bertrand mete delè a sou kont amelyorasyon sekirite nan zòn nan, e li di li antre andedan lopital la pou l wè eta l. Lopital la te fèmen apre atak gang 29 fevriye 2024 yo. Lendi 23 novanm, yon delegasyon gouvènman an, kote minis la te ye, te vizite sant vil la, pandan PNH ak FAd'H, ak sipò fòs etranje, ap reprann katye a, NAGO ekri. An janvye 2026, ministè a te anonse prèske 15 milyon goud pou lwe e amenaje yon lokal pwovizwa, men pwojè sa a pa janm fini, e etidyan Fakilte medsin ak famasi yo ap denonse pwomès ki pa kenbe depi plizyè mwa.",
+      fr: "SUIVI, 5 décembre : une grande partie des locaux, en construction au moment des attaques, reste hors service et ne le sera pas avant longtemps, selon Le Nouvelliste. Il ne reste presque rien des fonds, surtout étrangers, destinés à la reconstruction : le reliquat a servi à dédommager l'entreprise de construction espagnole. « Il en reste très peu. Et il y a une hésitation de la part des partenaires à mettre plus de ressources à notre disposition. Il y a trop d'incertitudes », a déploré le Dr Santiague. La reprise s'est faite sous forte escorte policière et militaire, et l'activité reste à l'arrêt dans les rues voisines.\n\nSUIVI, 3 décembre : selon L'Observatoire, des consultations sont offertes en médecine interne, orthopédie, ORL, dermatologie et médecine générale, avec un laboratoire, la radiologie et une pharmacie de base. Les urgences, les salles d'opération et plusieurs services spécialisés ne sont pas encore disponibles, et de nombreux médecins travaillent sur une base volontaire, a reconnu le directeur exécutif, le Dr Lunick Santiague. Le ministre de la Santé, le Dr Sinal Bertrand, vise le retour de tous les services, dont le bloc opératoire et la dialyse, selon NAGO. Le Premier ministre Fils-Aimé était présent. Aucun coup de feu n'a été entendu pendant la cérémonie, tenue en face de l'ancien hôpital, note AP.\n\nLe ministre s'est exprimé mercredi soir lors d'un point de presse à l'hôtel Karibe, aux côtés du directeur général de l'Organisation mondiale de la santé (OMS), le Dr Tedros Adhanom Ghebreyesus, en visite en Haïti. Vant Bèf Info écrit que l'hôpital reprendra ses activités à partir du 2 décembre 2026. NAGO rapporte de son côté que le ministre a parlé d'une réouverture « très prochaine », sans date précise. Il a reconnu que l'établissement ne fonctionnera pas tout de suite à plein régime : même à « 50 % ou 60 % », ce sera « un bon pas », a-t-il dit.\n\nLe Dr Bertrand a justifié cette échéance par une amélioration de la sécurité dans le secteur et a dit être entré dans l'hôpital pour constater son état. L'établissement a fermé après les attaques de gangs du 29 février 2024. Lundi 23 novembre, une délégation gouvernementale dont il faisait partie a visité le centre-ville, que la PNH et les FAd'H, appuyées par des contingents étrangers, commencent à reprendre, écrit NAGO. En janvier 2026, le ministère avait annoncé près de 15 millions de gourdes pour louer et aménager un local provisoire, mais cette relocalisation est restée inachevée, et les étudiants de la Faculté de médecine et de pharmacie dénoncent depuis des mois des promesses non tenues.",
     },
     sources: ["Vant Bèf Info","NAGO", "Le Nouvelliste", "AP", "L'Observatoire"],
     sourceLinks: [
+      { name: "Le Nouvelliste, chantier vandalisé", url: "https://lenouvelliste.com/en/article/274605/the-construction-site-of-the-hueh-vandalized-by-bandits-is-a-great-loss-for-the-nat" },
       { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274513/reouverture-partielle-de-lhueh-apres-plus-de-deux-ans-de-fermeture" },
       { name: "AP", url: "https://apnews.com/article/haiti-general-hospital-opening-gangs-ae4833e0fd7c8284e96c81624b88af6f" },
       { name: "L'Observatoire", url: "https://www.lobservatoire.info/hopital-general-le-retour-timide-dun-symbole-de-la-sante-publique-haitienne/" },
