@@ -131,6 +131,235 @@ export const STORIES: Story[] = [
     },
   },
   {
+    id: "qh-frg-fouji-route-9-trois-tues-duvivier-2026-12-06",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-06",
+    publishedTime: "2026-12-06T08:48:00-05:00",
+    headline: {
+      ht: "Fouji, toupre wout 9: omwen twa bandi mouri nan fiyad ak FRG, gang yo menase sou-komisarya Duvivier",
+      fr: "Fouji : au moins trois bandits tués lors d'affrontements avec la FRG, les gangs menacent le sous-commissariat de Duvivier",
+    },
+    teaser: {
+      ht: "Sòlda FRG yo kite zòn nan vandredi swa. Gang yo bloke wout la, dapre yon responsab lokal.",
+      fr: "Les soldats de la FRG ont quitté la zone vendredi soir. Les gangs ont bloqué la route, selon un responsable local.",
+    },
+    brief: {
+      ht: "Omwen twa moun ame mouri vandredi 4 desanm 2026 nan fiyad ak sòlda Fòs pou kraze gang yo (FRG) nan lokalite Fouji, toupre pon wout 9 a, dapre Patrick Joseph, kowòdonatè Komite relèvman Duvivier (KRD), Le Quotidien 509 site. Fòs lòd yo sezi plizyè zam.",
+      fr: "Au moins trois individus armés ont été tués vendredi 4 décembre 2026 lors d'affrontements avec des soldats de la Force de répression des gangs (FRG) à Fouji, près du pont de la Route 9, selon Patrick Joseph, coordonnateur du Comité de relèvement de Duvivier (KRD), cité par Le Quotidien 509. Les forces de l'ordre ont saisi plusieurs armes.",
+    },
+    body: {
+      ht: "Apre fiyad yo, gwoup ame yo bloke sikilasyon sou wout la e yo menase kraze sou-komisarya Duvivier a, Patrick Joseph di. Li mande otorite yo okipe e sekirize batiman an anvan gang yo pran l. Sòlda FRG yo kite zòn nan vandredi swa, e plizyè lokalite, tankou Duvivier, Martial, Fontaine ak Blanchard, toujou anba kontwòl gang, dapre li. Pa gen bilan ofisyèl FRG oswa PNH sou operasyon an.",
+      fr: "Après les échanges de tirs, les groupes armés ont bloqué la circulation et menacé de détruire le sous-commissariat de Duvivier, a dit Patrick Joseph, qui demande aux autorités d'occuper et de sécuriser le bâtiment avant que les gangs ne s'en emparent. Les soldats de la FRG ont quitté la zone vendredi soir, et plusieurs localités, dont Duvivier, Martial, Fontaine et Blanchard, restent sous le contrôle des groupes armés, selon lui. La FRG et la PNH n'ont pas publié de bilan officiel de l'opération.",
+    },
+    sources: ["Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-insecurite-au-moins-trois-bandits-tues-lors-daffrontements-avec-la-frg-a-fouji-pres-de-la-route-9/" },
+    ],
+  },
+
+  {
+    id: "qh-frg-rn5-22-km-carnifice-bassin-bleu-2026-12-06",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-06",
+    publishedTime: "2026-12-06T08:46:00-05:00",
+    headline: {
+      ht: "Latibonit: FRG di li relouvri prèske 22 km wout nasyonal 5 ant Carnifice ak Bassin-Bleu",
+      fr: "Artibonite : la FRG dit avoir rouvert près de 22 km de la route nationale 5 entre Carnifice et Bassin-Bleu",
+    },
+    teaser: {
+      ht: "Sis pwen raketaj gang yo elimine. FRG difize tou yon videyo sou yon swadizan manm gang ki abiye an fanm pou l sove.",
+      fr: "Six points d'extorsion éliminés. La FRG a aussi diffusé la vidéo d'un présumé membre de gang déguisé en femme pour fuir.",
+    },
+    brief: {
+      ht: "Fòs pou kraze gang yo (FRG) di li netwaye e relouvri prèske 22 kilomèt wout nasyonal 5, ant Carnifice ak Bassin-Bleu, nan depatman Latibonit, dapre Le Nouvelliste vandredi 4 desanm 2026. Operasyon yo elimine sis pwen raketaj gang yo te kontwole.",
+      fr: "La Force de répression des gangs (FRG) affirme avoir dégagé et rouvert près de 22 kilomètres de la route nationale 5, entre Carnifice et Bassin-Bleu, dans l'Artibonite, a rapporté Le Nouvelliste vendredi 4 décembre 2026. Les opérations ont permis d'éliminer six points d'extorsion contrôlés par des gangs.",
+    },
+    body: {
+      ht: "FRG di pwen raketaj sa yo te bloke sikilasyon e yo te vize sivil yo, e twoup yo kenbe fèm devan « entimidasyon sikolojik » gang yo. Samdi, fòs la difize yon videyo kote li prezante yon nonm li di ki manm yon gwoup ame, ki ta abiye tankou fanm pou l chape anba sòlda yo nan yon zòn Latibonit. Juno7 raple se FRG sèl ki fè deklarasyon sa yo sou manm gang lan ak entansyon l pou l sove.",
+      fr: "La FRG affirme que ces points d'extorsion entravaient la circulation et ciblaient les civils, et que ses troupes tiennent bon face aux « tentatives d'intimidation psychologique » des gangs. Samedi, la force a diffusé une vidéo présentant un homme qu'elle décrit comme membre d'un groupe armé, qui aurait pris une apparence féminine pour échapper aux soldats dans une zone de l'Artibonite. Juno7 rappelle que l'appartenance présumée au gang et l'intention de fuite restent des affirmations de la FRG.",
+    },
+    sources: ["Le Nouvelliste","Juno7"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274577/artibonite-la-frg-annonce-la-reouverture-de-pres-de-22-km-de-la-route-nationale-numero-5" },
+      { name: "Juno7", url: "https://www.juno7.ht/artibonite-gsf-tentative-fuite-deguisement/" },
+    ],
+  },
+
+  {
+    id: "qh-rd-cinq-blindes-contingent-salvadorien-ulloa-2026-12-06",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-06",
+    publishedTime: "2026-12-06T08:44:00-05:00",
+    headline: {
+      ht: "Repiblik dominikèn ap bay kontenjan salvadoryen an Ayiti 5 machin blende, dapre vis-prezidan Ulloa",
+      fr: "La République dominicaine va donner cinq blindés au contingent salvadorien en Haïti, selon le vice-président Ulloa",
+    },
+    teaser: {
+      ht: "Machin yo fabrike San Cristóbal. San Salvador di li poko gen okenn nouvèl ofisyèl sou kat sòlda ki disparèt yo.",
+      fr: "Les véhicules sont fabriqués à San Cristóbal. San Salvador dit n'avoir aucune nouvelle officielle de ses quatre soldats disparus.",
+    },
+    brief: {
+      ht: "Gouvènman dominiken an apwouve don senk machin blende pou fòs salvadoryen ki deplwaye an Ayiti, vis-prezidan Salvadò a, Félix Ulloa, di nan emisyon Enterados sou CDN Radio, samdi 5 desanm 2026. Machin yo soti nan izin militè dominikèn nan zòn San Cristóbal.",
+      fr: "Le gouvernement dominicain a approuvé le don de cinq véhicules blindés aux forces salvadoriennes déployées en Haïti, a déclaré le vice-président salvadorien Félix Ulloa à l'émission Enterados de CDN Radio, samedi 5 décembre 2026. Les véhicules sortent de l'industrie militaire dominicaine, dans la zone de San Cristóbal.",
+    },
+    body: {
+      ht: "Ulloa remèsye prezidan Luis Abinader pou èd li bay nan plizyè domèn, tankou sante. Li raple yon sòlda ki te blese nan eksplozyon ki te touye twa militè salvadoryen te transfere Sendomeng pou l swiye. Sou kat sòlda salvadoryen ki disparèt depi 18 oktòb 2026 yo, li di gouvènman an « poko gen okenn enfòmasyon ofisyèl » e pèsonn pa mande ranson, dapre Infobae. Li di tou Salvadò peye 90% depans operasyon an, jan prezidan Nayib Bukele te di.",
+      fr: "Félix Ulloa a remercié le président Luis Abinader pour son appui dans plusieurs domaines, dont la santé, en rappelant qu'un soldat blessé dans l'explosion qui a tué trois militaires salvadoriens a été soigné à Saint-Domingue. Sur les quatre soldats salvadoriens disparus depuis le 18 octobre 2026, il a affirmé que son gouvernement n'a « officiellement aucune information » ni aucune demande de rançon, rapporte Infobae. Il a aussi repris le chiffre avancé par le président Nayib Bukele : le Salvador finance 90% du coût de l'opération.",
+    },
+    sources: ["CDN","Infobae"],
+    sourceLinks: [
+      { name: "Infobae", url: "https://www.infobae.com/el-salvador/2026/12/06/republica-dominicana-donara-cinco-vehiculos-blindados-al-contingente-salvadoreno-en-haiti-afirmo-felix-ulloa/" },
+      { name: "CDN", url: "https://cdn.com.do/nacionales/rd-donara-cinco-blindados-a-el-salvador-para-operacion-en-haiti/" },
+    ],
+  },
+
+  {
+    id: "qh-fmi-quatrieme-revue-pib-huitieme-recul-2026-12-06",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-06",
+    publishedTime: "2026-12-06T08:42:00-05:00",
+    headline: {
+      ht: "FMI: ekonomi ayisyen an ap fè bak pou uityèm lane youn dèyè lòt, ensekirite a toujou ap peze",
+      fr: "FMI : l'économie haïtienne recule pour la huitième année de suite, l'insécurité pèse toujours",
+    },
+    teaser: {
+      ht: "Enflasyon an desann a 16,4%. To referans BRH a rete 130,95 goud pou 1 dola.",
+      fr: "L'inflation est retombée à 16,4%. Le taux de référence de la BRH reste à 130,95 gourdes pour 1 dollar.",
+    },
+    brief: {
+      ht: "Direksyon Fon monetè entènasyonal (FMI) apwouve katriyèm revizyon pwogram referans Ayiti a le 13 novanm 2026, dapre yon kominike Ministè Ekonomi ak Finans (MEF) pibliye. FMI di aktivite ekonomik la ap rale pou uityèm lane youn dèyè lòt nan egzèsis 2026 la, akoz ensekirite, pri petwòl ak ekspòtasyon tekstil ki pa bon.",
+      fr: "La direction du Fonds monétaire international (FMI) a approuvé le 13 novembre 2026 la quatrième revue du programme de référence d'Haïti, selon un communiqué publié par le ministère de l'Économie et des Finances (MEF). Le FMI prévoit un recul de l'activité pour la huitième année consécutive sur l'exercice 2026, sous le poids de l'insécurité, de la hausse du pétrole et des mauvaises perspectives des exportations textiles.",
+    },
+    body: {
+      ht: "Nan fen jen 2026, Ayiti te respekte tout objektif pwogram lan, eksepte sa ki sou ryere dèt ekstèn, ki te parèt akoz pwoblèm administratif e ki regle depi lè a, dapre FMI. Enflasyon an desann a 16,4% sou yon lane, mwatye nivo oktòb 2025 la, gras ak estabilite to dechanj lan, e rezèv lajan etranje yo rete ase. FMI avèti fen TPS pou Ayisyen Ozetazini ka diminye lajan dyaspora voye e li di bon jan eleksyon depann de sekirite, finansman ak èd entènasyonal, EFE rapòte. Dimanch 6 desanm, to referans Bank repiblik d Ayiti (BRH) a toujou 130,95 goud pou 1 dola, menm jan ak samdi.",
+      fr: "À fin juin 2026, Haïti avait tenu tous les objectifs du programme, sauf celui sur les arriérés extérieurs, apparus pour des raisons administratives et rapidement apurés, selon le FMI. L'inflation est retombée à 16,4% sur un an, la moitié du niveau d'octobre 2025, grâce à la stabilité du taux de change, et les réserves de change restent suffisantes. Le Fonds avertit que la fin du TPS des Haïtiens aux États-Unis pourrait réduire les transferts de la diaspora et juge que le bon déroulement des élections passe par la sécurité, des financements suffisants et le maintien de l'aide internationale, rapporte l'EFE. Dimanche 6 décembre, le taux de référence de la Banque de la République d'Haïti (BRH) reste à 130,95 gourdes pour 1 dollar, comme samedi.",
+    },
+    sources: ["MEF","FMI","EFE","BRH"],
+    sourceLinks: [
+      { name: "MEF", url: "https://www.mef.gouv.ht/index.php/la-direction-du-fmi-approuve-la-quatrieme-revue-du-programme-de-reference-en-faveur-dhaiti" },
+      { name: "EFE", url: "https://efe.com/economia/2026-12-05/haiti-inseguridad-factores-afectan-economia-fmi/" },
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+    ],
+  },
+
+  {
+    id: "qh-ueh-rectorat-attaque-cagoules-2026-12-06",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-06",
+    publishedTime: "2026-12-06T08:40:00-05:00",
+    headline: {
+      ht: "UEH: moun ki kache figi yo kalonnen rektora a ak wòch e boule kawotchou devan baryè a",
+      fr: "UEH : des individus cagoulés attaquent le rectorat à coups de pierres et brûlent des pneus devant l'entrée",
+    },
+    teaser: {
+      ht: "Anplwaye yo rete kache anndan pandan plis pase 3 èdtan, dapre rektora a.",
+      fr: "Le personnel est resté enfermé plus de trois heures, selon le rectorat.",
+    },
+    brief: {
+      ht: "Rektora Inivèsite d Eta d Ayiti (RUEH) a sibi yon nouvo atak jedi 3 desanm 2026. Moun ki kache figi yo, ki di yo se etidyan, voye wòch sou lokal la pandan plis pase trant minit e yo boule kawotchou devan baryè prensipal la, dapre yon nòt rektora a, iciHaïti pibliye.",
+      fr: "Le rectorat de l'Université d'État d'Haïti (RUEH) a subi une nouvelle attaque jeudi 3 décembre 2026. Des individus cagoulés se réclamant de l'université ont lancé des pierres sur les locaux pendant plus de trente minutes et brûlé des pneus devant l'entrée principale, selon une note du rectorat publiée par iciHaïti.",
+    },
+    body: {
+      ht: "Rektora a kondane aksyon sa yo, ki mete byen Leta ak lavi anplwaye yo an danje: yo te oblije rete kache anndan pandan plis pase twa èdtan. Li di revandikasyon pou pi bon espas travay lejitim, men yo pa jistifye brital sa a, e li mande ki vrè motivasyon moun sa yo. Plizyè antite UEH nan zòn metwopolitèn nan kite lokal yo depi fevriye 2024 akoz atak gang, e vizit resan nan kèk zòn yo reprann montre gwo dega, dapre nòt la. Se pa premye fwa: Opak News te rapòte yon mobilizasyon etidyan devan rektora a 20 novanm.",
+      fr: "Le rectorat condamne ces actes, qui ont menacé les biens de l'État et la vie de son personnel, contraint de se réfugier à l'intérieur pendant plus de trois heures. Il juge légitimes les revendications pour de meilleurs espaces de travail, mais estime qu'elles ne justifient pas cette brutalité, et s'interroge sur les véritables motivations des manifestants. Plusieurs entités de l'UEH de la zone métropolitaine ont dû abandonner leurs locaux depuis février 2024 à cause des attaques de gangs, et de récentes visites dans des zones reprises ont révélé l'ampleur des dégâts, selon la note. Ce n'est pas une première : Opak News a rapporté une mobilisation d'étudiants devant le rectorat le 20 novembre.",
+    },
+    sources: ["Rectorat de l'UEH","iciHaïti"],
+    sourceLinks: [
+      { name: "iciHaïti", url: "https://www.icihaiti.com/en/news-49052-violent-protest-attack-and-vandalism-targeting-the-ueh-rectorate.html" },
+    ],
+  },
+
+  {
+    id: "qh-legislatives-belizaire-senat-nord-eluis-saint-michel-2026-12-06",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-06",
+    publishedTime: "2026-12-06T08:38:00-05:00",
+    headline: {
+      ht: "Lejislatif: Masmy Bélizaire depoze pou Sena nan Nò, Moïse Eluis lanse kandidati l pou depite Saint-Michel-de-l'Attalaye",
+      fr: "Législatives : Masmy Bélizaire candidat au Sénat dans le Nord, Moïse Eluis vise la députation à Saint-Michel-de-l'Attalaye",
+    },
+    teaser: {
+      ht: "De avoka antre nan kous la pandan CEP a ap resevwa dosye jiska 10 desanm.",
+      fr: "Deux avocats entrent dans la course alors que le CEP reçoit les dossiers jusqu'au 10 décembre.",
+    },
+    brief: {
+      ht: "Avoka Masmy Bélizaire depoze dosye kandidati l pou senatè depatman Nò a dimanch 29 novanm 2026 vè midi, dapre Rezo Nòdwès. Yon lòt avoka, Moïse Eluis, ofisyalize kandidati l pou depite nan sikonskripsyon Saint-Michel-de-l'Attalaye, anba banyè platfòm VIKTWA, dapre Vant Bèf Info.",
+      fr: "L'avocat Masmy Bélizaire a déposé ses pièces de candidature au poste de sénateur du département du Nord le dimanche 29 novembre 2026 vers midi, selon Rezo Nòdwès. Un autre avocat, Moïse Eluis, a officialisé sa candidature à la députation dans la circonscription de Saint-Michel-de-l'Attalaye, sous la bannière de la plateforme VIKTWA, selon Vant Bèf Info.",
+    },
+    body: {
+      ht: "« Nou wè peyi a fin depafini, tout enstitisyon yo fini. Nou bay patisipasyon nou pou gen yon refòm enstitisyonèl pou peyi a kapab redrese », Masmy Bélizaire di. Moïse Eluis poko prezante pwogram li. Konsèy elektoral pwovizwa (CEP) a te pwolonje dat limit pou depoze dosye kandida yo jiska 10 desanm.",
+      fr: "« Nou wè peyi a fin depafini, tout enstitisyon yo fini », a déclaré Masmy Bélizaire, qui dit vouloir contribuer à une réforme institutionnelle pour redresser le pays. Moïse Eluis n'a pas encore présenté son programme. Le Conseil électoral provisoire (CEP) a prolongé jusqu'au 10 décembre le dépôt des dossiers de candidature.",
+    },
+    sources: ["Rezo Nòdwès","Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/masmy-belizaire-depose-sa-candidature-au-senat-pour-le-departement-du-nord/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/legislatives-me-moise-eluis-entre-officiellement-dans-la-course-a-saint-michel-de-lattalaye/" },
+    ],
+  },
+
+  {
+    id: "qh-53-rapatries-etats-unis-cap-haitien-onm-2026-12-06",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-06",
+    publishedTime: "2026-12-06T08:36:00-05:00",
+    headline: {
+      ht: "Etazini voye 53 Ayisyen tounen, yo rive nan ayewopò Okap la",
+      fr: "États-Unis : 53 Haïtiens rapatriés débarquent à l'aéroport du Cap-Haïtien",
+    },
+    teaser: {
+      ht: "46 gason, 4 fanm ak 3 timoun. Yon moun ki soti Bahamas te nan vòl la tou.",
+      fr: "46 hommes, 4 femmes et 3 enfants. Un ressortissant des Bahamas était aussi à bord.",
+    },
+    brief: {
+      ht: "53 Ayisyen Etazini rapatriye rive jedi 3 desanm 2026 nan ayewopò entènasyonal Okap, dapre Le Nouvelliste. Se te 46 gason, kat fanm ak twa timoun, Ofis nasyonal migrasyon (ONM) te resevwa, ak direktè jeneral li, Jean Négot Bonheur Delva.",
+      fr: "53 Haïtiens rapatriés des États-Unis sont arrivés jeudi 3 décembre 2026 à l'aéroport international du Cap-Haïtien, rapporte Le Nouvelliste. Le groupe comptait 46 hommes, quatre femmes et trois enfants, accueillis par l'Office national de la migration (ONM), sous la conduite de son directeur général, Jean Négot Bonheur Delva.",
+    },
+    body: {
+      ht: "Ajan Immigration and Customs Enforcement (ICE) te akonpaye vòl la, ki te gen ladan l tou yon moun ki soti Bahamas, dapre jounal la. Vòl depòtasyon sa yo ap kontinye pandan Washington mete fen ak TPS pou Ayisyen, e FMI avèti sa ka diminye lajan dyaspora voye nan peyi a.",
+      fr: "Le vol, escorté par des agents de l'Immigration and Customs Enforcement (ICE), transportait aussi un ressortissant des Bahamas, selon le journal. Ces vols de rapatriement se poursuivent alors que Washington a mis fin au TPS des Haïtiens, ce qui pourrait réduire les transferts de la diaspora, a averti le FMI.",
+    },
+    sources: ["Le Nouvelliste","ONM"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274597/etats-unis-53-haitiens-rapatries-accueillis-a-laeroport-du-cap-haitien" },
+    ],
+  },
+
+  {
+    id: "qh-d1-tempete-bat-fica-2-1-odal-2026-12-06",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-06",
+    publishedTime: "2026-12-06T08:34:00-05:00",
+    headline: {
+      ht: "D1: Tempête bat FICA 2-1 Okap, Marc Ferson Odal make de gòl",
+      fr: "D1 : le Tempête FC s'impose 2-1 chez le FICA au Cap-Haïtien, doublé de Marc Ferson Odal",
+    },
+    teaser: {
+      ht: "Klib Sen Mak la rive 9 pwen, menm kantite ak Racing FC ki jwe Real Hope jodi a.",
+      fr: "Le club saint-marcois rejoint le Racing FC à 9 points ; Real Hope reçoit le Racing ce dimanche.",
+    },
+    brief: {
+      ht: "Tempête FC bat FICA 2-1 vandredi 4 desanm 2026 nan pak Saint-Victor Okap, nan yon match avanse 6yèm jounen chanpyona nasyonal D1 a, dapre NAGO ak Haiti Tempo. Marc Ferson Odal make de gòl yo, nan 6yèm minit ak nan 45+2.",
+      fr: "Le Tempête FC a battu le FICA 2-1 vendredi 4 décembre 2026 au parc Saint-Victor du Cap-Haïtien, en match avancé de la 6e journée du championnat national de D1, selon NAGO et Haiti Tempo. Marc Ferson Odal a inscrit les deux buts, à la 6e minute et à la 45e+2.",
+    },
+    body: {
+      ht: "Jhon Herly Jean-Jacques te egalize sou penalti pou FICA nan 26yèm minit. Tempête, ki te bat Real Hope 1-0 nan 5yèm jounen an, monte a 9 pwen nan gwoup A, menm kantite ak Racing FC Gonayiv, ki poko jwe. FICA desann nan 4yèm plas ak 7 pwen. Dimanch 6 desanm, Real Hope resevwa Racing FC nan pak Résigné, e Ouanaminthe FC resevwa AS Capoise. Nan gwoup B, America FC resevwa Cavaly AS e Don Bosco jwe Racing Club Haïtien.",
+      fr: "Jhon Herly Jean-Jacques avait égalisé sur penalty pour le FICA à la 26e minute. Vainqueur du Real Hope 1-0 à la 5e journée, le Tempête grimpe à 9 points dans le groupe A, à égalité avec le Racing FC des Gonaïves, qui n'a pas encore joué. Le FICA recule au 4e rang avec 7 points. Ce dimanche 6 décembre, le Real Hope reçoit le Racing FC au parc Résigné, et Ouanaminthe FC accueille l'AS Capoise. Dans le groupe B, l'America FC reçoit le Cavaly AS et Don Bosco affronte le Racing Club Haïtien.",
+    },
+    sources: ["NAGO","Haiti Tempo"],
+    sourceLinks: [
+      { name: "Haiti Tempo", url: "https://haititempo.com/foot-d1-le-tempete-fc-dompte-le-fica/" },
+    ],
+  },
+
+  {
     id: "ntk-casimir-ex-policier-140-armes-quatre-ans-2026-12-05",
     tier: "need-to-know",
     topic: "justice",
@@ -654,26 +883,28 @@ export const STORIES: Story[] = [
     id: "qh-violette-club-sando-3-0-caribbean-cup-2026-12-04",
     tier: "quick-hit",
     topic: "sports",
+    isFollowUp: true,
     publishedAt: "2026-12-04",
-    publishedTime: "2026-12-04T08:26:00-05:00",
+    publishedTime: "2026-12-06T08:32:00-05:00",
     headline: {
-      ht: "Koup Karayib Concacaf: Violette bat Club Sando 3-0, li a 90 minit yon plas nan Champions Cup 2027",
-      fr: "Coupe caribéenne Concacaf : Violette bat Club Sando 3-0 et se rapproche de la Champions Cup 2027",
+      ht: "SWIVI: Violette bat Club Sando 3-2 ankò, li pran twazyèm plas Koup Karayib la e l ale nan Champions Cup 2027",
+      fr: "SUIVI : Violette bat encore Club Sando 3-2, termine troisième de la Coupe caribéenne et file en Champions Cup 2027",
     },
     teaser: {
-      ht: "Match retou a samdi 5 desanm a 4 è nan Pòdespay. Gayan an ale nan Champions Cup Concacaf 2027.",
-      fr: "Retour samedi 5 décembre à 16 h à Port-d'Espagne. Le vainqueur ira en Champions Cup Concacaf 2027.",
+      ht: "6-2 sou de match. Se dezyèm klib ayisyen ki fini twazyèm, apre Real Hope an 2024.",
+      fr: "6-2 sur l'ensemble des deux matchs. Deuxième club haïtien troisième du tournoi, après Real Hope en 2024.",
     },
     brief: {
-      ht: "Violette AC bat Club Sando FC 3-0 madi 1e desanm 2026 nan Couva, Trinidad e Tobago, nan match ale seri pou twazyèm plas Koup Karayib Concacaf la, dapre Concacaf. Gayan seri a jwenn yon plas nan Champions Cup Concacaf 2027, dapre klib la.",
-      fr: "Violette AC a battu Club Sando FC 3-0 mardi 1er décembre 2026 à Couva, à Trinité-et-Tobago, en match aller de la série pour la troisième place de la Coupe caribéenne de la Concacaf, selon la Concacaf. Le vainqueur de la série obtient une place en Champions Cup de la Concacaf 2027, selon le club.",
+      ht: "Violette AC bat Club Sando 3-2 samdi 5 desanm 2026 nan estad Ato Boldon, Couva, Trinidad e Tobago, nan match retou seri pou twazyèm plas Koup Karayib Concacaf la. Ak 6-2 sou de match, klib la jwenn plas li nan Champions Cup Concacaf 2027, dapre Concacaf.",
+      fr: "Violette AC a battu Club Sando 3-2 samedi 5 décembre 2026 au stade Ato Boldon de Couva, à Trinité-et-Tobago, en match retour de la série pour la troisième place de la Coupe caribéenne de la Concacaf. Vainqueur 6-2 sur l'ensemble des deux matchs, le club s'est qualifié pour la Champions Cup de la Concacaf 2027, selon la Concacaf.",
     },
     body: {
-      ht: "Maxime Jeanty louvri mak la nan 9yèm minit, Roberto Louima double avantaj la sou penalti nan 84yèm minit, e Jean-Louis Clifford make twazyèm gòl la nan 90+3. Violette genyen sis nan sèt match li jwe nan konpetisyon an, ak kat match san li pa pran gòl, dapre Concacaf. An semifinal, Portmore United te elimine l 4-3 sou de match.\n\nMatch retou a ap jwe samdi 5 desanm a 4 è (lè Ayiti) nan estad Hasely Crawford, nan Pòdespay. Nan chanpyona nasyonal D1 a, 6yèm jounen an kòmanse vandredi 4 desanm ak FICA kont Tempête FC nan Pak Félix Saint-Victor, Okap.",
-      fr: "Maxime Jeanty a ouvert le score à la 9e minute, Roberto Louima a doublé la mise sur penalty à la 84e, et Jean-Louis Clifford a inscrit le troisième but à la 90e+3. Violette a remporté six de ses sept matchs dans la compétition, avec quatre rencontres sans encaisser de but, selon la Concacaf. En demi-finale, il avait été éliminé par Portmore United, 4-3 sur l'ensemble des deux matchs.\n\nLe match retour se jouera samedi 5 décembre à 16 h (heure d'Haïti) au stade Hasely Crawford, à Port-d'Espagne. En championnat national de D1, la 6e journée s'ouvre vendredi 4 décembre avec FICA-Tempête FC au parc Félix Saint-Victor, au Cap-Haïtien.",
+      ht: "SWIVI, 6 desanm: Maxime Jeanty louvri mak la nan 8yèm minit, Jean-Fabrice Védrine double l nan 19yèm, e Roberto Jean, ki te fèk antre, make twazyèm gòl la nan 60yèm. Tarik Lee (29yèm) ak Luke Phillip (69yèm) make pou Club Sando. Violette fini tounwa a ak sèt viktwa nan uit match. Se dezyèm klib ayisyen ki fini twazyèm nan konpetisyon an, apre Real Hope FA an 2024, dapre Concacaf.\n\nMaxime Jeanty louvri mak la nan 9yèm minit, Roberto Louima double avantaj la sou penalti nan 84yèm minit, e Jean-Louis Clifford make twazyèm gòl la nan 90+3. Violette genyen sis nan sèt match li jwe nan konpetisyon an, ak kat match san li pa pran gòl, dapre Concacaf. An semifinal, Portmore United te elimine l 4-3 sou de match.\n\nMatch retou a ap jwe samdi 5 desanm a 4 è (lè Ayiti) nan estad Hasely Crawford, nan Pòdespay. Nan chanpyona nasyonal D1 a, 6yèm jounen an kòmanse vandredi 4 desanm ak FICA kont Tempête FC nan Pak Félix Saint-Victor, Okap.",
+      fr: "SUIVI, 6 décembre : Maxime Jeanty a ouvert le score à la 8e minute, Jean-Fabrice Védrine a doublé la mise à la 19e, et Roberto Jean, entré en jeu peu avant, a marqué le troisième but à la 60e. Tarik Lee (29e) et Luke Phillip (69e) ont répondu pour Club Sando. Violette termine le tournoi avec sept victoires en huit matchs. C'est le deuxième club haïtien à finir troisième de la compétition, après le Real Hope FA en 2024, selon la Concacaf.\n\nMaxime Jeanty a ouvert le score à la 9e minute, Roberto Louima a doublé la mise sur penalty à la 84e, et Jean-Louis Clifford a inscrit le troisième but à la 90e+3. Violette a remporté six de ses sept matchs dans la compétition, avec quatre rencontres sans encaisser de but, selon la Concacaf. En demi-finale, il avait été éliminé par Portmore United, 4-3 sur l'ensemble des deux matchs.\n\nLe match retour se jouera samedi 5 décembre à 16 h (heure d'Haïti) au stade Hasely Crawford, à Port-d'Espagne. En championnat national de D1, la 6e journée s'ouvre vendredi 4 décembre avec FICA-Tempête FC au parc Félix Saint-Victor, au Cap-Haïtien.",
     },
     sources: ["Concacaf","Violette AC","Le Nouvelliste"],
     sourceLinks: [
+      { name: "Concacaf, match retour", url: "https://es.concacaf.com/competitions/caribbean-cup/news/violette-ac-logro-el-tercer-lugar-de-la-copa-del-caribe" },
       { name: "Concacaf", url: "https://www.concacaf.com/competitions/caribbean-cup/news/violette-ac-tops-club-sando-in-first-leg-of-caribbean-cup-third-place-series" },
       { name: "Violette AC", url: "https://violette.ht/en/actualites/vac-3e-place-club-sando-1er-5-decembre" },
       { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274570/championnat-national-programmation-de-la-6-journee-une-allechante-real-hope-racing-fc" },
@@ -686,25 +917,27 @@ export const STORIES: Story[] = [
     topic: "security",
     isFollowUp: true,
     publishedAt: "2026-12-03",
-    publishedTime: "2026-12-05T08:50:00-05:00",
+    publishedTime: "2026-12-06T08:50:00-05:00",
     headline: {
-      ht: "SWIVI: Kafou, lapolis ap avanse sou wout nasyonal 2 e pri pwodwi yo ap monte",
-      fr: "SUIVI : à Carrefour, la police avance sur la route nationale 2 et les prix flambent",
+      ht: "SWIVI: Kafou, gang touye yon chofè taxi-moto ki refize peye peyaj; moun Kenscoff pè avanse gang yo",
+      fr: "SUIVI : à Carrefour, un chauffeur de taxi-moto tué pour avoir refusé de payer un péage ; Kenscoff s'inquiète",
     },
     teaser: {
-      ht: "Lapolis di li konekte Pòtoprens ak Tò e Tò ak Mariani. Dlo, gaz ak diri monte Kafou.",
-      fr: "La police dit avoir relié Port-au-Prince à Thor, puis Thor à Mariani. L'eau, le propane et le riz grimpent à Carrefour.",
+      ht: "Gang Viv Ansanm yo ap piye boutik, e yo fè twou nan kay pou yo sove. Lòt gwoup ame enstale Klemanso ak Bongard.",
+      fr: "Les gangs de Viv Ansanm pillent des commerces et percent des maisons pour fuir. D'autres hommes armés sont signalés à Clémenceau et Bongard.",
     },
     brief: {
-      ht: "Fòs lòd yo ap fè tout sa yo kapab pou relouvri wout nasyonal 2 a ant Pòtoprens ak Gresye, yon sous byen enfòme di Le Nouvelliste vandredi 4 desanm 2026. Ekip PNH yo konekte Pòtoprens ak Tò, epi Tò ak Mariani. Pandan sa a, pri pwodwi debaz yo monte Kafou, dapre Vant Bèf Info.",
-      fr: "Les forces de l'ordre mettent tout en œuvre pour rouvrir la route nationale 2 entre Port-au-Prince et Gressier, a appris Le Nouvelliste d'une source bien informée vendredi 4 décembre 2026. Les équipes de la PNH ont établi la jonction entre Port-au-Prince et Thor, puis entre Thor et Mariani. Pendant ce temps, les prix des produits de base grimpent à Carrefour, selon Vant Bèf Info.",
+      ht: "Yon chofè taxi-moto mouri samdi maten 5 desanm 2026 Kafou paske li te refize peye yon peyaj ilegal mesye ame yo mete, dapre Jemps Méralus, direktè egzekitif Lig ayisyen pou defann dwa moun (LHDDH), Le Quotidien 509 site. Gang ki nan koalisyon Viv Ansanm yo kontinye piye boutik e fouye twou nan kay moun pou yo ka sikile e sove lè lapolis rantre.",
+      fr: "Un chauffeur de taxi-moto a été assassiné samedi matin 5 décembre 2026 à Carrefour pour avoir refusé de payer un péage illégal imposé par des hommes armés, selon Jemps Méralus, directeur exécutif de la Ligue haïtienne pour la défense des droits humains (LHDDH), cité par Le Quotidien 509. Les gangs de la coalition Viv Ansanm continuent de piller des commerces et de percer des maisons pour circuler et fuir lors des interventions policières.",
     },
     body: {
-      ht: "SWIVI, 5 desanm: Fòs ki deplwaye Gresye yo ta dwe avanse sou Mariani pou fè jonksyon an, dapre sous Le Nouvelliste la. « N ap travay san rete pou louvri wout nasyonal nimewo 2, jan Premye minis la mande l », sous la di. Li site pèsonèl salvadoryen ki deplwaye nan baz naval Gad kòt la, nan tèminal petwòl Tò a ak nan santral elektrik Kafou a. PNH di inite l yo, ak Task Force la, avanse nan Lamanten e kraze barikad ak tout peyaj ilegal sou wout Pòtoprens-Kafou a, dapre Juno7 ak HaitiLibre. Li mande moun evite zòn kote gen fiyad.\n\nKafou, pri dlo trete, gaz pwopàn, gazolin, diri, pwa, lwil, ze ak espageti monte depi vandredi maten, e kèk pwodwi kòmanse ra, Vant Bèf Info rapòte. Moun ap fè liy devan pwen vant dlo ak gaz pou fè rezèv. Jounal la site plizyè viktim bal pèdi jedi apremidi, san bilan presi, e li di gang yo ap touye, bat moun e fòse kèk rezidan fouye tranche pou bloke lapolis. Pierre Espérance, direktè RNDDH, salye operasyon yo men li mande yon plan pou konsolide zòn yo reprann yo. Garry Jean-Baptiste, kowòdonatè SPNH-17, avèti sitiyasyon an ka vin pi grav apre depa sòlda salvadoryen yo si pa gen yon vrè estrateji kontwòl teritwa, dapre Le Quotidien 509.\n\nSWIVI, 4 desanm: Dapre Bukele, operasyon an, ki fèt pa lanmè, mete ansanm PNH, Gad kòt la, sòlda salvadoryen ak Vectus Global, konpayi sekirite prive Erik Prince te fonde, AP rapòte. Jedi apremidi, fòs lòd yo lanse yon gwo operasyon nan Fontamara ak Bizoton ak plis pase dis machin blende, elikoptè ak dwòn eksplozif, dapre Vant Bèf Info. Okenn bilan ofisyèl pa pibliye. Jedi a tou, PNH ak Task Force la mete patwouy blende ant Lamanten ak Pòtay Leyogàn, e lapolis di li kraze peyaj ilegal yo sou wout sa a. Li mande moun Kafou yo evite pran wout la pou kounye a. Yon gang te kenbe yon ekip jounalis televizyon italyen TG1 pandan nwit 2 pou 3 desanm nan, anvan li lage l.\n\nPNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
-      fr: "SUIVI, 5 décembre : les forces déployées à Gressier devraient avancer sur Mariani pour faire la jonction, selon la source du Nouvelliste. « Nous travaillons sans relâche pour ouvrir la route nationale numéro 2, conformément aux instructions du Premier ministre », a-t-elle dit, en citant le personnel salvadorien déployé à la base navale de la Garde côtière, au terminal pétrolier de Thor et à la centrale électrique de Carrefour. La PNH affirme que ses unités, avec la Task Force, ont progressé à Lamentin et démantelé les barricades et tous les péages illégaux sur la route Port-au-Prince-Carrefour, selon Juno7 et HaitiLibre. Elle demande à la population d'éviter les zones d'affrontements.\n\nÀ Carrefour, les prix de l'eau traitée, du propane, de la gazoline, du riz, des pois, de l'huile, des œufs et des spaghettis ont augmenté depuis vendredi matin, et certains produits se raréfient, rapporte Vant Bèf Info. Des files se forment devant les points de vente d'eau et de propane. Le site signale plusieurs victimes de balles perdues jeudi après-midi, sans bilan précis, et affirme que les gangs tuent, battent des habitants et en forcent certains à creuser des tranchées pour freiner la police. Pierre Espérance, directeur exécutif du RNDDH, salue les opérations mais réclame une stratégie de consolidation des zones reprises. Garry Jean-Baptiste, coordonnateur du SPNH-17, prévient que la situation pourrait s'aggraver après le départ des soldats salvadoriens sans véritable stratégie de contrôle du territoire, selon Le Quotidien 509.\n\nSUIVI, 4 décembre : selon Bukele, l'opération, menée par la mer, a mobilisé la PNH, la Garde côtière, des soldats salvadoriens et Vectus Global, société de sécurité privée fondée par Erik Prince, rapporte AP. Jeudi après-midi, les forces de l'ordre ont lancé une importante opération à Fontamara et Bizoton avec plus d'une dizaine de blindés, des hélicoptères et des drones explosifs, selon Vant Bèf Info. Aucun bilan officiel n'a été publié. Le même jour, la PNH et la Task Force ont installé des patrouilles blindées entre Lamentin et Portail Léogâne, et la police dit avoir neutralisé les péages illégaux sur cet axe. Elle recommande aux habitants de Carrefour d'éviter momentanément cette route. Une équipe de la télévision italienne TG1 a été retenue par un gang dans la nuit du 2 au 3 décembre, avant d'être relâchée.\n\nLa PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
+      ht: "SWIVI, 6 desanm: Jemps Méralus di gang yo, ki ta resevwa lòd Christ-Roi Chéry, alyas « Krisla », toujou ap peze popilasyon an, men operasyon fòs sekirite yo mete panik nan mitan yo. Li mande lapolis kontinye fè presyon jiskaske Kafou libere. Pandan sa a, ajan egzekitif pwovizwa Kenscoff la, Jean-Max Duvivier, denonse lapolis pa pran okenn mezi malgre plizyè alèt sou yon bann mesye ame ki soti Kafou e ki enstale Klemanso ak Bongard. Li di tou meri a bloke depi lanmò Jean Massillon, paske pa gen okenn manm kad la ki gen otorizasyon pou retire lajan nan kont bank komin nan, dapre Le Quotidien 509.\n\nYon rapò sitiyasyon ki site sous sou teren, Rezo Nòdwès pibliye samdi, di John Gergem, yon moun Ti Lapli fè konfyans, ta pèdi yon pye nan yon atak lannwit ak dwòn eksplozif. Rapò a pale tou de yon kay Krisla ta okipe ak batay san ant gwoup Krisla, Ti Lapli ak Ezequiel, chèf Baz Pilat. Enfòmasyon sa yo poko konfime pa lapolis. Toujou dapre Rezo Nòdwès, fòs salvadoryen yo ap sekirize nouvo baz yo bò lanmè a Kafou, e machin lou ap netwaye wout yo.\n\nSWIVI, 5 desanm: Fòs ki deplwaye Gresye yo ta dwe avanse sou Mariani pou fè jonksyon an, dapre sous Le Nouvelliste la. « N ap travay san rete pou louvri wout nasyonal nimewo 2, jan Premye minis la mande l », sous la di. Li site pèsonèl salvadoryen ki deplwaye nan baz naval Gad kòt la, nan tèminal petwòl Tò a ak nan santral elektrik Kafou a. PNH di inite l yo, ak Task Force la, avanse nan Lamanten e kraze barikad ak tout peyaj ilegal sou wout Pòtoprens-Kafou a, dapre Juno7 ak HaitiLibre. Li mande moun evite zòn kote gen fiyad.\n\nKafou, pri dlo trete, gaz pwopàn, gazolin, diri, pwa, lwil, ze ak espageti monte depi vandredi maten, e kèk pwodwi kòmanse ra, Vant Bèf Info rapòte. Moun ap fè liy devan pwen vant dlo ak gaz pou fè rezèv. Jounal la site plizyè viktim bal pèdi jedi apremidi, san bilan presi, e li di gang yo ap touye, bat moun e fòse kèk rezidan fouye tranche pou bloke lapolis. Pierre Espérance, direktè RNDDH, salye operasyon yo men li mande yon plan pou konsolide zòn yo reprann yo. Garry Jean-Baptiste, kowòdonatè SPNH-17, avèti sitiyasyon an ka vin pi grav apre depa sòlda salvadoryen yo si pa gen yon vrè estrateji kontwòl teritwa, dapre Le Quotidien 509.\n\nSWIVI, 4 desanm: Dapre Bukele, operasyon an, ki fèt pa lanmè, mete ansanm PNH, Gad kòt la, sòlda salvadoryen ak Vectus Global, konpayi sekirite prive Erik Prince te fonde, AP rapòte. Jedi apremidi, fòs lòd yo lanse yon gwo operasyon nan Fontamara ak Bizoton ak plis pase dis machin blende, elikoptè ak dwòn eksplozif, dapre Vant Bèf Info. Okenn bilan ofisyèl pa pibliye. Jedi a tou, PNH ak Task Force la mete patwouy blende ant Lamanten ak Pòtay Leyogàn, e lapolis di li kraze peyaj ilegal yo sou wout sa a. Li mande moun Kafou yo evite pran wout la pou kounye a. Yon gang te kenbe yon ekip jounalis televizyon italyen TG1 pandan nwit 2 pou 3 desanm nan, anvan li lage l.\n\nPNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
+      fr: "SUIVI, 6 décembre : Jemps Méralus affirme que les gangs, qui obéiraient à Christ-Roi Chéry, alias « Krisla », continuent de faire pression sur la population, même si les opérations des forces de sécurité ont semé la panique dans leurs rangs. Il demande aux forces de l'ordre de maintenir la pression jusqu'à la libération de la commune. Pendant ce temps, l'agent exécutif intérimaire de Kenscoff, Jean-Max Duvivier, a dénoncé l'absence de mesures concrètes malgré plusieurs alertes adressées à la PNH sur l'arrivée d'un nombre important d'hommes armés venus de Carrefour et installés notamment à Clémenceau et à Bongard. Il ajoute que la mairie est paralysée depuis le décès de Jean Massillon, car aucun des membres restants du cartel n'est autorisé à effectuer des retraits sur le compte de la commune, rapporte Le Quotidien 509.\n\nUn rapport de situation citant des sources de terrain, publié samedi par Rezo Nòdwès, affirme que John Gergem, présenté comme un homme de confiance de Ti Lapli, aurait perdu un pied lors d'une attaque nocturne aux drones explosifs. Le même rapport évoque la localisation d'une propriété occupée par Krisla et des dissensions sanglantes entre les groupes de Krisla, de Ti Lapli et d'Ezequiel, chef de Baz Pilat. Ces informations n'ont pas été confirmées par la police. Toujours selon Rezo Nòdwès, les forces salvadoriennes poursuivent la sécurisation de leur nouvelle base côtière à Carrefour, et des engins lourds dégagent les voies de circulation.\n\nSUIVI, 5 décembre : les forces déployées à Gressier devraient avancer sur Mariani pour faire la jonction, selon la source du Nouvelliste. « Nous travaillons sans relâche pour ouvrir la route nationale numéro 2, conformément aux instructions du Premier ministre », a-t-elle dit, en citant le personnel salvadorien déployé à la base navale de la Garde côtière, au terminal pétrolier de Thor et à la centrale électrique de Carrefour. La PNH affirme que ses unités, avec la Task Force, ont progressé à Lamentin et démantelé les barricades et tous les péages illégaux sur la route Port-au-Prince-Carrefour, selon Juno7 et HaitiLibre. Elle demande à la population d'éviter les zones d'affrontements.\n\nÀ Carrefour, les prix de l'eau traitée, du propane, de la gazoline, du riz, des pois, de l'huile, des œufs et des spaghettis ont augmenté depuis vendredi matin, et certains produits se raréfient, rapporte Vant Bèf Info. Des files se forment devant les points de vente d'eau et de propane. Le site signale plusieurs victimes de balles perdues jeudi après-midi, sans bilan précis, et affirme que les gangs tuent, battent des habitants et en forcent certains à creuser des tranchées pour freiner la police. Pierre Espérance, directeur exécutif du RNDDH, salue les opérations mais réclame une stratégie de consolidation des zones reprises. Garry Jean-Baptiste, coordonnateur du SPNH-17, prévient que la situation pourrait s'aggraver après le départ des soldats salvadoriens sans véritable stratégie de contrôle du territoire, selon Le Quotidien 509.\n\nSUIVI, 4 décembre : selon Bukele, l'opération, menée par la mer, a mobilisé la PNH, la Garde côtière, des soldats salvadoriens et Vectus Global, société de sécurité privée fondée par Erik Prince, rapporte AP. Jeudi après-midi, les forces de l'ordre ont lancé une importante opération à Fontamara et Bizoton avec plus d'une dizaine de blindés, des hélicoptères et des drones explosifs, selon Vant Bèf Info. Aucun bilan officiel n'a été publié. Le même jour, la PNH et la Task Force ont installé des patrouilles blindées entre Lamentin et Portail Léogâne, et la police dit avoir neutralisé les péages illégaux sur cet axe. Elle recommande aux habitants de Carrefour d'éviter momentanément cette route. Une équipe de la télévision italienne TG1 a été retenue par un gang dans la nuit du 2 au 3 décembre, avant d'être relâchée.\n\nLa PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
     },
-    sources: ["PNH","France 24","Le Nouvelliste","Vant Bèf Info","Le Quotidien 509","Infobae", "AP", "L'Observatoire", "Juno7", "HaitiLibre", "Le Quotidien 509"],
+    sources: ["PNH","France 24","Le Nouvelliste","Vant Bèf Info","Le Quotidien 509","Infobae", "AP", "L'Observatoire", "Juno7", "HaitiLibre", "Le Quotidien 509", "LHDDH", "Rezo Nòdwès"],
     sourceLinks: [
+      { name: "Le Quotidien 509, Carrefour et Kenscoff", url: "https://lequotidien509.com/haiti-securite-viv-ansanm-multiplient-les-exactions-a-carrefour-et-etendent-leur-presence-a-kenscoff/" },
+      { name: "Rezo Nòdwès, offensive du 5 décembre", url: "https://rezonodwes.com/2026/12/haiti-offensive-antigang-du-5-decembre-un-proche-de-ti-lapli-grievement-blesse-des-arrestations-dans-lartibonite-et-le-penitencier-national-en-reamenagement/" },
       { name: "Le Nouvelliste, route nationale 2", url: "https://lenouvelliste.com/en/article/274616/the-pnh-goes-all-out-to-open-the-southern-exit-of-port-au-prince" },
       { name: "Vant Bèf Info, prix à Carrefour", url: "https://vantbefinfo.com/carrefour-les-prix-des-produits-de-premiere-necessite-augmentent-apres-les-operations-contre-les-groupes-armes/" },
       { name: "Vant Bèf Info, appel de la PNH", url: "https://vantbefinfo.com/carrefour-face-a-la-pression-policiere-la-pnh-appelle-la-population-a-evacuer-les-zones-daffrontements/" },
