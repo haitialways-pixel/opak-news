@@ -17,6 +17,371 @@ import type { Story, TopicId } from "../types";
 export const STORIES: Story[] = [
 
   {
+    id: "ntk-oea-ramdin-presidentielle-securite-mars-2026-12-09",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:50:00-05:00",
+    headline: {
+      ht: "OEA: si ensekirite a pa bese anvan mas, l ap difisil pou fè eleksyon prezidansyèl yo, dapre Albert Ramdin",
+      fr: "OEA : sans baisse de l'insécurité d'ici mars, la présidentielle sera difficile à organiser, prévient Albert Ramdin",
+    },
+    teaser: {
+      ht: "Premye tou a fikse pou 18 jiyè 2027. Sekretè jeneral OEA a di yon eleksyon bezwen omwen twa mwa preparasyon.",
+      fr: "Le premier tour est fixé au 18 juillet 2027. Le secrétaire général de l'OEA estime qu'il faut au moins trois mois de préparation.",
+    },
+    brief: {
+      ht: "Sekretè jeneral Òganizasyon Eta Ameriken yo (OEA), Albert Ramdin, di madi 8 desanm 2026 Ayiti dwe bese ensekirite a anpil anvan mas pou l ka òganize eleksyon prezidansyèl yo, dapre Vant Bèf Info. « Si, kòmansman mas, nou pa wè menas yo bese ase, l ap difisil pou òganize eleksyon », li di jounalis yo.",
+      fr: "Le secrétaire général de l'Organisation des États américains (OEA), Albert Ramdin, a déclaré mardi 8 décembre 2026 qu'Haïti doit faire nettement reculer l'insécurité d'ici mars pour pouvoir organiser la présidentielle, rapporte Vant Bèf Info. « Si, début mars, nous ne constatons pas une baisse suffisante du niveau des menaces, il sera difficile d'organiser des élections », a-t-il dit aux journalistes.",
+    },
+    body: {
+      ht: "Otorite elektoral yo fikse premye tou a pou 18 jiyè 2027 ak dezyèm tou a pou 4 oktòb. Dapre Albert Ramdin, dat mas la enpòtan paske yon eleksyon prezidansyèl mande omwen twa mwa preparasyon. OEA jwe yon wòl kle nan òganizasyon eleksyon sa yo.\n\nAyiti pa vote pou yon prezidan depi 2016. Dènye prezidan an, Jovenel Moïse, te asasinen an 2021, e pòs la rete vid depi lè sa a.\n\nSekretè jeneral la salye kontribisyon sòlda salvadoryen yo. Li jwenn Fòs pou kraze gang yo (FRG) amelyore anpil nan dènye mwa yo, men li regrèt li pa kominike byen sou rezilta l. Pou Opak News, kesyon an rete rezilta konkrè sou teren an, katye pa katye, avan mas.",
+      fr: "Les autorités électorales ont fixé le premier tour au 18 juillet 2027 et le second au 4 octobre. Selon Albert Ramdin, l'échéance de mars compte parce qu'une présidentielle exige au moins trois mois de préparation. L'OEA joue un rôle clé dans l'organisation de ces scrutins.\n\nHaïti n'a pas élu de président depuis 2016. Le dernier chef de l'État, Jovenel Moïse, a été assassiné en 2021, et le poste est resté vacant depuis.\n\nLe secrétaire général a salué la contribution des militaires salvadoriens. Il a estimé que la Force de répression des gangs (FRG) s'est nettement améliorée ces derniers mois, tout en regrettant qu'elle communique mal sur ses résultats. Pour Opak News, la vraie mesure reste les résultats concrets sur le terrain, quartier par quartier, d'ici mars.",
+    },
+    sources: ["Vant Bèf Info","El Nacional"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-loea-conditionne-la-presidentielle-a-une-baisse-de-linsecurite-dici-mars/" },
+    ],
+  },
+
+  {
+    id: "qh-onlcc-decret-haute-cour-justice-abrogation-2026-12-09",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:46:00-05:00",
+    headline: {
+      ht: "Koripsyon: ONLCC mande pou yo abwoje dekrè sou Lakou siperyè jistis la, li di l pwoteje gwo chèf Leta",
+      fr: "Corruption : l'ONLCC réclame l'abrogation du décret sur la Haute Cour de justice, qu'il accuse de protéger les dirigeants",
+    },
+    teaser: {
+      ht: "Pou obsèvatwa a, dekrè 5 desanm 2025 la bloke pouswit kont ansyen ak aktyèl responsab Leta yo.",
+      fr: "Pour l'observatoire, le décret du 5 décembre 2025 entrave les poursuites contre les responsables de l'État, anciens et actuels.",
+    },
+    brief: {
+      ht: "Obsèvatwa nasyonal pou lite kont koripsyon (ONLCC) mande madi 8 desanm 2026 pou yo abwoje dekrè 5 desanm 2025 ki òganize Lakou siperyè jistis la (Haute Cour de justice), dapre Rezo Nòdwès. Pou ONLCC, tèks la limite pouswit kont gwo fonksyonè yo sispèk nan koripsyon ak krim finansye. Deklarasyon an soti pou Jounen entènasyonal lit kont koripsyon, 9 desanm.",
+      fr: "L'Observatoire national de lutte contre la corruption (ONLCC) a réclamé mardi 8 décembre 2026 l'abrogation du décret du 5 décembre 2025 relatif à la Haute Cour de justice, rapporte Rezo Nòdwès. Selon l'ONLCC, ce texte freine les poursuites contre les hauts fonctionnaires soupçonnés de corruption et de crimes financiers. La déclaration a été publiée à l'occasion de la Journée internationale de lutte contre la corruption, le 9 décembre.",
+    },
+    body: {
+      ht: "ONLCC di dekrè a kreye yon jiridiksyon espesyal ki gen kondisyon trè sevè pou yo ka sezi l, sa ki ta ka bay ansyen ak aktyèl dirijan yo yon pwoteksyon jidisyè. Li di tou ULCC, UCREF ak pòl jidisyè espesyalize yo pèdi pouvwa yo an favè yon pwosedi ki bezwen yon Palman ki pa egziste kounye a. Dapre obsèvatwa a, tèks la ale kont angajman Ayiti nan Konvansyon Nasyonzini ak Konvansyon entèameriken kont koripsyon.\n\n« Ou pa ka selebre lit kont koripsyon pandan w ap legalize otopwoteksyon dirijan Leta yo », deklarasyon an di. Se direktè egzekitif ONLCC a, Ricardo Fleuridor, ki siyen l. Gouvènman an poko reyaji.",
+      fr: "L'ONLCC estime que le décret crée une juridiction spécialisée aux conditions de saisine très restrictives, ce qui pourrait offrir de fait une protection judiciaire aux dirigeants, anciens et actuels. Il déplore aussi que l'ULCC, l'UCREF et les pôles judiciaires spécialisés soient privés de leurs prérogatives au profit d'une procédure qui passe par un Parlement aujourd'hui inexistant. Selon l'observatoire, le texte contredit les engagements d'Haïti au titre des conventions des Nations unies et interaméricaine contre la corruption.\n\n« On ne peut pas célébrer la lutte anticorruption tout en légalisant l'autoprotection des dirigeants de l'État », affirme la déclaration, signée par le directeur exécutif de l'ONLCC, Ricardo Fleuridor. Le gouvernement n'avait pas réagi au moment de publier.",
+    },
+    sources: ["Rezo Nòdwès","ONLCC"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/haiti-corruption-lonlcc-denonce-un-decret-qui-selon-lui-protege-les-hauts-fonctionnaires-des-poursuites/" },
+    ],
+  },
+
+  {
+    id: "qh-rnddh-6038-detention-preventive-certification-2026-12-09",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:44:00-05:00",
+    headline: {
+      ht: "Jistis: 6 038 moun ap tann jijman, 5 sèlman nan 192 rapò koripsyon rive devan jij, dapre RNDDH",
+      fr: "Justice : 6 038 personnes attendent d'être jugées et 5 rapports de corruption sur 192 ont abouti, selon le RNDDH",
+    },
+    teaser: {
+      ht: "Rapò a akize minis Jistis la, Patrick Pélissier, li fè manèv pou bloke sètifikasyon majistra yo.",
+      fr: "Le rapport accuse le ministre de la Justice, Patrick Pélissier, de manœuvres pour bloquer la certification des magistrats.",
+    },
+    brief: {
+      ht: "Rezo nasyonal pou defans dwa moun (RNDDH) pibliye yon bilan sou ane jidisyè 2024-2025 ak 2025-2026, dapre Rezo Nòdwès. 28 oktòb 2026, 6 038 moun t ap tann jijman, kont 5 969 an novanm 2025. Ant 2005 ak 2025, 192 rapò sou koripsyon ak lajan sal te voye bay lajistis, men 5 sèlman rive nan yon desizyon.",
+      fr: "Le Réseau national de défense des droits humains (RNDDH) a publié un bilan des années judiciaires 2024-2025 et 2025-2026, rapporte Rezo Nòdwès. Au 28 octobre 2026, 6 038 personnes attendaient d'être jugées, contre 5 969 en novembre 2025. Entre 2005 et 2025, 192 rapports de corruption et de blanchiment ont été transmis à la justice, mais seulement 5 ont abouti à une décision.",
+    },
+    body: {
+      ht: "Dapre RNDDH, ensekirite a paralize plizyè tribinal de pè ak tribinal premye enstans. Sou 5 nouvo jiridiksyon yo te kreye an 2023-2024, 2 sèlman, Ouanament ak Limbe, ap fonksyone. Asiz kriminèl yo jije 1 010 moun: 677 kondane, 333 libere, men sa pa fè detansyon preventif la bese.\n\nPandan peryòd la, 120 majistra te nonmen oswa renouvle, 119 te sètifye e 17 pa t sètifye paske yo manke entegrite, toujou dapre rapò a. RNDDH akize minis Jistis la, Patrick Pélissier, li fè manèv pou bloke pwosesis sètifikasyon an, e li mande pou yo pibliye rezilta yo. Li di tou depi dekrè sou Lakou siperyè jistis la, yo mete sele sou tout dosye koripsyon ki konsène gwo fonksyonè yo. Ministè a poko reponn akizasyon sa yo.",
+      fr: "Selon le RNDDH, l'insécurité a paralysé plusieurs tribunaux de paix et de première instance. Sur 5 juridictions créées en 2023-2024, seules 2, Ouanaminthe et Limbé, fonctionnent. Les assises criminelles ont jugé 1 010 personnes, dont 677 condamnées et 333 libérées, sans faire reculer la détention préventive.\n\nSur la période, 120 magistrats ont été nommés ou renouvelés, 119 certifiés et 17 non certifiés pour défaut d'intégrité, indique le rapport. Le RNDDH accuse le ministre de la Justice, Patrick Pélissier, de manœuvres pour bloquer la certification et demande la publication des résultats. Il affirme aussi que, depuis le décret sur la Haute Cour de justice, des scellés ont été apposés sur tous les dossiers de corruption visant de hauts fonctionnaires. Le ministère n'avait pas répondu à ces accusations au moment de publier.",
+    },
+    sources: ["Rezo Nòdwès","RNDDH"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/le-rnddh-denonce-la-paralysie-de-la-justice-la-corruption-et-laggravation-de-la-detention-preventive-prolongee/" },
+    ],
+  },
+
+  {
+    id: "qh-kokorat-san-ras-rn5-camions-chauffeurs-rancon-2026-12-09",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:42:00-05:00",
+    headline: {
+      ht: "RN5: gang Kokorat San Ras detounen de kamyon e kidnape chofè yo, yo lage yo apre yon ranson, dapre majistra Gwo Mòn",
+      fr: "RN5 : le gang Kokorat San Ras détourne deux camions et enlève leurs chauffeurs, libérés contre rançon selon le maire de Gros-Morne",
+    },
+    teaser: {
+      ht: "Atak la fèt lendi bò Lakil. Majistra a espere sitiyasyon an chanje anvan fen ane a.",
+      fr: "L'attaque a eu lieu lundi à hauteur de l'Acul. Le maire espère une amélioration avant la fin de l'année.",
+    },
+    brief: {
+      ht: "Gang Kokorat San Ras te detounen de kamyon machandiz lendi 7 desanm 2026 sou wout nasyonal 5 (RN5), bò Lakil, e li te kidnape de chofè yo, dapre majistra Gwo Mòn, Hubert Cénéac, ki te pale sou radyo ak tele Galaxie, Vant Bèf Info rapòte. Chofè yo ak kamyon yo libere apre yo ta peye yon ranson.",
+      fr: "Le gang Kokorat San Ras a détourné lundi 7 décembre 2026 deux camions de marchandises sur la route nationale 5 (RN5), à hauteur de l'Acul, et enlevé leurs deux chauffeurs, a indiqué le maire de Gros-Morne, Hubert Cénéac, sur radio et télé Galaxie, rapporte Vant Bèf Info. Chauffeurs et camions ont été relâchés après le versement présumé d'une rançon.",
+    },
+    body: {
+      ht: "Se pwopriyetè kamyon yo ki te negosye ak kidnapè yo, dapre Vant Bèf Info. Majistra a pa di konbyen lajan yo peye. Atak la rive kèk jou apre FRG te di li relouvri prèske 22 km RN5 ant Carnifice ak Bassin-Bleu. Le Quotidien 509 rapòte menm atak la.",
+      fr: "Le propriétaire des véhicules a négocié avec les ravisseurs, selon Vant Bèf Info. Le maire n'a pas précisé le montant versé. L'attaque survient quelques jours après que la FRG a dit avoir rouvert près de 22 km de la RN5 entre Carnifice et Bassin-Bleu. Le Quotidien 509 a aussi rapporté l'attaque.",
+    },
+    sources: ["Vant Bèf Info","Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/gros-morne-le-gang-kokorat-san-ras-detourne-deux-camions-sur-la-rn5-et-enleve-leurs-chauffeurs/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/atibonit-gang-kokorat-san-ras-kidnape-de-chofe-kamyon-ueh-ak-inivesite-laval-siyen-yon-ako-patenarya-anviwonman-30-inisyativ-sitwayen-jwenn-finansman/" },
+    ],
+  },
+
+  {
+    id: "qh-arcahaie-rage-trois-deces-maire-2026-12-09",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:40:00-05:00",
+    headline: {
+      ht: "Lakayè: majistra a di raj touye twa moun, li mande Ministè Sante a entèvni vit",
+      fr: "Arcahaie : trois décès attribués à la rage, le maire demande une intervention urgente du ministère de la Santé",
+    },
+    teaser: {
+      ht: "Majistra a voye yon lèt bay MSPP 7 desanm. Lasante poko konfime ka yo.",
+      fr: "Le maire a écrit au MSPP le 7 décembre. Les autorités sanitaires n'ont pas encore confirmé les cas.",
+    },
+    brief: {
+      ht: "Majistra entèrimè Lakayè, Wilner René, di twa moun mouri nan kominn nan apre ka yo sispèk se raj, dapre Vant Bèf Info. Li voye yon lèt bay Ministè Sante piblik (MSPP) 7 desanm 2026 pou mande yon entèvansyon ijan, ansanm ak Ministè Agrikilti.",
+      fr: "Le maire intérimaire de l'Arcahaie, Wilner René, fait état de trois décès dans la commune après des cas suspects de rage, rapporte Vant Bèf Info. Il a adressé le 7 décembre 2026 une lettre au ministère de la Santé publique (MSPP) pour demander une intervention urgente, avec le ministère de l'Agriculture.",
+    },
+    body: {
+      ht: "MSPP poko konfime ka yo ni kòz lanmò yo. Raj se yon maladi viris ki pase nan mòde oswa grafouyen yon bèt ki enfekte. Lè sentòm yo parèt, li prèske toujou mòtèl, men yon swen rapid apre yon mòde ka anpeche maladi a. Moun yo ankouraje pou yo evite bèt yo sispèk, pou yo vaksinen chen ak chat yo, e pou yo kouri lopital si yon bèt mòde yo.\n\nMajistra a mande tou Travay piblik (MTPTC) netwaye gwo wout kominn nan pou elèv yo ka retounen lekòl anvan janvye 2027.",
+      fr: "Le MSPP n'a pas encore confirmé les cas ni la cause des décès. La rage est une maladie virale transmise par la morsure ou la griffure d'un animal infecté. Presque toujours mortelle une fois les symptômes apparus, elle peut être évitée par une prise en charge rapide après l'exposition. Les habitants sont invités à éviter les animaux suspects, à faire vacciner chiens et chats et à consulter sans attendre en cas de morsure.\n\nLe maire demande aussi aux Travaux publics (MTPTC) de dégager les principaux axes de la commune pour permettre aux élèves de reprendre l'école d'ici janvier 2027.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/alerte-sanitaire-a-arcahaie-la-rage-suscite-de-vives-inquietudes-apres-3-deces-signales/" },
+    ],
+  },
+
+  {
+    id: "qh-oloffson-richard-morse-retour-decombres-2026-12-09",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:38:00-05:00",
+    headline: {
+      ht: "Otèl Oloffson: Richard Morse retounen pou premye fwa depi gang yo te detwi l, li pa gen plan pou rebati l",
+      fr: "Hôtel Oloffson : Richard Morse revient pour la première fois depuis sa destruction par les gangs, sans plan de reconstruction",
+    },
+    teaser: {
+      ht: "« Mwen vle kòmanse netwaye », li di. Otèl la pa t gen asirans depi plizyè ane.",
+      fr: "« Je veux commencer à nettoyer », a-t-il dit. L'hôtel n'était plus assuré depuis des années.",
+    },
+    brief: {
+      ht: "Richard Morse, ki te jere Grand Hôtel Oloffson nan Pakò, te retounen madi 8 desanm 2026 sou plas otèl gang yo te detwi ane pase a, premye fwa depi atak la, dapre AP. « Fò n wè sa n pral fè », li di jounalis yo pami dekonm yo.",
+      fr: "Richard Morse, gérant du Grand Hôtel Oloffson à Pacot, est revenu mardi 8 décembre 2026 sur le site de l'hôtel détruit par des gangs l'an dernier, une première depuis l'attaque, rapporte l'AP. « Nous devons trouver quoi faire », a-t-il dit aux journalistes au milieu des décombres.",
+    },
+    body: {
+      ht: "Li di li vle kòmanse netwaye, men li pa gen okenn plan pou rekonstwi kounye a. Li te sispann asirans bilding lan depi plizyè ane paske li te twò chè. Otèl la, ki te yon ansyen rezidans prezidansyèl, te reziste kou d Eta, diktati ak tranblemanntè 2010. Li te fèmen an 2022 lè gang yo t ap pran plis teritwa, e Morse te konfime atak la an jiyè 2025. Fòs lòd yo rive pouse gang yo soti nan kèk zòn tankou Pakò.\n\n« Se pa Oloffson sèlman. Se Bèlè, se Latibonit, se Gonayiv », Morse di. « Kisa nou pral fè pou tout kote sa yo? » Se la a li fonde gwoup RAM, apre prèske 30 an nan otèl la.",
+      fr: "Il dit vouloir commencer à déblayer, mais n'a aucun plan de reconstruction pour l'instant. Il avait cessé d'assurer le bâtiment il y a des années, faute de moyens. L'hôtel, ancienne résidence présidentielle, avait survécu aux coups d'État, aux dictatures et au séisme de 2010. Il a fermé en 2022 sous la poussée des gangs, et Morse a confirmé l'attaque en juillet 2025. Les forces de l'ordre ont depuis repoussé les gangs de certains quartiers, dont Pacot.\n\n« Ce n'est pas seulement l'Oloffson. C'est Bel-Air, c'est l'Artibonite, c'est les Gonaïves », a dit Morse. « Qu'allons-nous faire de tous ces endroits ? » C'est à l'Oloffson qu'il a fondé le groupe RAM, après près de 30 ans sur place.",
+    },
+    sources: ["AP"],
+    sourceLinks: [
+      { name: "AP", url: "https://apnews.com/article/haiti-oloffson-richard-morse-ram-hotel-79f26b8c78bd50b6eaa95a7634695a0b" },
+    ],
+  },
+
+  {
+    id: "qh-rizzuto-oea-salue-operations-salvadoriennes-2026-12-09",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:36:00-05:00",
+    headline: {
+      ht: "Anbasadè ameriken nan OEA a fè lwanj operasyon salvadoryen yo an Ayiti, men li pa bay okenn bilan",
+      fr: "L'ambassadeur américain à l'OEA salue les opérations salvadoriennes en Haïti, sans bilan chiffré",
+    },
+    teaser: {
+      ht: "Leandro Rizzuto di operasyon yo bay rezilta. Li pa anonse okenn nouvo finansman.",
+      fr: "Leandro Rizzuto affirme que les opérations donnent des résultats. Il n'annonce aucun nouveau financement.",
+    },
+    brief: {
+      ht: "Anbasadè Etazini nan OEA a, Leandro Rizzuto, remèsye prezidan Nayib Bukele pou operasyon kont gang yo an Ayiti, nan yon entèvyou NTN24 difize lendi 7 desanm 2026, dapre Juno7 ak Vant Bèf Info. « Li fè yon travay estrawòdinè », li di. Li di operasyon yo bay rezilta e popilasyon an kontan.",
+      fr: "L'ambassadeur des États-Unis auprès de l'OEA, Leandro Rizzuto, a remercié le président Nayib Bukele pour les opérations antigangs en Haïti, dans un entretien diffusé lundi 7 décembre 2026 par NTN24, rapportent Juno7 et Vant Bèf Info. « Il a fait un travail formidable », a-t-il déclaré, affirmant que les opérations donnent des résultats et que la population réagit favorablement.",
+    },
+    body: {
+      ht: "Rizzuto pale tou sou kolaborasyon Salvadò ak FRG e ak Premye minis la. Men deklarasyon an pa vini ak okenn bilan endepandan, okenn chif sou zòn ki libere, ni okenn anons finansman oswa deplwaman ameriken, Juno7 note. Pou Opak News, se rezilta sou teren an ki pou jije operasyon yo: èske moun retounen lakay yo, èske wout yo louvri, e èske chèf gang yo ap rive devan jij pou di ki moun ki te ba yo zam.",
+      fr: "Rizzuto a aussi évoqué la collaboration du Salvador avec la FRG et la coordination avec le Premier ministre. Sa déclaration ne s'appuie toutefois sur aucun bilan indépendant ni chiffre sur les zones reprises, et n'annonce ni financement ni déploiement américain, note Juno7. Pour Opak News, ces opérations se jugeront aux résultats : les habitants rentrent-ils chez eux, les routes rouvrent-elles, et les chefs de gangs arrêtés seront-ils jugés au point de dire qui les a armés ?",
+    },
+    sources: ["Juno7","Vant Bèf Info","NTN24"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/leandro-rizzuto-operations-salvadoriennes-haiti/" },
+    ],
+  },
+
+  {
+    id: "qh-jacmel-deux-femmes-arretees-gangs-carrefour-2026-12-09",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:34:00-05:00",
+    headline: {
+      ht: "Jakmèl: PNH arete de fanm li sispèk gen lyen ak gang Kafou ak Mariani",
+      fr: "Jacmel : la PNH arrête deux femmes soupçonnées de liens avec des gangs de Carrefour et Mariani",
+    },
+    teaser: {
+      ht: "Nathanaëlle Prenard, 19 an, ak Ludia Prenard, 23 an, nan komisarya Jakmèl.",
+      fr: "Nathanaëlle Prenard, 19 ans, et Ludia Prenard, 23 ans, ont été conduites au commissariat de Jacmel.",
+    },
+    brief: {
+      ht: "Polis nasyonal (PNH) arete de fanm lendi 7 desanm 2026 Jakmèl, nan Sidès, dapre Direksyon kominikasyon polis la (DICOP), Vant Bèf Info ak Rezo Nòdwès rapòte. Nathanaëlle Prenard, 19 an, ak Ludia Prenard, 23 an, ta gen lyen ak gwoup kriminèl k ap opere Kafou ak Mariani.",
+      fr: "La Police nationale (PNH) a arrêté lundi 7 décembre 2026 deux femmes à Jacmel, dans le Sud-Est, selon sa Direction de la communication (DICOP), rapportent Vant Bèf Info et Rezo Nòdwès. Nathanaëlle Prenard, 19 ans, et Ludia Prenard, 23 ans, seraient liées à des groupes criminels actifs à Carrefour et à Mariani.",
+    },
+    body: {
+      ht: "SDPJ ak UDMO Sidès te patisipe nan operasyon an. De sispèk yo nan komisarya Jakmèl pou swit jidisyè. Polis la pa di ki prèv li genyen ni ki wòl yo ta jwe nan gang yo. Yo prezime inosan jiskaske yon tribinal deside.",
+      fr: "L'opération a été menée avec le SDPJ et l'UDMO du Sud-Est. Les deux suspectes ont été conduites au commissariat de Jacmel pour les suites judiciaires. La police n'a précisé ni les éléments retenus contre elles ni leur rôle présumé. Elles sont présumées innocentes jusqu'à décision d'un tribunal.",
+    },
+    sources: ["Vant Bèf Info","Rezo Nòdwès","PNH"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/sud-est-deux-femmes-arretees-a-jacmel-pour-leur-presumee-affiliation-a-des-gangs-armes/" },
+    ],
+  },
+
+  {
+    id: "qh-route-cayes-torbeck-report-juin-2027-2026-12-09",
+    tier: "quick-hit",
+    topic: "governance",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:32:00-05:00",
+    headline: {
+      ht: "Wout Okay-Tòbèk: minis Travay piblik la ranvwaye fen travay yo pou jen 2027",
+      fr: "Route Cayes-Torbeck : le ministre des Travaux publics repousse la fin des travaux à juin 2027",
+    },
+    teaser: {
+      ht: "Chantye 10,58 km lan te kòmanse an me 2026 pou 10 a 12 mwa travay.",
+      fr: "Le chantier de 10,58 km, lancé en mai 2026, devait durer dix à douze mois.",
+    },
+    brief: {
+      ht: "Minis Travay piblik (MTPTC), Joseph Almathe Pierre Louis, di travay reyabilitasyon wout Okay-Tòbèk la ap fini an me oswa jen 2027, petèt yon mwa pita si gen pwoblèm, dapre Le Nouvelliste. Li te fè anons lan vandredi 4 desanm 2026 Okay.",
+      fr: "Le ministre des Travaux publics (MTPTC), Joseph Almathe Pierre Louis, prévoit l'achèvement de la réhabilitation de la route Cayes-Torbeck en mai ou juin 2027, avec une possible prolongation d'un mois en cas d'imprévus, rapporte Le Nouvelliste. Il l'a annoncé vendredi 4 décembre 2026 aux Cayes.",
+    },
+    body: {
+      ht: "Labank mondyal finanse chantye a nan pwojè RUTAP. Lè yo te lanse l 16 me 2026, yo te anonse 10 a 12 mwa travay. Wout la sèvi moun ki prale Tòbèk, Chantal, Sen Jan disid, Pòsali, Koto ak lòt kominn nan Sid. Minis la pa bay rezon reta a an detay.",
+      fr: "Le chantier est financé par la Banque mondiale dans le cadre du projet RUTAP. À son lancement, le 16 mai 2026, une durée de dix à douze mois avait été annoncée. L'axe dessert Torbeck, Chantal, Saint-Jean-du-Sud, Port-Salut, Coteaux et d'autres communes du Sud. Le ministre n'a pas détaillé les causes du retard.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274663/route-cayes-torbeck-le-ministre-des-travaux-publics-reporte-lachevement-des-travaux-a-juin-2027" },
+    ],
+  },
+
+  {
+    id: "qh-gsci-haiti-183e-competitivite-durable-2026-12-09",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:30:00-05:00",
+    headline: {
+      ht: "Ayiti 183yèm sou 193 peyi nan endis konpetitivite dirab 2026, dènye nan Karayib la",
+      fr: "Haïti 183e sur 193 pays à l'indice de compétitivité durable 2026, dernière de la Caraïbe",
+    },
+    teaser: {
+      ht: "Peyi a pèdi yon plas. Li 190yèm pou kapital natirèl e 186yèm pou gouvènans.",
+      fr: "Le pays perd une place. Il est 190e pour le capital naturel et 186e pour la gouvernance.",
+    },
+    brief: {
+      ht: "Ayiti okipe 183yèm plas sou 193 peyi nan Global Sustainable Competitiveness Index (GSCI) 2026, gwoup SolAbility pibliye madi, dapre Rezo Nòdwès. Li te 182yèm an 2025. Nan Karayib la, li dènye sou 13 peyi.",
+      fr: "Haïti se classe 183e sur 193 pays au Global Sustainable Competitiveness Index (GSCI) 2026, publié mardi par le groupe SolAbility, rapporte Rezo Nòdwès. Le pays était 182e en 2025. Dans la Caraïbe, il est dernier sur 13.",
+    },
+    body: {
+      ht: "Pi bon rezilta Ayiti se nan efikasite resous (50yèm). Men li 190yèm pou kapital natirèl, 186yèm pou gouvènans, 173yèm pou kapital sosyal, 170yèm pou kapital entèlektyèl e 167yèm pou dirabilite ekonomik. Depi 2022, peyi a rete ant 181yèm ak 184yèm plas.",
+      fr: "Haïti obtient son meilleur rang en efficacité des ressources (50e). Il est en revanche 190e pour le capital naturel, 186e pour la gouvernance, 173e pour le capital social, 170e pour le capital intellectuel et 167e pour la durabilité économique. Depuis 2022, le pays oscille entre la 181e et la 184e place.",
+    },
+    sources: ["Rezo Nòdwès","SolAbility"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/haiti-se-classe-183e-sur-193-pays-dans-lindice-mondial-de-competitivite-durable-2026/" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-94-2026-12-09",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:28:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan monte a 130,94 goud pou 1 dola mèkredi a",
+      fr: "BRH : le taux de référence remonte à 130,94 gourdes pour 1 dollar mercredi",
+    },
+    teaser: {
+      ht: "Li te 130,85 goud madi. To mwayen akizisyon an desann a 131,79 goud.",
+      fr: "Il était à 130,85 gourdes mardi. Le taux moyen d'acquisition recule à 131,79 gourdes.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) afiche mèkredi 9 desanm 2026 yon to referans 130,9377 goud pou 1 dola ameriken, yon ogmantasyon 0,07 % pa rapò ak jou anvan an, dapre sit BRH a. To mwayen akizisyon (TMA) a desann 0,02 % a 131,7869 goud.",
+      fr: "La Banque de la République d'Haïti (BRH) affichait mercredi 9 décembre 2026 un taux de référence de 130,9377 gourdes pour 1 dollar américain, en hausse de 0,07 % sur la veille, selon son site. Le taux moyen d'acquisition (TMA) a reculé de 0,02 %, à 131,7869 gourdes.",
+    },
+    body: {
+      ht: "Tranzaksyon bankè yo rive 27,1 milyon dola, kont yon mwayèn 21 milyon dola pa semèn. Sou yon ane, to referans lan monte 0,20 %, dapre BRH.",
+      fr: "Les transactions bancaires ont atteint 27,1 millions de dollars, pour une moyenne hebdomadaire de 21 millions. Sur un an, le taux de référence progresse de 0,20 %, selon la BRH.",
+    },
+    sources: ["BRH"],
+    sourceLinks: [
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+    ],
+  },
+
+  {
+    id: "qh-louino-volcy-ambassadeur-portugal-2026-12-09",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:26:00-05:00",
+    headline: {
+      ht: "Louino Volcy nonmen anbasadè Ayiti ki pa rezidan nan Pòtigal, pa arete san Sena",
+      fr: "Louino Volcy nommé ambassadeur non résident d'Haïti au Portugal, par arrêté et sans Sénat",
+    },
+    teaser: {
+      ht: "Li rete anbasadè an Frans. Konsèy minis la envoke ijans.",
+      fr: "Il reste ambassadeur en France. Le Conseil des ministres invoque l'urgence.",
+    },
+    brief: {
+      ht: "Gouvènman an nonmen Louino Volcy anbasadè ekstraòdinè e plenipotansyè ki pa rezidan nan Pòtigal, nan yon arete Konsèy minis la adopte 17 novanm 2026 e Le Moniteur pibliye 30 novanm, dapre Vant Bèf Info. Li kenbe pòs li kòm anbasadè an Frans.",
+      fr: "Le gouvernement a nommé Louino Volcy ambassadeur extraordinaire et plénipotentiaire non résident au Portugal, par un arrêté adopté en Conseil des ministres le 17 novembre 2026 et publié au Moniteur le 30 novembre, rapporte Vant Bèf Info. Il conserve son poste d'ambassadeur en France.",
+    },
+    body: {
+      ht: "Tèks la di Sena a pa fonksyone, kidonk Konsèy minis la itilize ijans pou nonmen l pa arete, sou rezèv yon apwobasyon pita. Premye minis Alix Didier Fils-Aimé ak minis Afè etranjè a, Raina Forbin, pami lòt, siyen arete a.",
+      fr: "Le texte relève que le Sénat est inopérant ; le Conseil des ministres a donc invoqué l'urgence pour procéder par arrêté, sous réserve d'une approbation ultérieure. L'arrêté porte notamment les signatures du Premier ministre Alix Didier Fils-Aimé et de la ministre des Affaires étrangères, Raina Forbin.",
+    },
+    sources: ["Vant Bèf Info","Le Moniteur"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/diplomatie-louino-volcy-nomme-ambassadeur-non-resident-dhaiti-au-portugal/" },
+    ],
+  },
+
+  {
+    id: "qh-cothiere-aristide-school-board-miami-dade-2026-12-09",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-09",
+    publishedTime: "2026-12-09T08:24:00-05:00",
+    headline: {
+      ht: "Dyaspora: Linda Cothière-Aristide fè sèman nan konsèy lekòl Miami-Dade, yon premye pou yon Ayisyen-Ameriken",
+      fr: "Diaspora : Linda Cothière-Aristide prête serment au conseil scolaire de Miami-Dade, une première haïtiano-américaine",
+    },
+    teaser: {
+      ht: "De lòt Ayisyen-Ameriken antre nan konsèy lekòl Broward ak Palm Beach.",
+      fr: "Deux autres Haïtiano-Américaines siègent désormais aux conseils scolaires de Broward et de Palm Beach.",
+    },
+    brief: {
+      ht: "Linda Cothière-Aristide selebre eleksyon l nan konsèy lekòl Konte Miami-Dade, distri 1, nan yon seremoni sèman lendi 7 desanm 2026 nan Miami Gardens, dapre The Haitian Times. Plizyè santèn moun te la.",
+      fr: "Linda Cothière-Aristide a célébré son élection au conseil scolaire du comté de Miami-Dade, district 1, lors d'une prestation de serment symbolique lundi 7 décembre 2026 à Miami Gardens, rapporte The Haitian Times. Plusieurs centaines de personnes étaient présentes.",
+    },
+    body: {
+      ht: "Cynthia Alcéus Dominique ak Christina Romélus te la tou. Yo te genyen eleksyon 3 novanm yo e se premye Ayisyen-Ameriken ki chita nan konsèy lekòl Broward ak Palm Beach. « Mwen te di w m ap yon vwa, e m ap yon vwa », Cothière-Aristide di.",
+      fr: "Cynthia Alcéus Dominique et Christina Romélus étaient aussi présentes. Élues le 3 novembre, elles sont les premières Haïtiano-Américaines à siéger aux conseils scolaires de Broward et de Palm Beach. « Je vous avais dit que je serais une voix, et je serai une voix », a lancé Linda Cothière-Aristide.",
+    },
+    sources: ["The Haitian Times"],
+    sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/12/08/south-florida-celebrates-linda-cothiere-aristides-historic-school-board-seat-photos/" },
+    ],
+  },
+
+  {
     id: "opinion-carrefour-salvador-vectus-contrats-2026-12-07",
     tier: "need-to-know",
     topic: "security",
@@ -485,26 +850,28 @@ export const STORIES: Story[] = [
     id: "qh-dumond-guillaume-sam-arrete-cap-haitien-trafic-armes-2026-12-07",
     tier: "quick-hit",
     topic: "security",
+    isFollowUp: true,
     publishedAt: "2026-12-07",
-    publishedTime: "2026-12-07T08:46:00-05:00",
+    publishedTime: "2026-12-09T08:48:00-05:00",
     headline: {
-      ht: "Okap: PNH arete Dumond Guillaume Sam, yo sispèk li nan yon rezo trafik zam, FBI ak ATF te nan operasyon an",
-      fr: "Cap-Haïtien : la PNH arrête Dumond Guillaume Sam, soupçonné de trafic d'armes, avec l'appui du FBI et de l'ATF",
+      ht: "SWIVI: Dumont Guillaume Sam, ke Ayiti remèt Etazini, parèt devan yon tribinal federal an Florid",
+      fr: "SUIVI : remis aux États-Unis, Dumont Guillaume Sam a comparu devant un tribunal fédéral en Floride",
     },
     teaser: {
-      ht: "Yo transfere l nan DCPJ. Lapolis di li fè omwen 15 arestasyon nan plizyè depatman ant 1e ak 6 desanm.",
-      fr: "Il a été transféré à la DCPJ. La police dit avoir procédé à au moins 15 arrestations dans plusieurs départements du 1er au 6 décembre.",
+      ht: "Li riske jiska 40 an prizon pou twa akizasyon trafik zam. Prezantasyon fòmèl li fikse pou jedi.",
+      fr: "Il risque jusqu'à 40 ans de prison pour trois chefs de trafic d'armes. Sa mise en accusation formelle est prévue jeudi.",
     },
     brief: {
-      ht: "Polis nasyonal d Ayiti (PNH) arete Dumond Guillaume Sam vandredi 4 desanm 2026 nan Ri 10, Okap, paske yo sispèk li patisipe nan yon rezo trafik ilegal zam ak minisyon, Rezo Nòdwès rapòte. Envestigatè Nò yo te travay ak TCIU e ak ajans federal ameriken FBI, HSI ak ATF, ki t ap chèche l tou, dapre lapolis.",
-      fr: "La Police nationale d'Haïti (PNH) a arrêté Dumond Guillaume Sam le vendredi 4 décembre 2026 à la Rue 10, au Cap-Haïtien, pour son implication présumée dans un réseau de trafic illégal d'armes et de munitions, rapporte Rezo Nòdwès. Les enquêteurs du Nord ont travaillé avec la TCIU et les agences fédérales américaines FBI, HSI et ATF, qui le recherchaient aussi, selon la police.",
+      ht: "Dumont Guillaume Sam, yo rele « Diamond », te parèt madi 8 desanm 2026 devan yon jij federal nan Konte Broward, an Florid, yon jou apre otorite ayisyen yo te remèt li bay Etazini, dapre Miami Herald. Yo akize l pou trafik zam ant Sid Florid ak Ayiti, e li riske jiska 40 an prizon. Polis la te arete l 4 desanm nan Okap.",
+      fr: "Dumont Guillaume Sam, dit « Diamond », a comparu mardi 8 décembre 2026 devant une juge fédérale dans le comté de Broward, en Floride, au lendemain de sa remise aux États-Unis par les autorités haïtiennes, rapporte le Miami Herald. Il est accusé de trafic d'armes entre le sud de la Floride et Haïti et encourt jusqu'à 40 ans de prison. La police l'avait arrêté le 4 décembre au Cap-Haïtien.",
     },
     body: {
-      ht: "Apre arestasyon an, yo voye l Pòtoprens, nan Direksyon santral polis jidisyè (DCPJ), pou yo tande l. Arestasyon sa a fè pati omwen 15 arestasyon PNH anonse ant 1e ak 6 desanm nan Nò, Sid, Sidès ak Atibonit, Le Quotidien 509 di. Pami yo: Richard Duval, BLTS prezante kòm yon trafikan dwòg, ak 3551600 goud ak 12 kilo mariwana; nèf moun nan Ti Bwa, Sen Mak; Evens Delva nan Aken, Aken, ki ta fè tankou l fou pou kache idantite l; ak yon chofè taxi-moto nan Chapantye ak 45,75 kilo mariwana. Tout moun sa yo prezime inosan jiskaske yon tribinal deside.",
-      fr: "Après son arrestation, il a été conduit à Port-au-Prince, à la Direction centrale de la police judiciaire (DCPJ), pour y être entendu. Ce coup de filet s'inscrit parmi au moins 15 arrestations annoncées par la PNH du 1er au 6 décembre dans le Nord, le Sud, le Sud-Est et l'Artibonite, d'après Le Quotidien 509. Parmi elles figurent Richard Duval, présenté par le BLTS comme un trafiquant de drogue, arrêté avec 3551600 gourdes et 12 kilos de marijuana ; neuf personnes à Ti Bwa, à Saint-Marc ; Evens Delva à Aken, dans la commune d'Aquin, qui se serait fait passer pour une personne souffrant de troubles mentaux ; et un chauffeur de taxi-moto interpellé à Chapantye avec 45,75 kilos de marijuana. Toutes ces personnes sont présumées innocentes jusqu'à décision de justice.",
+      ht: "SWIVI, 9 desanm: Yon gran jiri federal te enkilpe l depi 1e septanm nan Distri Sid Florid, sou twa akizasyon grav ki gen rapò ak trafik zam depi septanm 2022 e ak yon tantativ pou voye zam ak minisyon soti Sid Florid pou Ayiti, dapre Miami Herald. Akt akizasyon an, yo louvri madi, di li ta eseye resevwa yon zam vè jiyè 2026 e ekspòte l an Ayiti. Dosye a gen lyen ak ka Malherbe Fucien, ki te plede koupab pou yon Glock 17 li te achte pou lòt moun an 2024. Polis ayisyen kwè li ta konekte ak lòt chajman zam, tankou yon sezi plis pase de douzèn zam nan pò Okap an 2025, men pwokirè federal yo poko di sa piblikman. Li di tribinal la frè l ap pran yon avoka pou li. Prezantasyon fòmèl li fikse pou jedi 10 desanm a 11è nan Fort Lauderdale. Ayisyen ak Ameriken pa di anyen sou ki moun zam sa yo te dwe rive jwenn an Ayiti.\n\nApre arestasyon an, yo voye l Pòtoprens, nan Direksyon santral polis jidisyè (DCPJ), pou yo tande l. Arestasyon sa a fè pati omwen 15 arestasyon PNH anonse ant 1e ak 6 desanm nan Nò, Sid, Sidès ak Atibonit, Le Quotidien 509 di. Pami yo: Richard Duval, BLTS prezante kòm yon trafikan dwòg, ak 3551600 goud ak 12 kilo mariwana; nèf moun nan Ti Bwa, Sen Mak; Evens Delva nan Aken, Aken, ki ta fè tankou l fou pou kache idantite l; ak yon chofè taxi-moto nan Chapantye ak 45,75 kilo mariwana. Tout moun sa yo prezime inosan jiskaske yon tribinal deside.",
+      fr: "SUIVI, 9 décembre : un grand jury fédéral l'avait inculpé le 1er septembre dans le district sud de la Floride, sur trois chefs liés à un trafic d'armes remontant à septembre 2022 et à une tentative récente d'expédier des armes et des munitions du sud de la Floride vers Haïti, selon le Miami Herald. L'acte d'accusation, rendu public mardi, affirme qu'il aurait tenté de recevoir une arme vers juillet 2026 pour l'exporter vers Haïti. Le dossier est lié à celui de Malherbe Fucien, qui a plaidé coupable d'avoir acheté en 2024 un Glock 17 pour le compte d'un tiers. La police haïtienne le soupçonne d'être lié à d'autres envois, dont une saisie de plus de deux douzaines d'armes au port du Cap-Haïtien en 2025, mais les procureurs fédéraux n'ont publiquement établi que le lien avec l'affaire Fucien. Il a dit à la cour que son frère lui trouverait un avocat. Sa mise en accusation formelle est prévue jeudi 10 décembre à 11 h à Fort Lauderdale. Ni Port-au-Prince ni Washington n'ont dit à qui ces armes étaient destinées en Haïti.\n\nAprès son arrestation, il a été conduit à Port-au-Prince, à la Direction centrale de la police judiciaire (DCPJ), pour y être entendu. Ce coup de filet s'inscrit parmi au moins 15 arrestations annoncées par la PNH du 1er au 6 décembre dans le Nord, le Sud, le Sud-Est et l'Artibonite, d'après Le Quotidien 509. Parmi elles figurent Richard Duval, présenté par le BLTS comme un trafiquant de drogue, arrêté avec 3551600 gourdes et 12 kilos de marijuana ; neuf personnes à Ti Bwa, à Saint-Marc ; Evens Delva à Aken, dans la commune d'Aquin, qui se serait fait passer pour une personne souffrant de troubles mentaux ; et un chauffeur de taxi-moto interpellé à Chapantye avec 45,75 kilos de marijuana. Toutes ces personnes sont présumées innocentes jusqu'à décision de justice.",
     },
-    sources: ["PNH","Rezo Nòdwès","Le Quotidien 509"],
+    sources: ["PNH", "Rezo Nòdwès", "Le Quotidien 509", "Miami Herald"],
     sourceLinks: [
+      { name: "Miami Herald", url: "https://www.miamiherald.com/news/nation-world/world/americas/haiti/article318454304.html" },
       { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/dumond-guillaume-sam-arrete-au-cap-haitien-pour-trafic-illegal-darmes/" },
       { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-au-moins-15-arrestations-annoncees-par-la-pnh-du-1er-au-6-decembre/" },
     ],
