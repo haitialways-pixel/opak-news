@@ -57,6 +57,264 @@ export const STORIES: Story[] = [
   },
 
   {
+    id: "qh-bukele-carrefour-boucliers-humains-drones-2026-12-11",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:50:00-05:00",
+    headline: {
+      ht: "Kafou: Bukele akize gang yo sèvi ak sivil kòm plak pwotèj, li montre atak dwòn",
+      fr: "Carrefour : Bukele accuse les gangs d'utiliser des civils comme boucliers humains et montre des frappes de drones",
+    },
+    teaser: {
+      ht: "Prezidan salvadoryen an anonse « nouvo teknik ». Pèsonn poko verifye akizasyon li yo poukont yo.",
+      fr: "Le président salvadorien annonce de « nouvelles techniques ». Ses accusations n'ont pas été vérifiées de façon indépendante.",
+    },
+    brief: {
+      ht: "Jedi 10 desanm 2026, nan yon mesaj sou X, prezidan Salvadò a, Nayib Bukele, akize gang Kafou yo kòmsi yo fè espre sèvi ak sivil kòm plak pwotèj pou bloke operasyon fòs sekirite yo, dapre Juno7 ak Vant Bèf Info. « Sa oblije nou aji ak plis presizyon toujou », li ekri, epi li anonse plizyè nouvo teknik.",
+      fr: "Le président salvadorien Nayib Bukele a accusé jeudi 10 décembre 2026, dans un message publié sur X, les gangs de Carrefour d'utiliser délibérément des civils comme boucliers humains pour freiner les opérations des forces de sécurité, rapportent Juno7 et Vant Bèf Info. « Cela nous oblige à agir avec la plus grande précision », a-t-il écrit, en annonçant plusieurs nouvelles techniques.",
+    },
+    body: {
+      ht: "Avèk mesaj la, li pibliye yon videyo sou dwòn siveyans ak dwòn atak ki, dapre li, pèmèt yo repere, swiv epi frape moun ame yo, HaitiLibre rapòte. Otorite salvadoryen yo dekri yon metòd an twa etap: premye jou, yo repere moun yo pa lè; dezyèm jou, yo swiv deplasman yo ak kote yo rasanble; twazyèm jou, yo frape sib la. Yo pa di ki kalite dwòn y ap itilize. Bukele voye yon avètisman an kreyòl tou bay gang yo: « Ou ka kouri men ou pa ka kache ».\n\nSou teren an, kèk deplase rakonte laprès moun ame te bat yo oswa mande yo lajan pou kite yo pase, e gen lòt ki di yo bloke nan katye yo. Jan Juno7 fè remake l, temwayaj sa yo poukont yo pa ase pou pwouve tout sa prezidan salvadoryen an di. Menm jou a, Fòs pou kraze gang yo (FRG) salye kat teknisyen avyasyon salvadoryen ki disparèt depi anbiskad 18 oktòb la nan Santo, Kwadèbouke, dapre ajans EFE. Pèsonn poko konnen kote yo ye.",
+      fr: "Dans une vidéo jointe à son message, il a présenté des drones de surveillance et d'attaque qui permettent, selon lui, de repérer, de suivre puis de frapper des hommes armés, rapporte HaitiLibre. Les autorités salvadoriennes ont décrit une méthode en trois temps : repérage aérien le premier jour, suivi des déplacements et des points de rassemblement le deuxième, frappe de précision le troisième. Le type d'appareil utilisé n'a pas été précisé. Bukele a aussi lancé en créole un avertissement aux gangs : « Ou ka kouri men ou pa ka kache ».\n\nSur le terrain, des déplacés ont raconté avoir été frappés ou rançonnés par des hommes armés pour pouvoir partir, et d'autres disent être empêchés de quitter leur quartier. Comme l'a relevé Juno7, ces témoignages ne suffisent pas, à eux seuls, à établir l'ensemble des faits avancés par le président salvadorien. Le même jour, la Force de répression des gangs (FRG) a rendu hommage aux quatre aérotechniciens salvadoriens portés disparus depuis l'embuscade du 18 octobre à Santo, dans la commune de Croix-des-Bouquets, a rapporté l'agence EFE. On ignore toujours où ils se trouvent.",
+    },
+    sources: ["Juno7", "HaitiLibre", "Vant Bèf Info", "EFE"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/bukele-carrefour-boucliers-humains-techniques/" },
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49089-haiti-flash-le-salvador-utilise-des-drones-d-attaque-pour-reperer-suivre-et-frapper-des-terroristes-avec-precision-video.html" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-bukele-accuse-les-gangs-de-carrefour-dutiliser-des-civils-comme-boucliers-humains/" },
+      { name: "EFE via Swissinfo", url: "https://www.swissinfo.ch/spa/fuerza-antipandillas-de-hait%c3%ad-recuerda-a-los-cuatro-militares-salvadore%c3%b1os-desaparecidos/92524744" },
+    ],
+  },
+
+  {
+    id: "qh-cepel-candidats-demission-premier-ministre-transition-2026-12-11",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:44:00-05:00",
+    headline: {
+      ht: "Prezidansyèl: kandida nan CEPEL mande Premye minis la demisyone epi pwopoze yon lòt tranzisyon",
+      fr: "Présidentielle : des candidats de la CEPEL exigent la démission du Premier ministre et proposent une nouvelle transition",
+    },
+    teaser: {
+      ht: "Yo mande retou yon egzekitif ak de tèt ak yon gouvènman teknokrat 12 manm pi plis.",
+      fr: "Ils réclament le retour d'un exécutif bicéphale et un gouvernement technocratique de 12 membres au plus.",
+    },
+    brief: {
+      ht: "Plizyè kandida pou prezidans siyen yon rezolisyon ansanm ki mande Premye minis Alix Didier Fils-Aimé ak gouvènman li an demisyone touswit, dapre Le Quotidien 509. Tèks la, ki gen dat 11 desanm 2026, soti nan Konsètasyon kandida pou prezidans pou eleksyon lib e kredib (CEPEL), e li pwopoze yon nouvo fòmil tranzisyon.",
+      fr: "Plusieurs candidats à la présidence ont signé une résolution commune qui exige la démission immédiate du Premier ministre Alix Didier Fils-Aimé et de son gouvernement, rapporte Le Quotidien 509. Le texte, daté du 11 décembre 2026 et adopté dans le cadre de la Concertation des candidats à la présidence pour des élections libres et crédibles (CEPEL), propose aussi une nouvelle formule de transition.",
+    },
+    body: {
+      ht: "Siyatè yo mande pou yo retounen ak yon egzekitif ak de tèt, pou Konsèy elektoral pwovizwa (CEP) a jwenn tout pouvwa li yo ankò, ak yon ankèt endepandan sou fason yo te modifye pwojè dekrè elektoral 24 avril 2026 la ak sou jan yo te nonmen direktè jeneral CEP a. Yo pwopoze yon gouvènman teknokrat, apolitik, ki pa depase 12 manm, pou retabli sekirite epi prepare eleksyon kredib. Yo mande tou yon odit entènasyonal endepandan, ankèt sou masak yo, tankou masak Kenscoff la, yon komisyon nasyonal laverite ak yon mekanis entènasyonal kont enpinite ki sanble ak CICIG nan Gwatemala.\n\nPami siyatè yo, jounal la site Clarens Renois, Deus Deronneth, Savannah Savary, Marc Arthur Drouillard, Lumane Delille, René Saint-Fort, Durocher Moïse ak Walsonn Sanon. Rezolisyon an dwe rive nan men CEP a, gouvènman an ak misyon diplomatik yo. Li tonbe yon jou apre dat limit 10 desanm pou depoze dosye prezidansyèl ak lejislatif yo. Tablo CEP a gen 33 moun ki enskri pou prezidans, e kalandriye elektoral la prevwa lis pwovizwa kandida yo pou 15 desanm.",
+      fr: "Les signataires demandent le retour à un exécutif bicéphale, le rétablissement des pleines prérogatives du Conseil électoral provisoire (CEP) et une enquête indépendante sur la modification du projet de décret électoral du 24 avril 2026 et sur les conditions de nomination du directeur général du CEP. Ils proposent un gouvernement technocratique et apolitique de 12 membres au plus, chargé de rétablir la sécurité et de préparer des élections crédibles. Ils réclament aussi un audit international indépendant, des enquêtes sur les massacres, dont celui de Kenscoff, une commission nationale de vérité et un mécanisme international contre l'impunité inspiré de la CICIG du Guatemala.\n\nParmi les signataires, le journal cite Clarens Renois, Deus Deronneth, Savannah Savary, Marc Arthur Drouillard, Lumane Delille, René Saint-Fort, Durocher Moïse et Walsonn Sanon. La résolution doit être transmise au CEP, au gouvernement et aux missions diplomatiques. Elle arrive au lendemain de la clôture, le 10 décembre, du dépôt des dossiers pour la présidentielle et les législatives. Le tableau du CEP compte 33 inscrits à la présidence, et le calendrier électoral prévoit la liste provisoire des candidats pour le 15 décembre.",
+    },
+    sources: ["Le Quotidien 509", "CEP", "Radio Télé Caramel"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-des-candidats-a-la-presidence-reclament-la-demission-du-premier-ministre-et-proposent-une-nouvelle-transition/" },
+      { name: "CEP, tableau des inscriptions", url: "https://tableau.cephaiti.ht/" },
+      { name: "Radio Télé Caramel, calendrier", url: "https://caramelhaiti.com/elections-cep-reporte-10-decembre-depot-dossiers/" },
+    ],
+  },
+
+  {
+    id: "qh-douze-pays-sanctions-ue-quatre-gangs-2026-12-11",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:42:00-05:00",
+    headline: {
+      ht: "Douz peyi aliyen sou sanksyon Inyon ewopeyen an kont kat gang ayisyen",
+      fr: "Douze pays s'alignent sur les sanctions de l'UE contre quatre gangs haïtiens",
+    },
+    teaser: {
+      ht: "Ladan yo gen Nòvèj, Islann, Latiki ak Ikrèn.",
+      fr: "Parmi eux figurent la Norvège, l'Islande, la Turquie et l'Ukraine.",
+    },
+    brief: {
+      ht: "Douz peyi deside aliyen yo sou sanksyon Inyon ewopeyen (IE) te pran 16 novanm 2026 kont kat gwoup kriminèl ayisyen ki responsab gwo vyolasyon dwa moun, sitou sou timoun, dapre Le Nouvelliste. Gwo reprezantan IE pou afè etranjè ak politik sekirite a fè anons lan jedi 10 desanm, nan non Inyon an.",
+      fr: "Douze pays ont décidé de s'aligner sur les sanctions adoptées le 16 novembre 2026 par l'Union européenne (UE) contre quatre groupes criminels haïtiens responsables de graves violations des droits humains, notamment contre des enfants, rapporte Le Nouvelliste. L'annonce a été faite jeudi 10 décembre dans une déclaration du haut représentant de l'UE pour les affaires étrangères et la politique de sécurité, au nom de l'Union.",
+    },
+    body: {
+      ht: "Peyi sa yo se Albani, Ameni, Bosni-Èzègovin, Islann, Lichtenstayn, Moldavi, Montenegwo, Masedwàn di Nò, Nòvèj, Sèbi, Latiki ak Ikrèn.",
+      fr: "Il s'agit de l'Albanie, de l'Arménie, de la Bosnie-Herzégovine, de l'Islande, du Liechtenstein, de la Moldavie, du Monténégro, de la Macédoine du Nord, de la Norvège, de la Serbie, de la Turquie et de l'Ukraine.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274824/twelve-countries-align-with-eu-sanctions-against-four-haitian-gangs" },
+    ],
+  },
+
+  {
+    id: "qh-poles-judiciaires-specialises-bluff-2026-12-11",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:40:00-05:00",
+    headline: {
+      ht: "Pòl jidisyè espesyalize yo: yon « blòf » pou kounye a, dapre yon aktè ki site nan Le Nouvelliste",
+      fr: "Pôles judiciaires spécialisés : un « bluff » pour l'instant, selon un acteur du dispositif cité par Le Nouvelliste",
+    },
+    teaser: {
+      ht: "Lokal ki pa bon, prim ki pa peye, pa gen machin blende: sèt mwa apre enstalasyon yo, pòl yo poko mache.",
+      fr: "Locaux inadaptés, primes impayées, pas de véhicules blindés : sept mois après leur installation, les pôles peinent à démarrer.",
+    },
+    brief: {
+      ht: "Anviwon sèt mwa apre pi gwo otorite jidisyè ak egzekitif yo te enstale yo, de pòl jidisyè espesyalize yo, ki gen pou trete krim an mas, vyolans seksyèl ak krim finansye konplike, poko rive fonksyone, dapre Le Nouvelliste. Yon moun ki travay nan pòl yo, jounal la pa nonmen l, pale de yon vrè « blòf ».",
+      fr: "Environ sept mois après leur installation par les plus hautes autorités judiciaires et exécutives, les deux pôles judiciaires spécialisés, chargés des crimes de masse, des violences sexuelles et des crimes financiers complexes, peinent à devenir opérationnels, rapporte Le Nouvelliste. Une personne impliquée dans leur fonctionnement, que le journal ne nomme pas, parle d'un véritable « bluff ».",
+    },
+    body: {
+      ht: "« Pòl jidisyè yo egziste sou papye, men okenn angajman pa respekte », sous la di jounal la. Li site lokal ki pa adapte, alokasyon ki pa peye, mank machin blende ak sekirite ki pa ase pou majistra yo. Batiman yo bay pòl yo pa ta gen enstalasyon jij yo bezwen pou travay, dapre li. « Yo kreye etikèt pòl yo pou konsomasyon », li di. Se yon sèl sous ki fè akizasyon sa yo, e jounal la pa site okenn reyaksyon ofisyèl.",
+      fr: "« Les pôles judiciaires existent sur papier, mais aucun engagement n'a été respecté », a confié cette source au quotidien. Elle cite des locaux inadaptés, des indemnités non versées, l'absence de véhicules blindés et une sécurité insuffisante pour les magistrats. Le bâtiment attribué aux pôles n'aurait pas les installations nécessaires au travail des juges, selon elle. « Le label des pôles a été créé pour la consommation », dit-elle. Ces critiques viennent d'une seule source, et le journal ne cite aucune réaction officielle.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274821/specialized-judicial-poles-a-big-bluff-for-now" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-84-2026-12-11",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:38:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan desann a 130,84 goud pou 1 dola vandredi a",
+      fr: "BRH : le taux de référence recule à 130,84 gourdes pour 1 dollar vendredi",
+    },
+    teaser: {
+      ht: "Li te 130,86 goud jedi. To mwayen akizisyon an monte a 131,85 goud.",
+      fr: "Il était à 130,86 gourdes jeudi. Le taux moyen d'acquisition monte à 131,85 gourdes.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) afiche vandredi 11 desanm 2026 yon to referans 130,8386 goud pou 1 dola ameriken, yon bès 0,02 % pa rapò ak jou anvan an, dapre sit BRH a. To mwayen akizisyon (TMA) a monte 0,13 % a 131,8517 goud.",
+      fr: "La Banque de la République d'Haïti (BRH) affiche vendredi 11 décembre 2026 un taux de référence de 130,8386 gourdes pour 1 dollar américain, en baisse de 0,02 % sur la veille, selon son site. Le taux moyen d'acquisition (TMA) progresse de 0,13 %, à 131,8517 gourdes.",
+    },
+    body: {
+      ht: "Tranzaksyon bankè yo rive 12,8 milyon dola nan acha ak 13,7 milyon nan vant, kont yon mwayèn anviwon 18 milyon pa semèn. Sou yon semèn, to referans lan desann 0,05 %; sou yon ane, li monte 0,13 %, dapre BRH.",
+      fr: "Les transactions bancaires ont atteint 12,8 millions de dollars à l'achat et 13,7 millions à la vente, pour une moyenne hebdomadaire d'environ 18 millions. Sur une semaine, le taux de référence recule de 0,05 % ; sur un an, il progresse de 0,13 %, selon la BRH.",
+    },
+    sources: ["BRH"],
+    sourceLinks: [
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+    ],
+  },
+
+  {
+    id: "qh-cap-haitien-scanner-mobile-onudc-aeroport-2026-12-11",
+    tier: "quick-hit",
+    topic: "tech",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:36:00-05:00",
+    headline: {
+      ht: "Okap: ONUDC mete yon eskanè mobil an sèvis nan ayewopò a pou detekte zam ak machandiz ilegal",
+      fr: "Cap-Haïtien : l'ONUDC met en service un scanner mobile à l'aéroport pour détecter armes et marchandises illicites",
+    },
+    teaser: {
+      ht: "Jiska kounye a, kontwòl bagaj yo te fèt ak men sèlman, dapre Le Quotidien 509.",
+      fr: "Jusqu'ici, le contrôle des bagages se faisait uniquement à la main, selon Le Quotidien 509.",
+    },
+    brief: {
+      ht: "Biwo Nasyonzini kont dwòg ak krim (ONUDC) anonse yon eskanè mobil kounye a fonksyone nan ayewopò entènasyonal Okap, pou detekte zam afe ak machandiz ilegal nan bagaj yo, dapre Rezo Nòdwès ak Le Quotidien 509. ONUDC prezante l kòm yon fason pou ranfòse kapasite enstitisyon ayisyen yo kont trafik ak menas sou sekirite fwontyè yo.",
+      fr: "L'Office des Nations unies contre la drogue et le crime (ONUDC) a annoncé qu'un scanner mobile est désormais opérationnel à l'aéroport international de Cap-Haïtien pour détecter les armes à feu et les marchandises illicites dans les bagages, rapportent Rezo Nòdwès et Le Quotidien 509. L'ONUDC présente l'équipement comme un moyen de renforcer les capacités des institutions haïtiennes contre les trafics et les menaces à la sécurité des frontières.",
+    },
+    body: {
+      ht: "Le Quotidien 509 raple ayewopò a pa t janm gen eskanè, e ajan yo te konn fouye sa yo kapab sèlman. Jounal la di zouti sa a se yon pwogrè, men li fè konnen yon aparèy modèn poukont li pa garanti kontwòl yo ap efikas si pa gen sipèvizyon, transparans ak responsablite pou ajan yo.",
+      fr: "Le Quotidien 509 rappelle que l'aéroport n'avait jamais disposé de scanner et que les agents fouillaient ce qu'ils pouvaient. Le journal salue un progrès matériel, mais estime qu'un équipement moderne ne garantit pas, à lui seul, l'efficacité des contrôles sans supervision, transparence et responsabilité des agents.",
+    },
+    sources: ["Rezo Nòdwès", "Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/cap-haitien-un-scanner-mobile-operationnel-a-laeroport-pour-detecter-les-armes-a-feu-et-les-marchandises-illicites-video/" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/le-scanner-mobile-de-lonudc-arrive-enfin-au-cap-haitien-une-technologique-a-lepreuve-de-la-bonne-volonte-humaine/" },
+    ],
+  },
+
+  {
+    id: "qh-grenadieres-ghana-barrage-mondial-2027-2026-12-11",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:34:00-05:00",
+    headline: {
+      ht: "Koup di mond fanm 2027: Grenadyè yo ap jwe kont Gana pou yon tikè pou Brezil",
+      fr: "Mondial féminin 2027 : les Grenadières affronteront le Ghana pour un billet pour le Brésil",
+    },
+    teaser: {
+      ht: "Baraj entèkontinantal la ap jwe nan fenèt 23 fevriye rive 6 mas la.",
+      fr: "Le barrage intercontinental se jouera pendant la fenêtre du 23 février au 6 mars.",
+    },
+    brief: {
+      ht: "Ayiti ap rankontre Gana nan yon match eliminasyon dirèk pou yon plas nan Koup di mond fanm FIFA 2027 nan Brezil. Tiraj ofisyèl baraj yo te fèt jedi 10 desanm, dapre The Haitian Times. Sis peyi ap goumen pou twa dènye plas yo.",
+      fr: "Haïti affrontera le Ghana en match à élimination directe pour une place à la Coupe du monde féminine de la FIFA 2027 au Brésil. Le tirage officiel des barrages a eu lieu jeudi 10 décembre, rapporte The Haitian Times. Six pays se disputent les trois dernières places.",
+    },
+    body: {
+      ht: "Grenadyè yo te kalifye pou faz final sa a apre yo te kraze Panama 6-0, ak twa gòl Brittany Raphino. Yo ka konte tou sou eksperyans 2023, lè yo te bat Senegal ak Chili nan baraj pou premye kalifikasyon Ayiti nan yon Koup di mond fanm. Gana, ki rele Black Queens, te elimine Kòt Divwa 2-1 an out, epi li genyen twa match nan premye faz baraj yo mwa sa a, ak 12 gòl.",
+      fr: "Les Grenadières ont gagné leur place dans cette phase finale en écrasant le Panama 6-0, avec un triplé de Brittany Raphino. Elles peuvent aussi compter sur l'expérience de 2023, quand elles ont battu le Sénégal et le Chili en barrage pour la première qualification d'Haïti à une Coupe du monde féminine. Le Ghana, surnommé les Black Queens, a éliminé la Côte d'Ivoire 2-1 en août, puis a remporté ses trois matchs de la première phase des barrages ce mois-ci, avec 12 buts marqués.",
+    },
+    sources: ["The Haitian Times"],
+    sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/12/10/haiti-drawn-against-ghana-in-last-challenge-for-womens-world-cup-berth/" },
+    ],
+  },
+
+  {
+    id: "qh-kettly-mars-prix-public-guadeloupe-maryse-conde-2026-12-11",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:32:00-05:00",
+    headline: {
+      ht: "Kilti: Kettly Mars genyen Pri piblik Gwadloup Maryse Condé",
+      fr: "Culture : Kettly Mars remporte le Prix du public Guadeloupe Maryse Condé",
+    },
+    teaser: {
+      ht: "Woman li an rakonte lavi yon galeris nan yon Pòtoprens anba ensekirite.",
+      fr: "Son roman suit une galeriste dans un Port-au-Prince meurtri par l'insécurité.",
+    },
+    brief: {
+      ht: "Ekriven ayisyen Kettly Mars genyen Pri piblik Gwadloup Maryse Condé 2026 la pou woman li « Je ne te trouverai pas deux fois dans ce même corps », ki te soti an janvye 2026 nan Mémoire d'encrier, dapre Le Quotidien 509. Li resevwa pri a nan Festival Écritures des Amériques, ki te fèt 23 rive 28 novanm an Gwadloup.",
+      fr: "L'écrivaine haïtienne Kettly Mars a remporté le Prix du public Guadeloupe Maryse Condé 2026 pour son roman « Je ne te trouverai pas deux fois dans ce même corps », paru en janvier 2026 chez Mémoire d'encrier, rapporte Le Quotidien 509. La distinction lui a été remise dans le cadre du Festival Écritures des Amériques, tenu du 23 au 28 novembre en Guadeloupe.",
+    },
+    body: {
+      ht: "Woman li an te devan « Portrait huaco » ekriven peruvyen Gabriela Wiener ak « Le Creuset des sorciers » ekriven fransè Paul Greveillac. Liv la swiv Zi, yon galeris ak manman jimo k ap eseye kenbe ekilib li nan yon kapital anba vyolans gang, e li poze kesyon pati oswa rete. Pri a, ki te kreye an 2025, se yon jiri 12 lektè ki chwazi l pami twa finalis Prix des Amériques insulaires.",
+      fr: "Son roman s'est imposé face à « Portrait huaco » de la Péruvienne Gabriela Wiener et au « Creuset des sorciers » du Français Paul Greveillac. Le livre suit Zi, galeriste et mère de jumeaux qui tente de garder son équilibre dans une capitale minée par les gangs, et pose le dilemme de partir ou de rester. Créé en 2025, le prix est attribué par un jury de 12 lecteurs parmi les trois finalistes du Prix des Amériques insulaires.",
+    },
+    sources: ["Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/kettly-mars-remporte-le-prix-du-public-guadeloupe-maryse-conde/" },
+    ],
+  },
+
+  {
+    id: "qh-diaspora-jfk-terminal-6-rachelle-antoine-2026-12-11",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-11",
+    publishedTime: "2026-12-11T08:30:00-05:00",
+    headline: {
+      ht: "Dyaspora: nan Nouyòk, Ayisyen-Ameriken ap travay sou gwo chantye Tèminal 6 JFK la",
+      fr: "Diaspora : à New York, des Haïtiano-Américains participent au chantier du Terminal 6 de JFK",
+    },
+    teaser: {
+      ht: "Rachelle Antoine, ki te rive soti Ayiti nan menm ayewopò sa a an 2006, ap dirije relasyon ak kominote yo.",
+      fr: "Rachelle Antoine, arrivée d'Haïti par ce même aéroport en 2006, codirige les relations avec les riverains.",
+    },
+    brief: {
+      ht: "Ayisyen-Ameriken fè pati pwofesyonèl k ap travay sou renovasyon ayewopò entènasyonal John F. Kennedy (JFK) nan Nouyòk, nan kominikasyon ak kominote yo, jeni ak enspeksyon chantye, dapre The Haitian Times. Premye faz Tèminal 6 la, yon pwojè 4,2 milya dola nan yon transfòmasyon 19 milya, louvri 1e desanm, e premye pasaje yo pase 3 desanm.",
+      fr: "Des Haïtiano-Américains font partie des professionnels qui travaillent à la transformation de l'aéroport international John F. Kennedy (JFK) de New York, dans les relations avec les riverains, l'ingénierie et l'inspection des travaux, rapporte The Haitian Times. La première phase du Terminal 6, un projet de 4,2 milliards de dollars dans une transformation de 19 milliards, a été inaugurée le 1er décembre, et les premiers passagers y sont passés le 3 décembre.",
+    },
+    body: {
+      ht: "Rachelle Antoine, 31 an, se ko-responsab afè ekstèn ak relasyon ak kominote nan pwogram nan. Li te rive Ozetazini 14 desanm 2006, nan premye vòl avyon li, e li te antre nan menm ayewopò li ap ede transfòme jodi a. « Desanm sa a se yon moman ki touche m anpil », li di jounal la.",
+      fr: "Rachelle Antoine, 31 ans, est co-responsable des affaires extérieures et des relations communautaires du programme. Elle est arrivée aux États-Unis le 14 décembre 2006, lors de son premier vol, en entrant par l'aéroport qu'elle aide aujourd'hui à transformer. « Ce mois de décembre est un moment très émouvant pour moi », a-t-elle confié au journal.",
+    },
+    sources: ["The Haitian Times"],
+    sourceLinks: [
+      { name: "The Haitian Times", url: "https://haitiantimes.com/2026/12/10/haitian-americans-help-reshape-jfks-terminal-6-restoration/" },
+    ],
+  },
+
+  {
     id: "qh-wharf-jeremie-wa-mikano-renvoi-tribunal-criminel-2026-12-10",
     tier: "quick-hit",
     topic: "justice",
@@ -88,26 +346,29 @@ export const STORIES: Story[] = [
     id: "qh-sri-lanka-244-derniers-frg-1132-2026-12-10",
     tier: "quick-hit",
     topic: "security",
+    isFollowUp: true,
     publishedAt: "2026-12-10",
-    publishedTime: "2026-12-10T08:46:00-05:00",
+    publishedTime: "2026-12-11T08:46:00-05:00",
     headline: {
-      ht: "FRG: Sri Lanka voye 244 dènye manm li yo, kontenjan 1 132 moun nan konplè",
-      fr: "FRG : le Sri Lanka envoie ses 244 derniers membres et complète un contingent de 1 132 hommes",
+      ht: "SWIVI: plizyè santèn ranfò soti Bangladèch ak Sri Lanka rive Pòtoprens pou FRG a",
+      fr: "SUIVI : des centaines de renforts du Bangladesh et du Sri Lanka arrivés à Port-au-Prince pour la FRG",
     },
     teaser: {
-      ht: "Gwoup la gen 101 militè ak 140 polisye fòs espesyal, dapre Ministè Defans ayisyen an.",
-      fr: "Le groupe compte 101 militaires et 140 policiers des forces spéciales, selon le ministère haïtien de la Défense.",
+      ht: "UNSOH di li òganize transpò yo rive nan baz yo, ansanm ak FRG ak FAd'H.",
+      fr: "L'UNSOH dit avoir organisé leur transport jusqu'à leur base avec la FRG et les FAd'H.",
     },
     brief: {
-      ht: "Yon dènye kontenjan 244 Srilankè pran avyon mèkredi 9 desanm 2026 pou Ayiti. Avèk li, Sri Lanka fin deplwaye 1 132 moun, ladan yo 900 militè, li te pwomèt Fòs pou kraze gang yo (FRG), dapre HaitiLibre ak Rezo Nòdwès.",
-      fr: "Un dernier contingent de 244 Sri-Lankais s'est envolé mercredi 9 décembre 2026 pour Haïti. Avec lui, le Sri Lanka achève le déploiement des 1 132 hommes, dont 900 militaires, promis à la Force de répression des gangs (FRG), rapportent HaitiLibre et Rezo Nòdwès.",
+      ht: "Plizyè santèn manm Fòs pou kraze gang yo (FRG) ki soti Bangladèch ak Sri Lanka rive Pòtoprens jedi 10 desanm 2026, dapre yon mesaj Biwo sipò Nasyonzini an Ayiti (UNSOH) sou X, Le Nouvelliste ak Le Quotidien 509 site. Sri Lanka te anonse depa 244 dènye manm li yo yon jou anvan, pou konplete yon kontenjan 1132 moun.",
+      fr: "Plusieurs centaines de membres de la Force de répression des gangs (FRG) venus du Bangladesh et du Sri Lanka sont arrivés jeudi 10 décembre 2026 à Port-au-Prince, a annoncé sur X le Bureau d'appui des Nations unies en Haïti (UNSOH), cité par Le Nouvelliste et Le Quotidien 509. La veille, le Sri Lanka avait annoncé le départ de ses 244 derniers membres, pour un contingent complet de 1132 hommes.",
     },
     body: {
-      ht: "Dapre Ministè Defans ayisyen an, gwoup sa a gen 101 manm lame srilankè a, de manm fòs ayeryen an, 140 manm Fòs espesyal polis la ak yon polisye nasyonal. Yo pral patisipe nan operasyon kont gang yo ansanm ak Polis nasyonal d Ayiti (PNH), sekirize zòn gang yo afekte, pwoteje gwo wout ak enfrastrikti yo, epi fasilite sikilasyon sivil yo ak èd imanitè.",
-      fr: "Selon le ministère haïtien de la Défense, ce groupe compte 101 membres de l'armée sri-lankaise, deux de l'armée de l'air, 140 membres de la Force spéciale de police et un policier de la police nationale. Ils participeront aux opérations contre les gangs avec la Police nationale d'Haïti (PNH), sécuriseront les zones touchées, protégeront les grands axes et les infrastructures, et faciliteront la circulation des civils et de l'aide humanitaire.",
+      ht: "SWIVI, 11 desanm: UNSOH, FRG a ak Fòs ame d Ayiti (FAd'H) òganize transpò yo rive nan baz yo, kote yo kòmanse entegre misyon an. Ranfò sa yo rive pandan FRG a ap enstale baz epi entansifye operasyon li nan Lwès ak Latibonit, tankou Kokorat san ras, Sart ak Taba, dapre Le Nouvelliste.\n\nDapre Ministè Defans ayisyen an, gwoup sa a gen 101 manm lame srilankè a, de manm fòs ayeryen an, 140 manm Fòs espesyal polis la ak yon polisye nasyonal. Yo pral patisipe nan operasyon kont gang yo ansanm ak Polis nasyonal d Ayiti (PNH), sekirize zòn gang yo afekte, pwoteje gwo wout ak enfrastrikti yo, epi fasilite sikilasyon sivil yo ak èd imanitè.",
+      fr: "SUIVI, 11 décembre : L'UNSOH, la FRG et les Forces armées d'Haïti (FAd'H) ont organisé leur transport jusqu'à leur base, où ils commencent leur intégration dans la mission. Ces renforts arrivent alors que la FRG installe des bases et intensifie ses opérations dans l'Ouest et l'Artibonite, notamment à Kokorat san ras, à la Sarthe et à Tabarre, rapporte Le Nouvelliste.\n\nSelon le ministère haïtien de la Défense, ce groupe compte 101 membres de l'armée sri-lankaise, deux de l'armée de l'air, 140 membres de la Force spéciale de police et un policier de la police nationale. Ils participeront aux opérations contre les gangs avec la Police nationale d'Haïti (PNH), sécuriseront les zones touchées, protégeront les grands axes et les infrastructures, et faciliteront la circulation des civils et de l'aide humanitaire.",
     },
-    sources: ["HaitiLibre", "Rezo Nòdwès", "Vant Bèf Info"],
+    sources: ["Le Nouvelliste", "Le Quotidien 509", "HaitiLibre", "Rezo Nòdwès", "Vant Bèf Info"],
     sourceLinks: [
+      { name: "Le Nouvelliste, arrivée des renforts (10 décembre 2026)", url: "https://lenouvelliste.com/en/article/274827/the-frg-reinforced-by-several-hundred-members" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/haiti-des-centaines-de-membres-en-provenance-du-bangladesh-et-du-sri-lanka-arrivent-a-port-au-prince/" },
       { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49081-haiti-securite-le-dernier-contingent-sri-lankais-en-route-pour-haiti.html" },
       { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/haiti-le-sri-lanka-acheve-le-deploiement-de-ses-244-derniers-membres-au-sein-de-la-force-de-repression-des-gangs/" },
       { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-un-nouveau-contingent-de-244-sri-lankais-prend-la-route-pour-renforcer-la-frg/" },
@@ -2307,25 +2568,28 @@ export const STORIES: Story[] = [
     topic: "security",
     isFollowUp: true,
     publishedAt: "2026-12-03",
-    publishedTime: "2026-12-10T08:50:00-05:00",
+    publishedTime: "2026-12-11T08:48:00-05:00",
     headline: {
-      ht: "SWIVI: soti Kafou rive Laboule, moun yo kontinye sove, Leta pwomèt 10 000 a 15 000 kit manje",
-      fr: "SUIVI : de Carrefour à Laboule, l'exode continue et l'État promet 10 000 à 15 000 kits alimentaires",
+      ht: "SWIVI: Kafou, plizyè milye deplase sou pò Abraham, yon armatè ofri twa bato pou evakye moun",
+      fr: "SUIVI : à Carrefour, des milliers de déplacés au port Abraham, un armateur propose trois navires pour l'évacuation",
     },
     teaser: {
-      ht: "Gen moun ki di yo mache plizyè jou anba bal. Gouvènman an prevwa resevwa deplase yo Gresye ak Leyogàn.",
-      fr: "Des habitants disent avoir marché plusieurs jours sous les tirs. Le gouvernement prévoit d'accueillir les déplacés à Gressier et à Léogâne.",
+      ht: "Gilbert Assad, Marine Express, mande Leta sekirize tèminal la. Lucien Jura pwomèt èd Gresye ak Leyogàn.",
+      fr: "Gilbert Assad, de Marine Express, demande à l'État de sécuriser le terminal. Lucien Jura promet un appui à Gressier et à Léogâne.",
     },
     brief: {
-      ht: "Plizyè santèn moun ap kite Kafou pandan fòs ayisyen ak fòs etranje yo ap entansifye ofansiv kont gang yo, dapre ajans AP. Kèk deplase di yo mache plizyè jou pou chape anba gwo tire ak atak dwòn, e yo di gang yo te bat moun epi mande lajan pou kite yo pase. Mèkredi 9 desanm 2026, gouvènman an anonse 10 000 a 15 000 kit manje ak akèy pou deplase yo Gresye ak Leyogàn, dapre Vant Bèf Info ak Juno7.",
-      fr: "Des centaines d'habitants fuient Carrefour alors que les forces haïtiennes et étrangères intensifient l'offensive contre les gangs, rapporte l'agence AP. Des déplacés ont dit avoir marché plusieurs jours pour échapper aux tirs nourris et aux attaques de drones, et affirment que des gangs frappaient des gens et leur réclamaient de l'argent pour les laisser partir. Mercredi 9 décembre 2026, le gouvernement a annoncé de 10 000 à 15 000 kits alimentaires et un accueil des déplacés à Gressier et à Léogâne, rapportent Vant Bèf Info et Juno7.",
+      ht: "Plizyè milye moun k ap kouri kite Kafou pran direksyon enstalasyon pò Abraham nan, pandan fòs lòd yo ak gang yo ap goumen, dapre Le Nouvelliste. Chèf Marine Express la, Gilbert Assad, di li gen twa bato komèsyal ki ka pran mwens pase 1000 moun, e li mande Leta sekirize alantou tèminal la pou yo ka òganize evakyasyon an san yo pa chaje bato yo twòp.",
+      fr: "Plusieurs milliers de personnes qui fuient Carrefour se sont dirigées vers les installations du port Abraham, en pleine confrontation entre forces de l'ordre et gangs, rapporte Le Nouvelliste. Le patron de Marine Express, Gilbert Assad, a dit disposer de trois navires commerciaux pouvant accueillir moins de 1000 personnes, et il demande à l'État de sécuriser le périmètre du terminal pour organiser l'évacuation sans surcharger les bateaux.",
     },
     body: {
-      ht: "SWIVI, 10 desanm: « Pa gen lopital ni anbilans k ap fonksyone. Fanm yo oblije akouche lakay yo », yon deplase di AP. Mèkredi, Le Nouvelliste rankontre nan Dezire, Laboule 12, ansyen moun Kafou ki rive an gwoup, sou moto pou sa ki gen yon ti kòb, a pye pou lòt yo, ak ti valiz ak sache plastik. Nan Ministè Enteryè a, minis Paul Antoine Bien-Aimé prezante plan èd la. Sekretè d Eta Kolektivite teritoryal yo, Sharina Lochard, di Pwoteksyon sivil ap resevwa deplase yo Gresye ak Leyogàn, fanm ansent, timoun ak granmoun an premye. Direktè FAES la, Kesner Romilus, anonse 10 000 a 15 000 kit manje ak de lòt restoran kominotè, e ONM prezante uit aks, depi anrejistreman deplase yo rive nan preparasyon retou yo.\n\nSWIVI, 8 desanm: Minis Enteryè a, Paul Antoine Bien-Aimé, direktè FAES la, Kesner Romilus, ak direktè ONM nan, Jean Négot Bonheur Delva, te nan reyinyon Primati a. Majistra yo, CASEC ak ASEC yo dwe patisipe nan distribisyon an, dapre Juno7, ki presize enfòmasyon ofisyèl yo pa bay ni dat ni kondisyon pou jwenn èd la. Nan emisyon « Face à la Presse », Lucien Jura rekonèt difikilte moun Kafou ap viv, li mande yo fè atansyon, e li di otorite yo ap veye respè dwa moun, dapre Vant Bèf Info. Li site PNH, FAd'H, Fòs pou kraze gang yo (FRG) ak sòlda salvadoryen yo, e li mande moun ki gen zam ilegal remèt yo bay CNDDR. Haitian Times rapòte gang yo ta sèvi ak kay moun kòm baz, yo bloke wout, e yo ta bat yon fanm devan pitit li 5 desanm paske l t ap sove ak papye l. Lendi maten, yon gwoup vwazen te eseye sove yon dezyèm fwa, men gang yo voye wòch sou yo toupre Matisan, e yo te oblije tounen. Gen moun ki rive sove ki pran refij Channmas. Lekòl, makèt ak biwo yo fèmen.\n\nSWIVI, 7 desanm: Yon granmoun 67 lane di Vant Bèf Info « nou bloke lakay nou ». Moun ki rive sove 5 desanm di yo te pran baton sou wout la. Nan yon rapò sou evènman yo, Lig ayisyen pou defann dwa moun (LHDDH) di mesye ame te pase lakay moun vè 10 è nan maten 4 desanm pou mande yon kòb yo rele « enpo lokatif », e yo te make « OK » sou kay moun ki peye yo, dapre temwayaj òganizasyon an ranmase. Lekòl, mache, bank ak biwo transfè te fèmen jou sa a, e pri pwodui yo monte anpil. LHDDH pale tou de anviwon uit moun ame ki ta mouri nan nwit 3 desanm ak twa kay ki te sèvi baz ki kraze, men li presize enfòmasyon sa yo poko konfime pa yon lòt sous endepandan. Lapolis kontinye mande popilasyon an evite zòn kote batay ap fèt.\n\nSWIVI, 6 desanm: Jemps Méralus di gang yo, ki ta resevwa lòd Christ-Roi Chéry, alyas « Krisla », toujou ap peze popilasyon an, men operasyon fòs sekirite yo mete panik nan mitan yo. Li mande lapolis kontinye fè presyon jiskaske Kafou libere. Pandan sa a, ajan egzekitif pwovizwa Kenscoff la, Jean-Max Duvivier, denonse lapolis pa pran okenn mezi malgre plizyè alèt sou yon bann mesye ame ki soti Kafou e ki enstale Klemanso ak Bongard. Li di tou meri a bloke depi lanmò Jean Massillon, paske pa gen okenn manm kad la ki gen otorizasyon pou retire lajan nan kont bank komin nan, dapre Le Quotidien 509.\n\nYon rapò sitiyasyon ki site sous sou teren, Rezo Nòdwès pibliye samdi, di John Gergem, yon moun Ti Lapli fè konfyans, ta pèdi yon pye nan yon atak lannwit ak dwòn eksplozif. Rapò a pale tou de yon kay Krisla ta okipe ak batay san ant gwoup Krisla, Ti Lapli ak Ezequiel, chèf Baz Pilat. Enfòmasyon sa yo poko konfime pa lapolis. Toujou dapre Rezo Nòdwès, fòs salvadoryen yo ap sekirize nouvo baz yo bò lanmè a Kafou, e machin lou ap netwaye wout yo.\n\nSWIVI, 5 desanm: Fòs ki deplwaye Gresye yo ta dwe avanse sou Mariani pou fè jonksyon an, dapre sous Le Nouvelliste la. « N ap travay san rete pou louvri wout nasyonal nimewo 2, jan Premye minis la mande l », sous la di. Li site pèsonèl salvadoryen ki deplwaye nan baz naval Gad kòt la, nan tèminal petwòl Tò a ak nan santral elektrik Kafou a. PNH di inite l yo, ak Task Force la, avanse nan Lamanten e kraze barikad ak tout peyaj ilegal sou wout Pòtoprens-Kafou a, dapre Juno7 ak HaitiLibre. Li mande moun evite zòn kote gen fiyad.\n\nKafou, pri dlo trete, gaz pwopàn, gazolin, diri, pwa, lwil, ze ak espageti monte depi vandredi maten, e kèk pwodwi kòmanse ra, Vant Bèf Info rapòte. Moun ap fè liy devan pwen vant dlo ak gaz pou fè rezèv. Jounal la site plizyè viktim bal pèdi jedi apremidi, san bilan presi, e li di gang yo ap touye, bat moun e fòse kèk rezidan fouye tranche pou bloke lapolis. Pierre Espérance, direktè RNDDH, salye operasyon yo men li mande yon plan pou konsolide zòn yo reprann yo. Garry Jean-Baptiste, kowòdonatè SPNH-17, avèti sitiyasyon an ka vin pi grav apre depa sòlda salvadoryen yo si pa gen yon vrè estrateji kontwòl teritwa, dapre Le Quotidien 509.\n\nSWIVI, 4 desanm: Dapre Bukele, operasyon an, ki fèt pa lanmè, mete ansanm PNH, Gad kòt la, sòlda salvadoryen ak Vectus Global, konpayi sekirite prive Erik Prince te fonde, AP rapòte. Jedi apremidi, fòs lòd yo lanse yon gwo operasyon nan Fontamara ak Bizoton ak plis pase dis machin blende, elikoptè ak dwòn eksplozif, dapre Vant Bèf Info. Okenn bilan ofisyèl pa pibliye. Jedi a tou, PNH ak Task Force la mete patwouy blende ant Lamanten ak Pòtay Leyogàn, e lapolis di li kraze peyaj ilegal yo sou wout sa a. Li mande moun Kafou yo evite pran wout la pou kounye a. Yon gang te kenbe yon ekip jounalis televizyon italyen TG1 pandan nwit 2 pou 3 desanm nan, anvan li lage l.\n\nPNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
-      fr: "SUIVI, 10 décembre : « Aucun hôpital, aucune ambulance ne fonctionne. Des femmes sont obligées d'accoucher à la maison », a raconté un déplacé à AP. Mercredi, Le Nouvelliste a rencontré à Désiré, Laboule 12, d'anciens habitants de Carrefour arrivés par groupes, à moto pour ceux qui avaient un peu d'argent, à pied pour les autres, avec de petites valises et des sacs en plastique. Au ministère de l'Intérieur, le ministre Paul Antoine Bien-Aimé a présenté le dispositif d'aide. La secrétaire d'État aux Collectivités territoriales, Sharina Lochard, a indiqué que la Protection civile accueillera les déplacés à Gressier et à Léogâne, en priorité les femmes enceintes, les enfants et les personnes âgées. Le directeur du FAES, Kesner Romilus, a annoncé de 10 000 à 15 000 kits alimentaires et deux restaurants communautaires de plus, et l'ONM a présenté huit axes, de l'enregistrement des déplacés à la préparation de leur retour.\n\nSUIVI, 8 décembre : le ministre de l'Intérieur, Paul Antoine Bien-Aimé, le directeur général du FAES, Kesner Romilus, et le directeur de l'ONM, Jean Négot Bonheur Delva, ont participé à la réunion de la Primature. Les maires, les CASEC et les ASEC doivent être associés à l'aide, selon Juno7, qui précise que les éléments communiqués ne donnent ni le calendrier des distributions ni les modalités d'accès. Dans l'émission « Face à la Presse », Lucien Jura a reconnu les difficultés des habitants de Carrefour, les a invités à la prudence et a assuré que les autorités veillent au respect des droits humains, rapporte Vant Bèf Info. Il a cité la PNH, les FAd'H, la Force de répression des gangs (FRG) et les militaires salvadoriens, et a appelé les détenteurs d'armes illégales à les remettre à la CNDDR. Selon The Haitian Times, les gangs utiliseraient des maisons de résidents comme bases et bloqueraient les routes ; le 5 décembre, une femme qui tentait de partir avec ses enfants et ses papiers aurait été battue devant eux. Lundi matin, un groupe de voisins a tenté de fuir pour la deuxième fois, mais des membres de gangs les ont repoussés à coups de pierres près de Martissant. Des habitants qui ont réussi à partir se sont réfugiés au Champ-de-Mars. Écoles, supermarchés et bureaux sont fermés.\n\nSUIVI, 7 décembre : « Nous sommes coincés à la maison », a confié à Vant Bèf Info un homme de 67 ans. Des personnes qui ont réussi à fuir le 5 décembre ont fait état de bastonnades sur la route. Dans un rapport sur les événements, la Ligue haïtienne de défense des droits humains (LHDDH) affirme, sur la base de témoignages, que des hommes armés ont fait du porte-à-porte vers 10 heures le 4 décembre pour réclamer une somme présentée comme un « impôt locatif », et que les maisons dont les occupants ont payé ont été marquées « OK ». Écoles, marchés, banques et bureaux de transfert sont restés fermés ce jour-là, et les prix ont fortement augmenté. La LHDDH évoque aussi environ huit hommes armés qui auraient été tués dans la nuit du 3 décembre et trois maisons servant de bases détruites, tout en précisant que ce bilan demande une corroboration indépendante. La police appelle toujours la population à éviter les zones d'affrontements.\n\nSUIVI, 6 décembre : Jemps Méralus affirme que les gangs, qui obéiraient à Christ-Roi Chéry, alias « Krisla », continuent de faire pression sur la population, même si les opérations des forces de sécurité ont semé la panique dans leurs rangs. Il demande aux forces de l'ordre de maintenir la pression jusqu'à la libération de la commune. Pendant ce temps, l'agent exécutif intérimaire de Kenscoff, Jean-Max Duvivier, a dénoncé l'absence de mesures concrètes malgré plusieurs alertes adressées à la PNH sur l'arrivée d'un nombre important d'hommes armés venus de Carrefour et installés notamment à Clémenceau et à Bongard. Il ajoute que la mairie est paralysée depuis le décès de Jean Massillon, car aucun des membres restants du cartel n'est autorisé à effectuer des retraits sur le compte de la commune, rapporte Le Quotidien 509.\n\nUn rapport de situation citant des sources de terrain, publié samedi par Rezo Nòdwès, affirme que John Gergem, présenté comme un homme de confiance de Ti Lapli, aurait perdu un pied lors d'une attaque nocturne aux drones explosifs. Le même rapport évoque la localisation d'une propriété occupée par Krisla et des dissensions sanglantes entre les groupes de Krisla, de Ti Lapli et d'Ezequiel, chef de Baz Pilat. Ces informations n'ont pas été confirmées par la police. Toujours selon Rezo Nòdwès, les forces salvadoriennes poursuivent la sécurisation de leur nouvelle base côtière à Carrefour, et des engins lourds dégagent les voies de circulation.\n\nSUIVI, 5 décembre : les forces déployées à Gressier devraient avancer sur Mariani pour faire la jonction, selon la source du Nouvelliste. « Nous travaillons sans relâche pour ouvrir la route nationale numéro 2, conformément aux instructions du Premier ministre », a-t-elle dit, en citant le personnel salvadorien déployé à la base navale de la Garde côtière, au terminal pétrolier de Thor et à la centrale électrique de Carrefour. La PNH affirme que ses unités, avec la Task Force, ont progressé à Lamentin et démantelé les barricades et tous les péages illégaux sur la route Port-au-Prince-Carrefour, selon Juno7 et HaitiLibre. Elle demande à la population d'éviter les zones d'affrontements.\n\nÀ Carrefour, les prix de l'eau traitée, du propane, de la gazoline, du riz, des pois, de l'huile, des œufs et des spaghettis ont augmenté depuis vendredi matin, et certains produits se raréfient, rapporte Vant Bèf Info. Des files se forment devant les points de vente d'eau et de propane. Le site signale plusieurs victimes de balles perdues jeudi après-midi, sans bilan précis, et affirme que les gangs tuent, battent des habitants et en forcent certains à creuser des tranchées pour freiner la police. Pierre Espérance, directeur exécutif du RNDDH, salue les opérations mais réclame une stratégie de consolidation des zones reprises. Garry Jean-Baptiste, coordonnateur du SPNH-17, prévient que la situation pourrait s'aggraver après le départ des soldats salvadoriens sans véritable stratégie de contrôle du territoire, selon Le Quotidien 509.\n\nSUIVI, 4 décembre : selon Bukele, l'opération, menée par la mer, a mobilisé la PNH, la Garde côtière, des soldats salvadoriens et Vectus Global, société de sécurité privée fondée par Erik Prince, rapporte AP. Jeudi après-midi, les forces de l'ordre ont lancé une importante opération à Fontamara et Bizoton avec plus d'une dizaine de blindés, des hélicoptères et des drones explosifs, selon Vant Bèf Info. Aucun bilan officiel n'a été publié. Le même jour, la PNH et la Task Force ont installé des patrouilles blindées entre Lamentin et Portail Léogâne, et la police dit avoir neutralisé les péages illégaux sur cet axe. Elle recommande aux habitants de Carrefour d'éviter momentanément cette route. Une équipe de la télévision italienne TG1 a été retenue par un gang dans la nuit du 2 au 3 décembre, avant d'être relâchée.\n\nLa PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
+      ht: "SWIVI, 11 desanm: Jedi, sou Magik 9, pòtpawòl gouvènman an, Lucien Jura, anonse yon sistèm sipò pou fanmi ki pran refij Gresye ak Leyogàn, ki pral òganize ak meri kominote ki resevwa yo, e ki dwe dire toutotan moun yo pa ka retounen lakay yo, dapre Le Nouvelliste. The Haitian Times dekri fanmi k ap kontinye rive Channmas ak sòlda salvadoryen ki rekòmanse patwouy mèkredi ant Pòtay Leyogàn ak Lopital inivèsite Leta d Ayiti (HUEH). Jedi, enfòmasyon sou dwòn ki t ap lage eksplozif te sikile sou rezo sosyal yo; Le Nouvelliste di li pa ka verifye yo.\n\nSWIVI, 10 desanm: « Pa gen lopital ni anbilans k ap fonksyone. Fanm yo oblije akouche lakay yo », yon deplase di AP. Mèkredi, Le Nouvelliste rankontre nan Dezire, Laboule 12, ansyen moun Kafou ki rive an gwoup, sou moto pou sa ki gen yon ti kòb, a pye pou lòt yo, ak ti valiz ak sache plastik. Nan Ministè Enteryè a, minis Paul Antoine Bien-Aimé prezante plan èd la. Sekretè d Eta Kolektivite teritoryal yo, Sharina Lochard, di Pwoteksyon sivil ap resevwa deplase yo Gresye ak Leyogàn, fanm ansent, timoun ak granmoun an premye. Direktè FAES la, Kesner Romilus, anonse 10 000 a 15 000 kit manje ak de lòt restoran kominotè, e ONM prezante uit aks, depi anrejistreman deplase yo rive nan preparasyon retou yo.\n\nSWIVI, 8 desanm: Minis Enteryè a, Paul Antoine Bien-Aimé, direktè FAES la, Kesner Romilus, ak direktè ONM nan, Jean Négot Bonheur Delva, te nan reyinyon Primati a. Majistra yo, CASEC ak ASEC yo dwe patisipe nan distribisyon an, dapre Juno7, ki presize enfòmasyon ofisyèl yo pa bay ni dat ni kondisyon pou jwenn èd la. Nan emisyon « Face à la Presse », Lucien Jura rekonèt difikilte moun Kafou ap viv, li mande yo fè atansyon, e li di otorite yo ap veye respè dwa moun, dapre Vant Bèf Info. Li site PNH, FAd'H, Fòs pou kraze gang yo (FRG) ak sòlda salvadoryen yo, e li mande moun ki gen zam ilegal remèt yo bay CNDDR. Haitian Times rapòte gang yo ta sèvi ak kay moun kòm baz, yo bloke wout, e yo ta bat yon fanm devan pitit li 5 desanm paske l t ap sove ak papye l. Lendi maten, yon gwoup vwazen te eseye sove yon dezyèm fwa, men gang yo voye wòch sou yo toupre Matisan, e yo te oblije tounen. Gen moun ki rive sove ki pran refij Channmas. Lekòl, makèt ak biwo yo fèmen.\n\nSWIVI, 7 desanm: Yon granmoun 67 lane di Vant Bèf Info « nou bloke lakay nou ». Moun ki rive sove 5 desanm di yo te pran baton sou wout la. Nan yon rapò sou evènman yo, Lig ayisyen pou defann dwa moun (LHDDH) di mesye ame te pase lakay moun vè 10 è nan maten 4 desanm pou mande yon kòb yo rele « enpo lokatif », e yo te make « OK » sou kay moun ki peye yo, dapre temwayaj òganizasyon an ranmase. Lekòl, mache, bank ak biwo transfè te fèmen jou sa a, e pri pwodui yo monte anpil. LHDDH pale tou de anviwon uit moun ame ki ta mouri nan nwit 3 desanm ak twa kay ki te sèvi baz ki kraze, men li presize enfòmasyon sa yo poko konfime pa yon lòt sous endepandan. Lapolis kontinye mande popilasyon an evite zòn kote batay ap fèt.\n\nSWIVI, 6 desanm: Jemps Méralus di gang yo, ki ta resevwa lòd Christ-Roi Chéry, alyas « Krisla », toujou ap peze popilasyon an, men operasyon fòs sekirite yo mete panik nan mitan yo. Li mande lapolis kontinye fè presyon jiskaske Kafou libere. Pandan sa a, ajan egzekitif pwovizwa Kenscoff la, Jean-Max Duvivier, denonse lapolis pa pran okenn mezi malgre plizyè alèt sou yon bann mesye ame ki soti Kafou e ki enstale Klemanso ak Bongard. Li di tou meri a bloke depi lanmò Jean Massillon, paske pa gen okenn manm kad la ki gen otorizasyon pou retire lajan nan kont bank komin nan, dapre Le Quotidien 509.\n\nYon rapò sitiyasyon ki site sous sou teren, Rezo Nòdwès pibliye samdi, di John Gergem, yon moun Ti Lapli fè konfyans, ta pèdi yon pye nan yon atak lannwit ak dwòn eksplozif. Rapò a pale tou de yon kay Krisla ta okipe ak batay san ant gwoup Krisla, Ti Lapli ak Ezequiel, chèf Baz Pilat. Enfòmasyon sa yo poko konfime pa lapolis. Toujou dapre Rezo Nòdwès, fòs salvadoryen yo ap sekirize nouvo baz yo bò lanmè a Kafou, e machin lou ap netwaye wout yo.\n\nSWIVI, 5 desanm: Fòs ki deplwaye Gresye yo ta dwe avanse sou Mariani pou fè jonksyon an, dapre sous Le Nouvelliste la. « N ap travay san rete pou louvri wout nasyonal nimewo 2, jan Premye minis la mande l », sous la di. Li site pèsonèl salvadoryen ki deplwaye nan baz naval Gad kòt la, nan tèminal petwòl Tò a ak nan santral elektrik Kafou a. PNH di inite l yo, ak Task Force la, avanse nan Lamanten e kraze barikad ak tout peyaj ilegal sou wout Pòtoprens-Kafou a, dapre Juno7 ak HaitiLibre. Li mande moun evite zòn kote gen fiyad.\n\nKafou, pri dlo trete, gaz pwopàn, gazolin, diri, pwa, lwil, ze ak espageti monte depi vandredi maten, e kèk pwodwi kòmanse ra, Vant Bèf Info rapòte. Moun ap fè liy devan pwen vant dlo ak gaz pou fè rezèv. Jounal la site plizyè viktim bal pèdi jedi apremidi, san bilan presi, e li di gang yo ap touye, bat moun e fòse kèk rezidan fouye tranche pou bloke lapolis. Pierre Espérance, direktè RNDDH, salye operasyon yo men li mande yon plan pou konsolide zòn yo reprann yo. Garry Jean-Baptiste, kowòdonatè SPNH-17, avèti sitiyasyon an ka vin pi grav apre depa sòlda salvadoryen yo si pa gen yon vrè estrateji kontwòl teritwa, dapre Le Quotidien 509.\n\nSWIVI, 4 desanm: Dapre Bukele, operasyon an, ki fèt pa lanmè, mete ansanm PNH, Gad kòt la, sòlda salvadoryen ak Vectus Global, konpayi sekirite prive Erik Prince te fonde, AP rapòte. Jedi apremidi, fòs lòd yo lanse yon gwo operasyon nan Fontamara ak Bizoton ak plis pase dis machin blende, elikoptè ak dwòn eksplozif, dapre Vant Bèf Info. Okenn bilan ofisyèl pa pibliye. Jedi a tou, PNH ak Task Force la mete patwouy blende ant Lamanten ak Pòtay Leyogàn, e lapolis di li kraze peyaj ilegal yo sou wout sa a. Li mande moun Kafou yo evite pran wout la pou kounye a. Yon gang te kenbe yon ekip jounalis televizyon italyen TG1 pandan nwit 2 pou 3 desanm nan, anvan li lage l.\n\nPNH a denonse yon atak gang yo fè kont komisarya Kafou a, yo mete dife ladan l, men li presize pa t gen okenn polisye ki t ap travay la depi plis pase twa lane. Vant Bèf Info rapòte tou dife nan sou-komisarya Saint-Charles, plizyè dizèn machin blende nan Thor, kote fòs lòd yo te pran lokal konpayi DINASA, ak lekòl, biznis ak mache ki fèmen. Le Nouvelliste di operasyon an kontinye nan aswè ak dwòn nan Savane Pistache ak omwen yon elikoptè konba. Jounal la aprann gen sispèk yo ta arete, men li pa t ka konfime enfòmasyon an.\n\nKafou pa gen ni majistra ni polis depi twa lane, e komin nan se yon pasaj sou wout nasyonal ki mennen nan Sid, dapre France 24 ak AFP. Dapre Infobae, deplwaman an ka mete presyon sou Krisla, chèf gang Fontamara a. Okenn bilan ofisyèl pa t pibliye jodi maten an.\n\nLe Quotidien 509 rapòte, dapre ansyen depite Gresye a, Antonio Véricain, ke bandi ki soti Kafou ap atake moun nan Jasmin, K-Mas ak K-Bewo. Nan Kenskòf, CASEC Nouvelle-Tourraine, Adrien Alté, di gen nèg ame ki antre nan Bongars ak Clémenceau pou chèche nouvo baz, e polis poko parèt nan zòn sa yo.",
+      fr: "SUIVI, 11 décembre : Jeudi, sur Magik 9, le porte-parole du gouvernement, Lucien Jura, a annoncé un dispositif d'appui aux familles réfugiées à Gressier et à Léogâne, à organiser avec les mairies d'accueil et à maintenir tant que les habitants ne peuvent pas rentrer chez eux, rapporte Le Nouvelliste. The Haitian Times a décrit des familles qui continuent d'arriver au Champ-de-Mars et des soldats salvadoriens qui ont repris mercredi leurs patrouilles entre Portail Léogâne et l'Hôpital de l'Université d'État d'Haïti (HUEH). Des informations sur des largages de drones ont circulé jeudi sur les réseaux sociaux ; Le Nouvelliste dit ne pas pouvoir les vérifier.\n\nSUIVI, 10 décembre : « Aucun hôpital, aucune ambulance ne fonctionne. Des femmes sont obligées d'accoucher à la maison », a raconté un déplacé à AP. Mercredi, Le Nouvelliste a rencontré à Désiré, Laboule 12, d'anciens habitants de Carrefour arrivés par groupes, à moto pour ceux qui avaient un peu d'argent, à pied pour les autres, avec de petites valises et des sacs en plastique. Au ministère de l'Intérieur, le ministre Paul Antoine Bien-Aimé a présenté le dispositif d'aide. La secrétaire d'État aux Collectivités territoriales, Sharina Lochard, a indiqué que la Protection civile accueillera les déplacés à Gressier et à Léogâne, en priorité les femmes enceintes, les enfants et les personnes âgées. Le directeur du FAES, Kesner Romilus, a annoncé de 10 000 à 15 000 kits alimentaires et deux restaurants communautaires de plus, et l'ONM a présenté huit axes, de l'enregistrement des déplacés à la préparation de leur retour.\n\nSUIVI, 8 décembre : le ministre de l'Intérieur, Paul Antoine Bien-Aimé, le directeur général du FAES, Kesner Romilus, et le directeur de l'ONM, Jean Négot Bonheur Delva, ont participé à la réunion de la Primature. Les maires, les CASEC et les ASEC doivent être associés à l'aide, selon Juno7, qui précise que les éléments communiqués ne donnent ni le calendrier des distributions ni les modalités d'accès. Dans l'émission « Face à la Presse », Lucien Jura a reconnu les difficultés des habitants de Carrefour, les a invités à la prudence et a assuré que les autorités veillent au respect des droits humains, rapporte Vant Bèf Info. Il a cité la PNH, les FAd'H, la Force de répression des gangs (FRG) et les militaires salvadoriens, et a appelé les détenteurs d'armes illégales à les remettre à la CNDDR. Selon The Haitian Times, les gangs utiliseraient des maisons de résidents comme bases et bloqueraient les routes ; le 5 décembre, une femme qui tentait de partir avec ses enfants et ses papiers aurait été battue devant eux. Lundi matin, un groupe de voisins a tenté de fuir pour la deuxième fois, mais des membres de gangs les ont repoussés à coups de pierres près de Martissant. Des habitants qui ont réussi à partir se sont réfugiés au Champ-de-Mars. Écoles, supermarchés et bureaux sont fermés.\n\nSUIVI, 7 décembre : « Nous sommes coincés à la maison », a confié à Vant Bèf Info un homme de 67 ans. Des personnes qui ont réussi à fuir le 5 décembre ont fait état de bastonnades sur la route. Dans un rapport sur les événements, la Ligue haïtienne de défense des droits humains (LHDDH) affirme, sur la base de témoignages, que des hommes armés ont fait du porte-à-porte vers 10 heures le 4 décembre pour réclamer une somme présentée comme un « impôt locatif », et que les maisons dont les occupants ont payé ont été marquées « OK ». Écoles, marchés, banques et bureaux de transfert sont restés fermés ce jour-là, et les prix ont fortement augmenté. La LHDDH évoque aussi environ huit hommes armés qui auraient été tués dans la nuit du 3 décembre et trois maisons servant de bases détruites, tout en précisant que ce bilan demande une corroboration indépendante. La police appelle toujours la population à éviter les zones d'affrontements.\n\nSUIVI, 6 décembre : Jemps Méralus affirme que les gangs, qui obéiraient à Christ-Roi Chéry, alias « Krisla », continuent de faire pression sur la population, même si les opérations des forces de sécurité ont semé la panique dans leurs rangs. Il demande aux forces de l'ordre de maintenir la pression jusqu'à la libération de la commune. Pendant ce temps, l'agent exécutif intérimaire de Kenscoff, Jean-Max Duvivier, a dénoncé l'absence de mesures concrètes malgré plusieurs alertes adressées à la PNH sur l'arrivée d'un nombre important d'hommes armés venus de Carrefour et installés notamment à Clémenceau et à Bongard. Il ajoute que la mairie est paralysée depuis le décès de Jean Massillon, car aucun des membres restants du cartel n'est autorisé à effectuer des retraits sur le compte de la commune, rapporte Le Quotidien 509.\n\nUn rapport de situation citant des sources de terrain, publié samedi par Rezo Nòdwès, affirme que John Gergem, présenté comme un homme de confiance de Ti Lapli, aurait perdu un pied lors d'une attaque nocturne aux drones explosifs. Le même rapport évoque la localisation d'une propriété occupée par Krisla et des dissensions sanglantes entre les groupes de Krisla, de Ti Lapli et d'Ezequiel, chef de Baz Pilat. Ces informations n'ont pas été confirmées par la police. Toujours selon Rezo Nòdwès, les forces salvadoriennes poursuivent la sécurisation de leur nouvelle base côtière à Carrefour, et des engins lourds dégagent les voies de circulation.\n\nSUIVI, 5 décembre : les forces déployées à Gressier devraient avancer sur Mariani pour faire la jonction, selon la source du Nouvelliste. « Nous travaillons sans relâche pour ouvrir la route nationale numéro 2, conformément aux instructions du Premier ministre », a-t-elle dit, en citant le personnel salvadorien déployé à la base navale de la Garde côtière, au terminal pétrolier de Thor et à la centrale électrique de Carrefour. La PNH affirme que ses unités, avec la Task Force, ont progressé à Lamentin et démantelé les barricades et tous les péages illégaux sur la route Port-au-Prince-Carrefour, selon Juno7 et HaitiLibre. Elle demande à la population d'éviter les zones d'affrontements.\n\nÀ Carrefour, les prix de l'eau traitée, du propane, de la gazoline, du riz, des pois, de l'huile, des œufs et des spaghettis ont augmenté depuis vendredi matin, et certains produits se raréfient, rapporte Vant Bèf Info. Des files se forment devant les points de vente d'eau et de propane. Le site signale plusieurs victimes de balles perdues jeudi après-midi, sans bilan précis, et affirme que les gangs tuent, battent des habitants et en forcent certains à creuser des tranchées pour freiner la police. Pierre Espérance, directeur exécutif du RNDDH, salue les opérations mais réclame une stratégie de consolidation des zones reprises. Garry Jean-Baptiste, coordonnateur du SPNH-17, prévient que la situation pourrait s'aggraver après le départ des soldats salvadoriens sans véritable stratégie de contrôle du territoire, selon Le Quotidien 509.\n\nSUIVI, 4 décembre : selon Bukele, l'opération, menée par la mer, a mobilisé la PNH, la Garde côtière, des soldats salvadoriens et Vectus Global, société de sécurité privée fondée par Erik Prince, rapporte AP. Jeudi après-midi, les forces de l'ordre ont lancé une importante opération à Fontamara et Bizoton avec plus d'une dizaine de blindés, des hélicoptères et des drones explosifs, selon Vant Bèf Info. Aucun bilan officiel n'a été publié. Le même jour, la PNH et la Task Force ont installé des patrouilles blindées entre Lamentin et Portail Léogâne, et la police dit avoir neutralisé les péages illégaux sur cet axe. Elle recommande aux habitants de Carrefour d'éviter momentanément cette route. Une équipe de la télévision italienne TG1 a été retenue par un gang dans la nuit du 2 au 3 décembre, avant d'être relâchée.\n\nLa PNH a dénoncé l'incendie du commissariat de Carrefour par des gangs, tout en précisant qu'aucun policier n'y était affecté depuis plus de trois ans. Vant Bèf Info a aussi signalé un incendie au sous-commissariat de Saint-Charles, des dizaines de blindés à Thor, où les forces de l'ordre ont investi les locaux de la DINASA, ainsi que des écoles, des commerces et des marchés fermés ou au ralenti. Selon Le Nouvelliste, l'opération s'est poursuivie à la tombée de la nuit, avec des drones largués à Savane Pistache et au moins un hélicoptère de combat. Des suspects auraient été interpellés, a appris le journal, qui n'a pas pu le confirmer de manière indépendante.\n\nCarrefour n'a ni maire ni policiers depuis trois ans, et la commune est un point de passage sur la route nationale qui mène au Sud, rappellent France 24 et l'AFP. D'après Infobae, le déploiement peut accentuer la pression sur Krisla, chef du gang de Fontamara. Aucun bilan officiel n'avait été publié jeudi matin.\n\nLe Quotidien 509 rapporte, citant l'ancien député de Gressier Antonio Véricain, que des bandits venus de Carrefour s'en prennent à la population à Jasmin, K-Mas et K-Bewo. À Kenscoff, le CASEC de Nouvelle-Tourraine, Adrien Alté, affirme que des hommes armés font des incursions à Bongars et Clémenceau pour y installer de nouvelles bases, sans que la police soit encore présente dans ces zones.",
     },
     sources: ["AP", "PNH", "France 24", "Le Nouvelliste", "Vant Bèf Info", "Le Quotidien 509", "Infobae", "AP", "L'Observatoire", "Juno7", "HaitiLibre", "LHDDH", "Rezo Nòdwès", "The Haitian Times"],
     sourceLinks: [
+      { name: "Le Nouvelliste, port Abraham (10 décembre 2026)", url: "https://lenouvelliste.com/en/article/274801/carrefour-the-urgency-of-organizing-maritime-evacuation-to-avoid-any-tragedy" },
+      { name: "Le Nouvelliste, Lucien Jura (10 décembre 2026)", url: "https://lenouvelliste.com/en/article/274818/the-government-has-a-support-system-in-gressier" },
+      { name: "The Haitian Times (10 décembre 2026)", url: "https://haitiantimes.com/2026/12/10/haiti-carrefour-residents-continue-fleeing-gangs-government-relocation-leogane/" },
       { name: "AP, exode de Carrefour (9 décembre 2026)", url: "https://apnews.com/article/haiti-carrefour-fleeing-krisla-gangs-el-salvador-c2727e9b081822b8e861b4d227416a71" },
       { name: "Le Nouvelliste, Laboule (9 décembre 2026)", url: "https://lenouvelliste.com/en/article/274772/laboule-new-arrival-point-for-displaced-persons-from-carrefour" },
       { name: "Vant Bèf Info, aide aux déplacés (9 décembre 2026)", url: "https://vantbefinfo.com/carrefour-le-gouvernement-annonce-une-aide-humanitaire-pour-les-deplaces/" },
