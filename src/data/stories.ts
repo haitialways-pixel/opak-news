@@ -57,6 +57,292 @@ export const STORIES: Story[] = [
   },
 
   {
+    id: "ntk-martelly-video-silence-candidature-debloke-2026-12-12",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:55:00-05:00",
+    headline: {
+      ht: "Michel Martelly pran lapawòl apre senk an silans epi li defann kandidati li anba banyè DEBLOKE",
+      fr: "Michel Martelly sort de cinq ans de silence et défend sa candidature sous la bannière de DEBLOKE",
+    },
+    teaser: {
+      ht: "Nan yon videyo, ansyen prezidan an di « yon sanksyon pa yon kondanasyon ».",
+      fr: "Dans une vidéo, l'ancien président affirme qu'« une sanction n'est pas une condamnation ».",
+    },
+    brief: {
+      ht: "Ansyen prezidan Michel Joseph Martelly pibliye yon videyo sou rezo sosyal yo kote li pale piblikman pou premye fwa depi senk an, dapre Vant Bèf Info ak Haïti24. « Senk an silans. Jodi a, mwen pran lapawòl », li di. Martelly se kandida pou prezidans anba banyè DEBLOKE.",
+      fr: "L'ancien président Michel Joseph Martelly a diffusé sur les réseaux sociaux une vidéo dans laquelle il reprend publiquement la parole pour la première fois en cinq ans, rapportent Vant Bèf Info et Haïti24. « Senk an silans. Jodi a, mwen pran lapawòl », a-t-il déclaré. Martelly est candidat à la présidence sous la bannière de DEBLOKE.",
+    },
+    body: {
+      ht: "Nan mesaj la, Martelly retounen sou asasina prezidan Jovenel Moïse. Li raple se li ki te chwazi Moïse pou ranplase l, li di li respekte lajistis ayisyen e li gen konviksyon Jovenel Moïse ap jwenn jistis, dapre Vant Bèf Info. Li pale tou de sanksyon entènasyonal ki sou li yo. Dapre Haïti24, li rejte akizasyon yo, li di « yon sanksyon pa yon kondanasyon », e li konsidere sa tankou yon fason pou anpeche l patisipe nan eleksyon an.\n\nAnsyen chèf Leta a kritike tou tranzisyon an, li rele l yon tranzisyon ki pa janm fini, e li mande Ayisyen sonje ki jan moun te ka deplase nan peyi a sou prezidans li. « Anvan enterè pa m, anvan enterè DEBLOKE, gen enterè Ayiti », li di. Li pa prezante okenn mezi detaye. Kandidati li ap leve kontestasyon nan plizyè sektè, e kèk òganizasyon sektè prive te mande kandida ki sou sanksyon entènasyonal yo pou yo revize patisipasyon yo, Haïti24 raple. Martelly te prezidan soti 14 me 2011 rive 7 fevriye 2016.",
+      fr: "Dans son message, Martelly est revenu sur l'assassinat du président Jovenel Moïse. Il a rappelé avoir lui-même choisi Moïse pour lui succéder, a dit respecter la justice haïtienne et s'est dit convaincu que Jovenel Moïse obtiendra justice, rapporte Vant Bèf Info. Il a aussi évoqué les sanctions internationales qui le visent. D'après Haïti24, il rejette les accusations, rappelle qu'« une sanction n'est pas une condamnation » et y voit une tentative de l'écarter de la prochaine compétition électorale.\n\nL'ancien chef de l'État s'en est également pris à une transition qu'il juge interminable, et il a invité les Haïtiens à se souvenir de la facilité avec laquelle on circulait dans le pays sous son administration. « Anvan enterè pa m, anvan enterè DEBLOKE, gen enterè Ayiti », a-t-il affirmé, sans présenter de mesures détaillées. Sa candidature suscite des contestations dans plusieurs secteurs, et des organisations du secteur privé ont appelé les candidats visés par des sanctions internationales à reconsidérer leur participation, rappelle Haïti24. Martelly a été président du 14 mai 2011 au 7 février 2016.",
+    },
+    sources: ["Vant Bèf Info", "Haïti24"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/michel-martelly-sort-de-son-silence-revient-sur-lassassinat-de-jovenel-moise-et-annonce-sa-candidature/" },
+      { name: "Haïti24", url: "https://haiti24.net/michel-martelly-sort-de-son-silence-et-defend-sa-candidature/" },
+    ],
+  },
+
+  {
+    id: "qh-carrefour-pnh-reprend-commissariat-omega-2026-12-12",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:50:00-05:00",
+    headline: {
+      ht: "Kafou: PNH di li reprann kontwòl komisarya Omega a",
+      fr: "Carrefour : la PNH annonce avoir repris le commissariat Oméga",
+    },
+    teaser: {
+      ht: "Gang yo te kontwole lokal la depi plizyè ane. Fòtrès Krisla yo poko tonbe.",
+      fr: "Le site était aux mains des gangs depuis plusieurs années. Les bastions de Krisla tiennent encore.",
+    },
+    brief: {
+      ht: "Polis nasyonal d Ayiti (PNH) anonse vandredi 11 desanm 2026 li reprann komisarya Omega nan Kafou, apre yon operasyon ak Task Force la. Dapre kominike polis la, Le Nouvelliste site, lokal la te nan men gang yo depi plizyè ane, e fòs lòd yo ap kontinye operasyon yo pou konsolide pozisyon yo.",
+      fr: "La Police nationale d'Haïti (PNH) a annoncé vendredi 11 décembre 2026 avoir repris le commissariat Oméga de Carrefour, à l'issue d'une opération menée avec la Task Force. Selon le communiqué de la police, cité par Le Nouvelliste, le site était occupé par les gangs depuis plusieurs années, et les forces de l'ordre poursuivent leurs opérations pour consolider leur présence.",
+    },
+    body: {
+      ht: "Videyo ki sikile sou rezo sosyal yo montre patwouy blende polis la sou wout Ray la, sou moso Wout nasyonal 2 ki travèse sant Kafou, ak lokal komisarya a ak sou-komisarya Sen Chal la ki te piye. Apeprè dis jou apre operasyon yo kòmanse, lari yo vid e moun ki pa t ka kouri rete fèmen lakay yo, dapre Le Nouvelliste. Fòtrès Krisla yo poko tonbe, men sa Izo 5 Segonn ak Ti Lapli yo tonbe, jounal la ajoute.\n\nJuno7 fè remake anons sa a pa vle di otorite yo kontwole tout komin nan, ni li pa konfime sikilasyon reprann sou RN2. PNH pa di nan ki eta komisarya a ye ni kilè li ka rekòmanse resevwa piblik la. Operasyon an, ki te kòmanse 2 desanm, mete ansanm PNH, Fòs ame d Ayiti (FAd'H), Task Force la ak sòlda salvadoryen.",
+      fr: "Des vidéos publiées sur les réseaux sociaux montrent des blindés de la police sur la route des Rails, le tronçon de la route nationale 2 qui traverse le centre de Carrefour, ainsi que les locaux saccagés du commissariat et du sous-commissariat de Saint-Charles. Une dizaine de jours après le début des opérations, les rues sont vides et ceux qui n'ont pas pu fuir restent cloîtrés chez eux, rapporte Le Nouvelliste. Les bastions de Krisla ne sont pas encore tombés, contrairement à ceux d'Izo 5 Segonn et de Ti Lapli, ajoute le quotidien.\n\nComme l'a relevé Juno7, cette annonce ne signifie pas que les autorités contrôlent toute la commune, ni que la circulation a repris sur la RN2. La PNH n'a précisé ni l'état du commissariat ni la date d'une éventuelle reprise du service au public. L'offensive, lancée le 2 décembre, réunit la PNH, les Forces armées d'Haïti (FAd'H), la Task Force et des militaires salvadoriens.",
+    },
+    sources: ["Le Nouvelliste", "Juno7", "Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274864/carrefour-pnh-recovers-its-police-station" },
+      { name: "Juno7", url: "https://www.juno7.ht/carrefour-pnh-reprise-commissariat-omega/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/carrefour-la-pnh-reprend-le-controle-du-commissariat-omega/" },
+    ],
+  },
+
+  {
+    id: "qh-carrefour-terminal-kawhly-panique-journaliste-moulite-blesse-2026-12-12",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:46:00-05:00",
+    headline: {
+      ht: "Kafou: panik nan tèminal Kawhly, jounalis Godson Moulite blese pandan l t ap kouri",
+      fr: "Carrefour : panique au terminal Kawhly, le journaliste Godson Moulite blessé en fuyant",
+    },
+    teaser: {
+      ht: "Moun yo t ap eseye pran bato pou kite komin nan. Pa gen bilan ofisyèl.",
+      fr: "Des habitants tentaient d'embarquer pour quitter la commune. Aucun bilan officiel.",
+    },
+    brief: {
+      ht: "Vandredi 11 desanm 2026, plizyè douzèn moun ki t ap kouri kite Kafou eseye monte an mas sou yon bato Marine Express Services nan tèminal Kawhly, nan Tò 10, e sa tounen panik, dapre Le Quotidien 509 ki site medya RL News. Gen moun ki blese, men pa gen bilan.",
+      fr: "Vendredi 11 décembre 2026, des dizaines d'habitants qui fuyaient Carrefour ont tenté d'embarquer en masse sur un navire de Marine Express Services au terminal Kawhly, à Thor 10, et la scène a tourné à la panique, rapporte Le Quotidien 509, citant le média RL News. Des blessés sont signalés, sans bilan établi.",
+    },
+    body: {
+      ht: "Dapre temwen yo, moun ki t ap eseye rive nan tèminal la ta pran bal moun ame, men okenn sous ofisyèl pa t konfime sa lè atik la te soti. Gen moun ki ta gen plizyè jou y ap tann devan tèminal la san dlo potab ni manje. Pwopriyetè bato a, Gilbert Assad, di li mete bato l a dispozisyon popilasyon an e li toujou ap tann yon repons nan men otorite yo pou sekirize konvwa yo.\n\nNan menm zòn nan, jounalis Godson Moulite, kolaboratè paj Kilti Le Nouvelliste, pran yon bal nan pye pandan l t ap kouri kite Kafou kote l rete, dapre Vant Bèf Info. Li pa t rive travèse baryè waf la, kote yon foul moun t ap eseye rive Pòtoprens. Se li menm ki rele fanmi l ak kòlèg li pou mande èd.",
+      fr: "Selon des témoins, des habitants auraient essuyé des tirs attribués à des hommes armés en tentant de rejoindre le terminal, mais aucune source officielle ne l'avait confirmé au moment de la publication. Certaines personnes attendraient depuis des jours devant le terminal, sans eau potable ni nourriture. Le propriétaire du navire, Gilbert Assad, dit avoir mis son bateau à la disposition de la population et attendre toujours une réponse des autorités pour sécuriser les convois.\n\nDans le même secteur, le journaliste Godson Moulite, collaborateur de la page Culture du Nouvelliste, a été atteint au pied par un projectile alors qu'il fuyait Carrefour, où il réside, rapporte Vant Bèf Info. Il n'a pas réussi à franchir la barrière du wharf, où une foule tentait de rejoindre Port-au-Prince, et il a lui-même appelé ses proches et ses collègues à l'aide.",
+    },
+    sources: ["Le Quotidien 509", "Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/carrefour-lexode-par-bateau-tourne-a-la-confusion-des-blesses-signales-au-terminal-kawhky/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/carrefour-blesse-par-balle-en-fuyant-les-violences-armees-le-journaliste-godson-moulite-appelle-au-secours/" },
+    ],
+  },
+
+  {
+    id: "qh-trump-fin-parole-regroupement-familial-haiti-2026-12-12",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:42:00-05:00",
+    headline: {
+      ht: "Dyaspora: Trump anile pwogram regwoupman fanmi pa pawòl imanitè a, Ayiti ladan l",
+      fr: "Diaspora : Trump annule les permis du programme de regroupement familial par parole humanitaire, Haïti concernée",
+    },
+    teaser: {
+      ht: "Pèmi yo ap tonbe 60 jou apre chak moun resevwa notifikasyon pa l.",
+      fr: "Les permis tomberont 60 jours après réception de chaque notification individuelle.",
+    },
+    brief: {
+      ht: "Depatman Sekirite enteryè ameriken an (DHS), atravè USCIS, anonse jedi 10 desanm 2026 administrasyon Trump bay lòd pou anile pèmi sejou tanporè ki te bay nan pwogram regwoupman fanmi pa pawòl imanitè (FRP), dapre HaitiLibre. Mezi a touche Ayiti, Kiba, Kolonbi, Ekwatè, Salvadò, Gwatemala ak Ondiras.",
+      fr: "Le Département américain de la Sécurité intérieure (DHS), par l'intermédiaire de l'USCIS, a annoncé jeudi 10 décembre 2026 que l'administration Trump ordonne l'annulation des permis de séjour temporaire accordés dans le cadre des programmes de regroupement familial par parole humanitaire (FRP), rapporte HaitiLibre. La mesure vise Haïti, Cuba, la Colombie, l'Équateur, le Salvador, le Guatemala et le Honduras.",
+    },
+    body: {
+      ht: "Desizyon an antre an vigè 11 desanm e li ranplase yon lòt ki te pibliye an desanm 2025, yon tribinal federal te bloke an pati an janvye. Li vize moun ki antre Ozetazini nan pwogram sa yo e ki toujou nan premye peryòd pawòl yo. Pèmi travay ki mache ak yo ap anile tou. Men pèmi yo pa tonbe yon sèl kou: USCIS dwe voye yon notifikasyon bay chak moun, e pèmi a ap fini 60 jou apre moun nan resevwa l.\n\nPwogram yo te pèmèt sitwayen ameriken ak rezidan pèmanan fè fanmi yo ki gen yon demann imigrasyon apwouve antre tanporèman pandan y ap tann viza yo. Ayiti te antre nan pwogram nan an 2014. Dapre done USCIS HaitiLibre site, 25694 moun te jwenn pèmi sa yo, e 12302 te toujou gen yon premye otorizasyon valab 23 jen 2026.",
+      fr: "La décision entre en vigueur le 11 décembre et remplace celle publiée en décembre 2025, partiellement bloquée par un tribunal fédéral en janvier. Elle vise les bénéficiaires entrés aux États-Unis par ces programmes et encore dans leur période initiale de parole, et les autorisations de travail liées seront aussi révoquées. Les permis ne tombent pas d'un coup : l'USCIS doit envoyer une notification à chaque personne, et le permis expire 60 jours après sa réception.\n\nCes programmes permettaient aux citoyens américains et aux résidents permanents de faire venir temporairement des proches dont la demande d'immigration était approuvée, en attendant leur visa. Haïti y a été intégrée en 2014. Selon les données de l'USCIS citées par HaitiLibre, 25694 personnes ont obtenu ces permis, et 12302 disposaient encore d'une autorisation initiale valide au 23 juin 2026.",
+    },
+    sources: ["HaitiLibre"],
+    sourceLinks: [
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49096-haiti-flash-trump-met-fin-aux-programmes-de-regroupement-familial-par-autorisation-humanitaire.html" },
+    ],
+  },
+
+  {
+    id: "qh-presidentielle-31-candidats-pieces-cep-mobile-sud-2026-12-12",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:38:00-05:00",
+    headline: {
+      ht: "Prezidansyèl: 31 kandida sou 33 depoze dokiman yo anvan dat limit la",
+      fr: "Présidentielle : 31 candidats sur 33 ont déposé leurs pièces dans les délais",
+    },
+    teaser: {
+      ht: "De kandida pa t depoze. CEP a mete sant enskripsyon mobil nan Sid.",
+      fr: "Deux candidats n'ont pas déposé. Le CEP déploie des centres d'inscription mobiles dans le Sud.",
+    },
+    brief: {
+      ht: "Depo dokiman kandida pou prezidans yo fini jedi swa 10 desanm 2026, nan dat Konsèy elektoral pwovizwa (CEP) te fikse a. Sou 33 kandida ki enskri, 31 depoze dokiman yo a lè, dapre Le Nouvelliste. De kandida pa t fè sa, alòske se yon kondisyon pou yo rete nan kous la.",
+      fr: "Le dépôt des pièces des candidats à la présidence s'est achevé jeudi soir 10 décembre 2026, dans le délai fixé par le Conseil électoral provisoire (CEP). Sur les 33 candidats inscrits, 31 ont remis leurs documents à temps, rapporte Le Nouvelliste. Deux ne l'ont pas fait, alors que cette étape conditionne leur maintien dans la course.",
+    },
+    body: {
+      ht: "Nan twa nòt 11 desanm, CEP a di sant enskripsyon mobil li yo ap fonksyone nan Sid, tankou nan mache Diki, e li prevwa mete yo nan lòt depatman, san li pa bay dat, dapre Juno7. CEP a fè pwen sou bidjè a ak ministè Plan an (MPCE) ak PNUD, sou bezwen dekesman imedya yo, men nòt yo pa bay okenn montan ni okenn desizyon.",
+      fr: "Dans trois notes du 11 décembre, le CEP a indiqué que ses centres d'inscription mobiles fonctionnent dans le Sud, notamment au marché de Ducis, et qu'ils seront étendus aux autres départements, sans préciser de dates, rapporte Juno7. Le CEP a aussi fait le point sur le budget avec le ministère de la Planification (MPCE) et le PNUD, y compris sur les besoins immédiats de décaissement, mais les notes ne mentionnent ni montant ni décision.",
+    },
+    sources: ["Le Nouvelliste", "Juno7"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274876/31-candidates-for-the-presidency-out-of-33-have-submitted-their-documents-before-the-end-of-the-process" },
+      { name: "Juno7", url: "https://www.juno7.ht/cep-centres-inscription-mobiles-sud-elections/" },
+    ],
+  },
+
+  {
+    id: "qh-renamah-report-code-penal-octobre-2027-2026-12-12",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:34:00-05:00",
+    headline: {
+      ht: "RENAMAH mande pou yo ranvwaye aplikasyon nouvo Kòd penal la jiska oktòb 2027",
+      fr: "Le RENAMAH demande de reporter l'application du nouveau Code pénal à octobre 2027",
+    },
+    teaser: {
+      ht: "Majistra yo di sistèm nan pa gen mwayen pou 1e janvye 2027.",
+      fr: "Les magistrats estiment que le système n'a pas les moyens d'être prêt au 1er janvier 2027.",
+    },
+    brief: {
+      ht: "Rezo nasyonal majistra ayisyen yo (RENAMAH) mande otorite yo ranvwaye aplikasyon nouvo Kòd penal la ak nouvo Kòd enstriksyon kriminèl la jiska oktòb 2027, olye 1e janvye 2027, dapre Le Nouvelliste. Se nan yon lèt ouvè 9 desanm li voye bay prezidan Konsèy siperyè pouvwa jidisyè a (CSPJ), Jean-Joseph Lebrun.",
+      fr: "Le Réseau national des magistrats haïtiens (RENAMAH) demande aux autorités de reporter à octobre 2027 l'application des nouveaux Code pénal et Code de procédure pénale, prévue le 1er janvier 2027, rapporte Le Nouvelliste. La demande figure dans une lettre ouverte adressée le 9 décembre au président du Conseil supérieur du pouvoir judiciaire (CSPJ), Jean-Joseph Lebrun.",
+    },
+    body: {
+      ht: "Dapre RENAMAH, sistèm jidisyè a pa gen mwayen imen, materyèl ak enstitisyonèl pou aplike nouvo tèks yo. Rezo a pè enpinite a ogmante, difikilte jidisyè yo miltipliye, e majistra yo plis ekspoze a kritik ak menas. Jij enstriksyon Loubens Élysée, ki site nan menm atik la, montre plizyè mank ak enkoyerans nan nouvo Kòd penal la e li pouse pou ranvwa a.",
+      fr: "Pour le RENAMAH, le système judiciaire ne dispose pas des moyens humains, matériels et institutionnels nécessaires à l'application des nouveaux textes. Le réseau craint une hausse de l'impunité, une multiplication des difficultés judiciaires et une exposition accrue des magistrats aux critiques et aux menaces. Le juge d'instruction Loubens Élysée, cité dans le même article, relève des lacunes et des incohérences dans le nouveau Code pénal et plaide lui aussi pour le report.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274871/the-renamah-calls-for-a-delay-in-the-implementation-of-the-new-penal-code-and-warns-of-the-risks-of-hasty-application" },
+    ],
+  },
+
+  {
+    id: "qh-textile-quota-franchise-302-millions-m2-2026-12-12",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:28:00-05:00",
+    headline: {
+      ht: "Tekstil: Etazini ogmante kota rad fèt Ayiti ki ka antre san dwann",
+      fr: "Textile : les États-Unis relèvent le plafond des vêtements haïtiens admis en franchise",
+    },
+    teaser: {
+      ht: "Plafon an monte a 302,7 milyon mèt kare ekivalan pou 2026-2027.",
+      fr: "Le plafond passe à 302,7 millions de mètres carrés équivalents pour 2026-2027.",
+    },
+    brief: {
+      ht: "Komite ameriken ki aplike akò tekstil yo (CITA) pibliye nouvo kantite rad asanble Ayiti ki ka antre Ozetazini san dwann, dapre kabinè Sandler, Travis & Rosenberg. Soti 20 desanm 2026 rive 19 desanm 2027, plafon an se 302711802 mèt kare ekivalan, kont 267063493 pou peryòd anvan an.",
+      fr: "Le comité américain chargé des accords textiles (CITA) a publié le nouveau plafond des vêtements assemblés en Haïti admis en franchise aux États-Unis, rapporte le cabinet Sandler, Travis & Rosenberg. Du 20 décembre 2026 au 19 décembre 2027, il est fixé à 302711802 mètres carrés équivalents, contre 267063493 pour la période précédente.",
+    },
+    body: {
+      ht: "Sa fè yon ogmantasyon apeprè 13 %. Kota sa a soti nan dispozisyon valè ajoute lwa CBERA (Caribbean Basin Economic Recovery Act), ki bay rad asanble Ayiti avantaj san dwann depi pati valè ki soti Ayiti, Etazini oswa lòt peyi benefisyè rive nan yon sèten pousantaj. Rad ki antre plis pase kantite sa a ap peye dwann nòmal.",
+      fr: "La hausse est d'environ 13 %. Ce plafond découle de la disposition sur la valeur ajoutée du Caribbean Basin Economic Recovery Act (CBERA), qui exonère les vêtements assemblés en Haïti tant que la part de valeur venant d'Haïti, des États-Unis ou d'autres pays bénéficiaires atteint un pourcentage fixé. Au-delà de ce volume, les droits de douane habituels s'appliquent.",
+    },
+    sources: ["Sandler, Travis & Rosenberg", "Federal Register"],
+    sourceLinks: [
+      { name: "Sandler, Travis & Rosenberg", url: "https://www.strtrade.com/trade-news-resources/str-trade-report/december/limits-on-duty-free-apparel-imports-from-haiti-increased" },
+      { name: "Federal Register", url: "https://www.federalregister.gov/documents/2026/12/14/2026-25322/limitation-of-duty-free-imports-of-apparel-articles-assembled-in-haiti-under-the-caribbean-basin" },
+    ],
+  },
+
+  {
+    id: "qh-toto-necessite-deces-81-ans-2026-12-12",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:24:00-05:00",
+    headline: {
+      ht: "Kilti: Toto Nesesite mouri a 81 an",
+      fr: "Culture : Toto Nécessité s'est éteint à 81 ans",
+    },
+    teaser: {
+      ht: "Twoubadou a, ki te chante ak Rodrigue Milien, mouri Florid 10 desanm.",
+      fr: "Le troubadour, ancien partenaire de Rodrigue Milien, est mort le 10 décembre en Floride.",
+    },
+    brief: {
+      ht: "Chantè Toto Nesesite, non kanpe l Jean Jules Similien, mouri jedi 10 desanm 2026 nan Florid, a 81 an, dapre Le Nouvelliste. Karyè li, soti nan duo li ak Rodrigue Milien rive nan peryòd gospel li, make istwa mizik popilè ayisyen.",
+      fr: "Le chanteur Toto Nécessité, de son vrai nom Jean Jules Similien, est mort le jeudi 10 décembre 2026 en Floride, à 81 ans, rapporte Le Nouvelliste. Son parcours, de son duo avec Rodrigue Milien à sa période gospel, a marqué l'histoire de la musique populaire haïtienne.",
+    },
+    body: {
+      ht: "Li te fèt 18 out 1945 nan Pò Mago, nan Nò. Granparan l te leve l, e li te kòmanse chante legliz ak jwe gita jèn. Karyè li fè plizyè dizèn ane ant Ayiti ak Etazini, e li te travèse plizyè epòk mizik ayisyen san l pa pèdi stil pa l, jounal la ekri.",
+      fr: "Né le 18 août 1945 à Port-Margot, dans le Nord, il a été élevé par ses grands-parents et s'est tourné tôt vers la musique, entre le chant à l'église et la guitare. Sa carrière s'est étendue sur plusieurs décennies entre Haïti et les États-Unis, et il a traversé plusieurs époques de la musique haïtienne en gardant une identité artistique reconnaissable, écrit le quotidien.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274880/toto-necessite-the-departure-of-a-great-troubadour" },
+    ],
+  },
+
+  {
+    id: "qh-nyc-maisons-de-retraite-lits-fin-tps-2026-12-12",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:20:00-05:00",
+    headline: {
+      ht: "Nouyòk: fen TPS la fòse azil granmoun redwi kabann paske travayè ayisyen ap manke",
+      fr: "New York : la fin du TPS pousse des maisons de retraite à réduire leurs lits faute d'aides-soignants haïtiens",
+    },
+    teaser: {
+      ht: "Yon azil nan Staten Island fèmen yon etaj apre li pèdi nèf asistan ayisyen.",
+      fr: "Une maison de Staten Island a fermé un étage après le départ de neuf aides haïtiens.",
+    },
+    brief: {
+      ht: "Apre pwoteksyon TPS pou Ayisyen yo fini, plizyè azil granmoun nan zòn Nouyòk oblije redwi kantite kabann yo paske yo pa jwenn moun pou ranplase travayè ayisyen yo, dapre Gothamist ki site gwoup endistri a.",
+      fr: "Depuis la fin du TPS pour les Haïtiens, plusieurs maisons de retraite de la région de New York ont réduit leur nombre de lits faute de pouvoir remplacer leurs employés haïtiens, rapporte Gothamist, citant des groupes du secteur.",
+    },
+    body: {
+      ht: "Eger, yon azil nan Staten Island, pa t ka ranplase nèf asistan enfimyè ayisyen, kidonk li fèmen senkyèm etaj li e li refize nouvo rezidan. Dapre reprezantan endistri a, plizyè douzèn etablisman nan zòn nan te gen pou retire kabann, petèt plizyè santèn an total.",
+      fr: "À Staten Island, la maison Eger n'a pas pu remplacer neuf aides-soignants haïtiens ; elle a fermé son cinquième étage et refuse de nouveaux résidents. Selon des représentants du secteur, des dizaines d'établissements de la région ont dû retirer des lits, peut-être plusieurs centaines au total.",
+    },
+    sources: ["Gothamist"],
+    sourceLinks: [
+      { name: "Gothamist", url: "https://gothamist.com/news/nyc-nursing-homes-cut-beds-amid-haitian-worker-shortages-industry-groups-say" },
+    ],
+  },
+
+  {
+    id: "qh-d1-septieme-journee-real-hope-intervil-quadruple-2026-12-12",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-12",
+    publishedTime: "2026-12-12T08:16:00-05:00",
+    headline: {
+      ht: "D1: Rapha Intervil make kat gòl, Real Hope kraze AS Capoise 4-0",
+      fr: "D1 : quadruplé de Rapha Intervil, Real Hope écrase l'AS Capoise 4-0",
+    },
+    teaser: {
+      ht: "América FC siyen senkyèm viktwa an swit, Racing FC rete premye nan Nò.",
+      fr: "L'América FC signe une cinquième victoire de suite, le Racing FC reste en tête du Nord.",
+    },
+    brief: {
+      ht: "Nan 7yèm jounen seri ouvèti D1 la, Real Hope FA bat AS Capoise 4-0 nan Pak Sen Viktò, Okap, ak kat gòl Rapha Intervil (14e, 74e, 82e, 88e), dapre iciHaïti.",
+      fr: "Lors de la 7e journée de la série d'ouverture de la D1, le Real Hope FA a battu l'AS Capoise 4-0 au parc Saint-Victor du Cap-Haïtien grâce à un quadruplé de Rapha Intervil (14e, 74e, 82e, 88e), rapporte iciHaïti.",
+    },
+    body: {
+      ht: "Racing FC bat FICA 1-0 nan Gonayiv ak yon gòl Bendjy Charles (76e) e li rete premye nan gwoup Nò a. Tempête FC bat Ouanaminthe FC 2-1 nan Pak Levelt, twazyèm viktwa li an swit, alòske Ouanaminthe pèdi twazyèm match li an swit. América FC bat Racing Club Haïtien 3-1, senkyèm viktwa li an swit, e Violette AC bat Cavaly AS 1-0 nan Leyogàn. FC Juventus ak Don Bosco fè 0-0 Okay.",
+      fr: "Le Racing FC a battu le FICA 1-0 aux Gonaïves sur un but de Bendjy Charles (76e) et reste en tête du groupe Nord. Le Tempête FC a dominé l'Ouanaminthe FC 2-1 au parc Levelt, sa troisième victoire de suite, tandis qu'Ouanaminthe concède un troisième revers consécutif. L'América FC a battu le Racing Club Haïtien 3-1, cinquième succès d'affilée, et le Violette AC s'est imposé 1-0 à Léogâne face au Cavaly AS. Le FC Juventus et Don Bosco ont fait match nul 0-0 aux Cayes.",
+    },
+    sources: ["iciHaïti"],
+    sourceLinks: [
+      { name: "iciHaïti", url: "https://www.haitilibre.com/article-49090-icihaiti-serie-d-ouverture-d1-2026-2027-resultats-7eme-journee-et-classement.html" },
+    ],
+  },
+
+  {
     id: "qh-bukele-carrefour-boucliers-humains-drones-2026-12-11",
     tier: "quick-hit",
     topic: "security",
