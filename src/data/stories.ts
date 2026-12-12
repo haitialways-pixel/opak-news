@@ -244,8 +244,8 @@ export const STORIES: Story[] = [
       fr: "Le plafond passe à 302,7 millions de mètres carrés équivalents pour 2026-2027.",
     },
     brief: {
-      ht: "Komite ameriken ki aplike akò tekstil yo (CITA) pibliye nouvo kantite rad asanble Ayiti ki ka antre Ozetazini san dwann, dapre kabinè Sandler, Travis & Rosenberg. Soti 20 desanm 2026 rive 19 desanm 2027, plafon an se 302711802 mèt kare ekivalan, kont 267063493 pou peryòd anvan an.",
-      fr: "Le comité américain chargé des accords textiles (CITA) a publié le nouveau plafond des vêtements assemblés en Haïti admis en franchise aux États-Unis, rapporte le cabinet Sandler, Travis & Rosenberg. Du 20 décembre 2026 au 19 décembre 2027, il est fixé à 302711802 mètres carrés équivalents, contre 267063493 pour la période précédente.",
+      ht: "Komite ameriken ki aplike akò tekstil yo (CITA) pibliye nouvo kantite rad asanble Ayiti ki ka antre Ozetazini san dwann, dapre kabinè ameriken Sandler, Travis ak Rosenberg. Soti 20 desanm 2026 rive 19 desanm 2027, plafon an se 302711802 mèt kare ekivalan, kont 267063493 pou peryòd anvan an.",
+      fr: "Le comité américain chargé des accords textiles (CITA) a publié le nouveau plafond des vêtements assemblés en Haïti admis en franchise aux États-Unis, rapporte le cabinet américain Sandler, Travis et Rosenberg. Du 20 décembre 2026 au 19 décembre 2027, il est fixé à 302711802 mètres carrés équivalents, contre 267063493 pour la période précédente.",
     },
     body: {
       ht: "Sa fè yon ogmantasyon apeprè 13 %. Kota sa a soti nan dispozisyon valè ajoute lwa CBERA (Caribbean Basin Economic Recovery Act), ki bay rad asanble Ayiti avantaj san dwann depi pati valè ki soti Ayiti, Etazini oswa lòt peyi benefisyè rive nan yon sèten pousantaj. Rad ki antre plis pase kantite sa a ap peye dwann nòmal.",
