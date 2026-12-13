@@ -57,6 +57,296 @@ export const STORIES: Story[] = [
   },
 
   {
+    id: "ntk-carrefour-evacuation-mer-milliers-leogane-2026-12-13",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:55:00-05:00",
+    headline: {
+      ht: "Kafou: Leta evakye plizyè milye moun pa lanmè pandan konba ak gang yo ap kontinye",
+      fr: "Carrefour : des milliers d'habitants évacués par la mer, les combats contre les gangs se poursuivent",
+    },
+    teaser: {
+      ht: "Bato yo fè plizyè vwayaj pou Pòtoprens. Moun yo dwe ale Leyogàn, kote lekòl sèvi kòm abri.",
+      fr: "Les bateaux ont multiplié les rotations vers Port-au-Prince. Les déplacés doivent ensuite rejoindre Léogâne.",
+    },
+    brief: {
+      ht: "Otorite ayisyen yo evakye plizyè milye moun samdi 12 desanm 2026 soti Kafou, kote fòs entènasyonal yo ap goumen ak gang yo, dapre AP ak Reuters. Fanmi ak timoun yo ak sak yo nan men te plen ti pò Kwawolli a. Bato yo fè plizyè vwayaj rive nan gwo pò Pòtoprens lan, anviwon 10 km.",
+      fr: "Les autorités haïtiennes ont évacué samedi 12 décembre 2026 des milliers d'habitants de Carrefour, où les forces internationales affrontent les gangs, rapportent l'AP et Reuters. Des familles, enfants et bagages à la main, ont rempli le petit port de Kwawolli, et les bateaux ont multiplié les allers-retours vers le port principal de Port-au-Prince, à une dizaine de kilomètres.",
+    },
+    body: {
+      ht: "Pa gen okenn chif ofisyèl sou kantite moun ki soti Kafou, yon komin ki gen anviwon 500000 abitan. Se enstitisyon ayisyen ki responsab migrasyon an ki òganize operasyon an, dapre AP. Apre sa, moun yo dwe pran bato pou Leyogàn, kote lekòl yo ap sèvi kòm abri, otorite yo di. Gen moun ki kritike evakyasyon an. « Gen ladan yo ki pa konn pèsonn la, gen ladan yo ki pa gen kote pou yo ale », yon abitan, King Boumkweck, di Reuters. Dapre Òganizasyon entènasyonal pou migrasyon (OIM), plis pase 2800 moun te deplase nan zòn nan ant 1e ak 9 desanm.\n\nDirektè egzekitif Lig ayisyen pou defann dwa moun (LHDDH), Jemps Méralus, denonse pa gen okenn kontwòl sou pwofil moun yo mete nan bato yo, dapre Le Quotidien 509. Dapre li, sa ka pèmèt moun ame melanje ak sivil pou yo chape. Moun yo te kòmanse kouri kite Kafou an mas apre sòlda salvadoryen yo debake nan komin nan, kote Krisla, chèf gang Ti Bwa, toujou kenbe zòn nan anba grif li, dapre abitan yo AP pale avè yo. Yo rapòte tou gang yo bat moun e fòse yo rete lakay yo pou sèvi kòm boukliye kont dwon yo.",
+      fr: "Aucun chiffre officiel n'a été donné sur le nombre de personnes sorties de Carrefour, une commune d'environ 500000 habitants. L'opération a été organisée par l'organisme haïtien chargé des migrations, précise l'AP. Les déplacés doivent ensuite être conduits par bateau à Léogâne, où des écoles servent d'abris, selon les autorités. Une partie des habitants critique cette évacuation. « Certains ne connaissent personne là-bas, d'autres n'ont nulle part où aller », a confié à Reuters King Boumkweck, un résident de Carrefour. D'après l'Organisation internationale pour les migrations (OIM), plus de 2800 personnes avaient été déplacées dans la zone entre le 1er et le 9 décembre.\n\nLe directeur exécutif de la Ligue haïtienne pour la défense des droits humains (LHDDH), Jemps Méralus, a dénoncé l'absence de contrôle sur le profil des personnes embarquées, rapporte Le Quotidien 509, car des individus armés pourraient selon lui se fondre parmi les civils pour échapper aux opérations. L'exode a commencé après le débarquement de militaires salvadoriens à Carrefour, où Krisla, chef du gang de Ti Bois, garde la main sur la commune, selon des habitants interrogés par l'AP. Certains affirment avoir été battus par les gangs et contraints de rester chez eux comme boucliers humains face aux drones.",
+    },
+    sources: ["AP", "Reuters", "Al Jazeera", "Le Quotidien 509"],
+    sourceLinks: [
+      { name: "AP", url: "https://apnews.com/article/haiti-security-evacuation-carrefour-fb94f250eb33c06bffce2424f96b8e18" },
+      { name: "Al Jazeera (AP, Reuters)", url: "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs" },
+      { name: "DW (AP, Reuters)", url: "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976" },
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/carrefour-au-moins-cinq-individus-accuses-dappartenir-au-gang-de-village-de-dieu-lynches-en-deux-jours-a-petit-goave/" },
+    ],
+  },
+
+  {
+    id: "qh-jet-a1-penurie-notam-ofnac-aeroports-2026-12-13",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:50:00-05:00",
+    headline: {
+      ht: "Pa gen kabiran Jet A1 nan ayewopò Pòtoprens ak Okap jiska 19 desanm, dapre OFNAC",
+      fr: "Plus de kérosène Jet A1 aux aéroports de Port-au-Prince et du Cap-Haïtien jusqu'au 19 décembre",
+    },
+    teaser: {
+      ht: "Gaz avyon an estoke sèlman nan tèminal Thor, Kafou, kote konba yo ap fèt.",
+      fr: "Le carburant d'aviation n'est stocké qu'au terminal de Thor, à Carrefour, en pleine zone de combats.",
+    },
+    brief: {
+      ht: "Ofis nasyonal avyasyon sivil (OFNAC) pibliye 12 desanm 2026 de NOTAM ki anonse pa gen kabiran Jet A1 nan ayewopò entènasyonal Toussaint Louverture ak nan ayewopò entènasyonal Okap, dapre Le Quotidien 509. Avi yo valab jiska 19 desanm.",
+      fr: "L'Office national de l'aviation civile (OFNAC) a publié le 12 décembre 2026 deux NOTAM annonçant l'indisponibilité du carburant Jet A1 à l'aéroport international Toussaint Louverture et à celui du Cap-Haïtien, rapporte Le Quotidien 509. Les avis courent jusqu'au 19 décembre.",
+    },
+    body: {
+      ht: "« Avi OFNAC a vle di pou kounye a Dinassa pa ka ba nou Jet Fuel. Men Jet Fuel la estoke sèlman nan tèminal Thor », yon sous ki pre sektè a di Le Nouvelliste, ki ajoute otorite yo ap chèche lòt solisyon pou jwenn gaz. Le Quotidien 509 lye pwoblèm nan ak konba ant fòs lòd yo ak gang yo bò tèminal Thor, nan Kafou.\n\nKonpayi avyon yo dwe pote ase gaz depi ayewopò yo soti a. Sitiyasyon an pi difisil pou vòl lokal yo, e li tonbe nan peryòd fèt fen ane, lè gen plis vwayajè. Jounal la raple FAA ameriken an toujou entèdi konpayi ameriken vole anba 10000 pye nan yon zòn ki gen ladan Pòtoprens.",
+      fr: "« L'avis de l'OFNAC signifie que, pour l'instant, Dinassa ne peut pas nous fournir de Jet Fuel. Or le Jet Fuel n'est stocké qu'au terminal de Thor », a confié au Nouvelliste une source proche du secteur, selon laquelle les autorités étudient des solutions de rechange. Le Quotidien 509 relie la pénurie aux affrontements entre les forces de l'ordre et les gangs autour du terminal de Thor, à Carrefour.\n\nLes compagnies doivent embarquer assez de carburant depuis leur aéroport de départ. Les vols intérieurs sont les plus exposés, et la pénurie tombe en pleine période des fêtes, quand le trafic augmente. Le quotidien rappelle que la FAA américaine interdit toujours aux opérateurs américains de voler sous 10000 pieds dans une zone qui inclut Port-au-Prince.",
+    },
+    sources: ["Le Quotidien 509", "Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/penurie-de-carburant-jet-a1-en-haiti-lofnac-publie-des-notam-pour-port-au-prince-et-cap-haitien/" },
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274887/aviation-authorities-work-on-alternative-solutions-for-fuel-supply" },
+    ],
+  },
+
+  {
+    id: "qh-lynchages-petit-goave-village-de-dieu-jacmel-chauffeur-krisla-2026-12-13",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:46:00-05:00",
+    headline: {
+      ht: "Jistis popilè: senk prezime manm gang Vilaj Dye lenche Ti Gwav, yon prezime chofè Krisla touye Jakmèl",
+      fr: "Justice populaire : cinq présumés membres du gang de Village-de-Dieu lynchés à Petit-Goâve, un présumé chauffeur de Krisla tué à Jacmel",
+    },
+    teaser: {
+      ht: "Nan Jakmèl, foul la rache moun nan nan men polis la pandan yon transfè.",
+      fr: "À Jacmel, la foule a arraché l'homme aux policiers pendant son transfert.",
+    },
+    brief: {
+      ht: "Omwen senk moun yo prezante kòm manm gang Vilaj Dye a lenche vandredi swa 11 desanm ak samdi maten 12 desanm 2026 nan Ti Gwav, dapre Le Quotidien 509. Kat ladan yo te nan mitan sivil ki t ap kouri kite Kafou.",
+      fr: "Au moins cinq personnes présentées comme membres du gang de Village-de-Dieu ont été lynchées vendredi soir 11 décembre et samedi matin 12 décembre 2026 à Petit-Goâve, rapporte Le Quotidien 509. Quatre d'entre elles se trouvaient parmi des civils qui fuyaient Carrefour.",
+    },
+    body: {
+      ht: "Dapre jounal la, tatou yo jwenn sou kò yo te fè moun lye yo ak gang UVD (Unité de Village-de-Dieu) Johnson André, yo rele « Izo 5 Segonn » nan. Idantite yo ak sa yo repwoche yo pa konfime ofisyèlman.\n\nNan Jakmèl, Dacisse Charles Doliny, 40 an, yo prezante kòm chofè an chèf chèf gang Krisla, mouri samdi apremidi 12 desanm nan zòn 800 mèt la, dapre Vant Bèf Info, ki site korespondan RTVC nan Sidès la, Elie Lorveus. PNH te arete l nan komisarya Dekouze. Pandan polis la t ap transfere l Jakmèl, foul la rache l nan men yo, yo lapide l e yo boule kò li. Pa gen okenn enfòmasyon sou akizasyon ofisyèl ki te sou li, e li te benefisye prezonpsyon inosans.",
+      fr: "Selon le quotidien, des tatouages relevés sur les corps les associeraient à l'UVD (Unité de Village-de-Dieu), le gang de Johnson André, dit « Izo 5 Segond ». Leur identité et les faits qui leur sont reprochés n'ont pas été confirmés officiellement.\n\nÀ Jacmel, Dacisse Charles Doliny, 40 ans, présenté comme le chauffeur en chef du chef de gang Krisla, a été tué samedi après-midi 12 décembre dans la zone des 800 mètres, rapporte Vant Bèf Info, qui cite le correspondant de RTVC dans le Sud-Est, Elie Lorveus. Il avait été interpellé par la PNH au commissariat de Découzé. Pendant son transfert vers Jacmel, des habitants l'ont arraché aux policiers, puis l'ont lapidé avant d'incendier son corps. Les accusations retenues contre lui n'ont pas été précisées, et il bénéficiait de la présomption d'innocence.",
+    },
+    sources: ["Le Quotidien 509", "Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Quotidien 509", url: "https://lequotidien509.com/carrefour-au-moins-cinq-individus-accuses-dappartenir-au-gang-de-village-de-dieu-lynches-en-deux-jours-a-petit-goave/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/jacmel-un-homme-presente-comme-le-chauffeur-du-chef-de-gang-chrisla-tue-par-des-membres-de-la-population/" },
+    ],
+  },
+
+  {
+    id: "qh-pnh-task-force-jonction-carrefour-gressier-merger-2026-12-13",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:42:00-05:00",
+    headline: {
+      ht: "PNH ak Task Force la fè jonksyon ant Kafou ak Grisye nan zòn Merger",
+      fr: "La PNH et la Task Force font la jonction entre Carrefour et Gressier à Merger",
+    },
+    teaser: {
+      ht: "Polis la pale de yon etap pou louvri RN2. Sikilasyon an poko retabli.",
+      fr: "La police parle d'une étape vers la réouverture de la RN2, où la circulation n'est pas rétablie.",
+    },
+    brief: {
+      ht: "Inite PNH ak Task Force ki soti Kafou yo kontre ak sa ki soti Grisye yo vandredi 11 desanm 2026 nan kafou Sentilis, nan zòn Merger, dapre Direksyon kominikasyon polis la, Vant Bèf Info site.",
+      fr: "Les unités de la PNH et de la Task Force parties de Carrefour en direction de Mariani ont rejoint celles venues de Gressier vendredi 11 décembre 2026, au carrefour Sentilis, dans la zone de Merger, selon la Direction de la communication de la police citée par Vant Bèf Info.",
+    },
+    body: {
+      ht: "Polis la di jonksyon sa a se yon etap pou retabli sikilasyon sou Wout nasyonal 2, e operasyon yo ap kontinye pou konsolide zòn yo travèse yo. Li di tou li touye, blese oswa arete plizyè manm gang, san li pa bay chif. Samdi 12 desanm, majistra Grisye a, Bertho Casseus, ak konsèy minisipal la resevwa yon ekip PNH ak Task Force ki vin poze nan komin nan, dapre Vant Bèf Info.",
+      fr: "La police présente cette jonction comme une étape vers le rétablissement de la circulation sur la route nationale 2 et dit poursuivre ses opérations pour consolider les zones traversées. Elle affirme avoir neutralisé, blessé ou interpellé plusieurs membres de gangs, sans donner de chiffres. Samedi 12 décembre, le maire de Gressier, Bertho Casseus, et le conseil municipal ont reçu une équipe conjointe de la PNH et de la Task Force déployée dans la commune, rapporte Vant Bèf Info.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/la-pnh-et-la-task-force-font-la-jonction-entre-carrefour-et-gressier/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/gressier-les-autorites-municipales-accueillent-le-dispositif-conjoint-de-la-pnh-et-de-la-task-force/" },
+    ],
+  },
+
+  {
+    id: "qh-afca-marche-13-decembre-executif-cassation-pacte-national-2026-12-13",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:38:00-05:00",
+    headline: {
+      ht: "AFC/A mande moun mache dimanch 13 desanm epi li pwopoze yon egzekitif ak yon jij Kasasyon",
+      fr: "L'AFC/A appelle à marcher ce dimanche et propose un exécutif dirigé par un juge de la Cassation",
+    },
+    teaser: {
+      ht: "Regwoupman an di siyatè Pak nasyonal la responsab blokaj politik la.",
+      fr: "Le regroupement tient les signataires du Pacte national pour responsables de l'impasse.",
+    },
+    brief: {
+      ht: "Aktè ki favorab a Kou kasasyon ak alye yo (AFC/A) di nan yon konferans pou laprès vandredi 11 desanm 2026 pati ak òganizasyon ki siyen Pak nasyonal la responsab blokaj politik la, dapre Vant Bèf Info. Yo mande yon egzekitif de tèt, ak yon prezidan ki soti nan Kou kasasyon ak yon Premye minis.",
+      fr: "Les Acteurs favorables à la Cour de cassation et alliés (AFC/A) ont tenu les partis et organisations signataires du Pacte national pour responsables de l'impasse politique, lors d'une conférence de presse vendredi 11 décembre 2026, rapporte Vant Bèf Info. Le regroupement propose un exécutif bicéphale, avec un président issu de la Cour de cassation et un Premier ministre.",
+    },
+    body: {
+      ht: "Ansyen depite Serge Jean Louis di li doute eleksyon yo ka fèt, paske ensekirite a pa pèmèt sa. Junior Bateau voye mesaj solidarite bay moun Kafou yo e li rele doktè, pwofesè, etidyan, sendikalis, komèsan ak lidè relijye pou yo patisipe nan yon mach pasifik dimanch 13 desanm kont pouvwa a. Li pale de yon gouvènman net, e li site tranzisyon Ertha Pascal-Trouillot an 1990 ak Boniface Alexandre an 2004. Ansyen senatè Francisco de la Cruz pale de moun ki deplase, grangou, chomaj ak ekonomi k ap degrade.",
+      fr: "L'ancien député Serge Jean Louis a mis en doute la tenue des élections, estimant que l'insécurité ne le permet pas. Junior Bateau a exprimé sa solidarité aux habitants de Carrefour et appelé médecins, enseignants, étudiants, syndicalistes, commerçants et responsables religieux à une marche pacifique ce dimanche 13 décembre contre le pouvoir en place. Il a plaidé pour un gouvernement neutre, en citant les transitions d'Ertha Pascal-Trouillot en 1990 et de Boniface Alexandre en 2004. L'ancien sénateur Francisco de la Cruz a dénoncé les déplacements de population, la faim, le chômage et la dégradation de l'économie.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-lafc-a-critique-le-pacte-national-et-reclame-une-nouvelle-formule-de-gouvernance/" },
+    ],
+  },
+
+  {
+    id: "qh-cscca-decharge-emmanuel-vertilaire-upnch-2026-12-13",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:34:00-05:00",
+    headline: {
+      ht: "Emmanuel Vertilaire di CSCCA ba l dechaj pou jesyon li nan Inivèsite piblik Nò a",
+      fr: "Emmanuel Vertilaire affirme avoir obtenu de la CSCCA une décharge pour sa gestion de l'Université publique du Nord",
+    },
+    teaser: {
+      ht: "Ansyen konseye-prezidan an site yon desizyon 10 desanm. Tèks la poko piblik.",
+      fr: "L'ancien conseiller-président cite un arrêt du 10 décembre, dont le texte n'est pas public.",
+    },
+    brief: {
+      ht: "Ansyen konseye-prezidan Emmanuel Vertilaire anonse nan yon deklarasyon piblik Kou siperyè dèt kont ak kontansye administratif (CSCCA) ba l yon dechaj total jedi 10 desanm 2026 pou jesyon li nan Inivèsite piblik Nò Okap (UPNCH), dapre Rezo Nòdwès.",
+      fr: "L'ancien conseiller-président Emmanuel Vertilaire a annoncé, dans une déclaration publique, avoir obtenu de la Cour supérieure des comptes et du contentieux administratif (CSCCA), par un arrêt du jeudi 10 décembre 2026, une décharge pleine et entière pour sa gestion de l'Université publique du Nord au Cap-Haïtien (UPNCH), rapporte Rezo Nòdwès.",
+    },
+    body: {
+      ht: "Kontwòl la te sou jesyon li soti oktòb 2022 rive 25 avril 2024, jou li antre nan Konsèy prezidansyèl tranzisyon an (CPT). Dapre Vertilaire, Leta te pran ipotèk sou byen li depi li te antre UPNCH. CSCCA, apre yon rapò odit, ta jwenn lajan inivèsite a te jere dapre règ finans piblik yo, e li ta bay lòd leve ipotèk yo. Rezo Nòdwès raple yon dechaj konsène sèlman dosye CSCCA a te egzamine a, li pa yon imunite pou lòt kalite responsablite. CSCCA pa fè okenn kominikasyon piblik sou desizyon an.",
+      fr: "Le contrôle portait sur sa gestion d'octobre 2022 au 25 avril 2024, date de son entrée au Conseil présidentiel de transition (CPT). Selon lui, ses biens avaient été grevés d'hypothèques au profit de l'État dès sa prise de fonction à l'UPNCH. À la suite d'un rapport d'audit, la CSCCA aurait jugé les fonds de l'université gérés conformément aux règles des finances publiques et ordonné la levée de ces hypothèques. Rezo Nòdwès rappelle qu'une décharge ne couvre que les comptes examinés par la Cour et ne vaut pas immunité contre d'autres formes de responsabilité. La CSCCA n'a pas communiqué publiquement sur cet arrêt.",
+    },
+    sources: ["Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/decharge-de-la-cscca-a-emmanuel-vertilaire-un-quitus-judiciaire-qui-relance-le-debat-sur-la-gestion-des-deniers-publics/" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-78-inflation-prevision-2026-12-13",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:28:00-05:00",
+    headline: {
+      ht: "BRH: to referans lan desann a 130,78 goud, bank santral la prevwa 16,9 % enflasyon an desanm",
+      fr: "BRH : le taux de référence recule à 130,78 gourdes, la banque centrale prévoit 16,9 % d'inflation en décembre",
+    },
+    teaser: {
+      ht: "Pri manje yo te monte 17 % sou yon ane an oktòb.",
+      fr: "Les prix alimentaires ont grimpé de 17 % sur un an en octobre.",
+    },
+    brief: {
+      ht: "Bank repiblik d Ayiti (BRH) afiche dimanch 13 desanm 2026 yon to referans 130,7759 goud pou 1 dola ameriken, yon bès 0,05 % pa rapò ak dènye to a, dapre sit BRH a. To mwayen akizisyon (TMA) a desann 0,21 % a 131,5685 goud.",
+      fr: "La Banque de la République d'Haïti (BRH) affiche ce dimanche 13 décembre 2026 un taux de référence de 130,7759 gourdes pour 1 dollar américain, en baisse de 0,05 % sur le taux précédent, selon son site. Le taux moyen d'acquisition (TMA) recule de 0,21 %, à 131,5685 gourdes.",
+    },
+    body: {
+      ht: "Tranzaksyon bankè yo rive 15,7 milyon dola nan acha ak 16,2 milyon nan vant. Sou yon semèn, to referans lan desann 0,13 %; sou yon ane, li prèske pa bouje (+0,01 %).\n\nNan dènye Nòt chak mwa sou enflasyon li, BRH prevwa enflasyon sou yon ane ap remonte a 16,5 % an novanm, 16,9 % an desanm ak 17,1 % an janvye 2027, apre 16,2 % an oktòb, dapre Juno7. Manje ak bwason san alkòl fè 65,85 % nan ogmantasyon pri mwa oktòb la. Bank santral la mete sa sou kont pwoblèm pou machandiz sikile nan Lwès, Latibonit ak Sant.",
+      fr: "Les transactions bancaires ont atteint 15,7 millions de dollars à l'achat et 16,2 millions à la vente. Sur une semaine, le taux de référence recule de 0,13 % ; sur un an, il est presque inchangé (+0,01 %).\n\nDans sa dernière Note mensuelle d'inflation, la BRH prévoit une remontée de l'inflation annuelle à 16,5 % en novembre, 16,9 % en décembre et 17,1 % en janvier 2027, après 16,2 % en octobre, rapporte Juno7. L'alimentation et les boissons non alcoolisées ont pesé pour 65,85 % de la hausse des prix d'octobre, et la banque centrale l'attribue surtout aux difficultés de circulation des marchandises dans l'Ouest, l'Artibonite et le Centre.",
+    },
+    sources: ["BRH", "Juno7"],
+    sourceLinks: [
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+      { name: "Juno7", url: "https://www.juno7.ht/inflation-haiti-octobre-2026-prix/" },
+    ],
+  },
+
+  {
+    id: "qh-bac-permanent-44553-candidats-14-17-decembre-2026-12-13",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:24:00-05:00",
+    headline: {
+      ht: "Bak pèmanan: 44553 kandida ap konpoze soti 14 rive 17 desanm",
+      fr: "Bac permanent : 44553 candidats attendus aux épreuves du 14 au 17 décembre",
+    },
+    teaser: {
+      ht: "Egzamen yo ap fèt nan 244 sant ak 2084 sal nan tout peyi a.",
+      fr: "Les épreuves se tiendront dans 244 centres et 2084 salles à travers le pays.",
+    },
+    brief: {
+      ht: "Minis Edikasyon nasyonal la, Vijonet Déméro, anonse vandredi 11 desanm 2026 gen 44553 kandida ki enskri pou premye sesyon anyèl bakaloreya pèmanan an, ki ap fèt soti lendi 14 rive jedi 17 desanm, dapre HaitiLibre.",
+      fr: "Le ministre de l'Éducation nationale, Vijonet Déméro, a annoncé vendredi 11 décembre 2026 que 44553 candidats sont attendus à la première session annuelle du baccalauréat permanent, du lundi 14 au jeudi 17 décembre, rapporte HaitiLibre.",
+    },
+    body: {
+      ht: "Egzamen yo ap fèt nan 10 direksyon depatmantal edikasyon yo, nan 244 sant ak 2084 sal. Dapre minis la, Fòs ame d Ayiti, PNH ak komisè gouvènman yo bay garanti yo pran dispozisyon pou egzamen yo pase san pwoblèm, nan yon moman konba ap fèt Kafou ak sou Wout nasyonal 2. Pwogram nasyonal kantin lekòl (PNCS) ap bay kandida yo manje nan sant yo.",
+      fr: "Les épreuves se dérouleront dans les 10 directions départementales d'éducation, 244 centres et 2084 salles. Selon le ministre, les Forces armées d'Haïti, la PNH et les commissaires du gouvernement ont garanti des dispositions de sécurité, alors que les combats se poursuivent à Carrefour et sur la route nationale 2. Le Programme national de cantines scolaires (PNCS) assurera les repas des candidats dans les centres.",
+    },
+    sources: ["HaitiLibre", "Vant Bèf Info"],
+    sourceLinks: [
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49098-haiti-education-bac-permanent-44-553-candidats-attendus-aux-epreuves-de-la-premiere-session.html" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/haiti-examens-officiels-44-553-candidats-prendront-part-a-la-premiere-session-du-baccalaureat-permanent/" },
+    ],
+  },
+
+  {
+    id: "qh-rd-migration-10760-deportations-huit-jours-2026-12-13",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:20:00-05:00",
+    headline: {
+      ht: "Dominikani: Migrasyon depòte 10760 etranje an uit jou",
+      fr: "République dominicaine : la Migration a expulsé 10760 étrangers en huit jours",
+    },
+    teaser: {
+      ht: "Dajabón, Santo Domingo ak Elías Piña gen plis arestasyon.",
+      fr: "Dajabón, Santo Domingo et Elías Piña concentrent le plus d'arrestations.",
+    },
+    brief: {
+      ht: "Direksyon jeneral migrasyon dominiken (DGM) di li arete 11671 etranje ki pa gen papye an règ e li depòte 10760 ant 4 ak 11 desanm 2026, apre plis pase 280 operasyon, dapre Acento ak Noticias SIN.",
+      fr: "La Direction générale de la migration dominicaine (DGM) dit avoir arrêté 11671 étrangers en situation irrégulière et en avoir expulsé 10760 entre le 4 et le 11 décembre 2026, au terme de plus de 280 opérations, rapportent Acento et Noticias SIN.",
+    },
+    body: {
+      ht: "Pwovens ki gen plis arestasyon yo se Dajabón (1635), Santo Domingo (1624) ak Elías Piña (1235). Lame dominikèn fè 2562 arestasyon, Polis nasyonal 1293 ak Cesfront 654. Nan Constanza, pwovens La Vega, otorite yo kenbe 30 Ayisyen, 27 gason ak 3 fanm, nan fèm ak kominote riral yo. DGM pa bay nasyonalite tout moun yo depòte yo. Dapre Nuevo Día, DGM te depòte 40382 moun an novanm e anviwon 380000 depi kòmansman ane a rive 30 novanm.",
+      fr: "Les provinces les plus touchées sont Dajabón (1635 arrestations), Santo Domingo (1624) et Elías Piña (1235). L'armée dominicaine a procédé à 2562 arrestations, la Police nationale à 1293 et le Cesfront à 654. À Constanza, dans la province de La Vega, 30 Haïtiens, 27 hommes et 3 femmes, ont été interpellés dans des fermes et des communautés rurales. La DGM ne détaille pas la nationalité de l'ensemble des expulsés. Selon Nuevo Día, la DGM avait expulsé 40382 personnes en novembre et environ 380000 depuis le début de l'année au 30 novembre.",
+    },
+    sources: ["Acento", "Noticias SIN", "Nuevo Día"],
+    sourceLinks: [
+      { name: "Acento", url: "https://acento.com.do/actualidad/migracion-deporta-a-10760-extranjeros-indocumentados-en-una-semana-9807179.html" },
+      { name: "Noticias SIN", url: "https://noticiassin.com/pais/nacional/2026/12/12/migracion-deporta-10760-extranjeros-en-ocho-dias-de-operativos-2187875/" },
+      { name: "Nuevo Día", url: "https://nuevodia.net/noticias/dgm-deporta-10760-extranjeros-ocho-dias-republica-dominicana/" },
+    ],
+  },
+
+  {
+    id: "qh-arbitrage-fifa-2027-neuf-officiels-haitiens-2026-12-13",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-13",
+    publishedTime: "2026-12-13T08:16:00-05:00",
+    headline: {
+      ht: "Abitraj: FIFA valide nèf abit ayisyen pou ane 2027",
+      fr: "Arbitrage : la FIFA valide neuf officiels haïtiens pour 2027",
+    },
+    teaser: {
+      ht: "Kat abit prensipal ak senk abit asistan.",
+      fr: "Quatre arbitres principaux et cinq arbitres assistants.",
+    },
+    brief: {
+      ht: "Ayiti gen nèf abit FIFA aksepte pou ane sivil 2027, kat abit prensipal ak senk abit asistan, ki ka travay nan match entènasyonal, dapre Federasyon ayisyen foutbòl (FHF), iciHaïti site.",
+      fr: "Haïti compte neuf officiels acceptés par la FIFA pour l'année civile 2027, soit quatre arbitres principaux et cinq arbitres assistants habilités à officier sur la scène internationale, selon la Fédération haïtienne de football (FHF) citée par iciHaïti.",
+    },
+    body: {
+      ht: "FHF, atravè Komisyon nasyonal abit yo (CONA) ak Direksyon devlopman abitraj la, felisite abit yo e li di sa ankouraje travay fòmasyon ak ankadreman abitraj nasyonal la.",
+      fr: "La FHF, par sa Commission nationale des arbitres (CONA) et sa Direction du développement de l'arbitrage, a félicité les officiels concernés et dit y voir un encouragement pour la formation et l'encadrement de l'arbitrage national.",
+    },
+    sources: ["iciHaïti"],
+    sourceLinks: [
+      { name: "iciHaïti", url: "https://www.icihaiti.com/article-49101-icihaiti-arbitrage-international-fifa-validation-de-plusieurs-officiels-haitiens-liste.html" },
+    ],
+  },
+
+  {
     id: "ntk-martelly-video-silence-candidature-debloke-2026-12-12",
     tier: "need-to-know",
     topic: "politics",
