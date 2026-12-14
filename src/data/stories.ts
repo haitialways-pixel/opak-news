@@ -16,6 +16,239 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    id: "ntk-moise-pasteur-gerard-forges-arrete-dcpj-juge-cyprien-2026-12-14",
+    tier: "need-to-know",
+    topic: "moise-trials",
+    publishedAt: "2026-12-14",
+    publishedTime: "2026-12-14T08:58:00-05:00",
+    headline: {
+      ht: "Asasina Jovenel Moïse: DCPJ arete pastè Gérard Forges sou manda jij Cyprien",
+      fr: "Assassinat de Jovenel Moïse : le pasteur Gérard Forges arrêté par la DCPJ sur mandat du juge Cyprien",
+    },
+    teaser: {
+      ht: "Lapolis pran l dimanch nan sòti legliz li Tabarre 25. An 2024, jij Voltaire pa t voye l devan tribinal.",
+      fr: "Il a été interpellé dimanche à la sortie de son église, à Tabarre 25. En 2024, le juge Voltaire ne l'avait pas renvoyé en jugement.",
+    },
+    brief: {
+      ht: "Direksyon santral lapolis jidisyè (DCPJ) arete pastè Gérard Forges, responsab legliz Roc Solide, dimanch 13 desanm 2026 lè li t ap soti nan kilt li Tabarre 25, dapre Juno7, Vant Bèf Info ak RHINEWS. Arestasyon an fèt sou yon manda jij enstriksyon Jean Denis Cyprien, ki reprann ankèt sou asasina prezidan Jovenel Moïse la.",
+      fr: "La Direction centrale de la police judiciaire (DCPJ) a arrêté le pasteur Gérard Forges, responsable de l'église Roc Solide, dimanche 13 décembre 2026 à la sortie de son culte à Tabarre 25, rapportent Juno7, Vant Bèf Info et RHINEWS. L'arrestation a eu lieu sur mandat du juge d'instruction Jean Denis Cyprien, qui a repris l'enquête sur l'assassinat du président Jovenel Moïse.",
+    },
+    body: {
+      ht: "Pèsonn poko wè kontni manda a. Gen medya, tankou Haiti Standard ak Le Baïnetien, ki pale de asasina, tantativ asasina, vòl a men ame ak asosyasyon malfektè, men RHINEWS di okenn enkilpasyon fòmèl poko konfime. Pastè a pase nwit lan nan lokal DCPJ, dapre Vant Bèf Info. Li benefisye prezonpsyon inosans.\n\nNon Gérard Forges te parèt nan dosye a depi 2021. Li te rekonèt sou Radyo Metwopòl li te patisipe nan reyinyon ak Christian Emmanuel Sanon, men li te di se te pou pwojè sosyal. Jij Walther Wesser Voltaire te tande l plizyè fwa, tankou 20 mas 2023 ansanm ak pastè Gérald Bataille. Nan rekizitwa definitif li 17 janvye 2024, komisè gouvènman an te mande pou yo voye l devan tribinal kriminèl pou konplisite ak asosyasyon malfektè. Men nan òdonans 25 janvye 2024 la, jij Voltaire te estime responsablite penal li pa t etabli, e non l pa t sou lis 51 moun yo te voye nan jijman, dapre RHINEWS.\n\nNan dat 13 oktòb 2025, kou dapèl Pòtoprens lan te bay lòd pou relanse enstriksyon an e li te konfye l bay jij Cyprien. Arestasyon sa a se premye gwo mouvman piblik nan nouvo enstriksyon sa a.",
+      fr: "Le contenu du mandat n'a pas été rendu public. Des médias, dont Haiti Standard et Le Baïnetien, évoquent l'assassinat, la tentative d'assassinat, le vol à main armée et l'association de malfaiteurs, mais RHINEWS précise qu'aucune inculpation formelle n'a pu être confirmée. Le pasteur a passé la nuit dans les locaux de la DCPJ, selon Vant Bèf Info. Il bénéficie de la présomption d'innocence.\n\nLe nom de Gérard Forges apparaît dans le dossier dès 2021. Sur Radio Métropole, il avait reconnu des réunions de travail avec Christian Emmanuel Sanon, tout en affirmant qu'elles portaient sur des projets sociaux. Le juge Walther Wesser Voltaire l'a entendu à plusieurs reprises, notamment le 20 mars 2023 avec le pasteur Gérald Bataille. Dans son réquisitoire définitif du 17 janvier 2024, le commissaire du gouvernement a demandé son renvoi devant le tribunal criminel pour complicité et association de malfaiteurs. Le juge Voltaire a toutefois estimé, dans son ordonnance du 25 janvier 2024, que sa responsabilité pénale n'avait pas été établie, et son nom ne figure pas parmi les 51 personnes renvoyées en jugement, rappelle RHINEWS.\n\nLe 13 octobre 2025, la cour d'appel de Port-au-Prince a ordonné la réouverture de l'instruction et l'a confiée au juge Cyprien. Cette arrestation est le premier acte public marquant de cette nouvelle instruction.",
+    },
+    sources: ["Juno7", "Vant Bèf Info", "RHINEWS", "Infolive Haïti"],
+    sourceLinks: [
+      { name: "Juno7", url: "https://www.juno7.ht/gerard-forges-interpelle-enquete-jovenel-moise/" },
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/affaire-jovenel-moise-le-pasteur-gerald-forges-arrete-par-la-dcpj-sur-mandat-du-juge-dinstruction-2/" },
+      { name: "RHINEWS", url: "https://www.rhinews.com/actualites/affaire-jovenel-moise-le-pasteur-gerard-forges-arrete-a-tabarre-sur-ordre-du-juge-denis-cyprien/" },
+      { name: "Infolive Haïti", url: "https://infolivehaiti.com/culte-dcpj-pasteur-gerard-forges-arrete-tabarre-affaire-jovenel-moise-2026/" },
+    ],
+  },
+
+  {
+    id: "qh-rnddh-34-millions-gourdes-pnud-compte-uder-antoine-cep-2026-12-14",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-12-14",
+    publishedTime: "2026-12-14T08:54:00-05:00",
+    headline: {
+      ht: "RNDDH: PNUD ta vire plis pase 34 milyon goud sou kont pèsonèl direktè jeneral KEP la",
+      fr: "Le RNDDH accuse le PNUD d'avoir viré plus de 34 millions de gourdes sur le compte personnel du DG du CEP",
+    },
+    teaser: {
+      ht: "Pierre Espérance mande revokasyon Uder Antoine ak yon ankèt. Lajan an ta retounen bay PNUD 2 desanm.",
+      fr: "Pierre Espérance réclame la révocation d'Uder Antoine et une enquête. L'argent aurait été restitué au PNUD le 2 décembre.",
+    },
+    brief: {
+      ht: "Direktè egzekitif RNDDH a, Pierre Espérance, denonse dimanch 13 desanm 2026 yon tranzaksyon plis pase 34 milyon goud Pwogram Nasyonzini pou devlopman (PNUD) ta fè sou kont labank pèsonèl direktè jeneral Konsèy elektoral pwovizwa a (KEP), Uder Antoine, dapre RHINEWS ak Rezo Nòdwès. Lajan an te dwe finanse aktivite sansibilizasyon elektoral.",
+      fr: "Le directeur exécutif du RNDDH, Pierre Espérance, a dénoncé dimanche 13 décembre 2026 une transaction de plus de 34 millions de gourdes que le Programme des Nations unies pour le développement (PNUD) aurait effectuée sur le compte bancaire personnel du directeur général du Conseil électoral provisoire (CEP), Uder Antoine, rapportent RHINEWS et Rezo Nòdwès. La somme devait financer des activités de sensibilisation électorale.",
+    },
+    body: {
+      ht: "Dapre Pierre Espérance, lajan an ta retounen bay PNUD 2 desanm, apre yo te denonse operasyon an. « Lajan ki la pou finanse aktivite KEP la pa ka pase ni depoze sou kont pèsonèl yon responsab enstitisyon an », li deklare. RNDDH mande revokasyon ak ranplasman Uder Antoine, yon ankèt finansye, yon odit ak sanksyon kont tout moun ki te patisipe nan otorizasyon, dekesman ak resepsyon lajan an. Òganizasyon an mande tou pou Leta ayisyen reprann jesyon lajan eleksyon yo, e pou Nasyonzini fè pwòp ankèt pa li.\n\nYon sous anndan KEP konfime tranzaksyon an bay Rezo Nòdwès ak NAGO. Ni Uder Antoine, ni KEP, ni PNUD pa t reponn piblikman akizasyon yo nan moman n ap pibliye a. Eleman sa yo pa pwouve, pou kont yo, okenn responsablite penal. PNUD jere yon kès komen pou finansman eleksyon yo an Ayiti.",
+      fr: "Selon Pierre Espérance, la somme aurait été restituée au PNUD le 2 décembre, après la dénonciation de l'opération. « L'argent destiné à financer les activités du Conseil électoral provisoire ne peut ni transiter par le compte personnel d'un responsable de cette institution ni y être déposé », a-t-il déclaré. Le RNDDH réclame la révocation et le remplacement d'Uder Antoine, une enquête financière, un audit et des sanctions contre toutes les personnes ayant participé à l'autorisation, au décaissement et à la réception des fonds. L'organisation demande aussi le retour de la gestion des fonds électoraux à l'État haïtien et une enquête interne au sein des Nations unies.\n\nUne source au sein du CEP a confirmé la transaction à Rezo Nòdwès et à NAGO. Ni Uder Antoine, ni le CEP, ni le PNUD n'avaient répondu publiquement à ces accusations au moment de la publication, et ces éléments n'établissent pas à eux seuls une responsabilité pénale. Le PNUD gère un panier de fonds destiné au financement des élections en Haïti.",
+    },
+    sources: ["RHINEWS", "Rezo Nòdwès", "NAGO"],
+    sourceLinks: [
+      { name: "RHINEWS", url: "https://www.rhinews.com/politique/haiti-le-rnddh-denonce-un-transfert-de-plus-de-34-millions-de-gourdes-sur-le-compte-personnel-du-directeur-general-du-cep-et-exige-la-rapatriation-de-la-gestion-des-fonds-electoraux/" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/haiti-fonds-electoraux-le-rnddh-denonce-un-transfert-de-plus-de-34-millions-de-gourdes-du-pnud-sur-le-compte-personnel-duder-antoine/" },
+      { name: "NAGO", url: "https://news.nago.tv/fonds-electoraux-le-rnddh-reclame-la-revocation-d-uder-antoine" },
+    ],
+  },
+
+  {
+    id: "qh-bangladesh-317-militaires-policiers-frg-depart-dhaka-2026-12-14",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-14",
+    publishedTime: "2026-12-14T08:50:00-05:00",
+    headline: {
+      ht: "317 militè ak polisye bangladè pati Dhaka jodi a pou FRG an Ayiti",
+      fr: "317 militaires et policiers du Bangladesh quittent Dhaka ce lundi pour la FRG en Haïti",
+    },
+    teaser: {
+      ht: "Yon ekip 87 moun deja Ayiti. Bangladèch pwomèt anviwon 1600 moun antou.",
+      fr: "Une équipe avancée de 87 membres est déjà en Haïti. Le Bangladesh a promis environ 1600 personnels au total.",
+    },
+    brief: {
+      ht: "Yon kontenjan 317 militè ak polisye bangladè dwe kite Dhaka lendi 14 desanm 2026 nan yon avyon Nasyonzini afrete pou rantre nan Fòs pou reprime gang yo (FRG) an Ayiti, dapre sèvis relasyon piblik lame bangladè a (ISPR), Jamaica Observer ak The Defense Post rapòte.",
+      fr: "Un contingent de 317 militaires et policiers bangladais doit quitter Dhaka ce lundi 14 décembre 2026 à bord d'un avion affrété par l'ONU pour rejoindre la Force de répression des gangs (FRG) en Haïti, selon le service de relations publiques de l'armée bangladaise (ISPR), cité par le Jamaica Observer et The Defense Post.",
+    },
+    body: {
+      ht: "Yon ekip avanse 87 moun deja rive Ayiti e li fin prepare deplwaman an. Konseye defans premye minis bangladè a, brigadye jeneral retrete AKM Shamsul Islam, te pale ak kontenjan an samdi nan kazèn Dhaka, kote li mande yo pwoteje sivil yo, sitou fanm ak timoun, e respekte tolerans zewo sou eksplwatasyon ak abi seksyèl.\n\nDapre The Asian Age, Bangladèch ap prepare antou 1557 moun (725 nan lame, 302 nan marin ak 530 polisye), pou yon kontribisyon anviwon 1600 moun Ayiti ak Bangladèch te anonse an septanm. Kontenjan an ap mennen operasyon kont gang yo, sekirize enfrastrikti enpòtan e bay PNH ak FAd'H yon kout men.",
+      fr: "Une équipe avancée de 87 membres est déjà arrivée en Haïti et a achevé les préparatifs. Le conseiller à la défense du Premier ministre bangladais, le général de brigade à la retraite AKM Shamsul Islam, s'est adressé samedi au contingent à la caserne de Dhaka, en insistant sur la protection des civils, en particulier des femmes et des enfants, et sur la tolérance zéro face à l'exploitation et aux abus sexuels.\n\nSelon The Asian Age, le Bangladesh prépare au total 1557 personnels (725 de l'armée, 302 de la marine et 530 policiers), pour une contribution d'environ 1600 personnes annoncée en septembre par Haïti et le Bangladesh. Le contingent mènera des opérations ciblées contre les gangs, sécurisera des infrastructures clés et appuiera la PNH et les FAd'H.",
+    },
+    sources: ["ISPR", "Jamaica Observer", "The Defense Post", "The Asian Age"],
+    sourceLinks: [
+      { name: "Jamaica Observer (CMC)", url: "https://www.jamaicaobserver.com/2026/12/13/bangladesh-deploy-317-military-police-personnel-haiti/" },
+      { name: "The Defense Post", url: "https://thedefensepost.com/2026/12/14/bangladesh-troops-haiti/" },
+      { name: "The Asian Age", url: "https://dailyasianage.com/news/361164/defence-adviser--addresses-bangladeshi-troops-bound-for-haiti" },
+    ],
+  },
+
+  {
+    id: "qh-cep-inscription-en-ligne-1-08-million-electeurs-telecoms-2026-12-14",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-14",
+    publishedTime: "2026-12-14T08:36:00-05:00",
+    headline: {
+      ht: "KEP vle enskri elektè sou entènèt, rejis la depase 1,08 milyon moun",
+      fr: "Le CEP veut inscrire les électeurs en ligne, le registre dépasse 1,08 million d'inscrits",
+    },
+    teaser: {
+      ht: "KEP rankontre PNUD, CONATEL, Digicel ak Natcom. Pèsonn p ap ka vote si li pa enskri.",
+      fr: "Le CEP a réuni le PNUD, le CONATEL, Digicel et la Natcom. Sans inscription au registre, pas de vote.",
+    },
+    brief: {
+      ht: "Konsèy elektoral pwovizwa a (KEP) te rankontre PNUD ak reprezantan sektè telekominikasyon yo vandredi 11 desanm 2026 sou enskripsyon elektè yo sou entènèt, dapre HaitiLibre. Rejis elektoral la te gen 1085995 moun enskri nan dat 14 desanm.",
+      fr: "Le Conseil électoral provisoire (CEP) a réuni le PNUD et des représentants des télécommunications vendredi 11 décembre 2026 autour de l'inscription en ligne des électeurs, rapporte HaitiLibre. Le registre électoral comptait 1085995 inscrits au 14 décembre.",
+    },
+    body: {
+      ht: "Prezidan KEP la, Peterson Pierre-Louis, raple dekrè elektoral 6 oktòb 2026 la egzije tout moun ki vle vote enskri nan rejis la. Reprezantan PNUD a, Xavier Michon, pale de sant fiks, ekip mobil, platfòm sou entènèt ak sèvis asistans pou elektè yo. CONATEL di operatè yo pare pou mete ekip ak resous yo nan travay la, Digicel di l disponib, e Natcom pwopoze yon sant apèl anndan KEP.\n\nRezo Nòdwès raple, nan yon tèks analiz, eksperyans pase yo ak done telefòn ak elektè yo, e li mande pou KEP pa bliye pwoblèm sa yo. Okenn dat poko anonse pou platfòm enskripsyon an.",
+      fr: "Le président du CEP, Peterson Pierre-Louis, a rappelé que le décret électoral du 6 octobre 2026 impose l'inscription au registre à toute personne qui veut voter. Le représentant du PNUD, Xavier Michon, a évoqué les centres fixes, les équipes mobiles, les plateformes en ligne et des services d'assistance aux électeurs. Le CONATEL a assuré que les opérateurs sont prêts à mobiliser équipes et ressources, Digicel s'est dit disponible et la Natcom a proposé un centre d'appel au sein du CEP.\n\nDans un texte d'analyse, Rezo Nòdwès invite le CEP à ne pas oublier les expériences passées avec les opérateurs et les données des électeurs. Aucune date n'a été annoncée pour la plateforme d'inscription.",
+    },
+    sources: ["HaitiLibre", "Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "HaitiLibre", url: "https://www.haitilibre.com/article-49111-haiti-elections-vers-l-inscription-en-ligne-des-electeurs.html" },
+      { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/quand-le-cep-invite-les-operateurs-telephoniques-a-la-table-de-linscription-en-oubliant-un-peu-trop-vite-le-passe/" },
+    ],
+  },
+
+  {
+    id: "qh-gros-morne-gsf-deux-membres-gangs-tues-pandou-2026-12-14",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-14",
+    publishedTime: "2026-12-14T08:32:00-05:00",
+    headline: {
+      ht: "Gwo Mòn: FRG di li touye de manm gang pandan yon patwouy Pandou",
+      fr: "Gros-Morne : la FRG dit avoir tué deux membres de gangs lors d'une patrouille à Pandou",
+    },
+    teaser: {
+      ht: "De zam, minisyon ak yon telefòn sezi, dapre fòs entènasyonal la.",
+      fr: "Deux armes, des munitions et un téléphone saisis, selon la force internationale.",
+    },
+    brief: {
+      ht: "Fòs pou reprime gang yo (FRG) di de prezime manm gang mouri samdi 12 desanm 2026 pandan yon echanj tire toupre Pandou, nan nò komin Gwo Mòn, nan Latibonit, dapre Vant Bèf Info ak Rezo Nòdwès. Ajan yo t ap fè patwouy lè moun ame tire sou yo, dapre FRG.",
+      fr: "La Force de répression des gangs (FRG) affirme que deux présumés membres de gangs ont été tués samedi 12 décembre 2026 lors d'un échange de tirs près de Pandou, au nord de Gros-Morne, dans l'Artibonite, rapportent Vant Bèf Info et Rezo Nòdwès. Selon la FRG, ses agents patrouillaient lorsque des individus armés les ont pris pour cible.",
+    },
+    body: {
+      ht: "De zam afe, minisyon ak yon telefòn pòtab te sezi. Bilan an soti nan FRG sèlman; okenn lòt sous poko konfime l. Fòs la di li vle rete sou teren apre operasyon yo, debloke wout yo e kontinye patwouy pou anpeche gang yo retounen.",
+      fr: "Deux armes à feu, des munitions et un téléphone portable ont été saisis. Ce bilan provient de la seule FRG et n'a pas été confirmé de source indépendante. La force dit vouloir rester sur le terrain après ses opérations, dégager les routes et poursuivre les patrouilles pour empêcher le retour des gangs.",
+    },
+    sources: ["Vant Bèf Info", "Rezo Nòdwès", "FRG"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/artibonite-deux-membres-de-gangs-tues-lors-dune-patrouille-de-la-gsf-a-gros-morne/" },
+    ],
+  },
+
+  {
+    id: "qh-code-fiscal-romial-petit-lettre-fils-aime-brh-130-78-2026-12-14",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-14",
+    publishedTime: "2026-12-14T08:28:00-05:00",
+    headline: {
+      ht: "Nouvo Kòd fiskal: avoka Romial Petit mande Fils-Aimé klarifye kontradiksyon ak bidjè a",
+      fr: "Nouveau Code fiscal : l'avocat Romial Petit demande à Fils-Aimé de clarifier les contradictions avec le budget",
+    },
+    teaser: {
+      ht: "Dapre fiskalis la, antrepriz yo pa konnen ki tèks ki aplike pou avantaj fiskal ak ladwàn yo.",
+      fr: "Selon le fiscaliste, les entreprises ne savent plus quel texte s'applique à leurs avantages fiscaux et douaniers.",
+    },
+    brief: {
+      ht: "Nan yon lèt ouvè bay premye minis Alix Didier Fils-Aimé, avoka fiskalis Romial Petit avèti gen enkoyerans ant nouvo Kòd fiskal 30 septanm 2026 la ak dekrè bidjè 2026-2027 la, dapre Vant Bèf Info. Li mande klarifikasyon ijan pou antrepriz, kontribyab ak envestisè pa peye pri a.",
+      fr: "Dans une lettre ouverte au Premier ministre Alix Didier Fils-Aimé, l'avocat fiscaliste Romial Petit relève des incohérences entre le nouveau Code fiscal du 30 septembre 2026 et le décret sur le budget 2026-2027, rapporte Vant Bèf Info. Il réclame des clarifications urgentes pour protéger entreprises, contribuables et investisseurs.",
+    },
+    body: {
+      ht: "Dapre li, nouvo kòd la aboli oswa pa repran kèk dispozisyon ansyen lejislasyon an, alòske dekrè bidjè a repran mezi ki soti nan ansyen Kòd envestisman an ak lalwa sou zòn franch yo. Kesyon an se ki baz legal ki aplike kounye a pou rejim fiskal ak ladwàn antrepriz yo. Li note tou nouvo kòd la gen 543 atik, kont 656 nan ansyen an, e li raple atik 218 ak 219 Konstitisyon an ki ankadre etablisman taks.\n\nSou mache chanj lan, BRH afiche lendi 14 desanm yon to referans 130,78 goud pou 1 dola, prèske menm jan ak samdi.",
+      fr: "Selon lui, le nouveau code abroge ou ne reconduit pas certaines dispositions, alors que le décret budgétaire reprend des mesures de l'ancien Code des investissements et de la loi sur les zones franches. La question est donc de savoir quelle base légale s'applique désormais aux régimes fiscaux et douaniers des entreprises. Il note aussi que le nouveau code compte 543 articles contre 656 dans l'ancien, et rappelle les articles 218 et 219 de la Constitution, qui encadrent l'établissement de l'impôt.\n\nSur le marché des changes, la BRH affiche ce lundi 14 décembre un taux de référence de 130,78 gourdes pour 1 dollar, quasi inchangé depuis samedi.",
+    },
+    sources: ["Vant Bèf Info", "BRH"],
+    sourceLinks: [
+      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/nouveau-code-fiscal-lavocat-romial-petit-interpelle-alix-didier-fils-aime-sur-linsecurite-juridique/" },
+      { name: "BRH", url: "https://www.brh.ht/taux-du-jour/" },
+    ],
+  },
+
+  {
+    id: "qh-d1-huitieme-journee-derby-cap-interrompu-oeuf-violette-2026-12-14",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-14",
+    publishedTime: "2026-12-14T08:20:00-05:00",
+    headline: {
+      ht: "D1, 8yèm jounen: derbi Okap la kanpe akoz yon ze, Violette bat Don Bosco 4-1",
+      fr: "D1, 8e journée : le derby du Cap interrompu à cause d'un œuf, Violette bat Don Bosco 4-1",
+    },
+    teaser: {
+      ht: "Maxime Jeanty fè yon twoublé an 17 minit. LHF gen pou deside sò match FICA ak AS Capoise.",
+      fr: "Maxime Jeanty a signé un triplé en 17 minutes. La LHF doit trancher le sort de FICA-AS Capoise.",
+    },
+    brief: {
+      ht: "Nan Pak Félix Saint-Victor, match FICA ak AS Capoise kanpe nan 0-0 apre yon ze sòti nan tribin nan tonbe sou teren an, dapre iciHaïti. Match la pa t ka rekòmanse, e se enstans Lig ayisyen foutbòl (LHF) ki pou deside si y ap rejwe l oswa bay sanksyon.",
+      fr: "Au Parc Félix Saint-Victor, le derby FICA-AS Capoise a été interrompu à 0-0 après qu'un œuf lancé des tribunes a atterri sur la pelouse, rapporte iciHaïti. La partie n'a pas pu reprendre, et les instances de la Ligue haïtienne de football (LHF) devront décider d'une reprise, d'un match à rejouer ou d'une sanction.",
+    },
+    body: {
+      ht: "Nan Pak Sainte-Thérèse, Violette AC regle match la an mwens pase 40 minit ak yon twoublé Maxime Jeanty (13e, 23e, 30e) ak yon gòl Michenaider Chery, anvan Renestil Eldo bay Don Bosco yon gòl. Sen Mak, Racing FC ak Tempête FC fè 1-1 apre yon egalizasyon Cuerlens Pierre nan 90e minit. Real Hope FA genyen nan Pak Notre-Dame kont Ouanaminthe. America FC te mennen 2-0 kont Juventus FC, men Juventus egalize nan dènye minit yo gras a Laure Kewintz ak Guetz Synvilcat. Cavaly AS genyen yon match enpòtan nan Gwoup B.",
+      fr: "Au Parc Sainte-Thérèse, Violette AC a plié l'affaire en moins de 40 minutes grâce à un triplé de Maxime Jeanty (13e, 23e, 30e) et un but de Michenaider Chery, avant la réduction du score de Renestil Eldo pour Don Bosco. À Saint-Marc, Racing FC et Tempête FC se sont neutralisés 1-1 après l'égalisation de Cuerlens Pierre à la 90e. Le Real Hope FA s'est imposé au Parc Notre-Dame face à Ouanaminthe. L'America FC menait 2-0 contre la Juventus FC, qui a arraché le nul en fin de match par Laure Kewintz et Guetz Synvilcat. Le Cavaly AS a signé une victoire précieuse dans le Groupe B.",
+    },
+    sources: ["iciHaïti"],
+    sourceLinks: [
+      { name: "iciHaïti", url: "https://www.icihaiti.com/article-49110-icihaiti-serie-d-ouverture-d1-2026-2027-resultats-8eme-journee-et-classement.html" },
+    ],
+  },
+
+  {
+    id: "qh-deces-journaliste-sportif-emmanuel-manno-bellevue-2026-12-14",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-14",
+    publishedTime: "2026-12-14T08:16:00-05:00",
+    headline: {
+      ht: "Laprès espòtiv an dèy: jounalis Emmanuel « Manno » Bellevue mouri",
+      fr: "La presse sportive en deuil : le journaliste Emmanuel « Manno » Bellevue est décédé",
+    },
+    teaser: {
+      ht: "Kolaboratè Le Nouvelliste la mouri samdi lopital. Laj li ak kòz lanmò a pa t pibliye.",
+      fr: "Le collaborateur du Nouvelliste est mort samedi à l'hôpital. Son âge et la cause du décès n'ont pas été communiqués.",
+    },
+    brief: {
+      ht: "Jounalis espòtif Emmanuel Bellevue, yo te rele Manno, mouri samdi 12 desanm 2026 lopital, Le Nouvelliste, kote li te kolabore pandan plizyè ane, anonse. Jounal la dekri l kòm yon moun pasyone ki te renmen metye li anpil.",
+      fr: "Le journaliste sportif Emmanuel Bellevue, dit Manno, est mort samedi 12 décembre 2026 à l'hôpital, a annoncé Le Nouvelliste, dont il était collaborateur depuis des années. Le quotidien le décrit comme un homme passionné, profondément attaché à son métier.",
+    },
+    body: {
+      ht: "Le Nouvelliste pa bay laj li, kòz lanmò a ni dat fineray yo. Atik li yo nan achiv jounal la kouvri anpil disiplin: foutbòl, Komite olenpik ayisyen an, natasyon, tenis de tab, karate, siklis ak espò paralenpik. Opak News prezante kondoleyans li bay fanmi l ak tout laprès espòtiv la.",
+      fr: "Le Nouvelliste n'a donné ni son âge, ni la cause du décès, ni la date des funérailles. Ses articles archivés au quotidien couvrent de nombreuses disciplines : football, Comité olympique haïtien, natation, tennis de table, karaté, cyclisme et sport paralympique. Opak News présente ses condoléances à sa famille et à toute la presse sportive.",
+    },
+    sources: ["Le Nouvelliste", "Presslakay"],
+    sourceLinks: [
+      { name: "Le Nouvelliste", url: "https://lenouvelliste.com/article/274883/deces-du-journaliste-sportif-emmanuel-bellevue" },
+      { name: "Presslakay", url: "https://presslakay.net/?p=68826" },
+    ],
+  },
+  {
     id: "opinion-carrefour-evacues-registre-chiffres-2026-12-14",
     tier: "need-to-know",
     topic: "security",
@@ -99,26 +332,29 @@ export const STORIES: Story[] = [
     id: "ntk-carrefour-evacuation-mer-milliers-leogane-2026-12-13",
     tier: "need-to-know",
     topic: "security",
+    isFollowUp: true,
     publishedAt: "2026-12-13",
-    publishedTime: "2026-12-13T08:55:00-05:00",
+    publishedTime: "2026-12-14T08:44:00-05:00",
     headline: {
-      ht: "Kafou: Leta evakye plizyè milye moun pa lanmè pandan konba ak gang yo ap kontinye",
-      fr: "Carrefour : des milliers d'habitants évacués par la mer, les combats contre les gangs se poursuivent",
+      ht: "SWIVI: Kafou, LHDDH mande yon komisyon pou jere deplase yo pandan egzòd la ap kontinye",
+      fr: "SUIVI : Carrefour, la LHDDH réclame une commission pour gérer les déplacés alors que l'exode se poursuit",
     },
     teaser: {
-      ht: "Bato yo fè plizyè vwayaj pou Pòtoprens. Moun yo dwe ale Leyogàn, kote lekòl sèvi kòm abri.",
-      fr: "Les bateaux ont multiplié les rotations vers Port-au-Prince. Les déplacés doivent ensuite rejoindre Léogâne.",
+      ht: "Dapre OCHA ak OIM, 2586 moun deplase depi 30 novanm nan Pòtoprens ak Kafou.",
+      fr: "Selon l'OCHA et l'OIM, 2586 personnes ont été déplacées depuis le 30 novembre à Port-au-Prince et Carrefour.",
     },
     brief: {
       ht: "Otorite ayisyen yo evakye plizyè milye moun samdi 12 desanm 2026 soti Kafou, kote fòs entènasyonal yo ap goumen ak gang yo, dapre AP ak Reuters. Fanmi ak timoun yo ak sak yo nan men te plen ti pò Kwawolli a. Bato yo fè plizyè vwayaj rive nan gwo pò Pòtoprens lan, anviwon 10 km.",
       fr: "Les autorités haïtiennes ont évacué samedi 12 décembre 2026 des milliers d'habitants de Carrefour, où les forces internationales affrontent les gangs, rapportent l'AP et Reuters. Des familles, enfants et bagages à la main, ont rempli le petit port de Kwawolli, et les bateaux ont multiplié les allers-retours vers le port principal de Port-au-Prince, à une dizaine de kilomètres.",
     },
     body: {
-      ht: "Pa gen okenn chif ofisyèl sou kantite moun ki soti Kafou, yon komin ki gen anviwon 500000 abitan. Se enstitisyon ayisyen ki responsab migrasyon an ki òganize operasyon an, dapre AP. Apre sa, moun yo dwe pran bato pou Leyogàn, kote lekòl yo ap sèvi kòm abri, otorite yo di. Gen moun ki kritike evakyasyon an. « Gen ladan yo ki pa konn pèsonn la, gen ladan yo ki pa gen kote pou yo ale », yon abitan, King Boumkweck, di Reuters. Dapre Òganizasyon entènasyonal pou migrasyon (OIM), plis pase 2800 moun te deplase nan zòn nan ant 1e ak 9 desanm.\n\nDirektè egzekitif Lig ayisyen pou defann dwa moun (LHDDH), Jemps Méralus, denonse pa gen okenn kontwòl sou pwofil moun yo mete nan bato yo, dapre Le Quotidien 509. Dapre li, sa ka pèmèt moun ame melanje ak sivil pou yo chape. Moun yo te kòmanse kouri kite Kafou an mas apre sòlda salvadoryen yo debake nan komin nan, kote Krisla, chèf gang Ti Bwa, toujou kenbe zòn nan anba grif li, dapre abitan yo AP pale avè yo. Yo rapòte tou gang yo bat moun e fòse yo rete lakay yo pou sèvi kòm boukliye kont dwon yo.",
-      fr: "Aucun chiffre officiel n'a été donné sur le nombre de personnes sorties de Carrefour, une commune d'environ 500000 habitants. L'opération a été organisée par l'organisme haïtien chargé des migrations, précise l'AP. Les déplacés doivent ensuite être conduits par bateau à Léogâne, où des écoles servent d'abris, selon les autorités. Une partie des habitants critique cette évacuation. « Certains ne connaissent personne là-bas, d'autres n'ont nulle part où aller », a confié à Reuters King Boumkweck, un résident de Carrefour. D'après l'Organisation internationale pour les migrations (OIM), plus de 2800 personnes avaient été déplacées dans la zone entre le 1er et le 9 décembre.\n\nLe directeur exécutif de la Ligue haïtienne pour la défense des droits humains (LHDDH), Jemps Méralus, a dénoncé l'absence de contrôle sur le profil des personnes embarquées, rapporte Le Quotidien 509, car des individus armés pourraient selon lui se fondre parmi les civils pour échapper aux opérations. L'exode a commencé après le débarquement de militaires salvadoriens à Carrefour, où Krisla, chef du gang de Ti Bois, garde la main sur la commune, selon des habitants interrogés par l'AP. Certains affirment avoir été battus par les gangs et contraints de rester chez eux comme boucliers humains face aux drones.",
+      ht: "Pa gen okenn chif ofisyèl sou kantite moun ki soti Kafou, yon komin ki gen anviwon 500000 abitan. Se enstitisyon ayisyen ki responsab migrasyon an ki òganize operasyon an, dapre AP. Apre sa, moun yo dwe pran bato pou Leyogàn, kote lekòl yo ap sèvi kòm abri, otorite yo di. Gen moun ki kritike evakyasyon an. « Gen ladan yo ki pa konn pèsonn la, gen ladan yo ki pa gen kote pou yo ale », yon abitan, King Boumkweck, di Reuters. Dapre Òganizasyon entènasyonal pou migrasyon (OIM), plis pase 2800 moun te deplase nan zòn nan ant 1e ak 9 desanm.\n\nDirektè egzekitif Lig ayisyen pou defann dwa moun (LHDDH), Jemps Méralus, denonse pa gen okenn kontwòl sou pwofil moun yo mete nan bato yo, dapre Le Quotidien 509. Dapre li, sa ka pèmèt moun ame melanje ak sivil pou yo chape. Moun yo te kòmanse kouri kite Kafou an mas apre sòlda salvadoryen yo debake nan komin nan, kote Krisla, chèf gang Ti Bwa, toujou kenbe zòn nan anba grif li, dapre abitan yo AP pale avè yo. Yo rapòte tou gang yo bat moun e fòse yo rete lakay yo pou sèvi kòm boukliye kont dwon yo.\n\nMIZAJOU 14 DESANM: Nan yon nòt lendi 14 desanm, Lig ayisyen pou defann dwa moun (LHDDH) kritike jan Leta ap pran swen moun ki kouri kite Kafou, dapre Vant Bèf Info. Li site moun ki te sou Channmas yo, otobis mennen yo nan Otorite pòtyè nasyonal (APN), anvan bato mennen yo Ti Gwav epi Leyogàn, san okenn evalyasyon bezwen yo. LHDDH mande yon komisyon entè-enstitisyonèl touswit (MSPP, Pwoteksyon sivil, FAES ak òganizasyon imanitè yo) e pou yo idantifye ak anrejistre chak moun ki deplase. Dapre OCHA ak OIM, AP ak The Haitian Times site, anviwon 2586 moun, oswa 814 fanmi, deplase akoz vyolans lan depi 30 novanm.",
+      fr: "Aucun chiffre officiel n'a été donné sur le nombre de personnes sorties de Carrefour, une commune d'environ 500000 habitants. L'opération a été organisée par l'organisme haïtien chargé des migrations, précise l'AP. Les déplacés doivent ensuite être conduits par bateau à Léogâne, où des écoles servent d'abris, selon les autorités. Une partie des habitants critique cette évacuation. « Certains ne connaissent personne là-bas, d'autres n'ont nulle part où aller », a confié à Reuters King Boumkweck, un résident de Carrefour. D'après l'Organisation internationale pour les migrations (OIM), plus de 2800 personnes avaient été déplacées dans la zone entre le 1er et le 9 décembre.\n\nLe directeur exécutif de la Ligue haïtienne pour la défense des droits humains (LHDDH), Jemps Méralus, a dénoncé l'absence de contrôle sur le profil des personnes embarquées, rapporte Le Quotidien 509, car des individus armés pourraient selon lui se fondre parmi les civils pour échapper aux opérations. L'exode a commencé après le débarquement de militaires salvadoriens à Carrefour, où Krisla, chef du gang de Ti Bois, garde la main sur la commune, selon des habitants interrogés par l'AP. Certains affirment avoir été battus par les gangs et contraints de rester chez eux comme boucliers humains face aux drones.\n\nMISE À JOUR 14 DÉCEMBRE : dans une note publiée lundi 14 décembre, la Ligue haïtienne de défense des droits humains (LHDDH) dénonce les insuffisances de la prise en charge des personnes qui ont fui Carrefour, rapporte Vant Bèf Info. Elle cite les déplacés du Champ-de-Mars, conduits en autobus à l'Autorité portuaire nationale (APN), puis par bateau à Petit-Goâve avant Léogâne, sans évaluation préalable de leurs besoins. La LHDDH réclame la création immédiate d'une commission interinstitutionnelle (MSPP, Protection civile, FAES et organisations humanitaires) ainsi que l'identification et l'enregistrement des déplacés. Selon l'OCHA et l'OIM, cités par l'AP et The Haitian Times, environ 2586 personnes, soit 814 ménages, ont été déplacées par les violences depuis le 30 novembre.",
     },
-    sources: ["AP", "Reuters", "Al Jazeera", "Le Quotidien 509"],
+    sources: ["AP", "Reuters", "Al Jazeera", "Le Quotidien 509", "Vant Bèf Info", "The Haitian Times"],
     sourceLinks: [
+      { name: "Vant Bèf Info, note de la LHDDH (14 décembre)", url: "https://vantbefinfo.com/carrefour-la-lhddh-denonce-les-conditions-de-prise-en-charge-des-personnes-deplacees/" },
+      { name: "The Haitian Times (AP, 13 décembre)", url: "https://haitiantimes.com/2026/12/13/thousands-evacuated-carrefour-haiti-gang-violence/" },
       { name: "AP", url: "https://apnews.com/article/haiti-security-evacuation-carrefour-fb94f250eb33c06bffce2424f96b8e18" },
       { name: "Al Jazeera (AP, Reuters)", url: "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs" },
       { name: "DW (AP, Reuters)", url: "https://www.dw.com/en/haiti-gang-violence-near-capital-city-sees-thousands-evacuated/a-80210976" },
@@ -130,26 +366,29 @@ export const STORIES: Story[] = [
     id: "qh-jet-a1-penurie-notam-ofnac-aeroports-2026-12-13",
     tier: "quick-hit",
     topic: "economy",
+    isFollowUp: true,
     publishedAt: "2026-12-13",
-    publishedTime: "2026-12-13T08:50:00-05:00",
+    publishedTime: "2026-12-14T08:40:00-05:00",
     headline: {
-      ht: "Pa gen kabiran Jet A1 nan ayewopò Pòtoprens ak Okap jiska 19 desanm, dapre OFNAC",
-      fr: "Plus de kérosène Jet A1 aux aéroports de Port-au-Prince et du Cap-Haïtien jusqu'au 19 décembre",
+      ht: "SWIVI: OFNAC leve restriksyon yo, Jet A1 disponib ankò nan ayewopò Pòtoprens ak Okap",
+      fr: "SUIVI : l'OFNAC lève les restrictions, le Jet A1 de nouveau disponible à Port-au-Prince et au Cap-Haïtien",
     },
     teaser: {
-      ht: "Gaz avyon an estoke sèlman nan tèminal Thor, Kafou, kote konba yo ap fèt.",
-      fr: "Le carburant d'aviation n'est stocké qu'au terminal de Thor, à Carrefour, en pleine zone de combats.",
+      ht: "Yon penuri yo te anonse pou sèt jou fini an mwens pase de jou, san eksplikasyon sou kijan.",
+      fr: "Une pénurie annoncée pour sept jours a pris fin en un peu plus d'une journée, sans explication sur la solution.",
     },
     brief: {
       ht: "Ofis nasyonal avyasyon sivil (OFNAC) pibliye 12 desanm 2026 de NOTAM ki anonse pa gen kabiran Jet A1 nan ayewopò entènasyonal Toussaint Louverture ak nan ayewopò entènasyonal Okap, dapre Le Quotidien 509. Avi yo valab jiska 19 desanm.",
       fr: "L'Office national de l'aviation civile (OFNAC) a publié le 12 décembre 2026 deux NOTAM annonçant l'indisponibilité du carburant Jet A1 à l'aéroport international Toussaint Louverture et à celui du Cap-Haïtien, rapporte Le Quotidien 509. Les avis courent jusqu'au 19 décembre.",
     },
     body: {
-      ht: "« Avi OFNAC a vle di pou kounye a Dinassa pa ka ba nou Jet Fuel. Men Jet Fuel la estoke sèlman nan tèminal Thor », yon sous ki pre sektè a di Le Nouvelliste, ki ajoute otorite yo ap chèche lòt solisyon pou jwenn gaz. Le Quotidien 509 lye pwoblèm nan ak konba ant fòs lòd yo ak gang yo bò tèminal Thor, nan Kafou.\n\nKonpayi avyon yo dwe pote ase gaz depi ayewopò yo soti a. Sitiyasyon an pi difisil pou vòl lokal yo, e li tonbe nan peryòd fèt fen ane, lè gen plis vwayajè. Jounal la raple FAA ameriken an toujou entèdi konpayi ameriken vole anba 10000 pye nan yon zòn ki gen ladan Pòtoprens.",
-      fr: "« L'avis de l'OFNAC signifie que, pour l'instant, Dinassa ne peut pas nous fournir de Jet Fuel. Or le Jet Fuel n'est stocké qu'au terminal de Thor », a confié au Nouvelliste une source proche du secteur, selon laquelle les autorités étudient des solutions de rechange. Le Quotidien 509 relie la pénurie aux affrontements entre les forces de l'ordre et les gangs autour du terminal de Thor, à Carrefour.\n\nLes compagnies doivent embarquer assez de carburant depuis leur aéroport de départ. Les vols intérieurs sont les plus exposés, et la pénurie tombe en pleine période des fêtes, quand le trafic augmente. Le quotidien rappelle que la FAA américaine interdit toujours aux opérateurs américains de voler sous 10000 pieds dans une zone qui inclut Port-au-Prince.",
+      ht: "« Avi OFNAC a vle di pou kounye a Dinassa pa ka ba nou Jet Fuel. Men Jet Fuel la estoke sèlman nan tèminal Thor », yon sous ki pre sektè a di Le Nouvelliste, ki ajoute otorite yo ap chèche lòt solisyon pou jwenn gaz. Le Quotidien 509 lye pwoblèm nan ak konba ant fòs lòd yo ak gang yo bò tèminal Thor, nan Kafou.\n\nKonpayi avyon yo dwe pote ase gaz depi ayewopò yo soti a. Sitiyasyon an pi difisil pou vòl lokal yo, e li tonbe nan peryòd fèt fen ane, lè gen plis vwayajè. Jounal la raple FAA ameriken an toujou entèdi konpayi ameriken vole anba 10000 pye nan yon zòn ki gen ladan Pòtoprens.\n\nMIZAJOU 14 DESANM: Nan yon nòt bay operatè avyon yo dimanch 13 desanm, Direksyon jeneral OFNAC di ripti estòk nan tèminal sosyete DINASA yo « rezoud », e li anile NOTAM A0071/26 ak A0072/26 yo, dapre Vant Bèf Info ak Le Nouvelliste. Restriksyon yo pa aplike ankò. Le Quotidien 509 note nòt la pa di kijan pwoblèm nan rezoud: si yon konvwa rive pase Thor, si kabiran an soti Repiblik dominikèn, ni konbyen jou estòk la ka kenbe. Primati a pa fè okenn deklarasyon sou sa.",
+      fr: "« L'avis de l'OFNAC signifie que, pour l'instant, Dinassa ne peut pas nous fournir de Jet Fuel. Or le Jet Fuel n'est stocké qu'au terminal de Thor », a confié au Nouvelliste une source proche du secteur, selon laquelle les autorités étudient des solutions de rechange. Le Quotidien 509 relie la pénurie aux affrontements entre les forces de l'ordre et les gangs autour du terminal de Thor, à Carrefour.\n\nLes compagnies doivent embarquer assez de carburant depuis leur aéroport de départ. Les vols intérieurs sont les plus exposés, et la pénurie tombe en pleine période des fêtes, quand le trafic augmente. Le quotidien rappelle que la FAA américaine interdit toujours aux opérateurs américains de voler sous 10000 pieds dans une zone qui inclut Port-au-Prince.\n\nMISE À JOUR 14 DÉCEMBRE : dans une note aux opérateurs aériens datée du dimanche 13 décembre, la Direction générale de l'OFNAC affirme que la rupture de stock aux terminaux de la société DINASA est « désormais résorbée » et annule les NOTAM A0071/26 et A0072/26, rapportent Vant Bèf Info et Le Nouvelliste. Les restrictions ne s'appliquent plus. Le Quotidien 509 relève que la note n'explique pas comment le problème a été réglé : passage d'un convoi jusqu'à Thor, carburant venu de République dominicaine, volume disponible ou nombre de jours couverts. La Primature ne s'est pas exprimée.",
     },
-    sources: ["Le Quotidien 509", "Le Nouvelliste"],
+    sources: ["Le Quotidien 509", "Le Nouvelliste", "Vant Bèf Info"],
     sourceLinks: [
+      { name: "Vant Bèf Info, levée des restrictions (14 décembre)", url: "https://vantbefinfo.com/lofnac-leve-les-restrictions-sur-les-operations-aeriennes-apres-le-retablissement-du-stock-de-carburant-jet-a-1/" },
+      { name: "Le Quotidien 509, pénurie levée en un jour (14 décembre)", url: "https://lequotidien509.com/jet-a-1-lofnac-leve-en-un-jour-une-penurie-annoncee-pour-une-semaine/" },
       { name: "Le Quotidien 509", url: "https://lequotidien509.com/penurie-de-carburant-jet-a1-en-haiti-lofnac-publie-des-notam-pour-port-au-prince-et-cap-haitien/" },
       { name: "Le Nouvelliste", url: "https://lenouvelliste.com/en/article/274887/aviation-authorities-work-on-alternative-solutions-for-fuel-supply" },
     ],
