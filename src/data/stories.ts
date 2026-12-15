@@ -16,6 +16,94 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "opinion-juge-elysee-decret-haute-cour-non-elus-2026-12-15",
+    "tier": "need-to-know",
+    "topic": "justice",
+    "isOpinion": true,
+    "publishedAt": "2026-12-15",
+    "publishedTime": "2026-12-15T06:50:00-05:00",
+    "headline": {
+      "fr": "Loubens Elisée dénonce le décret sur la Haute Cour de justice : dénonciation ou aveu ?",
+      "ht": "Loubens Elisée denonse dekrè sou Lakou Siprèm Jistis la : se denonsyasyon oswa se konfesyon?"
+    },
+    "author": {
+      "fr": "Par Blaise Antoine Joseph (BAJ)",
+      "ht": "Pa Blaise Antoine Joseph (BAJ)"
+    },
+    "teaser": {
+      "fr": "Quand ceux qui gardent la loi la vendent, des non-élus finissent par se faire justice eux-mêmes, par décret.",
+      "ht": "Lè moun k ap veye lalwa yo vann li, moun pèsonn pa eli fini pa rann tèt yo jistis, pa dekrè."
+    },
+    "brief": {
+      "fr": "L'opinion justice de BAJ. Le juge d'instruction Loubens Elisée affirme que le décret sur la Haute Cour de justice assure l'impunité des hauts fonctionnaires. BAJ juge cette critique hypocrite venant de lui, et dénonce une justice de justiciers : des autorités de transition non élues qui légifèrent par décret, sans Parlement, pour se protéger, face à des gardiens de la loi qui ont créé les conditions. Il pose quatre questions.",
+      "ht": "Opinyon BAJ sou jistis. Jij enstriksyon Loubens Elisée di dekrè sou Lakou Siprèm Jistis la bay gwo fonksyonè yo enpinite. BAJ jije kritik sa a ipokrit lè l soti nan bouch li, e li denonse yon jistis kote moun ap rann tèt yo jistis: otorite tranzisyon pèsonn pa eli ki fè lwa pa dekrè, san Palman, pou pwoteje tèt yo, devan gadyen lalwa ki kreye kondisyon yo. Li poze kat kesyon."
+    },
+    "body": {
+      "fr": "Vendredi 11 décembre, le juge d'instruction Loubens Elisée, président du Réseau national des magistrats haïtiens (RENAMAH), est monté au créneau sur Panel Magik contre le décret portant organisation et fonctionnement de la Haute Cour de justice. « Prétendre lutter contre la corruption avec le décret sur la Haute cour de justice c'est mentir », a-t-il affirmé, selon Le Nouvelliste, et à ses yeux le texte assure aux grands commis de l'État « l'impunité la plus absolue ».\n\nCes objections méritent d'être entendues. Adopté par le Conseil présidentiel de transition le 1er décembre 2025 et publié au Moniteur le 17 décembre, le décret organise une juridiction prévue par la Constitution de 1987. Or ses articles 2 et 5 soumettent toute mise en accusation à un vote des deux tiers de la Chambre des députés, alors que son préambule reconnaît un législatif « pour le moment, inopérant ». L'article 13 oblige en outre les tribunaux ordinaires à se dessaisir des dossiers qui relèvent de cette cour. Dès le 26 décembre 2025, Me Patrick Laurent avait parlé d'un « contexte pour le moins suspect », rapporte Le Nouvelliste.\n\nMais le problème dépasse le juge Elisée. Quand l'impunité et la corruption s'installent chez ceux qui doivent protéger la loi et l'appliquer de façon égale, sans compromis, une forme de justice de justiciers finit par naître. Des autorités de transition que personne n'a élues, et dont trois signataires étaient inculpés, selon Me Patrick Laurent, se sont arrogé le droit d'écrire la loi par décret, sans Parlement, alors que la Constitution de 1987 confie cette tâche aux élus. On peut y voir des dirigeants qui, face à un système prédateur, ont choisi de se protéger eux-mêmes. C'est agir en justiciers, et légiférer pour sa propre protection est un abus en soi.\n\nQui a fixé, sans Parlement, les règles de poursuite des hauts responsables ? Qui le décret protège-t-il réellement ? Et de quel droit des non-élus ont-ils étendu aux conseillers-présidents, dans l'article 26, les dispositions prévues pour le président de la République ?\n\nLes gardiens de la loi, eux, ont créé les conditions. Je pense aux responsables d'institutions de contrôle dont l'intégrité est mise en cause, aux juges compromis, et à ces avocats de la défense qui, dit-on, servent d'intermédiaires plutôt que de défenseurs. Quand le citoyen ne sait plus si son dossier avance selon le droit ou selon ce qu'il peut payer, la loi n'est plus un rempart, elle devient une marchandise. Et quand la loi devient une marchandise, ceux qui gouvernent trouvent toujours une excuse pour s'en passer.\n\nLe juge Elisée se pose en défenseur de la lutte contre la corruption. Venant de lui, sa critique du décret est hypocrite, pour le moins. Il est rapporté que son impartialité a toujours posé question, parce qu'il intervenait souvent comme conférencier aux événements de l'Unité de lutte contre la corruption (ULCC). Le 29 août 2024, par exemple, il a présenté à l'hôtel Karibe, lors d'une journée de l'ULCC sur la loi du 12 mars 2014, un exposé sur la sanction pénale, d'après Réalité Info et Kominotek. Une photo le montre aussi devant une bannière de l'ULCC. Un juge d'instruction qui monte régulièrement à la tribune d'un organisme dont les rapports peuvent aboutir devant les tribunaux doit être irréprochable sur les apparences. L'a-t-il été ?\n\nAussi contestable soit-il, le décret peut se lire comme une réaction aux comportements que l'on prête à des magistrats comme lui, ceux qui, selon les accusations qui circulent, feraient de la justice un instrument de marchandage où ceux qui refusent de payer finissent derrière les barreaux. Cela n'excuse en rien ses auteurs. Le public a le droit de poser des questions. Combien de dossiers dorment dans le cabinet du juge Elisée, et depuis combien de temps ? Pourquoi certains avancent-ils vite alors que d'autres restent immobiles ? Qui profite de ces lenteurs, et qui en paie le prix ?\n\nÀ mon sens, les auteurs du décret avaient clairement en tête des juges comme Loubens Elisée, ainsi que des gardiens comme Hans Ludwig Joseph, alors directeur général de l'ULCC, dont l'intégrité était mise en cause. En juin 2025, sur Radio Télé Éclair, l'avocat Caleb Jean Baptiste l'a accusé de corruption, en affirmant qu'il aurait reçu des sommes importantes pour étouffer un rapport d'audit lié aux prélèvements sur les transferts de la diaspora, a rapporté Réalité Info. L'ancien Premier ministre Jean-Henry Céant l'a lui aussi mis en cause. Dans une lettre ouverte publiée le 25 septembre 2025 par Le Quotidien 509, il a dénoncé la plaque d'honneur remise par le Barreau de Port-au-Prince au directeur de l'ULCC, l'accusant de « battre monnaie dans les dossiers saisis par l'ULCC ». Le 9 juillet 2026, il a annoncé sur X avoir relancé ses plaintes et demandé une enquête sur un enrichissement présumé de l'ancien directeur, rapporte Le Médiateur. À notre connaissance, il n'a jamais répondu point par point à ces accusations ; il s'est contenté de vanter son bilan et d'annoncer une décharge de la Cour des comptes, obtenue alors qu'il était candidat à la présidence. Ce sont des accusations, pas un jugement, mais elles disent le climat dans lequel le texte a été préparé.\n\nAu bout du compte, chacun renvoie la balle à l'autre. Les gardiens de la loi dénoncent un décret d'impunité, et des dirigeants non élus rédigent ce décret en se présentant comme les garants de l'État de droit. Aucun des deux n'a de leçon à donner à l'autre, et aucun des deux ne rend de comptes au peuple. Entre les deux, c'est le citoyen ordinaire qui paie.\n\nQuatre questions, donc, et j'attends des réponses :\n• Qui le décret sur la Haute Cour de justice protège-t-il vraiment, et qui a décidé de ses règles sans Parlement ?\n• De quel droit des autorités de transition non élues se sont-elles donné le pouvoir de légiférer sur la responsabilité pénale des gouvernants ?\n• Combien de dossiers attendent dans le cabinet du juge Elisée, et pourquoi certains avancent-ils alors que d'autres restent bloqués ?\n• Que devient un citoyen quand ceux qui gardent la loi la traitent comme une marchandise ?\n\nVous avez un sujet sur lequel vous aimeriez que je donne mon avis ? Écrivez-moi via la chaîne WhatsApp d'Opak News.",
+      "ht": "Vandredi 11 desanm, jij enstriksyon Loubens Elisée, ki prezide Rezo nasyonal majistra ayisyen yo (RENAMAH), te monte sou do dekrè ki òganize fonksyònman Lakou Siprèm Jistis la, nan emisyon Panel Magik. « Pretann batay kont koripsyon ak dekrè sou Lakou Siprèm Jistis la se bay manti », li te di, dapre Le Nouvelliste, e nan je l tèks la bay gwo fonksyonè Leta yo « enpinite ki pi absoli a ».\n\nObjeksyon sa yo merite pou yo tande yo. Konsèy prezidansyèl tranzisyon an te adopte dekrè a 1e desanm 2025 e li te pibliye nan Moniteur 17 desanm. Dekrè a òganize yon tribinal Konstitisyon 1987 la te prevwa. Men, atik 2 ak atik 5 li yo fè tout akizasyon depann de yon vòt de tyè Chanm Depite yo, alòske entwodiksyon tèks la rekonèt pouvwa lejislatif la « pou kounye a, pa fonksyone ». Anplis, atik 13 lan oblije tribinal òdinè yo retire dosye ki konsène lakou sa a nan men yo. Depi 26 desanm 2025, Mèt Patrick Laurent te pale de yon « kontèks ki sispèk pou pi piti », Le Nouvelliste rapòte.\n\nMen, pwoblèm nan depase jij Elisée. Lè enpinite ak koripsyon chita lakay moun ki dwe pwoteje lalwa epi aplike l menm jan pou tout moun, san konpwomi, yon kalite jistis kote moun ap rann tèt yo jistis fini pa parèt. Otorite tranzisyon pèsonn pa eli, e kote twa nan moun ki siyen yo te anba akizasyon, dapre Mèt Patrick Laurent, bay tèt yo dwa pou yo ekri lalwa pa dekrè, san Palman, alòske Konstitisyon 1987 la bay eli yo travay sa a. Nou ka wè ladan l dirijan ki, devan yon sistèm k ap devore moun, chwazi pwoteje pwòp tèt yo. Se aji tankou moun k ap fè vanjans, e fè lwa pou pwoteje pwòp tèt ou se yon abi poukont li.\n\nKi moun ki fikse, san Palman, règ pou pouswiv gwo otorite yo? Ki moun dekrè a pwotege toutbonvre? E ak ki dwa moun pèsonn pa eli lonje sou konseye-prezidan yo, nan atik 26 la, dispozisyon ki te prevwa pou prezidan Repiblik la?\n\nGadyen lalwa yo, bò pa yo, kreye kondisyon yo. M ap panse ak responsab enstitisyon kontwòl yo mete entegrite yo an kesyon, ak jij konpwomi yo, ansanm ak avoka defans sa yo ki, jan yo di, sèvi kòm entèmedyè olye yo defann kliyan yo. Lè sitwayen an pa konnen si dosye l ap vanse dapre lalwa oswa dapre sa l ka peye, lalwa pa yon ranpa ankò, li tounen yon machandiz. E lè lalwa tounen yon machandiz, moun k ap gouvène yo toujou jwenn yon eskiz pou yo pa suiv li.\n\nJij Elisée pran pòz defansè batay kont koripsyon an. Lè kritik li kont dekrè a soti nan bouch li, li ipokrit, pou pi piti. Yo rapòte kesyon enpasyalite l toujou te poze pwoblèm, paske li te konn bay anpil konferans nan aktivite ke Inite pou konbat koripsyon (ULCC) te òganize. Pa egzanp, 29 out 2024, nan otèl Karibe, nan yon jounen ULCC te òganize sou lwa 12 mas 2014 la, li te prezante yon ekspoze sou sanksyon penal la, dapre Réalité Info ak Kominotek. Gen yon foto tou ki montre l devan yon banyè ULCC. Yon jij enstriksyon ki konn monte souvan sou tribin yon òganis ki ka voye rapò devan tribinal yo dwe san repwòch sou aparans yo. Èske se te ka l?\n\nMalgre tout sa yo ka repwoche dekrè a, nou ka li l kòm yon reyaksyon a konpòtman yo pretann kèk majistra tankou l genyen, moun ki, dapre akizasyon k ap sikile yo, ta fè jistis la tounen yon zouti negosye kote moun ki refize peye yo fini nan prizon. Sa pa eskize moun ki ekri dekrè a menm. Piblik la gen dwa poze kesyon. Konbyen dosye k ap dòmi nan kabinè jij Elisée, e depi konbyen tan? Poukisa gen kèk ki avanse vit pandan lòt rete kanpe? Ki moun ki pwofite reta sa yo, e ki moun k ap peye pri a?\n\nDaprè mwen, moun ki ekri dekrè a te gen nan tèt yo klèman jij tankou Loubens Elisée, ansanm ak gadyen tankou Hans Ludwig Joseph, ki te direktè jeneral ULCC lè sa a, e yo t ap mete entegrite l an kesyon. Nan mwa jen 2025, sou Radio Télé Éclair, avoka Caleb Jean Baptiste te akize l de koripsyon, li te di li ta resevwa gwo lajan pou toufe yon rapò odit ki gen rapò ak prelèvman sou transfè dyaspora a, Réalité Info te rapòte. Ansyen Premye minis Jean-Henry Céant te mete l an kòz tou. Nan yon lèt ouvè Le Quotidien 509 te pibliye 25 septanm 2025, li te denonse plak onè Bawo Pòtoprens lan te remèt direktè ULCC a, e li te akize l kòmsi li t ap « fè lajan ak dosye ULCC yo sezi ». 9 jiyè 2026, li te anonse sou X li te relanse plent li yo e li te mande pou yo fè ankèt sou yon anrichisman prezime ansyen direktè a, Le Médiateur te rapòte. Pou sa nou konnen, li pa janm reponn akizasyon sa yo pwen pa pwen; li annik vante bilan li e li anonse li jwenn yon dechaj nan men Lakou Kont yo, yon dechaj li jwenn pandan li te kandida a la prezidans. Se akizasyon, se pa yon jijman, men yo montre nan ki klima yo te prepare tèks la.\n\nAlafen, chak kan ap voye boul la bay lòt la. Gadyen lalwa yo ap denonse yon dekrè enpinite, e dirijan pèsonn pa eli ap ekri dekrè sa a pandan y ap pran pòz garan Leta dwa. Ni youn ni lòt pa gen leson pou l bay lòt la, e ni youn ni lòt pa rann pèp la kont. Nan mitan an, se sitwayen òdinè a k ap peye.\n\nSe poutèt sa mwen poze kat kesyon, e m ap tann repons:\n• Ki moun dekrè sou Lakou Siprèm Jistis la pwoteje toutbonvre, e ki moun ki deside règ li yo san Palman?\n• Ak ki dwa otorite tranzisyon pèsonn pa eli yo bay tèt yo pouvwa pou fè lwa sou responsablite penal moun k ap gouvène yo?\n• Konbyen dosye k ap tann nan kabinè jij Elisée, e poukisa gen kèk ki avanse pandan lòt bloke?\n• Kisa yon sitwayen ap vin ye lè moun k ap veye lalwa yo trete l tankou yon machandiz?\n\nÈske ou gen yon sijè ou ta renmen m bay opinyon m sou li? Ekri m sou chanèl WhatsApp Opak News la."
+    },
+    "photo": {
+      "src": "/img/elysee-ulcc-2026-12-15.jpg",
+      "alt": "Le juge Loubens Elisée prenant la parole devant une bannière de l'ULCC",
+      "credit": "Photo : Opak News",
+      "url": "/story/opinion-juge-elysee-decret-haute-cour-non-elus-2026-12-15"
+    },
+    "sources": [
+      "Le Nouvelliste (11 décembre 2026)",
+      "Le Moniteur, Spécial No 68 (17 décembre 2025)",
+      "Le Nouvelliste, Me Patrick Laurent (26 décembre 2025)",
+      "Réalité Info (31 août 2024)",
+      "Kominotek (26 août 2024)",
+      "Réalité Info (9 juin 2025)",
+      "Le Quotidien 509 (25 septembre 2025)",
+      "Le Médiateur (10 juillet 2026)",
+      "InfoNation (2 juillet 2026)",
+      "Lakay Info 509 (3 décembre 2026)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste, le juge Elisée contre le décret sur la Haute Cour de justice (11 décembre 2026)",
+        "url": "https://lenouvelliste.com/article/274878/pretendre-lutter-contre-la-corruption-avec-le-decret-sur-la-haute-cour-de-justice-cest-mentir-affirme-le-juge-loubens-elysee"
+      },
+      {
+        "name": "Le Moniteur, décret portant organisation et fonctionnement de la Haute Cour de Justice (17 décembre 2025)",
+        "url": "https://docs.haitidocs.org/ht-decret-2025-haute-cour-de-justice.pdf"
+      },
+      {
+        "name": "Le Nouvelliste, Me Patrick Laurent (26 décembre 2025)",
+        "url": "https://lenouvelliste.com/article/262864/haute-cour-de-justice-la-decision-est-prise-dans-un-contexte-pour-le-moins-suspect-selon-me-patrick-laurent"
+      },
+      {
+        "name": "Réalité Info, le juge Elisée à la journée de l'ULCC (31 août 2024)",
+        "url": "https://realiteinfo.com/haiti-ulcc-a-loccasion-du-dixieme-anniversaire-de-la-loi-du-12-mars-2014-le-juge-loubens-elysee-preconise-une-revision-de-cette-legislation-afin-den-ameliorer-lefficacite-2"
+      },
+      {
+        "name": "Kominotek, l'ULCC présente son bilan à l'hôtel Karibe (26 août 2024)",
+        "url": "https://kominotek.com/lutte-contre-la-corruption-lulcc-presente-son-bilan-a-lhotel-karibe/"
+      },
+      {
+        "name": "Réalité Info, Caleb Jean Baptiste et Hans Ludwig Joseph (9 juin 2025)",
+        "url": "https://realiteinfo.com/scandale-de-corruption-hans-joseph-ludwig-directeur-de-lulcc-accuse-de-corruption-par-un-avocat/"
+      },
+      {
+        "name": "Le Quotidien 509, lettre ouverte de Jean-Henry Céant (25 septembre 2025)",
+        "url": "https://lequotidien509.com/jeanhenryceant-denonce-plaque-dhonneur-barreau-hans-joseph-ulcc/"
+      },
+      {
+        "name": "Le Médiateur, Jean-Henry Céant relance ses accusations (10 juillet 2026)",
+        "url": "https://lemediateurhaiti.com/corruption-jean-henry-ceant-relance-ses-accusations-contre-lex-directeur-de-lulcc-hans-l-joseph/"
+      },
+      {
+        "name": "InfoNation, révocation de Hans Jacques Ludwig Joseph (2 juillet 2026)",
+        "url": "https://infonation.net/revocation-choc-a-lulcc-hans-jacques-ludwig-joseph-ecarte-goethie-varnelle-morency-nommee/"
+      },
+      {
+        "name": "Lakay Info 509, décharge de la Cour des comptes (3 décembre 2026)",
+        "url": "https://lakayinfo509.com/gestion-de-lulcc-hans-joseph-annonce-avoir-obtenu-decharge-complete-de-la-cour-des-comptes/"
+      }
+    ]
+  },
+  {
     id: "ntk-moise-pasteur-gerard-forges-arrete-dcpj-juge-cyprien-2026-12-14",
     tier: "need-to-know",
     topic: "moise-trials",
