@@ -97,30 +97,405 @@ export const STORIES: Story[] = [
       }
     ]
   },
+
+  {
+    id: "ntk-onu-297-morts-carrefour-turk-enquete-independante-2026-12-15",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T09:00:00-05:00",
+    headline: {
+      ht: "ONI: 297 moun mouri ak 150 blese nan 9 jou operasyon kont gang yo Kafou",
+      fr: "L'ONU recense 297 morts et 150 blessés en neuf jours d'opérations contre les gangs à Carrefour",
+    },
+    teaser: {
+      ht: "Volker Türk mande yon ankèt endepandan. Plis pase 16000 moun kite Kafou, dapre ONI.",
+      fr: "Volker Türk réclame une enquête indépendante. Plus de 16000 habitants ont fui Carrefour, selon l'ONU.",
+    },
+    brief: {
+      ht: "Sèvis dwa moun Biwo entegre Nasyonzini ann Ayiti (BINUH) konte 297 moun ki mouri ak 150 ki blese Kafou ant 2 ak 10 desanm 2026, pandan operasyon fòs sekirite yo kont gang yo, dapre yon nòt Wo komisarya Nasyonzini pou dwa moun pibliye madi 15 desanm. ONI di bilan reyèl la ka pi wo.",
+      fr: "Le Service des droits humains du Bureau intégré des Nations unies en Haïti (BINUH) a recensé 297 morts et 150 blessés à Carrefour entre le 2 et le 10 décembre 2026, lors des opérations des forces de sécurité contre les gangs, selon un communiqué du Haut-Commissariat des Nations unies aux droits de l'homme publié mardi 15 décembre. L'ONU précise que le bilan réel est probablement plus élevé.",
+    },
+    body: {
+      ht: "« Kantite viktim lan wo anpil, sa poze kesyon sou fason operasyon sa yo te fèt », Wo komisè Volker Türk deklare. Li mande yon ankèt rapid, endepandan e transparan sou vyolasyon dwa moun yo swadizan fè, e pou yo jije moun ki responsab yo, kèlkeswa idantite viktim oswa otè a. Nòt la pa presize konbyen nan moun ki mouri yo se sivil, manm gang oswa ajan.\n\nDapre ONI, Lapolis nasyonal (PNH) ak inite espesyalize li yo mennen operasyon yo avèk sipò yon konpayi militè prive ak militè salvadoryen ki la anba yon akò bilateral ak gouvènman an. Te gen operasyon atè ak nan lè, ak tire elikoptè ak dwòn ame.\n\nWo komisarya a denonse tou abi gang yo: yo ta fòse rezidan, ladan yo timoun, goumen ak fòs sekirite yo oswa monte barikad, yo anpeche moun soti nan zòn yo, e yo piye depo manje. Kèk moun ta pran bal pandan yo t ap chèche manje ak dlo. Dapre estimasyon ONI, plis pase 16000 moun kite Kafou depi 13 desanm.\n\nONI rekonèt operasyon yo pèmèt otorite yo reprann plizyè enfrastrikti kle, men li di pou kenbe teren an fòk Leta enstale ladan l pou de bon, ak sèvis piblik yo.",
+      fr: "« Le nombre élevé de victimes soulève des questions sur la manière dont ces opérations ont été menées », a déclaré le Haut-Commissaire Volker Türk. Il a demandé une enquête rapide, indépendante et transparente sur les violations présumées des droits humains, et que les responsables soient traduits en justice, quelle que soit l'identité de la victime ou de l'auteur. Le communiqué ne précise pas combien de morts sont des civils, des membres de gangs ou des agents.\n\nD'après l'ONU, la Police nationale d'Haïti (PNH) et ses unités spécialisées ont conduit les opérations avec l'appui d'une société militaire privée et de militaires salvadoriens présents en vertu d'un accord bilatéral avec le gouvernement. Les opérations ont eu lieu au sol et dans les airs, avec des tirs d'hélicoptère et des drones armés.\n\nLe Haut-Commissariat dénonce aussi les abus des gangs, qui auraient contraint des habitants, y compris des enfants, à affronter les forces de sécurité ou à ériger des barricades, empêché des résidents de quitter les zones visées et pillé des stocks de nourriture. Des personnes auraient été atteintes par balle en cherchant de l'eau et de la nourriture. Selon les estimations onusiennes, plus de 16000 habitants avaient quitté Carrefour au 13 décembre.\n\nL'ONU reconnaît que ces opérations ont permis aux autorités de reprendre plusieurs infrastructures clés, mais estime que consolider ces gains exige une présence durable de l'État et le retour des services publics.",
+    },
+    sources: ["HCDH (ONU)", "AFP", "Vant Bèf Info"],
+    sourceLinks: [
+      { name: "HCDH, communiqué de Volker Türk (15 décembre)", url: "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs" },
+      { name: "AFP via Yahoo Actualités (15 décembre)", url: "https://fr.news.yahoo.com/ha%C3%AFti-lonu-d%C3%A9nonce-mort-pr%C3%A8s-121824797.html" },
+      { name: "Vant Bèf Info (15 décembre)", url: "https://vantbefinfo.com/haiti-carrefour-lonu-fait-etat-de-297-morts-lors-des-operations-contre-les-gangs/" },
+    ],
+  },
+
+  {
+    id: "ntk-terminal-thor-rn2-gressier-forces-reprennent-controle-2026-12-15",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:56:00-05:00",
+    headline: {
+      ht: "Fòs lòd yo reprann tèminal petwolye Thor ak wout nasyonal 2 jiska Gresye",
+      fr: "Les forces de l'ordre reprennent le terminal pétrolier de Thor et la RN2 jusqu'à Gressier",
+    },
+    teaser: {
+      ht: "Thor se sèl depo kerozèn avyasyon peyi a. Polis yo fè ale vini sou RN2 a, men yo toujou pran bal.",
+      fr: "Thor est le seul dépôt de kérosène d'aviation du pays. Les policiers circulent sur la RN2, mais essuient encore des tirs.",
+    },
+    brief: {
+      ht: "Fòs lòd yo reprann kontwòl tèminal petwolye Thor, Kafou, dimanch 13 desanm 2026, apre yo te chase gang ki te okipe l, dapre L'Observatoire ak Le Nouvelliste, ki site sous gouvènmantal ak polisye. Yon sous gouvènmantal di Le Nouvelliste tou fòs lòd yo ka sikile kounye a sou wout nasyonal 2, soti Pòtoprens rive Gresye.",
+      fr: "Les forces de l'ordre ont repris le contrôle du terminal pétrolier de Thor, à Carrefour, dimanche 13 décembre 2026, après en avoir délogé les groupes armés, rapportent L'Observatoire et Le Nouvelliste, qui citent des sources gouvernementale et policière. Une source gouvernementale a également confirmé au Nouvelliste que les forces de l'ordre circulent désormais sur la route nationale 2, de Port-au-Prince à Gressier.",
+    },
+    body: {
+      ht: "Dapre yon sous polisye L'Observatoire site, ajan yo p ap rete sou plas tout tan nan Thor, men yo ta prevwa blende pou pwoteje tèminal la. Thor se sèl enstalasyon nan peyi a ki ka estoke Jet A1, kabiran avyon yo itilize nan ayewopò Pòtoprens ak Okap. Prezans gang sou sit la te lakòz yon ripti estòk 11 desanm, anvan OFNAC leve restriksyon yo 13 desanm.\n\nSou RN2 a, ajan yo fè ale vini depi wikenn nan, apre plizyè ane wout la te soti anba kontwòl Leta, dapre Le Nouvelliste. Yo toujou pran bal detanzantan. Vandredi 11 desanm, PNH te anonse ekip ki t ap opere Kafou yo kontre ak sa ki te Gresye ak Mariani yo, nan Kafou Saintilus.",
+      fr: "Selon une source policière citée par L'Observatoire, les agents ne resteront pas en permanence à Thor, mais des blindés devraient protéger le terminal. Thor est la seule installation du pays capable de stocker le Jet A1, le carburant des avions qui desservent les aéroports de Port-au-Prince et du Cap-Haïtien. La présence des gangs sur le site avait provoqué une rupture de stock le 11 décembre, avant la levée des restrictions par l'OFNAC le 13 décembre.\n\nSur la RN2, les agents font des allers-retours depuis le week-end, après des années pendant lesquelles la route échappait au contrôle de l'État, selon Le Nouvelliste. Ils essuient encore des tirs par moments. Le vendredi 11 décembre, la PNH avait annoncé la jonction, à Carrefour Saintilus, des équipes engagées à Carrefour avec celles qui opéraient à Gressier et à Mariani.",
+    },
+    sources: ["L'Observatoire", "Le Nouvelliste"],
+    sourceLinks: [
+      { name: "L'Observatoire, terminal de Thor (14 décembre)", url: "https://www.lobservatoire.info/carrefour-les-forces-de-lordre-reprennent-le-controle-du-terminal-petrolier-de-thor/" },
+      { name: "Le Nouvelliste, tronçon Port-au-Prince–Gressier (14 décembre)", url: "https://lenouvelliste.com/en/article/274934/law-enforcement-regains-control-of-the-port-au-prince-gressier-stretch" },
+    ],
+  },
+
+  {
+    id: "qh-artibonite-acul-gros-morne-13-morts-kokorat-san-ras-2026-12-15",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:54:00-05:00",
+    headline: {
+      ht: "Latibonit: omwen 13 moun mouri nan yon atak gang Kokorat San Ras nan Akil, Gwomòn",
+      fr: "Artibonite : au moins 13 morts dans une attaque attribuée au gang Kokorat San Ras à l'Acul, Gros-Morne",
+    },
+    teaser: {
+      ht: "Atak la fèt lendi nan 4yèm seksyon kominal Gwomòn, dapre Le Nouvelliste.",
+      fr: "L'attaque a eu lieu lundi dans la 4e section communale de Gros-Morne, selon Le Nouvelliste.",
+    },
+    brief: {
+      ht: "Omwen 13 moun mouri lendi 14 desanm 2026 nan yon nouvo atak yo atribiye a manm gang Kokorat San Ras, yon branch Ti Bwa Dòm, nan lokalite Akil, 4yèm seksyon kominal Gwomòn, nan Latibonit, dapre Le Nouvelliste.",
+      fr: "Au moins 13 personnes ont été tuées le lundi 14 décembre 2026 lors d'une nouvelle attaque attribuée à des membres du gang Kokorat San Ras, une branche de Tibwadòm, dans la localité de l'Acul, 4e section communale de Gros-Morne, dans l'Artibonite, rapporte Le Nouvelliste.",
+    },
+    body: {
+      ht: "Okenn bilan ofisyèl poko soti, ni PNH ni otorite lokal yo poko pale piblikman sou atak la. Gwomòn ak tout Wo Latibonit la ap viv anba presyon gang yo depi plizyè mwa. Jou ki te anvan an, PNH te anonse lanmò de manm gang nan zòn Pandou, Gwomòn.",
+      fr: "Aucun bilan officiel n'a été publié, et ni la PNH ni les autorités locales ne se sont exprimées publiquement sur cette attaque. Gros-Morne et le Haut-Artibonite vivent depuis des mois sous la pression des gangs. La veille, la PNH avait annoncé la mort de deux membres de gangs dans la zone de Pandou, à Gros-Morne.",
+    },
+    sources: ["Le Nouvelliste"],
+    sourceLinks: [
+      { name: "Le Nouvelliste (14 décembre)", url: "https://lenouvelliste.com/en/article/274940/artibonite-at-least-13-dead-in-an-attack-by-the-kokorat-san-ras-gang" },
+    ],
+  },
+
+  {
+    id: "qh-pnh-suspend-conges-dispositif-fetes-fin-annee-2026-12-15",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:40:00-05:00",
+    headline: {
+      ht: "PNH sispann konje tout polisye pou fèt fen ane yo",
+      fr: "La PNH suspend les congés de tous ses policiers pour les fêtes de fin d'année",
+    },
+    teaser: {
+      ht: "Chak direktè depatmantal dwe remèt yon plan operasyonèl, ak pwen kontwòl nan antre ak sòti vil yo.",
+      fr: "Chaque directeur départemental doit remettre un plan opérationnel, avec des points de contrôle aux entrées des villes.",
+    },
+    brief: {
+      ht: "Wo Kòmandman Lapolis nasyonal (PNH) sispann touswit konje tout polisye nan tout peyi a pou peryòd fèt fen ane yo, sof ka ijans ki byen jistifye, dapre yon nòt DICOP Le Quotidien 509 site. Desizyon an pran lendi 14 desanm 2026 Tabarre, nan yon reyinyon DG a.i. André Jonas Vladimir Paraison ak onz direktè depatmantal yo.",
+      fr: "Le Haut Commandement de la Police nationale d'Haïti (PNH) a suspendu immédiatement les congés de tous les policiers du pays pour la période des fêtes, sauf urgence dûment justifiée, selon un communiqué de la DICOP cité par Le Quotidien 509. La décision a été prise le lundi 14 décembre 2026 à Tabarre, lors d'une réunion du DG a.i. André Jonas Vladimir Paraison avec les onze directeurs départementaux.",
+    },
+    body: {
+      ht: "Chak direktè resevwa lòd pou l remèt yon plan operasyonèl detaye ak bezwen lojistik li. PNH vle mete pwen kontwòl fiks ak mobil nan antre ak sòti vil pwovens yo pou anpeche gang antre, ranfòse siveyans sou lanmè e swiv deplwaman polisye 37yèm pwomosyon an. Le Quotidien 509 raple plizyè teritwa toujou soti anba kontwòl otorite yo, tankou Kafou, Plenn Kildesak, plizyè zòn Ba Latibonit ak Plato Santral.",
+      fr: "Chaque directeur a reçu l'instruction de soumettre un plan opérationnel détaillé avec ses besoins logistiques. La PNH veut installer des points de contrôle fixes et mobiles aux entrées et sorties des villes de province pour prévenir les incursions de gangs, renforcer la surveillance maritime et suivre le déploiement des policiers de la 37e promotion. Le Quotidien 509 rappelle que plusieurs territoires échappent encore aux autorités, dont Carrefour, la Plaine du Cul-de-Sac, plusieurs zones du Bas-Artibonite et le Plateau central.",
+    },
+    sources: ["Le Quotidien 509", "DICOP"],
+    sourceLinks: [
+      { name: "Le Quotidien 509 (14 décembre)", url: "https://lequotidien509.com/haiti-securite-la-pnh-suspend-les-conges-de-ses-policiers-et-annonce-le-renforcement-du-dispositif-securitaire-pour-les-fetes-de-fin-dannee/" },
+    ],
+  },
+
+  {
+    id: "qh-apm-report-code-penal-200-magistrats-formes-2026-12-15",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:44:00-05:00",
+    headline: {
+      ht: "APM mande gouvènman an ranvwaye ankò antre an vigè nouvo Kòd penal yo",
+      fr: "L'APM réclame un nouveau report de l'entrée en vigueur des Codes pénal et de procédure pénale",
+    },
+    teaser: {
+      ht: "Sou anviwon mil majistra, sèlman 200 ta resevwa fòmasyon an. Kòd yo dwe antre an vigè 1e janvye 2027.",
+      fr: "Sur environ un millier de magistrats, 200 seulement auraient été formés. Les codes doivent entrer en vigueur le 1er janvier 2027.",
+    },
+    brief: {
+      ht: "Asosyasyon pwofesyonèl majistra yo (APM) mande Premye minis Alix Didier Fils-Aimé pou l ranvwaye ankò antre an vigè Kòd penal la ak Kòd pwosedi penal la, prevwa pou 1e janvye 2027, nan yon lèt ouvè 9 desanm 2026 Juno7 jwenn kopi.",
+      fr: "L'Association professionnelle des magistrats (APM) demande au Premier ministre Alix Didier Fils-Aimé de reporter à nouveau l'entrée en vigueur du Code pénal et du Code de procédure pénale, prévue le 1er janvier 2027, dans une lettre ouverte du 9 décembre 2026 dont Juno7 a obtenu copie.",
+    },
+    body: {
+      ht: "Dapre APM, sou anviwon mil majistra, se sèlman 200 ki ta patisipe nan pwogram fòmasyon refòm nan. Pifò ofisye polis jidisyè, grefye, isye ak lòt pwofesyonèl poko resevwa fòmasyon. Asosyasyon an di tou otorite yo poko adopte tèks konplemantè yo, e li plenyen pa gen konsètasyon. Se dezyèm gwoup majistra ki fè demann sa a nan mwens pase yon semèn, apre RENAMAH ki te mande pou yo ranvwaye kòd yo jiska oktòb 2027.",
+      fr: "Selon l'APM, sur environ un millier de magistrats, près de 200 seulement auraient suivi le programme de formation à la réforme. La grande majorité des officiers de police judiciaire, greffiers, huissiers et autres professionnels n'auraient pas encore été formés. L'association signale aussi que les textes complémentaires n'ont toujours pas été adoptés et déplore un manque de concertation. C'est le deuxième regroupement de magistrats à faire cette demande en moins d'une semaine, après le RENAMAH, qui a réclamé un report jusqu'en octobre 2027.",
+    },
+    sources: ["Juno7"],
+    sourceLinks: [
+      { name: "Juno7 (14 décembre)", url: "https://www.juno7.ht/apm-report-code-penal-procedure-penale-haiti/" },
+    ],
+  },
+
+  {
+    id: "qh-jeriah-mast-ex-missionnaire-condamnation-cleveland-2026-12-15",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:32:00-05:00",
+    headline: {
+      ht: "Ansyen misyonè Ohio ki rekonèt li abize 30 ti gason ann Ayiti pase devan jij pou santans li",
+      fr: "L'ex-missionnaire de l'Ohio qui a avoué des abus sur 30 garçons en Haïti attend sa peine ce mardi",
+    },
+    teaser: {
+      ht: "Pwosekitè federal la mande 33 ane prizon pou Jeriah Mast, ki te travay pou Christian Aid Ministries.",
+      fr: "Le procureur fédéral requiert 33 ans de prison contre Jeriah Mast, ancien de Christian Aid Ministries.",
+    },
+    brief: {
+      ht: "Jeriah Mast, 45 an, ansyen misyonè Christian Aid Ministries, dwe resevwa santans li madi 15 desanm 2026 nan tribinal federal Cleveland, Ohio, dapre AP. Li te plede koupab an septanm pou de chèf akizasyon abi seksyèl sou timoun ann Ayiti, an 2004 ak 2011.",
+      fr: "Jeriah Mast, 45 ans, ancien missionnaire de Christian Aid Ministries, doit connaître sa peine ce mardi 15 décembre 2026 devant le tribunal fédéral de Cleveland, dans l'Ohio, rapporte l'AP. Il a plaidé coupable en septembre de deux chefs d'abus sexuels sur des mineurs en Haïti, commis en 2004 et 2011.",
+    },
+    body: {
+      ht: "An 2019, Mast te rekonèt devan lapolis li abize 30 a 31 ti gason ann Ayiti sou 15 an. Pwosekitè federal David Toepfer mande 33 ane prizon. Akò a prevwa yon santans ant 25 ak 33 an, men se jij la k ap deside. Dapre Depatman jistis ameriken, Mast te fè plis pase 30 vwayaj ann Ayiti ant 2002 ak 2018. CAM te mete de anplwaye an konje an 2019, apre li te rekonèt yo te konnen depi 2013 sa Mast t ap fè.",
+      fr: "En 2019, Mast a avoué à la police avoir abusé de 30 à 31 garçons en Haïti sur 15 ans. Le procureur fédéral David Toepfer requiert 33 ans de prison. L'accord prévoit une peine de 25 à 33 ans, la décision revenant au juge. Selon le département américain de la Justice, Mast a effectué plus de 30 voyages en Haïti entre 2002 et 2018. CAM avait mis deux employés en congé en 2019, après avoir reconnu qu'ils étaient au courant depuis 2013.",
+    },
+    sources: ["AP", "Département de la Justice des États-Unis", "Miami Herald"],
+    sourceLinks: [
+      { name: "AP (14 décembre)", url: "https://apnews.com/article/haiti-ohio-missionary-child-sex-abuse-d945240751bf2b89bdbd3ed178115a1b" },
+      { name: "Département de la Justice, plaidoyer de culpabilité (8 septembre)", url: "https://www.justice.gov/opa/pr/ohio-missionary-enters-guilty-plea-child-exploitation-crimes-haiti" },
+    ],
+  },
+
+  {
+    id: "qh-declaration-demission-fils-aime-executif-bicephale-opl-2026-12-15",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:48:00-05:00",
+    headline: {
+      ht: "Plizyè pati ak òganizasyon mande demisyon Fils-Aimé epi pwopoze yon egzekitif de tèt",
+      fr: "Des partis et organisations exigent la démission de Fils-Aimé et proposent un exécutif bicéphale",
+    },
+    teaser: {
+      ht: "Siyatè yo, ladan yo Dieuseul Simon Desras ak reprezantan OPL, di manda Premye minis la fini depi 7 fevriye.",
+      fr: "Les signataires, dont Dieuseul Simon Desras et des représentants de l'OPL, estiment que son mandat a expiré le 7 février.",
+    },
+    brief: {
+      ht: "Plizyè fòmasyon politik ak òganizasyon sosyete sivil mande « depa imedya e san kondisyon » Premye minis Alix Didier Fils-Aimé, nan yon deklarasyon 7 desanm Petyonvil ki vin piblik lendi 14 desanm 2026, dapre Rezo Nòdwès.",
+      fr: "Plusieurs formations politiques et organisations de la société civile réclament le « départ immédiat et sans condition » du Premier ministre Alix Didier Fils-Aimé, dans une déclaration datée du 7 décembre à Pétion-Ville et rendue publique le lundi 14 décembre 2026, rapporte Rezo Nòdwès.",
+    },
+    body: {
+      ht: "Siyatè yo di pouvwa Fils-Aimé « ilegal e ilejitim », paske manda li ta fini 7 fevriye 2026, e yo akize l li vin « jij ak pati » nan pwosesis elektoral la. Yo pwopoze yon « egzekitif de tèt », youn soti nan sektè politik la, lòt la nan sosyete sivil, ak yon odit teknik, finansye e jiridik KEP la. Pami siyatè yo gen Annibal Coffy, Dieuseul Simon Desras, Jonas Coffy, Delson Cius, Francisco Alcide, Luckner Désir ak reprezantan OPL. Yo anonse yon nouvo akò politik byento. Primati a poko reyaji. Deklarasyon sa a vini apre CEPEL, yon gwoup uit kandida, te mande tou depa Premye minis la.",
+      fr: "Les signataires jugent le pouvoir de M. Fils-Aimé « illégal et illégitime », son mandat ayant selon eux expiré le 7 février 2026, et l'accusent d'être devenu « juge et partie » dans le processus électoral. Ils proposent un « exécutif bicéphale de rupture », une branche issue du secteur politique et l'autre de la société civile, ainsi qu'un audit technique, financier et juridique du CEP. Parmi eux figurent Annibal Coffy, Dieuseul Simon Desras, Jonas Coffy, Delson Cius, Francisco Alcide, Luckner Désir et des représentants de l'OPL. Ils annoncent un nouvel accord politique imminent. La Primature n'a pas réagi. Cette déclaration fait suite à celle de la CEPEL, un regroupement de huit candidats qui a aussi réclamé le départ du Premier ministre.",
+    },
+    sources: ["Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès (14 décembre)", url: "https://rezonodwes.com/2026/12/haiti-des-forces-politiques-et-de-la-societe-civile-exigent-la-demission-immediate-de-fils-aime-et-proposent-un-executif-bicephale/" },
+    ],
+  },
+
+  {
+    id: "qh-coulisses-jude-edouard-ariel-henry-krisla-15-millions-2026-12-15",
+    tier: "quick-hit",
+    topic: "gossip",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:36:00-05:00",
+    headline: {
+      ht: "Ansyen majistra Kafou Jude Édouard akize Ariel Henry te vle voye 15 milyon goud bay Krisla",
+      fr: "Carrefour : l'ex-maire Jude Édouard affirme qu'Ariel Henry voulait verser 15 millions de gourdes à Krisla",
+    },
+    teaser: {
+      ht: "Li akize tou DDO te bay lòd pou yo lage manm gang lan lapolis te arete. Akizasyon sa yo poko verifye.",
+      fr: "Il accuse aussi la DDO d'avoir fait libérer des membres du gang arrêtés par la police. Ces accusations ne sont pas vérifiées.",
+    },
+    brief: {
+      ht: "Ansyen majistra Kafou Jude Édouard, ki an egzil, deklare lendi 14 desanm 2026 nan emisyon Sakapfèt jounalis Rudy Sanon an, ke an 2022, ansyen Premye minis Ariel Henry « te bezwen voye 15 milyon goud Kafou », bay chèf gang Christ-Roi Chéry, alyas Krisla, dapre Rezo Nòdwès ak RHINEWS.",
+      fr: "L'ancien maire de Carrefour Jude Édouard, en exil, a affirmé le lundi 14 décembre 2026 à l'émission Sakapfèt du journaliste Rudy Sanon qu'en 2022, l'ancien Premier ministre Ariel Henry « avait besoin d'envoyer 15 millions de gourdes à Carrefour », au chef de gang Christ-Roi Chéry, alias Krisla, rapportent Rezo Nòdwès et RHINEWS.",
+    },
+    body: {
+      ht: "Jude Édouard akize Direksyon depatmantal Lwès (DDO) PNH la te bay lòd pou yo lage manm gang Krisla lapolis te arete, e li site yon responsab polis ki ta di l Krisla « pa t yon menas pou lapolis ». Li di polisye Kafou yo te goumen ak gang yo, men desizyon yo te soti pi wo. Li pale tou de piyaj pwodui petwolye nan tèminal Thor, li evalye pèt yo a 527000 dola, e li mande yon tribinal espesyal. Ariel Henry pa reyaji piblikman. Akizasyon sa yo soti nan yon sèl moun e pèsonn poko verifye yo.",
+      fr: "Jude Édouard accuse la Direction départementale de l'Ouest (DDO) de la PNH d'avoir ordonné la libération de membres du gang de Krisla arrêtés par la police, et cite un responsable policier selon lequel Krisla « ne constituait pas une menace pour la police ». Il affirme que les policiers de Carrefour combattaient les gangs, mais que les décisions venaient de plus haut. Il dénonce aussi le pillage de produits pétroliers au terminal de Thor, dont il évalue les pertes à 527000 dollars, et réclame un tribunal spécial. Ariel Henry n'a pas réagi publiquement. Ces accusations émanent d'une seule personne et n'ont pas été vérifiées de façon indépendante.",
+    },
+    sources: ["Rezo Nòdwès", "RHINEWS"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès (14 décembre)", url: "https://rezonodwes.com/2026/12/exclusif-carrefour-lancien-maire-jude-edouard-affirme-quariel-henry-voulait-verser-15-millions-de-gourdes-a-krisla-et-que-la-ddo-ordonnait-la-liberation-des-membres-de-so/" },
+    ],
+  },
+
+  {
+    id: "qh-coulisses-forces-speciales-americaines-intelligence-online-2026-12-15",
+    tier: "quick-hit",
+    topic: "gossip",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:28:00-05:00",
+    headline: {
+      ht: "Fòs espesyal ameriken ta ann Ayiti bò kote militè salvadoryen yo, dapre Intelligence Online",
+      fr: "Des forces spéciales américaines seraient engagées discrètement en Haïti, selon Intelligence Online",
+    },
+    teaser: {
+      ht: "Misyon yo ta sitou entèsepte kominikasyon gang yo. Washington pa konfime.",
+      fr: "Leur mission porterait surtout sur l'interception des communications des gangs. Washington n'a pas confirmé.",
+    },
+    brief: {
+      ht: "Manm fòs espesyal lame ameriken ta ap opere an kachèt ann Ayiti ansanm ak kontenjan salvadoryen an, dapre medya espesyalize Intelligence Online, L'Observatoire site lendi 14 desanm 2026.",
+      fr: "Des membres des forces spéciales de l'armée américaine opéreraient discrètement en Haïti aux côtés du contingent salvadorien, selon le média spécialisé Intelligence Online, cité le lundi 14 décembre 2026 par L'Observatoire.",
+    },
+    body: {
+      ht: "Dapre enfòmasyon sa yo, militè ameriken yo ta pote ekspètiz nan ransèyman elektwonik pou entèsepte kominikasyon gang yo, e yo ta bay Salvadoryen yo ekipman teknolojik avanse. Pa gen okenn chif sou kantite yo, ni sou dire deplwaman an. Gouvènman ameriken an pa konfime. 10 desanm, sekretè deta Marco Rubio te di piblikman Etazini « pa gen twoup sou teren an », men li sipòte operasyon yo.",
+      fr: "Ces militaires apporteraient leur expertise en renseignement électronique pour intercepter les communications des gangs et fourniraient aux Salvadoriens des équipements technologiques avancés. Aucun effectif ni durée de déploiement n'a été rendu public, et Washington n'a pas confirmé. Le 10 décembre, le secrétaire d'État Marco Rubio a déclaré publiquement que les États-Unis n'ont « pas de troupes sur le terrain », tout en se disant en soutien des opérations.",
+    },
+    sources: ["L'Observatoire", "Intelligence Online", "Ambassade des États-Unis en Haïti"],
+    sourceLinks: [
+      { name: "L'Observatoire (14 décembre)", url: "https://www.lobservatoire.info/haiti-des-membres-des-forces-speciales-americaines-engagees-discretement-dans-la-lutte-contre-les-gangs-selon-intelligence-online/" },
+      { name: "Ambassade des États-Unis, déclaration de Marco Rubio (10 décembre)", url: "https://ht.usembassy.gov/u-s-secretary-of-state-marco-rubio-to-save-haiti-gang-controlled-territories-must-be-reclaimed-and-security-operations-sustained/" },
+    ],
+  },
+
+  {
+    id: "qh-cout-violence-gangs-12-milliards-brh-130-77-2026-12-15",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:24:00-05:00",
+    headline: {
+      ht: "Vyolans gang yo ta koute peyi a anviwon 12 milya dola; BRH fikse to referans lan a 130,77 goud",
+      fr: "La violence des gangs aurait coûté environ 12 milliards de dollars à Haïti ; la BRH fixe son taux à 130,77 gourdes",
+    },
+    teaser: {
+      ht: "Pou Kesner Pharel, chòk la depase de tranblemanntè yo ansanm. To BRH a prèske pa bouje.",
+      fr: "Pour Kesner Pharel, le choc dépasse celui des deux séismes réunis. Le taux BRH reste presque stable.",
+    },
+    brief: {
+      ht: "Le Nouvelliste pibliye dimanch 14 desanm 2026 yon estimasyon ajou: vyolans gang yo ta koute Ayiti anviwon 12 milya dola ameriken. Ekonomis Kesner Pharel, sou Magik9 9 desanm, di chòk aktyèl la depase sa de tranblemanntè yo te lakòz ansanm.",
+      fr: "Le Nouvelliste a publié le dimanche 14 décembre 2026 une estimation actualisée : la violence des gangs aurait coûté à Haïti environ 12 milliards de dollars américains. Sur Magik9, le 9 décembre, l'économiste Kesner Pharel a estimé que le choc actuel dépasse celui des deux tremblements de terre réunis.",
+    },
+    body: {
+      ht: "Kesner Pharel separe pèt finansye yo, ki fasil pou mezire, ak pèt ekonomik yo (tout opòtinite peyi a rate) ak pri sosyal la, ki trè wo. An novanm, ekonomis Enomy Germain te di Radio Métropole yon metòd ki baze sou evolisyon PIB ant 2018 ak 2026 bay anviwon 12 milya dola, oswa 17 % PIB, pandan yon evalyasyon rapid patnè Bank mondyal yo te fè an oktòb 2024 te bay 9,7 milya.\n\nSou mache chanj lan, Bank repiblik d Ayiti (BRH) kalkile to referans lendi 14 desanm nan a 130,77 goud pou yon dola ameriken, kont 130,78 nan fen semèn pase a.",
+      fr: "Kesner Pharel distingue les coûts financiers, faciles à chiffrer, des coûts économiques (les occasions perdues) et des coûts sociaux, très élevés. En novembre, l'économiste Enomy Germain a expliqué à Radio Métropole qu'une méthode fondée sur l'évolution du PIB entre 2018 et 2026 donne près de 12 milliards de dollars, soit environ 17 % du PIB, alors qu'une évaluation rapide de partenaires de la Banque mondiale avait chiffré les pertes à 9,7 milliards en octobre 2024.\n\nSur le marché des changes, la Banque de la République d'Haïti (BRH) a calculé le taux de référence du lundi 14 décembre à 130,77 gourdes pour un dollar américain, contre 130,78 en fin de semaine dernière.",
+    },
+    sources: ["Le Nouvelliste", "Radio Métropole", "Juno7"],
+    sourceLinks: [
+      { name: "Le Nouvelliste (14 décembre)", url: "https://lenouvelliste.com/article/274921/12-milliards-lestimatif-actualise-de-la-violence-des-gangs-en-haiti" },
+      { name: "Radio Métropole, Enomy Germain (25 novembre)", url: "https://metropole.ht/les-pertes-provoquees-par-les-gangs-avoisinent-les-12-milliards-de-dollars/" },
+      { name: "Juno7, taux de référence BRH (14 décembre)", url: "https://www.juno7.ht/haiti-taux-de-reference-brh-lundi-14-decembre-2026/" },
+    ],
+  },
+
+  {
+    id: "qh-hopital-adventiste-diquini-ferme-carrefour-oxygene-2026-12-15",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:20:00-05:00",
+    headline: {
+      ht: "Kafou: Lopital adventis Dikini fèmen pòt li, li pa jwenn ni gaz ni oksijèn",
+      fr: "Carrefour : l'Hôpital adventiste de Diquini ferme ses portes, faute de carburant et d'oxygène",
+    },
+    teaser: {
+      ht: "Lopital la di li pa ka asire sekirite pèsonèl li ni sèvis minimòm yo.",
+      fr: "L'établissement dit ne plus pouvoir assurer ni la sécurité de son personnel ni un service minimum.",
+    },
+    brief: {
+      ht: "Lopital adventis Dikini, Kafou, fèmen pòt li tanporèman, dapre yon nòt direksyon an pibliye 11 desanm 2026, Vant Bèf Info rapòte lendi 14 desanm. Lopital la di li pa ka apwovizyone l regilyèman ankò ni an gaz ni an bonbòn oksijèn.",
+      fr: "L'Hôpital adventiste de Diquini, à Carrefour, a fermé temporairement ses portes, selon une note de sa direction datée du 11 décembre 2026 et rapportée lundi 14 décembre par Vant Bèf Info. L'établissement explique qu'il ne parvient plus à s'approvisionner régulièrement en carburant ni en bonbonnes d'oxygène.",
+    },
+    body: {
+      ht: "Direksyon an site tou plizyè lòt materyèl medikal ki fin epwize, e li di desizyon an pran pou pwoteje pèsonèl la. Fèmen sa a vini apre lekòl, komès ak bank Kafou te deja fèmen akoz batay ant fòs lòd yo ak gang yo, ki redui plis toujou aksè moun nan zòn nan genyen pou swen.",
+      fr: "La direction cite aussi l'épuisement de plusieurs autres fournitures médicales et dit avoir pris cette décision pour protéger son personnel. Cette fermeture s'ajoute à celle des écoles, des commerces et des banques de Carrefour, paralysés par les affrontements entre forces de l'ordre et gangs, et réduit encore l'accès aux soins des habitants.",
+    },
+    sources: ["Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Vant Bèf Info (14 décembre)", url: "https://vantbefinfo.com/carrefour-lhopital-adventiste-de-diquini-contraint-de-fermer-ses-portes-face-a-linsecurite/" },
+    ],
+  },
+
+  {
+    id: "qh-taiwan-discussions-aide-haiti-rubio-financement-2026-12-15",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:16:00-05:00",
+    headline: {
+      ht: "Taywan di l ap diskite ak Etazini sou fason pou ede Ayiti, san l pa pwomèt lajan pou fòs la",
+      fr: "Taïwan dit discuter avec Washington d'une aide à Haïti, sans s'engager à financer la force",
+    },
+    teaser: {
+      ht: "Marco Rubio te mande plis kontribisyon finansye pou Fòs siprime gang yo.",
+      fr: "Marco Rubio avait réclamé davantage de contributions financières pour la Force de répression des gangs.",
+    },
+    brief: {
+      ht: "Ministè afè etranjè Taywan di madi 15 desanm 2026 li nan diskisyon ak Etazini ak lòt patnè sou fason pou ede Ayiti, men pòtpawòl li Hsiao Kuang-wei pa reponn si Washington mande Taipei kontribye finansyèman nan fòs entènasyonal la, dapre ajans CNA (Focus Taiwan) ak Radio Taiwan International.",
+      fr: "Le ministère taïwanais des Affaires étrangères a déclaré mardi 15 décembre 2026 être en discussion avec les États-Unis et d'autres partenaires sur une aide à Haïti, mais son porte-parole Hsiao Kuang-wei n'a pas dit si Washington a demandé à Taipei de financer la force internationale, rapportent l'agence CNA (Focus Taiwan) et Radio Taiwan International.",
+    },
+    body: {
+      ht: "10 desanm, sekretè deta Marco Rubio te di fòs la gen ase angajman an twoup, men li bezwen plis lajan nan men kominote entènasyonal la. Taywan, youn nan 12 peyi ki rekonèt li, fete 70 an relasyon diplomatik ak Ayiti ane sa a. Dapre CNA, Taipei bay 9630 tòn diri an 2026, an pati atravè Food For The Poor, men li pa t anonse okenn kontribisyon piblik kont gang yo depi 100 jilè pare bal li te bay PNH an 2023.",
+      fr: "Le 10 décembre, le secrétaire d'État Marco Rubio a affirmé que la force dispose de suffisamment d'engagements en troupes, mais qu'elle a besoin de plus d'argent de la communauté internationale. Taïwan, dont Haïti est l'un des 12 alliés diplomatiques, célèbre cette année 70 ans de relations. Selon CNA, Taipei a donné 9630 tonnes de riz en 2026, en partie par l'intermédiaire de Food For The Poor, mais n'a annoncé aucune contribution publique contre les gangs depuis 100 gilets pare-balles remis à la PNH en 2023.",
+    },
+    sources: ["Focus Taiwan (CNA)", "Radio Taiwan International"],
+    sourceLinks: [
+      { name: "Focus Taiwan (15 décembre)", url: "https://focustaiwan.tw/politics/202612150008" },
+      { name: "Radio Taiwan International (15 décembre)", url: "https://www.rti.org.tw/en/news?pid=1057556&uid=3" },
+    ],
+  },
+
+  {
+    id: "qh-melchie-dumornay-6e-meilleure-joueuse-guardian-2026-12-15",
+    tier: "quick-hit",
+    topic: "sports",
+    publishedAt: "2026-12-15",
+    publishedTime: "2026-12-15T08:12:00-05:00",
+    headline: {
+      ht: "Melchie Dumornay 6yèm pi bon jwè fanm nan mond lan dapre The Guardian",
+      fr: "Melchie Dumornay classée 6e meilleure joueuse du monde par The Guardian",
+    },
+    teaser: {
+      ht: "Grenadyè OL Lyonnes lan monte nèf plas parapò ak 2025.",
+      fr: "La Grenadière de l'OL Lyonnes gagne neuf places par rapport à 2025.",
+    },
+    brief: {
+      ht: "Mitan teren Melchie « Corventina » Dumornay, 23 an, okipe 6yèm plas nan klasman 100 pi bon foutbolè fanm 2026 jounal britanik The Guardian pibliye 11 desanm, dapre Le National ak Presslakay. Li te 15yèm an 2025 ak 29yèm an 2024.",
+      fr: "La milieu de terrain Melchie « Corventina » Dumornay, 23 ans, occupe la 6e place du classement des 100 meilleures footballeuses de 2026 publié le 11 décembre par le quotidien britannique The Guardian, rapportent Le National et Presslakay. Elle était 15e en 2025 et 29e en 2024.",
+    },
+    body: {
+      ht: "Klasman an fèt ak vòt 143 ekspè, antrenè ak jounalis. Panyòl Alexia Putellas premye, devan Jamayiken Khadija Shaw ak Polonèz Ewa Pajor. Dumornay jwe pou OL Lyonnes an Frans.",
+      fr: "Le classement repose sur le vote de 143 experts, entraîneurs et journalistes. L'Espagnole Alexia Putellas est première, devant la Jamaïcaine Khadija Shaw et la Polonaise Ewa Pajor. Dumornay évolue à l'OL Lyonnes, en France.",
+    },
+    sources: ["Le National", "Presslakay", "The Guardian"],
+    sourceLinks: [
+      { name: "Le National (14 décembre)", url: "https://www.lenational.org/article/sport/3290/melchie-dumornay-dans-le-cercle-des-six-meilleures-joueuses-du-monde-haiti-brille-au-sommet-du-football-feminin" },
+      { name: "Presslakay (12 décembre)", url: "https://presslakay.net/?p=68816" },
+    ],
+  },
   {
     id: "ntk-moise-pasteur-gerard-forges-arrete-dcpj-juge-cyprien-2026-12-14",
     tier: "need-to-know",
     topic: "moise-trials",
+    isFollowUp: true,
     publishedAt: "2026-12-14",
-    publishedTime: "2026-12-14T08:58:00-05:00",
+    publishedTime: "2026-12-15T08:58:00-05:00",
     headline: {
-      ht: "Asasina Jovenel Moïse: DCPJ arete pastè Gérard Forges sou manda jij Cyprien",
-      fr: "Assassinat de Jovenel Moïse : le pasteur Gérard Forges arrêté par la DCPJ sur mandat du juge Cyprien",
+      ht: "SWIVI: Asasina Jovenel Moïse, jij Cyprien voye pastè Gérard Forges nan prizon apre odisyon li",
+      fr: "SUIVI : assassinat de Jovenel Moïse, le juge Cyprien place le pasteur Gérard Forges en détention",
     },
     teaser: {
-      ht: "Lapolis pran l dimanch nan sòti legliz li Tabarre 25. An 2024, jij Voltaire pa t voye l devan tribinal.",
-      fr: "Il a été interpellé dimanche à la sortie de son église, à Tabarre 25. En 2024, le juge Voltaire ne l'avait pas renvoyé en jugement.",
+      ht: "Apre plizyè èdtan odisyon lendi nan kou dapèl la, yo mete pastè a nan prizon.",
+      fr: "Après plusieurs heures d'audition lundi à la cour d'appel, le pasteur a été écroué.",
     },
     brief: {
       ht: "Direksyon santral lapolis jidisyè (DCPJ) arete pastè Gérard Forges, responsab legliz Roc Solide, dimanch 13 desanm 2026 lè li t ap soti nan kilt li Tabarre 25, dapre Juno7, Vant Bèf Info ak RHINEWS. Arestasyon an fèt sou yon manda jij enstriksyon Jean Denis Cyprien, ki reprann ankèt sou asasina prezidan Jovenel Moïse la.",
       fr: "La Direction centrale de la police judiciaire (DCPJ) a arrêté le pasteur Gérard Forges, responsable de l'église Roc Solide, dimanche 13 décembre 2026 à la sortie de son culte à Tabarre 25, rapportent Juno7, Vant Bèf Info et RHINEWS. L'arrestation a eu lieu sur mandat du juge d'instruction Jean Denis Cyprien, qui a repris l'enquête sur l'assassinat du président Jovenel Moïse.",
     },
     body: {
-      ht: "Pèsonn poko wè kontni manda a. Gen medya, tankou Haiti Standard ak Le Baïnetien, ki pale de asasina, tantativ asasina, vòl a men ame ak asosyasyon malfektè, men RHINEWS di okenn enkilpasyon fòmèl poko konfime. Pastè a pase nwit lan nan lokal DCPJ, dapre Vant Bèf Info. Li benefisye prezonpsyon inosans.\n\nNon Gérard Forges te parèt nan dosye a depi 2021. Li te rekonèt sou Radyo Metwopòl li te patisipe nan reyinyon ak Christian Emmanuel Sanon, men li te di se te pou pwojè sosyal. Jij Walther Wesser Voltaire te tande l plizyè fwa, tankou 20 mas 2023 ansanm ak pastè Gérald Bataille. Nan rekizitwa definitif li 17 janvye 2024, komisè gouvènman an te mande pou yo voye l devan tribinal kriminèl pou konplisite ak asosyasyon malfektè. Men nan òdonans 25 janvye 2024 la, jij Voltaire te estime responsablite penal li pa t etabli, e non l pa t sou lis 51 moun yo te voye nan jijman, dapre RHINEWS.\n\nNan dat 13 oktòb 2025, kou dapèl Pòtoprens lan te bay lòd pou relanse enstriksyon an e li te konfye l bay jij Cyprien. Arestasyon sa a se premye gwo mouvman piblik nan nouvo enstriksyon sa a.",
-      fr: "Le contenu du mandat n'a pas été rendu public. Des médias, dont Haiti Standard et Le Baïnetien, évoquent l'assassinat, la tentative d'assassinat, le vol à main armée et l'association de malfaiteurs, mais RHINEWS précise qu'aucune inculpation formelle n'a pu être confirmée. Le pasteur a passé la nuit dans les locaux de la DCPJ, selon Vant Bèf Info. Il bénéficie de la présomption d'innocence.\n\nLe nom de Gérard Forges apparaît dans le dossier dès 2021. Sur Radio Métropole, il avait reconnu des réunions de travail avec Christian Emmanuel Sanon, tout en affirmant qu'elles portaient sur des projets sociaux. Le juge Walther Wesser Voltaire l'a entendu à plusieurs reprises, notamment le 20 mars 2023 avec le pasteur Gérald Bataille. Dans son réquisitoire définitif du 17 janvier 2024, le commissaire du gouvernement a demandé son renvoi devant le tribunal criminel pour complicité et association de malfaiteurs. Le juge Voltaire a toutefois estimé, dans son ordonnance du 25 janvier 2024, que sa responsabilité pénale n'avait pas été établie, et son nom ne figure pas parmi les 51 personnes renvoyées en jugement, rappelle RHINEWS.\n\nLe 13 octobre 2025, la cour d'appel de Port-au-Prince a ordonné la réouverture de l'instruction et l'a confiée au juge Cyprien. Cette arrestation est le premier acte public marquant de cette nouvelle instruction.",
+      ht: "Pèsonn poko wè kontni manda a. Gen medya, tankou Haiti Standard ak Le Baïnetien, ki pale de asasina, tantativ asasina, vòl a men ame ak asosyasyon malfektè, men RHINEWS di okenn enkilpasyon fòmèl poko konfime. Pastè a pase nwit lan nan lokal DCPJ, dapre Vant Bèf Info. Li benefisye prezonpsyon inosans.\n\nNon Gérard Forges te parèt nan dosye a depi 2021. Li te rekonèt sou Radyo Metwopòl li te patisipe nan reyinyon ak Christian Emmanuel Sanon, men li te di se te pou pwojè sosyal. Jij Walther Wesser Voltaire te tande l plizyè fwa, tankou 20 mas 2023 ansanm ak pastè Gérald Bataille. Nan rekizitwa definitif li 17 janvye 2024, komisè gouvènman an te mande pou yo voye l devan tribinal kriminèl pou konplisite ak asosyasyon malfektè. Men nan òdonans 25 janvye 2024 la, jij Voltaire te estime responsablite penal li pa t etabli, e non l pa t sou lis 51 moun yo te voye nan jijman, dapre RHINEWS.\n\nNan dat 13 oktòb 2025, kou dapèl Pòtoprens lan te bay lòd pou relanse enstriksyon an e li te konfye l bay jij Cyprien. Arestasyon sa a se premye gwo mouvman piblik nan nouvo enstriksyon sa a.\n\nMIZAJOU 15 DESANM: Jij enstriksyon Jean Denis Cyprien tande pastè Gérard Forges pandan plizyè èdtan lendi 14 desanm nan kou dapèl Pòtoprens, epi li bay lòd pou yo mete l nan detansyon, dapre Le Nouvelliste. Haiti Standard rapòte tou yo mete l anba manda depo. Le Nouvelliste note jij la gen difikilte pou l fini enstriksyon an, paske plizyè sispèk kle chape anba lajistis ayisyen: pifò deja kondane Ozetazini, lòt, tankou Joseph Félix Badio, ap tann jijman yo Florid. Pa gen okenn tèks ofisyèl sou chaj yo. Pastè a benefisye prezonpsyon inosans.",
+      fr: "Le contenu du mandat n'a pas été rendu public. Des médias, dont Haiti Standard et Le Baïnetien, évoquent l'assassinat, la tentative d'assassinat, le vol à main armée et l'association de malfaiteurs, mais RHINEWS précise qu'aucune inculpation formelle n'a pu être confirmée. Le pasteur a passé la nuit dans les locaux de la DCPJ, selon Vant Bèf Info. Il bénéficie de la présomption d'innocence.\n\nLe nom de Gérard Forges apparaît dans le dossier dès 2021. Sur Radio Métropole, il avait reconnu des réunions de travail avec Christian Emmanuel Sanon, tout en affirmant qu'elles portaient sur des projets sociaux. Le juge Walther Wesser Voltaire l'a entendu à plusieurs reprises, notamment le 20 mars 2023 avec le pasteur Gérald Bataille. Dans son réquisitoire définitif du 17 janvier 2024, le commissaire du gouvernement a demandé son renvoi devant le tribunal criminel pour complicité et association de malfaiteurs. Le juge Voltaire a toutefois estimé, dans son ordonnance du 25 janvier 2024, que sa responsabilité pénale n'avait pas été établie, et son nom ne figure pas parmi les 51 personnes renvoyées en jugement, rappelle RHINEWS.\n\nLe 13 octobre 2025, la cour d'appel de Port-au-Prince a ordonné la réouverture de l'instruction et l'a confiée au juge Cyprien. Cette arrestation est le premier acte public marquant de cette nouvelle instruction.\n\nMISE À JOUR 15 DÉCEMBRE : le juge d'instruction Jean Denis Cyprien a entendu le pasteur Gérard Forges pendant plusieurs heures le lundi 14 décembre à la cour d'appel de Port-au-Prince, puis a ordonné sa mise en détention, rapporte Le Nouvelliste. Haiti Standard indique aussi qu'il a été placé sous mandat de dépôt. Le Nouvelliste relève que le juge peine à boucler son instruction, car plusieurs suspects clés ont échappé à la justice haïtienne : la plupart ont été condamnés aux États-Unis, tandis que d'autres, dont Joseph Félix Badio, attendent leur jugement en Floride. Les charges retenues n'ont pas été rendues publiques officiellement. Le pasteur bénéficie de la présomption d'innocence.",
     },
-    sources: ["Juno7", "Vant Bèf Info", "RHINEWS", "Infolive Haïti"],
+    sources: ["Juno7", "Vant Bèf Info", "RHINEWS", "Infolive Haïti", "Le Nouvelliste", "Haiti Standard"],
     sourceLinks: [
+      { name: "Le Nouvelliste, le pasteur Forges écroué (14 décembre)", url: "https://lenouvelliste.com/en/article/274932/pastor-gerard-forges-imprisoned-after-his-hearing-at-the-court-of-appeals" },
       { name: "Juno7", url: "https://www.juno7.ht/gerard-forges-interpelle-enquete-jovenel-moise/" },
       { name: "Vant Bèf Info", url: "https://vantbefinfo.com/affaire-jovenel-moise-le-pasteur-gerald-forges-arrete-par-la-dcpj-sur-mandat-du-juge-dinstruction-2/" },
       { name: "RHINEWS", url: "https://www.rhinews.com/actualites/affaire-jovenel-moise-le-pasteur-gerard-forges-arrete-a-tabarre-sur-ordre-du-juge-denis-cyprien/" },
@@ -132,26 +507,28 @@ export const STORIES: Story[] = [
     id: "qh-rnddh-34-millions-gourdes-pnud-compte-uder-antoine-cep-2026-12-14",
     tier: "need-to-know",
     topic: "politics",
+    isFollowUp: true,
     publishedAt: "2026-12-14",
-    publishedTime: "2026-12-14T08:54:00-05:00",
+    publishedTime: "2026-12-15T08:52:00-05:00",
     headline: {
-      ht: "RNDDH: PNUD ta vire plis pase 34 milyon goud sou kont pèsonèl direktè jeneral KEP la",
-      fr: "Le RNDDH accuse le PNUD d'avoir viré plus de 34 millions de gourdes sur le compte personnel du DG du CEP",
+      ht: "SWIVI: Uder Antoine rejte akizasyon yo, li di li te remèt PNUD lajan an depi 16 novanm",
+      fr: "SUIVI : Uder Antoine rejette les accusations et affirme avoir rendu les fonds au PNUD le 16 novembre",
     },
     teaser: {
-      ht: "Pierre Espérance mande revokasyon Uder Antoine ak yon ankèt. Lajan an ta retounen bay PNUD 2 desanm.",
-      fr: "Pierre Espérance réclame la révocation d'Uder Antoine et une enquête. L'argent aurait été restitué au PNUD le 2 décembre.",
+      ht: "DG KEP la pale de yon pwotokòl siyen ak PNUD e li denonse yon kanpay pou sal non l.",
+      fr: "Le DG du CEP invoque un protocole signé avec le PNUD et dénonce une campagne de dénigrement.",
     },
     brief: {
       ht: "Direktè egzekitif RNDDH a, Pierre Espérance, denonse dimanch 13 desanm 2026 yon tranzaksyon plis pase 34 milyon goud Pwogram Nasyonzini pou devlopman (PNUD) ta fè sou kont labank pèsonèl direktè jeneral Konsèy elektoral pwovizwa a (KEP), Uder Antoine, dapre RHINEWS ak Rezo Nòdwès. Lajan an te dwe finanse aktivite sansibilizasyon elektoral.",
       fr: "Le directeur exécutif du RNDDH, Pierre Espérance, a dénoncé dimanche 13 décembre 2026 une transaction de plus de 34 millions de gourdes que le Programme des Nations unies pour le développement (PNUD) aurait effectuée sur le compte bancaire personnel du directeur général du Conseil électoral provisoire (CEP), Uder Antoine, rapportent RHINEWS et Rezo Nòdwès. La somme devait financer des activités de sensibilisation électorale.",
     },
     body: {
-      ht: "Dapre Pierre Espérance, lajan an ta retounen bay PNUD 2 desanm, apre yo te denonse operasyon an. « Lajan ki la pou finanse aktivite KEP la pa ka pase ni depoze sou kont pèsonèl yon responsab enstitisyon an », li deklare. RNDDH mande revokasyon ak ranplasman Uder Antoine, yon ankèt finansye, yon odit ak sanksyon kont tout moun ki te patisipe nan otorizasyon, dekesman ak resepsyon lajan an. Òganizasyon an mande tou pou Leta ayisyen reprann jesyon lajan eleksyon yo, e pou Nasyonzini fè pwòp ankèt pa li.\n\nYon sous anndan KEP konfime tranzaksyon an bay Rezo Nòdwès ak NAGO. Ni Uder Antoine, ni KEP, ni PNUD pa t reponn piblikman akizasyon yo nan moman n ap pibliye a. Eleman sa yo pa pwouve, pou kont yo, okenn responsablite penal. PNUD jere yon kès komen pou finansman eleksyon yo an Ayiti.",
-      fr: "Selon Pierre Espérance, la somme aurait été restituée au PNUD le 2 décembre, après la dénonciation de l'opération. « L'argent destiné à financer les activités du Conseil électoral provisoire ne peut ni transiter par le compte personnel d'un responsable de cette institution ni y être déposé », a-t-il déclaré. Le RNDDH réclame la révocation et le remplacement d'Uder Antoine, une enquête financière, un audit et des sanctions contre toutes les personnes ayant participé à l'autorisation, au décaissement et à la réception des fonds. L'organisation demande aussi le retour de la gestion des fonds électoraux à l'État haïtien et une enquête interne au sein des Nations unies.\n\nUne source au sein du CEP a confirmé la transaction à Rezo Nòdwès et à NAGO. Ni Uder Antoine, ni le CEP, ni le PNUD n'avaient répondu publiquement à ces accusations au moment de la publication, et ces éléments n'établissent pas à eux seuls une responsabilité pénale. Le PNUD gère un panier de fonds destiné au financement des élections en Haïti.",
+      ht: "Dapre Pierre Espérance, lajan an ta retounen bay PNUD 2 desanm, apre yo te denonse operasyon an. « Lajan ki la pou finanse aktivite KEP la pa ka pase ni depoze sou kont pèsonèl yon responsab enstitisyon an », li deklare. RNDDH mande revokasyon ak ranplasman Uder Antoine, yon ankèt finansye, yon odit ak sanksyon kont tout moun ki te patisipe nan otorizasyon, dekesman ak resepsyon lajan an. Òganizasyon an mande tou pou Leta ayisyen reprann jesyon lajan eleksyon yo, e pou Nasyonzini fè pwòp ankèt pa li.\n\nYon sous anndan KEP konfime tranzaksyon an bay Rezo Nòdwès ak NAGO. Ni Uder Antoine, ni KEP, ni PNUD pa t reponn piblikman akizasyon yo nan moman n ap pibliye a. Eleman sa yo pa pwouve, pou kont yo, okenn responsablite penal. PNUD jere yon kès komen pou finansman eleksyon yo an Ayiti.\n\nMIZAJOU 15 DESANM: Nan yon entèvyou lendi 14 desanm ak Vant Bèf Info, direktè jeneral KEP la, Uder Antoine, rejte akizasyon yo, li pale de « rimè san fondman » e menm de pèsekisyon politik. Li di transfè a, li chifre a 36 milyon goud, te fèt nan kad yon pwotokòl dakò KEP ak PNUD te siyen pou yon kanpay sansibilizasyon sou enskripsyon votè nan depatman yo, e se konseye elektoral yo ki te dwe distribye lajan an. Dapre li, premye tranch lan te vire sou kont li 6 oktòb 2026; akoz reta nan aktivite yo, tout lajan an retounen bay PNUD 16 novanm e yo anile pwotokòl la. RNDDH te pale de yon remèt 2 desanm. Uder Antoine pa pibliye dokiman ki ta konfime vèsyon li. RHINEWS pibliye eksplikasyon li tou.",
+      fr: "Selon Pierre Espérance, la somme aurait été restituée au PNUD le 2 décembre, après la dénonciation de l'opération. « L'argent destiné à financer les activités du Conseil électoral provisoire ne peut ni transiter par le compte personnel d'un responsable de cette institution ni y être déposé », a-t-il déclaré. Le RNDDH réclame la révocation et le remplacement d'Uder Antoine, une enquête financière, un audit et des sanctions contre toutes les personnes ayant participé à l'autorisation, au décaissement et à la réception des fonds. L'organisation demande aussi le retour de la gestion des fonds électoraux à l'État haïtien et une enquête interne au sein des Nations unies.\n\nUne source au sein du CEP a confirmé la transaction à Rezo Nòdwès et à NAGO. Ni Uder Antoine, ni le CEP, ni le PNUD n'avaient répondu publiquement à ces accusations au moment de la publication, et ces éléments n'établissent pas à eux seuls une responsabilité pénale. Le PNUD gère un panier de fonds destiné au financement des élections en Haïti.\n\nMISE À JOUR 15 DÉCEMBRE : dans un entretien accordé lundi 14 décembre à Vant Bèf Info, le directeur général du CEP, Uder Antoine, rejette les accusations, parle de « rumeurs sans fondement » et évoque même une persécution politique. Il affirme que le transfert, qu'il chiffre à 36 millions de gourdes, relevait d'un protocole d'accord signé entre le CEP et le PNUD pour une campagne de sensibilisation à l'inscription des électeurs dans les départements, l'argent devant être réparti par l'intermédiaire des conseillers électoraux. Selon lui, la première tranche a été virée sur son compte le 6 octobre 2026 ; en raison des retards dans les activités, la totalité a été retournée au PNUD le 16 novembre et le protocole a été annulé. Le RNDDH avait parlé d'une restitution le 2 décembre. Uder Antoine n'a pas publié de documents à l'appui de sa version. RHINEWS a également relayé ses explications.",
     },
-    sources: ["RHINEWS", "Rezo Nòdwès", "NAGO"],
+    sources: ["RHINEWS", "Rezo Nòdwès", "NAGO", "Vant Bèf Info"],
     sourceLinks: [
+      { name: "Vant Bèf Info, entretien avec Uder Antoine (14 décembre)", url: "https://vantbefinfo.com/accusations-contre-uder-antoine-le-directeur-general-du-cep-denonce-une-campagne-de-denigrement/" },
       { name: "RHINEWS", url: "https://www.rhinews.com/politique/haiti-le-rnddh-denonce-un-transfert-de-plus-de-34-millions-de-gourdes-sur-le-compte-personnel-du-directeur-general-du-cep-et-exige-la-rapatriation-de-la-gestion-des-fonds-electoraux/" },
       { name: "Rezo Nòdwès", url: "https://rezonodwes.com/2026/12/haiti-fonds-electoraux-le-rnddh-denonce-un-transfert-de-plus-de-34-millions-de-gourdes-du-pnud-sur-le-compte-personnel-duder-antoine/" },
       { name: "NAGO", url: "https://news.nago.tv/fonds-electoraux-le-rnddh-reclame-la-revocation-d-uder-antoine" },
