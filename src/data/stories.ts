@@ -99,6 +99,321 @@ export const STORIES: Story[] = [
   },
 
   {
+    id: "ntk-trois-militaires-salvadoriens-tues-deux-blesses-operation-2026-12-16",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T09:00:00-05:00",
+    headline: {
+      ht: "Twa militè salvadoryen mouri, de lòt blese pandan yon operasyon kont gang yo",
+      fr: "Trois militaires salvadoriens tués et deux blessés lors d'une opération contre les gangs",
+    },
+    teaser: {
+      ht: "Lame salvadoryen an pa di ki kote sa te pase. Kontenjan an konte sis mò depi novanm, dapre Rezo Nòdwès.",
+      fr: "L'armée salvadorienne n'a précisé ni le lieu ni l'identité des victimes. Le contingent compte six morts depuis novembre, selon Rezo Nòdwès.",
+    },
+    brief: {
+      ht: "Twa manm kontenjan salvadoryen ki deplwaye ann Ayiti mouri, de lòt blese, pandan yon konfwontasyon ak manm gang nan yon « operasyon enkizyon », lame salvadoryen an anonse sou X madi 15 desanm 2026, dapre Le Nouvelliste ak Juno7.",
+      fr: "Trois membres du contingent salvadorien déployé en Haïti ont été tués et deux autres blessés lors d'affrontements avec des membres de gangs au cours d'une « opération d'incursion », a annoncé l'armée salvadorienne sur X le mardi 15 décembre 2026, rapportent Le Nouvelliste et Juno7.",
+    },
+    body: {
+      ht: "Lame a pa bay ni kote operasyon an te fèt, ni sikonstans yo, ni kijan blese yo ye, ni non viktim yo. Dapre sous lokal Radio Graphie site, Rezo Nòdwès rapòte batay la ta fèt nan zòn Fontamara, Kafou.\n\nDapre Rezo Nòdwès, lanmò sa yo fè sis militè salvadoryen ki mouri ann Ayiti, apre twa lòt ki te mouri an novanm nan yon eksplozyon aksidantèl nan kan yo. Kat Salvadoryen disparèt depi 18 oktòb. Kontenjan an gen anviwon 2500 militè; yo patisipe nan operasyon Kafou yo depi kòmansman desanm e yo kenbe pozisyon nan estad Sylvio-Cator, Juno7 raple.\n\nGouvènman ayisyen an eksprime « gwo tristès » li madi swa e li voye kondoleyans bay pèp salvadoryen an.",
+      fr: "L'armée n'a précisé ni le lieu de l'opération, ni les circonstances, ni l'état de santé des blessés, et n'a pas divulgué l'identité des victimes. D'après des sources locales citées par Radio Graphie, les combats auraient eu lieu dans le secteur de Fontamara, à Carrefour, rapporte Rezo Nòdwès.\n\nSelon Rezo Nòdwès, ces décès portent à six le nombre de militaires salvadoriens morts en Haïti, après trois soldats tués en novembre dans une explosion accidentelle dans leur campement. Quatre Salvadoriens sont portés disparus depuis le 18 octobre. Le contingent compte environ 2500 hommes; ils participent aux opérations à Carrefour depuis début décembre et tiennent des positions au stade Sylvio-Cator, rappelle Juno7.\n\nLe gouvernement haïtien a exprimé mardi soir sa « profonde consternation » et présenté ses condoléances au peuple salvadorien.",
+    },
+    sources: ["Le Nouvelliste", "Juno7", "Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Le Nouvelliste (15 décembre)", url: "https://lenouvelliste.com/en/article/274974/three-salvadoran-soldiers-killed-and-two-others-injured-during-operation-in-port-au-prince" },
+      { name: "Juno7 (15 décembre)", url: "https://www.juno7.ht/militaires-salvadoriens-tues-haiti/" },
+      { name: "Rezo Nòdwès (15 décembre)", url: "https://rezonodwes.com/2026/12/haiti-trois-nouveaux-soldats-salvadoriens-tues-dans-des-affrontements-avec-les-gangs-le-bilan-porte-a-six-morts-et-quatre-disparus/" },
+    ],
+  },
+
+  {
+    id: "ntk-commission-venise-candidats-sanctionnes-martelly-bodeau-privert-2026-12-16",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:56:00-05:00",
+    headline: {
+      ht: "Komisyon Venis dakò pou yo eskli kandida ki sanksyone yo, e li pwopoze ale pi lwen",
+      fr: "La Commission de Venise valide l'exclusion des candidats sanctionnés et propose d'aller plus loin",
+    },
+    teaser: {
+      ht: "Martelly, Bodeau ak Privert, tou twa kandida pou prezidans, anba sanksyon Kanada.",
+      fr: "Martelly, Bodeau et Privert, tous trois candidats à la présidence, sont visés par des sanctions canadiennes.",
+    },
+    brief: {
+      ht: "Nan yon avi li pibliye 15 desanm 2026, Komisyon Venis, yon òganis konsiltatif Konsèy Ewòp, jije kriz ann Ayiti a ka jistifye yo eskli kandida Konsèy sekirite ONI sanksyone, men li doute mezi a efikas paske li vize sèlman kèk moun, dapre Juno7.",
+      fr: "Dans un avis publié le 15 décembre 2026, la Commission de Venise, organe consultatif du Conseil de l'Europe, a jugé que la crise haïtienne peut justifier l'exclusion des candidats sanctionnés par le Conseil de sécurité de l'ONU, tout en doutant de l'efficacité d'une mesure qui ne vise qu'un petit nombre de personnes, rapporte Juno7.",
+    },
+    body: {
+      ht: "Dekrè elektoral 6 oktòb 2026 la deja entèdi moun Konsèy sekirite sanksyone poze kandidati yo, pou prezidans, Palman ak kolektivite yo. Se gouvènman an, atravè minis Lajistis Patrick Pélissier, ki te mande avi a 5 novanm pa entèmedyè OEA; li te vle yon esklizyon « san posiblite rekou ». Komisyon an adopte tèks la nan 149yèm sesyon plenyè li, 11 ak 12 desanm.\n\nPou Komisyon an, deklare yon moun inelijib san kondanasyon penal se yon mezi eksepsyonèl, e li dwe tanporè. Moun yo vize yo dwe konnen poukisa, yo dwe ka bay obsèvasyon yo e konteste desizyon an. Li pwopoze plizyè chemen: modifye dekrè a pou konte sanksyon lòt Eta oswa òganizasyon ki bay garanti ekivalan, tankou Etazini ak Kanada; mete lis ONI a ajou; oswa tcheke sanksyon sa yo lè DCPJ ap bay sètifika polis atik 155.8 dekrè a mande a.\n\nKesyon an konkrè. Michel Martelly, Gary Bodeau ak Jocelerme Privert, ki nan 31 dosye yo depoze pou prezidans lan, anba sanksyon Kanada, dapre Vant Bèf Info. Martelly ak Bodeau anba sanksyon Etazini tou, e Martelly anba sanksyon Inyon Ewopeyen. Kandida depite Rony Célestin anba sanksyon Kanada, Etazini ak Inyon Ewopeyen.",
+      fr: "Le décret électoral du 6 octobre 2026 interdit déjà la candidature des personnes sanctionnées par le Conseil de sécurité, à la présidence, au Parlement et dans les collectivités. C'est le gouvernement, par la voix du ministre de la Justice Patrick Pélissier, qui a demandé l'avis le 5 novembre par l'intermédiaire de l'OEA; il souhaitait une exclusion « sans possibilité de recours ». La Commission a adopté son texte lors de sa 149e session plénière, les 11 et 12 décembre.\n\nPour la Commission, déclarer inéligible une personne sans condamnation pénale reste une mesure exceptionnelle, qui doit être temporaire. Les personnes visées doivent connaître les motifs, pouvoir présenter leurs observations et contester la décision. Elle avance plusieurs pistes : modifier le décret pour tenir compte des sanctions d'autres États ou organisations offrant des garanties équivalentes, comme les États-Unis et le Canada, actualiser la liste onusienne, ou vérifier ces sanctions au moment où la DCPJ délivre le certificat de police exigé par l'article 155.8 du décret.\n\nL'enjeu est concret. Michel Martelly, Gary Bodeau et Jocelerme Privert, dont les dossiers figurent parmi les 31 déposés pour la présidentielle, sont visés par des sanctions canadiennes, rapporte Vant Bèf Info. Martelly et Bodeau sont aussi sanctionnés par les États-Unis, et Martelly par l'Union européenne. Le candidat à la députation Rony Célestin fait l'objet de sanctions canadiennes, américaines et européennes.",
+    },
+    sources: ["Juno7", "Vant Bèf Info", "Le Quotidien 509", "L'Observatoire"],
+    sourceLinks: [
+      { name: "Juno7 (15 décembre)", url: "https://www.juno7.ht/haiti-elections-commission-venise-sanctions-ineligibilite/" },
+      { name: "Vant Bèf Info (16 décembre)", url: "https://vantbefinfo.com/haiti-elections-trois-candidats-a-la-presidence-vises-par-des-sanctions-canadiennes/" },
+      { name: "Le Quotidien 509 (16 décembre)", url: "https://lequotidien509.com/haiti-la-commission-de-venise-valide-lexclusion-des-candidats-sanctionnes-par-lonu/" },
+    ],
+  },
+
+  {
+    id: "qh-conseil-securite-etats-unis-gel-avoirs-financiers-gangs-2026-12-16",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:52:00-05:00",
+    headline: {
+      ht: "Nan Konsèy sekirite ONI, Washington mande Ayiti bloke byen moun ki finanse gang yo",
+      fr: "Au Conseil de sécurité, Washington presse Haïti de geler les avoirs des financiers des gangs",
+    },
+    teaser: {
+      ht: "Pa gen okenn non ki ajoute sou lis sanksyon ONI a an 2026. Li gen 9 moun ak 2 antite.",
+      fr: "Aucun nom n'a été ajouté en 2026 à la liste des sanctions de l'ONU, qui compte 9 personnes et 2 entités.",
+    },
+    brief: {
+      ht: "Etazini mande gouvènman ayisyen an madi 15 desanm 2026, devan Konsèy sekirite ONI, pou l aplike sanksyon yo nèt, sitou blokaj byen yo, e pou l pousuiv « moun ki finanse, ame oswa sipòte » gang yo, dapre Rezo Nòdwès.",
+      fr: "Les États-Unis ont exhorté le gouvernement haïtien, le mardi 15 décembre 2026 devant le Conseil de sécurité de l'ONU, à appliquer pleinement les sanctions, notamment le gel des avoirs, et à poursuivre « ceux qui financent, arment ou soutiennent » les gangs, rapporte Rezo Nòdwès.",
+    },
+    body: {
+      ht: "Kat an apre ONI kreye rejim sanksyon pou Ayiti a, se sèlman nèf moun ak de antite ki sou lis nwa Konsèy la, e pa gen okenn nouvo non an 2026, dapre ONU Info Le Nouvelliste site. Plizyè manm mande pou yo vize rezo politik, ekonomik ak finansye ki fè gang yo viv. Dènye rapò Gwoup ekspè ONI a dekri responsab politik, biznisman, manm fòs sekirite ak entèmedyè ki gen menm enterè ak gang yo selon sikonstans.\n\nAyiti mande pou yo elaji lis moun ak antite yo sanksyone, dapre Le Quotidien 509, e Ericq Pierre pledwaye pou sanksyon kont moun ki finanse ak sipòte gang yo, dapre AlterPresse.\n\nDiplomat ameriken an pa site okenn non. Rezo Nòdwès fè remake entèvansyon an fèt kat jou apre videyo kote Michel Martelly, ki anba sanksyon Etazini, Kanada ak Inyon Ewopeyen, anonse li vle tounen prezidan e li di okenn tribinal pa janm kondane l.",
+      fr: "Quatre ans après la création du régime de sanctions de l'ONU visant Haïti, seuls neuf individus et deux entités figurent sur la liste noire du Conseil, et aucune inscription n'a eu lieu en 2026, selon ONU Info cité par Le Nouvelliste. Plusieurs membres ont plaidé pour viser davantage les réseaux politiques, économiques et financiers qui font vivre les gangs. Le dernier rapport du Groupe d'experts de l'ONU décrit des responsables politiques, des hommes d'affaires, des membres des forces de sécurité et des intermédiaires dont les intérêts rejoignent, selon les cas, ceux des groupes armés.\n\nHaïti a demandé l'élargissement de la liste des personnalités et entités visées, rapporte Le Quotidien 509, et Ericq Pierre a plaidé pour des sanctions contre les financiers et soutiens des gangs, selon AlterPresse.\n\nLe diplomate américain n'a cité aucun nom. Rezo Nòdwès relève que l'intervention a eu lieu quatre jours après la vidéo dans laquelle Michel Martelly, sanctionné par les États-Unis, le Canada et l'Union européenne, a annoncé ses ambitions présidentielles et affirmé qu'aucun tribunal ne l'a condamné.",
+    },
+    sources: ["Rezo Nòdwès", "Le Nouvelliste", "ONU Info", "Le Quotidien 509", "AlterPresse"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès (15 décembre)", url: "https://rezonodwes.com/2026/12/onu-haiti-washington-reclame-le-gel-des-avoirs-et-des-poursuites-contre-les-financiers-des-gangs-michel-martelly-est-il-concerne/" },
+      { name: "Le Nouvelliste (15 décembre)", url: "https://lenouvelliste.com/en/article/274952/haiti-gang-supporters-still-largely-escape-sanctions" },
+    ],
+  },
+
+  {
+    id: "qh-carrefour-deux-hopitaux-fermes-ahph-mspp-2026-12-16",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:48:00-05:00",
+    headline: {
+      ht: "Kafou: de lopital fèmen, lopital prive yo mande Ministè Sante a pote sekou",
+      fr: "Carrefour : deux hôpitaux fermés, les hôpitaux privés demandent l'aide du ministère de la Santé",
+    },
+    teaser: {
+      ht: "Apre Dikini, Sant lopital Kafou a sispann travay tou.",
+      fr: "Après Diquini, le Centre hospitalier de Carrefour a lui aussi cessé ses activités.",
+    },
+    brief: {
+      ht: "Lopital Advantis Dikini ak Sant lopital Kafou sispann aktivite yo, e Asosyasyon lopital prive Ayiti (AHPH) mande Ministè Sante piblik (MSPP) pou l « louvri yon dyalòg ijan » ak responsab yo, nan yon nòt 14 desanm 2026 Le Quotidien 509 site.",
+      fr: "L'Hôpital adventiste de Diquini et le Centre hospitalier de Carrefour ont cessé leurs activités, et l'Association des hôpitaux privés d'Haïti (AHPH) demande au ministère de la Santé publique (MSPP) d'« engager un dialogue urgent » avec leurs responsables, dans une note du 14 décembre 2026 citée par Le Quotidien 509.",
+    },
+    body: {
+      ht: "Dapre AHPH, de lopital yo ap fè fas ak « yon gwo degradasyon nan anviwònman sekirite yo », sa ki lakòz « fèmti brital sèvis yo ». Asosyasyon an mande yon akonpayman enstitisyonèl ak teknik, sipò finansye, lojistik ak materyèl, ak yon konsètasyon ak patnè imanitè yo pou moun Kafou ka kontinye jwenn swen. Dr Charles Gérard Abel, prezidan AHPH, ak Pascal Laurent, sekretè jeneral, siyen nòt la.\n\nLopital Dikini te anonse 11 desanm li sispann sèvis li, paske li pa t gen kabiran, oksijèn ak materyèl medikal. Kafou gen anviwon yon demi milyon abitan.",
+      fr: "D'après l'AHPH, les deux établissements font face à « une dégradation majeure de leur environnement sécuritaire », qui a conduit « à la fermeture brutale de leurs services ». L'association réclame un accompagnement institutionnel et technique, un soutien financier, logistique et matériel, et une concertation avec les partenaires humanitaires pour garantir « la continuité de l'offre de soins » à Carrefour. La note porte les signatures du Dr Charles Gérard Abel, président de l'AHPH, et de Pascal Laurent, secrétaire général.\n\nL'hôpital de Diquini avait annoncé le 11 décembre la suspension de ses services, faute de carburant, d'oxygène et de fournitures médicales. Carrefour compte environ un demi-million d'habitants.",
+    },
+    sources: ["Le Quotidien 509"],
+    sourceLinks: [
+      { name: "Le Quotidien 509 (15 décembre)", url: "https://lequotidien509.com/carrefour-deux-hopitaux-fermes-lahph-interpelle-le-mspp/" },
+    ],
+  },
+
+  {
+    id: "qh-fadh-2800-recrues-janvier-mars-2027-2026-12-16",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:44:00-05:00",
+    headline: {
+      ht: "FAd'H: 2800 nouvo rekri ap antre nan fòmasyon ant janvye ak mas 2027",
+      fr: "FAd'H : 2800 recrues attendues en formation entre janvier et mars 2027",
+    },
+    teaser: {
+      ht: "Ministè Defans konvoke 2000 lòt postilan. Objektif la: 15000 sòlda nan twa an.",
+      fr: "Le ministère de la Défense a convoqué 2000 postulants de plus. L'objectif : 15000 soldats en trois ans.",
+    },
+    brief: {
+      ht: "Ministè Defans anonse nan yon kominike madi 15 desanm 2026 li konvoke 2000 lòt postilan pou Fòs ame d Ayiti (FAd'H), pou fòme yon premye kontenjan 1400 rekri k ap antre nan fòmasyon an janvye 2027, dapre L'Observatoire.",
+      fr: "Le ministère de la Défense a annoncé, dans un communiqué du mardi 15 décembre 2026, la convocation de 2000 postulants supplémentaires aux Forces armées d'Haïti (FAd'H), en vue d'un premier contingent de 1400 recrues qui entrera en formation en janvier 2027, rapporte L'Observatoire.",
+    },
+    body: {
+      ht: "Rekri yo ap separe ant baz Vertières, Tabarre, ak baz Anacaona, ant Gresye ak Leyogàn, 700 nan chak. Yon dezyèm vag 1400 kandida prevwa pou mas 2027, sa ki fè 2800 rekri nan premye trimès la. Kanpay la fè pati yon pwogram pou mete FAd'H a 15000 manm nan twa an. L'Observatoire fè remake kesyon mwayen pou fòme, ekipe ak deplwaye sòlda sa yo rete poze.",
+      fr: "Ces recrues seront réparties entre la base Vertières, à Tabarre, et la base Anacaona, entre Gressier et Léogâne, à raison de 700 chacune. Une deuxième vague de 1400 candidats est prévue en mars 2027, soit 2800 recrues au premier trimestre. La campagne s'inscrit dans un programme visant à porter les effectifs des FAd'H à 15000 membres en trois ans. L'Observatoire relève que la question des moyens pour former, équiper et déployer ces soldats reste posée.",
+    },
+    sources: ["L'Observatoire", "Le Nouvelliste", "Vant Bèf Info"],
+    sourceLinks: [
+      { name: "L'Observatoire (16 décembre)", url: "https://www.lobservatoire.info/haiti-2-800-nouvelles-recrues-attendues-dans-les-rangs-des-fadh-dici-mars-2027/" },
+      { name: "Vant Bèf Info (15 décembre)", url: "https://vantbefinfo.com/haiti-les-fadh-convoquent-2-000-nouveaux-postulants-pour-accelerer-le-recrutement-de-soldats/" },
+    ],
+  },
+
+  {
+    id: "qh-fasch-professeur-fritz-pierre-joseph-mort-cote-plage-carrefour-2026-12-16",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:40:00-05:00",
+    headline: {
+      ht: "Kafou: pwofesè FASCH Fritz Pierre Joseph mouri pandan entèvansyon yo nan Kòt Plaj",
+      fr: "Carrefour : le professeur Fritz Pierre Joseph, de la FASCH, mort lors des interventions à Côte-Plage",
+    },
+    teaser: {
+      ht: "Sikonstans lanmò li lendi a poko klè, dapre fakilte a.",
+      fr: "Les circonstances de sa mort, lundi, ne sont pas encore élucidées, selon la faculté.",
+    },
+    brief: {
+      ht: "Pwofesè Fritz Pierre Joseph, nan Fakilte syans imèn (FASCH) Inivèsite Leta Ayiti, mouri lendi 14 desanm 2026 pandan entèvansyon ki t ap fèt nan Kòt Plaj, Kafou, « nan sikonstans ki poko elisid », dapre yon nòt Konsèy kowòdinasyon fakilte a Le Quotidien 509 site.",
+      fr: "Le professeur Fritz Pierre Joseph, de la Faculté des sciences humaines (FASCH) de l'Université d'État d'Haïti, est mort le lundi 14 décembre 2026 lors des interventions menées à Côte-Plage, à Carrefour, « dans des circonstances non encore élucidées », selon une note du Conseil de coordination de la faculté citée par Le Quotidien 509.",
+    },
+    body: {
+      ht: "Li te gen yon doktora nan demografi ak politik popilasyon, e li te kowòdone Pwogram metriz nan popilasyon ak devlopman (MAPODE), nan Sant etid popilasyon ak devlopman (CEPODE) FASCH. Li te anseye sosyoloji popilasyon ak analiz demografik, e li te ankadre memwa lisans ak metriz. Nòt la pa presize kòz lanmò li. Vant Bèf Info rapòte lanmò li tou.",
+      fr: "Docteur en démographie et politiques de population, il coordonnait le Programme de maîtrise en population et développement (MAPODE), rattaché au Centre d'études en population et développement (CEPODE) de la FASCH. Il enseignait la sociologie de la population et l'analyse démographique, et encadrait des mémoires de licence et de maîtrise. La note ne précise pas les causes de sa mort, que Vant Bèf Info a également rapportée.",
+    },
+    sources: ["Le Quotidien 509", "Vant Bèf Info"],
+    sourceLinks: [
+      { name: "Le Quotidien 509 (15 décembre)", url: "https://lequotidien509.com/haiti-securite-les-violences-armees-a-carrefour-plongent-la-communaute-universitaire-dans-le-deuil/" },
+      { name: "Vant Bèf Info (15 décembre)", url: "https://vantbefinfo.com/necrologie-le-professeur-fritz-pierre-joseph-enseignant-a-la-fasch-est-mort-a-carrefour/" },
+    ],
+  },
+
+  {
+    id: "qh-ocid-groupes-armes-33-communes-bureaux-electoraux-2026-12-16",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:36:00-05:00",
+    headline: {
+      ht: "Eleksyon: OCID wè enfliyans gang yo nan 33 komin sou 43 li obsève",
+      fr: "Élections : l'OCID relève l'influence des gangs dans 33 communes sur 43 observées",
+    },
+    teaser: {
+      ht: "Sou 153 biwo yo vizite, 55 pa t resevwa pèsonn. Nan Sant, 15 biwo enskripsyon sou 17 te vid.",
+      fr: "Sur 153 bureaux visités, 55 ne recevaient personne. Dans le Centre, 15 bureaux d'inscription sur 17 étaient vides.",
+    },
+    brief: {
+      ht: "Obsèvatwa sitwayen pou enstitisyonalizasyon demokrasi (OCID) jwenn enfliyans gwoup ame sou aktivite politik yo nan 33 komin sou 43 li obsève, nan yon kominike li pibliye madi 15 desanm 2026, dapre Rezo Nòdwès.",
+      fr: "L'Observatoire citoyen pour l'institutionnalisation de la démocratie (OCID) a relevé l'influence des groupes armés sur les activités politiques dans 33 des 43 communes observées, dans un communiqué publié le mardi 15 décembre 2026, rapporte Rezo Nòdwès.",
+    },
+    body: {
+      ht: "Sèz monitè vizite 153 estrikti elektoral nan dis depatman yo, ant 20 oktòb ak 14 novanm. 144 te louvri, men 55 pa t resevwa okenn moun. Nèf pa t fonksyone, paske pa t gen lokal oswa anplwaye; Miragwàn, yon biwo enskripsyon te anba yon pyebwa, e Pòtoprens, yon lòt te nan yon koridò ak yon sèl anplwaye.\n\nLatibonit se depatman ki pi ekspoze: tout sèt komin yo obsève yo anba enfliyans gwoup ame. OCID site risk tou Tabarre ak Site Solèy. Li jije kominikasyon CEP la ak kanpay sansibilizasyon yo fèb, e li mande Konsèy la akselere enstalasyon estrikti li yo. Enskripsyon yo dwe kontinye jiska 20 me 2027.",
+      fr: "Seize moniteurs ont visité 153 structures électorales dans les dix départements, du 20 octobre au 14 novembre. Sur ce total, 144 étaient ouvertes, mais 55 ne recevaient aucun usager. Neuf ne fonctionnaient pas, faute de locaux ou de personnel; à Miragoâne, un bureau d'inscription était installé sous un arbre, et à Port-au-Prince, un autre occupait un couloir avec une seule employée.\n\nL'Artibonite est le département le plus exposé : les sept communes observées y subissent l'influence des groupes armés. L'OCID signale aussi des risques à Tabarre et à Cité Soleil. Il juge faibles la communication du CEP et les campagnes de sensibilisation, et demande au Conseil d'accélérer la mise en place de ses structures. Les inscriptions doivent se poursuivre jusqu'au 20 mai 2027.",
+    },
+    sources: ["Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "Rezo Nòdwès (15 décembre)", url: "https://rezonodwes.com/2026/12/haiti-a-lapproche-des-elections-locid-alerte-sur-lemprise-des-groupes-armes-et-les-faiblesses-du-dispositif-electoral/" },
+    ],
+  },
+
+  {
+    id: "qh-mackenzy-hector-garde-cotes-pnh-2026-12-16",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:32:00-05:00",
+    headline: {
+      ht: "PNH: komisè divizyonè Mackenzy Hector pran tèt Gad kòt yo",
+      fr: "PNH : le commissaire divisionnaire Mackenzy Hector prend la tête des Garde-côtes",
+    },
+    teaser: {
+      ht: "Li ranplase Jean Pedro Mars, yo transfere nan kabinè direktè jeneral a.i. a.",
+      fr: "Il remplace Jean Pedro Mars, muté au cabinet du directeur général a.i.",
+    },
+    brief: {
+      ht: "Yo enstale komisè divizyonè Mackenzy Hector madi 15 desanm 2026 Kafou kòm responsab Gad kòt Ayiti, dapre Vant Bèf Info.",
+      fr: "Le commissaire divisionnaire Mackenzy Hector a été installé le mardi 15 décembre 2026 à Carrefour comme responsable des Garde-côtes d'Haïti, rapporte Vant Bèf Info.",
+    },
+    body: {
+      ht: "Li ranplase komisè divizyonè Jean Pedro Mars, yo transfere nan kabinè direktè jeneral a.i. PNH lan. Enspektè divizyonè Judes Maisonneuve vin responsab adjwen Polis maritim lan. Komisè divizyonè Paul Ménard, adjwen direktè santral Polis administratif la, te prezide seremoni an. Katye jeneral Gad kòt yo, nan baz Amiral Killick Kafou, te tounen anba kontwòl fòs lòd yo 3 desanm.",
+      fr: "Il succède au commissaire divisionnaire Jean Pedro Mars, transféré au cabinet du directeur général a.i. de la PNH. L'inspecteur divisionnaire Judes Maisonneuve a été nommé responsable adjoint de la Police maritime. Le commissaire divisionnaire Paul Ménard, adjoint au directeur central de la Police administrative, a présidé la cérémonie. Le quartier général des Garde-côtes, à la base de l'Amiral Killick à Carrefour, a été repris aux gangs le 3 décembre.",
+    },
+    sources: ["Vant Bèf Info", "Juno7"],
+    sourceLinks: [
+      { name: "Vant Bèf Info (15 décembre)", url: "https://vantbefinfo.com/pnh-mackenzy-hector-prend-la-tete-des-gardes-cotes-dhaiti/" },
+    ],
+  },
+
+  {
+    id: "qh-kapab-opl-pdch-rasanble-fin-transitions-2026-12-16",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:28:00-05:00",
+    headline: {
+      ht: "KAPAB, OPL, PDCH ak RASANBLE mande pou yo fini ak gouvènman tranzisyon yo",
+      fr: "KAPAB, OPL, PDCH et RASANBLE réclament la fin des gouvernements de transition",
+    },
+    teaser: {
+      ht: "Kat pati yo sipòte kalandriye elektoral la e yo tann lis definitif kandida yo.",
+      fr: "Les quatre partis soutiennent le calendrier électoral et attendent la liste définitive des candidats.",
+    },
+    brief: {
+      ht: "Kat fòmasyon politik, KAPAB, OPL, PDCH ak RASANBLE, mande nan yon nòt konjwen 15 desanm 2026 pou yo fini « yon fwa pou tout » ak « vals gouvènman tranzisyon yo » gras ak eleksyon serye an 2027, dapre Juno7.",
+      fr: "Quatre formations politiques, le KAPAB, l'OPL, le PDCH et RASANBLE, demandent dans une note conjointe du 15 décembre 2026 d'en finir « une fois pour toute » avec « la valse de gouvernement de transition » par des élections crédibles en 2027, rapporte Juno7.",
+    },
+    body: {
+      ht: "Siyatè yo salye enskripsyon kandida pou prezidans, Sena ak depite, e yo ankouraje CEP respekte dat kontestasyon yo. Nòt la pale de 11 janvye 2027 pou lis definitif la, alòske kalandriye CEP revize a mete l 18 janvye. Yo eksprime solidarite yo tou ak moun Kafou, Plenn Kildesak, Latibonit ak Plato Santral. Jean Gue (KAPAB), Ketel Jean Philippe (OPL, kowòdonatè pa enterim), Mathias Pierre (PDCH) ak Joseph Innocent (RASANBLE) siyen nòt la.",
+      fr: "Les signataires saluent les inscriptions des candidats à la présidence, au Sénat et à la députation, et encouragent le CEP à respecter les délais de contestation. Leur note évoque le 11 janvier 2027 pour la liste définitive, alors que le calendrier révisé du CEP fixe cette échéance au 18 janvier. Ils expriment aussi leur solidarité avec les habitants de Carrefour, de la plaine du Cul-de-Sac, de l'Artibonite et du Plateau central. La note est signée par Jean Gue (KAPAB), Ketel Jean Philippe (OPL, coordonnateur par intérim), Mathias Pierre (PDCH) et Joseph Innocent (RASANBLE).",
+    },
+    sources: ["Juno7"],
+    sourceLinks: [
+      { name: "Juno7 (15 décembre)", url: "https://www.juno7.ht/haiti-quatre-formations-politiques-fin-transition/" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-73-2026-12-16",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:24:00-05:00",
+    headline: {
+      ht: "BRH fikse to referans lan a 130,73 goud pou yon dola",
+      fr: "La BRH fixe son taux de référence à 130,73 gourdes pour un dollar",
+    },
+    teaser: {
+      ht: "Goud la monte yon ti kras: to a te 130,77 goud jou anvan an.",
+      fr: "Légère remontée de la gourde : le taux était de 130,77 gourdes la veille.",
+    },
+    brief: {
+      ht: "Bank Repiblik d Ayiti (BRH) fikse to referans madi 15 desanm 2026 la a 130,73 goud pou yon dola ameriken, dapre Juno7. Li te 130,77 goud jou anvan an.",
+      fr: "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du mardi 15 décembre 2026 à 130,73 gourdes pour un dollar américain, rapporte Juno7. Il était de 130,77 gourdes la veille.",
+    },
+    body: {
+      ht: "BRH kalkile to sa a apati acha deviz yo anrejistre jou anvan an sou mache chanj lan. Se referans ofisyèl bank yo ak aktè ekonomik yo.",
+      fr: "La BRH calcule ce taux à partir des achats de devises enregistrés la veille sur le marché des changes. Il sert de référence officielle aux banques et aux acteurs économiques.",
+    },
+    sources: ["Juno7", "BRH"],
+    sourceLinks: [
+      { name: "Juno7 (15 décembre)", url: "https://www.juno7.ht/haiti-taux-de-reference-brh-mardi-15-decembre-2026/" },
+    ],
+  },
+
+  {
+    id: "qh-leicka-paul-zikomo-awards-artiste-caribeenne-2026-12-16",
+    tier: "quick-hit",
+    topic: "society",
+    publishedAt: "2026-12-16",
+    publishedTime: "2026-12-16T08:20:00-05:00",
+    headline: {
+      ht: "Leicka Paul genyen pri pi bon atis Karayib nan Zikomo Awards, Tanzani",
+      fr: "Leicka Paul sacrée meilleure artiste caribéenne aux Zikomo Awards en Tanzanie",
+    },
+    teaser: {
+      ht: "Chantèz la dedye twofe a bay manman l, pitit fi l ak Ayiti.",
+      fr: "La chanteuse a dédié son trophée à sa mère, à sa fille et à Haïti.",
+    },
+    brief: {
+      ht: "Chantèz ayisyen Leicka Paul genyen pri « Best Zikomo Artist Caribbean of the Year » nan Zikomo Africa and Caribbean Awards 2026, ki te fèt mèkredi 9 desanm nan SuperDome Masaki, Dar es Salaam, dapre Juno7.",
+      fr: "La chanteuse haïtienne Leicka Paul a remporté le prix « Best Zikomo Artist Caribbean of the Year » aux Zikomo Africa and Caribbean Awards 2026, organisés le mercredi 9 décembre au SuperDome de Masaki, à Dar es Salaam, rapporte Juno7.",
+    },
+    body: {
+      ht: "Leicka Paul fèt Pòtoprens e li etabli Ozetazini, kote li se enfimyè tou. Li te fè non l ak « Ou kapte mwen » an 2017, epi « Lanmou prive » ak Roody Delpe an 2018. Pri a rive kèk jou apre « Sugar », yon single zouk an kreyòl ak an anglè. An 2025, Bedjine te resevwa pri atis afwo-karayibeyen ane a nan menm seremoni an.",
+      fr: "Née à Port-au-Prince et installée aux États-Unis, où elle est aussi infirmière, Leicka Paul s'est fait connaître avec « Ou kapte mwen » en 2017, puis « Lanmou prive » avec Roody Delpe en 2018. Le prix arrive quelques jours après la sortie de « Sugar », un single zouk en créole et en anglais. En 2025, Bedjine avait reçu lors de la même cérémonie le prix d'artiste afro-caribéenne de l'année.",
+    },
+    sources: ["Juno7"],
+    sourceLinks: [
+      { name: "Juno7 (15 décembre)", url: "https://www.juno7.ht/leicka-paul-zikomo-awards-2026/" },
+    ],
+  },
+
+  {
     id: "ntk-onu-297-morts-carrefour-turk-enquete-independante-2026-12-15",
     tier: "need-to-know",
     topic: "security",
@@ -161,26 +476,28 @@ export const STORIES: Story[] = [
     id: "qh-artibonite-acul-gros-morne-13-morts-kokorat-san-ras-2026-12-15",
     tier: "need-to-know",
     topic: "security",
+    isFollowUp: true,
     publishedAt: "2026-12-15",
-    publishedTime: "2026-12-15T08:54:00-05:00",
+    publishedTime: "2026-12-16T08:12:00-05:00",
     headline: {
-      ht: "Latibonit: omwen 13 moun mouri nan yon atak gang Kokorat San Ras nan Akil, Gwomòn",
-      fr: "Artibonite : au moins 13 morts dans une attaque attribuée au gang Kokorat San Ras à l'Acul, Gros-Morne",
+      ht: "SWIVI: Gwomòn, ajan enterimè a mande yon ofansiv konjwen apre masak Akil la",
+      fr: "SUIVI : à Gros-Morne, l'agent intérimaire réclame une offensive conjointe après le massacre de l'Acul",
     },
     teaser: {
-      ht: "Atak la fèt lendi nan 4yèm seksyon kominal Gwomòn, dapre Le Nouvelliste.",
-      fr: "L'attaque a eu lieu lundi dans la 4e section communale de Gros-Morne, selon Le Nouvelliste.",
+      ht: "Hubert Cénéac pale de yon masak sou sivil nan Charbe e li mande dwòn Task Force la.",
+      fr: "Hubert Cénéac parle d'un massacre de civils à Charbe et demande l'appui des drones de la Task Force.",
     },
     brief: {
       ht: "Omwen 13 moun mouri lendi 14 desanm 2026 nan yon nouvo atak yo atribiye a manm gang Kokorat San Ras, yon branch Ti Bwa Dòm, nan lokalite Akil, 4yèm seksyon kominal Gwomòn, nan Latibonit, dapre Le Nouvelliste.",
       fr: "Au moins 13 personnes ont été tuées le lundi 14 décembre 2026 lors d'une nouvelle attaque attribuée à des membres du gang Kokorat San Ras, une branche de Tibwadòm, dans la localité de l'Acul, 4e section communale de Gros-Morne, dans l'Artibonite, rapporte Le Nouvelliste.",
     },
     body: {
-      ht: "Okenn bilan ofisyèl poko soti, ni PNH ni otorite lokal yo poko pale piblikman sou atak la. Gwomòn ak tout Wo Latibonit la ap viv anba presyon gang yo depi plizyè mwa. Jou ki te anvan an, PNH te anonse lanmò de manm gang nan zòn Pandou, Gwomòn.",
-      fr: "Aucun bilan officiel n'a été publié, et ni la PNH ni les autorités locales ne se sont exprimées publiquement sur cette attaque. Gros-Morne et le Haut-Artibonite vivent depuis des mois sous la pression des gangs. La veille, la PNH avait annoncé la mort de deux membres de gangs dans la zone de Pandou, à Gros-Morne.",
+      ht: "Okenn bilan ofisyèl poko soti, ni PNH ni otorite lokal yo poko pale piblikman sou atak la. Gwomòn ak tout Wo Latibonit la ap viv anba presyon gang yo depi plizyè mwa. Jou ki te anvan an, PNH te anonse lanmò de manm gang nan zòn Pandou, Gwomòn.\n\nMIZAJOU 16 DESANM: Ajan enterimè Gwomòn nan, Hubert Cénéac, rele atak la yon « masak sou popilasyon sivil la » nan lokalite Charbe, seksyon Akil, e li di se yon revanj gang lan apre de manm li mouri nan dènye entèvansyon fòs lòd yo, dapre Le Nouvelliste. Li mande pou yo entansifye operasyon yo ak yon « triyad » PNH, Fòs pou kraze gang yo (FRG) ak Task Force la, sèl ki gen otorizasyon pou itilize dwòn; diskisyon yo « trè avanse », dapre li. Le Quotidien 509 pale de omwen 15 mò. Pa gen bilan ofisyèl toujou.",
+      fr: "Aucun bilan officiel n'a été publié, et ni la PNH ni les autorités locales ne se sont exprimées publiquement sur cette attaque. Gros-Morne et le Haut-Artibonite vivent depuis des mois sous la pression des gangs. La veille, la PNH avait annoncé la mort de deux membres de gangs dans la zone de Pandou, à Gros-Morne.\n\nMISE À JOUR 16 DÉCEMBRE : L'agent intérimaire de Gros-Morne, Hubert Cénéac, a qualifié l'attaque de « massacre sur la population civile » dans la localité de Charbe, section de l'Acul, et l'a présentée comme une représaille du gang après la mort de deux de ses membres lors de la dernière intervention des forces de l'ordre, rapporte Le Nouvelliste. Il demande d'intensifier les opérations avec une « triade » PNH, Force de répression des gangs (FRG) et Task Force, seule entité autorisée à utiliser des drones; les discussions sont « très avancées », selon lui. Le Quotidien 509 fait état d'au moins 15 morts. Aucun bilan officiel n'a été publié.",
     },
-    sources: ["Le Nouvelliste"],
+    sources: ["Le Nouvelliste", "Le Quotidien 509"],
     sourceLinks: [
+      { name: "Le Nouvelliste, l'agent intérimaire Hubert Cénéac (15 décembre)", url: "https://lenouvelliste.com/en/article/274981/law-enforcement-must-intensify-operations-against-the-kokorat-san-ras-terrorists-says-the-mayor-of-gros-morne" },
       { name: "Le Nouvelliste (14 décembre)", url: "https://lenouvelliste.com/en/article/274940/artibonite-at-least-13-dead-in-an-attack-by-the-kokorat-san-ras-gang" },
     ],
   },
@@ -245,27 +562,29 @@ export const STORIES: Story[] = [
     id: "qh-jeriah-mast-ex-missionnaire-condamnation-cleveland-2026-12-15",
     tier: "quick-hit",
     topic: "justice",
+    isFollowUp: true,
     publishedAt: "2026-12-15",
-    publishedTime: "2026-12-15T08:32:00-05:00",
+    publishedTime: "2026-12-16T08:16:00-05:00",
     headline: {
-      ht: "Ansyen misyonè Ohio ki rekonèt li abize 30 ti gason ann Ayiti pase devan jij pou santans li",
-      fr: "L'ex-missionnaire de l'Ohio qui a avoué des abus sur 30 garçons en Haïti attend sa peine ce mardi",
+      ht: "SWIVI: Ansyen misyonè Jeriah Mast pran 33 an prizon pou abi sou ti gason ann Ayiti",
+      fr: "SUIVI : l'ex-missionnaire Jeriah Mast condamné à 33 ans de prison pour des abus sur des garçons en Haïti",
     },
     teaser: {
-      ht: "Pwosekitè federal la mande 33 ane prizon pou Jeriah Mast, ki te travay pou Christian Aid Ministries.",
-      fr: "Le procureur fédéral requiert 33 ans de prison contre Jeriah Mast, ancien de Christian Aid Ministries.",
+      ht: "Jij federal la bay pèn pwosekitè a te mande a. Mast dwe peye 31200 dola tou.",
+      fr: "Le juge fédéral a suivi le réquisitoire. Mast devra aussi verser 31200 dollars de dédommagement.",
     },
     brief: {
-      ht: "Jeriah Mast, 45 an, ansyen misyonè Christian Aid Ministries, dwe resevwa santans li madi 15 desanm 2026 nan tribinal federal Cleveland, Ohio, dapre AP. Li te plede koupab an septanm pou de chèf akizasyon abi seksyèl sou timoun ann Ayiti, an 2004 ak 2011.",
-      fr: "Jeriah Mast, 45 ans, ancien missionnaire de Christian Aid Ministries, doit connaître sa peine ce mardi 15 décembre 2026 devant le tribunal fédéral de Cleveland, dans l'Ohio, rapporte l'AP. Il a plaidé coupable en septembre de deux chefs d'abus sexuels sur des mineurs en Haïti, commis en 2004 et 2011.",
+      ht: "Jij federal Donald C. Nugent kondane ansyen misyonè Christian Aid Ministries Jeriah Mast, 45 an, a 33 an prizon madi 15 desanm 2026 Cleveland, Ohio, pou abi seksyèl sou ti gason ann Ayiti, dapre AP. Li te plede koupab an septanm pou de chèf akizasyon, pou abi li te fè an 2004 ak 2011.",
+      fr: "Le juge fédéral Donald C. Nugent a condamné le mardi 15 décembre 2026 à Cleveland, dans l'Ohio, l'ancien missionnaire de Christian Aid Ministries Jeriah Mast, 45 ans, à 33 ans de prison pour des abus sexuels sur des garçons en Haïti, rapporte l'AP. Il avait plaidé coupable en septembre de deux chefs d'accusation, pour des faits commis en 2004 et 2011.",
     },
     body: {
-      ht: "An 2019, Mast te rekonèt devan lapolis li abize 30 a 31 ti gason ann Ayiti sou 15 an. Pwosekitè federal David Toepfer mande 33 ane prizon. Akò a prevwa yon santans ant 25 ak 33 an, men se jij la k ap deside. Dapre Depatman jistis ameriken, Mast te fè plis pase 30 vwayaj ann Ayiti ant 2002 ak 2018. CAM te mete de anplwaye an konje an 2019, apre li te rekonèt yo te konnen depi 2013 sa Mast t ap fè.",
-      fr: "En 2019, Mast a avoué à la police avoir abusé de 30 à 31 garçons en Haïti sur 15 ans. Le procureur fédéral David Toepfer requiert 33 ans de prison. L'accord prévoit une peine de 25 à 33 ans, la décision revenant au juge. Selon le département américain de la Justice, Mast a effectué plus de 30 voyages en Haïti entre 2002 et 2018. CAM avait mis deux employés en congé en 2019, après avoir reconnu qu'ils étaient au courant depuis 2013.",
+      ht: "An 2019, Mast te rekonèt devan lapolis li abize 30 a 31 ti gason ann Ayiti sou 15 an. Pwosekitè federal David Toepfer mande 33 ane prizon. Akò a prevwa yon santans ant 25 ak 33 an, men se jij la k ap deside. Dapre Depatman jistis ameriken, Mast te fè plis pase 30 vwayaj ann Ayiti ant 2002 ak 2018. CAM te mete de anplwaye an konje an 2019, apre li te rekonèt yo te konnen depi 2013 sa Mast t ap fè.\n\nMIZAJOU 16 DESANM: Jij la bay 33 an pwosekitè a te mande a, alòske avoka defans lan te mande 25 an, dapre AP. Dapre Depatman jistis ameriken, Mast ap fè 15 an anba siveyans apre prizon an, e li dwe peye 31200 dola dedomajman. Yon tribinal Ohio te deja kondane l an 2019 a nèf an prizon pou abi sou timoun nan Eta sa a; yo te lage l an 2025 apre sis an, epi yo te mete l nan detansyon federal.",
+      fr: "En 2019, Mast a avoué à la police avoir abusé de 30 à 31 garçons en Haïti sur 15 ans. Le procureur fédéral David Toepfer requiert 33 ans de prison. L'accord prévoit une peine de 25 à 33 ans, la décision revenant au juge. Selon le département américain de la Justice, Mast a effectué plus de 30 voyages en Haïti entre 2002 et 2018. CAM avait mis deux employés en congé en 2019, après avoir reconnu qu'ils étaient au courant depuis 2013.\n\nMISE À JOUR 16 DÉCEMBRE : Le juge a retenu les 33 ans requis par le procureur, alors que la défense demandait 25 ans, rapporte l'AP. Selon le département américain de la Justice, Mast purgera ensuite 15 ans de liberté surveillée et devra verser 31200 dollars de dédommagement. Un tribunal de l'Ohio l'avait déjà condamné en 2019 à neuf ans de prison pour des abus sur des enfants dans cet État; libéré en 2025 après six ans, il a ensuite été placé en détention fédérale.",
     },
     sources: ["AP", "Département de la Justice des États-Unis", "Miami Herald"],
     sourceLinks: [
-      { name: "AP (14 décembre)", url: "https://apnews.com/article/haiti-ohio-missionary-child-sex-abuse-d945240751bf2b89bdbd3ed178115a1b" },
+      { name: "AP, condamnation (15 décembre)", url: "https://apnews.com/article/haiti-ohio-missionary-child-sex-abuse-d945240751bf2b89bdbd3ed178115a1b" },
+      { name: "Département de la Justice, condamnation (15 décembre)", url: "https://www.justice.gov/opa/pr/ohio-missionary-sentenced-33-years-prison-sexually-abusing-children-haiti" },
       { name: "Département de la Justice, plaidoyer de culpabilité (8 septembre)", url: "https://www.justice.gov/opa/pr/ohio-missionary-enters-guilty-plea-child-exploitation-crimes-haiti" },
     ],
   },
