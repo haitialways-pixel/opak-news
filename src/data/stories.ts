@@ -16,6 +16,77 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "opinion-nouveaux-prevenus-arrestations-prisons-fermees-2026-12-16",
+    "tier": "need-to-know",
+    "topic": "justice",
+    "isOpinion": true,
+    "publishedAt": "2026-12-16",
+    "publishedTime": "2026-12-16T08:12:00-05:00",
+    "headline": {
+      "fr": "Arrestations en série, prisons fermées : où vont les nouveaux prévenus ?",
+      "ht": "Arestasyon an seri, prizon fèmen: kote nouvo prevni yo prale?"
+    },
+    "author": {
+      "fr": "Par Blaise Antoine Joseph (BAJ)",
+      "ht": "Pa Blaise Antoine Joseph (BAJ)"
+    },
+    "teaser": {
+      "fr": "Plus de 500 arrestations auraient eu lieu depuis octobre, alors que 8 détenus sur 10 attendent déjà leur procès et que le Pénitencier national reste sans prisonniers.",
+      "ht": "Plis pase 500 arestasyon ta fèt depi oktòb, pandan 8 prizonye sou 10 deja ap tann jijman yo e Penitansye nasyonal la toujou san prizonye."
+    },
+    "brief": {
+      "fr": "Opinion. Selon Me René St-Fort, les opérations contre les gangs auraient conduit à plus de 500 arrestations depuis octobre. Le RNDDH compte 6038 personnes en détention préventive sur 7565 détenus, l'initiative mobile du ministère de la Justice a libéré quelques dizaines de détenus et le Pénitencier national n'a pas de date de réouverture. Ce texte demande où l'État compte détenir et juger ces nouveaux prévenus, et pose quatre questions au ministère.",
+      "ht": "Opinyon. Dapre Me René St-Fort, operasyon kont gang yo ta mennen plis pase 500 arestasyon depi oktòb. RNDDH konte 6038 moun nan detansyon preventiv sou 7565 prizonye, inisyativ mobil Ministè Jistis la libere kèk dizèn prizonye e Penitansye nasyonal la pa gen dat pou l relouvri. Tèks sa a mande ki kote Leta pral kenbe e jije nouvo prevni sa yo, e li poze kat kesyon bay ministè a."
+    },
+    "body": {
+      "fr": "Depuis octobre, les forces engagées contre les gangs, la PNH, les FAd'H, la Task Force, la FRG et les soldats salvadoriens, enchaînent les opérations. D'après Me René St-Fort, qui a signé une tribune dans Le Nouvelliste le 14 décembre, ces opérations auraient conduit à plus de 500 arrestations. Il pose ensuite une question que le gouvernement n'a pas encore tranchée publiquement : où seront détenus tous ces nouveaux prévenus ? Je reprends sa question, parce qu'elle touche le cœur de la série que je mène ici sur la détention préventive.\n\nLes chiffres disent déjà que le système ne suit pas. Dans son rapport rendu public le 8 décembre, le RNDDH a recensé 6038 personnes en détention préventive au 28 octobre 2026, sur 7565 détenus, soit près de 8 sur 10. Un an plus tôt, au 4 novembre 2025, elles étaient 5969. Les audiences criminelles des deux dernières années judiciaires ont jugé 1010 personnes, alors que 436 autres accusés sont retournés en prison sans décision définitive, comme l'a relevé Réalité Info à partir du même rapport. Autrement dit, la machine juge moins vite qu'elle n'enferme.\n\nLe ministère de la Justice a bien lancé le 23 novembre, à Jacmel, une initiative mobile contre la détention préventive prolongée, financée par le PNUD et mise en œuvre par le CARDH. Une note du ministère, relayée le 4 décembre, fait état de 85 détenus libérés aux Cayes et à Jacmel. Au lancement, le ministère avait aussi indiqué que 69 détenus avaient obtenu des ordonnances de libération à Port-au-Prince, dont une quarantaine exécutées. Je ne minimise pas ces libérations, car chaque personne qui sort après des mois sans juge compte. Mais face à plus de 500 arrestations en deux mois, quelques dizaines de libérations ressemblent à un seau qu'on vide pendant que le robinet reste ouvert.\n\nLe problème des places est tout aussi concret. Le Pénitencier national n'a plus de détenus depuis l'attaque des gangs du 2 mars 2024. Les FAd'H l'ont repris début décembre et y ont installé un poste avancé, mais aucune date n'a été communiquée pour une reprise des activités carcérales, rapporte NAGO News. La prison de la Croix-des-Bouquets n'est plus fonctionnelle non plus, note Me St-Fort, et les établissements encore ouverts sont surpeuplés. Quant à l'accord que les gouvernements haïtien et salvadorien auraient annoncé en novembre pour construire trois nouvelles prisons, l'auteur reconnaît lui-même qu'il prendra du temps et ne répond pas à l'urgence.\n\nJe ne vise personne en particulier. Je vise un système qui arrête pour montrer des résultats, puis oublie les gens qu'il a arrêtés. Chaque personne interpellée dans ces opérations est présumée innocente jusqu'à ce qu'un juge en décide autrement, y compris celles qu'on présente comme membres de gangs. La Constitution, en son article 26, exige qu'elles comparaissent devant un juge dans les 48 heures. Or Me St-Fort rappelle que certaines personnes passent des années en détention sans avoir comparu une seule fois. Si l'État veut que ces arrestations servent à quelque chose, il doit juger. Sinon, il prépare la prochaine évasion massive, ou la prochaine libération en bloc faute de dossier.\n\nMe St-Fort soulève même une question délicate : serait-il envisageable de confier temporairement aux autorités salvadoriennes une partie des détenus haïtiens ? Je comprends qu'on se la pose quand les cellules manquent. Pourtant, avant de parler d'envoyer des Haïtiens dans les prisons d'un autre pays, dont le CECOT, critiqué par des organisations de défense des droits humains, il faudrait au moins savoir qui est détenu chez nous, depuis quand et pour quel motif. Ce registre, je ne l'ai vu publié nulle part.\n\nVoici ce que j'aimerais que le ministère de la Justice nous dise, chiffres à l'appui :\n\nCombien de personnes ont été arrêtées depuis le début des opérations d'octobre, et combien ont vu un juge dans les 48 heures ?\n\nDans quels établissements sont-elles détenues aujourd'hui, et avec combien de places ?\n\nCombien de dossiers l'initiative mobile compte-t-elle traiter avant le 1er janvier 2027, date prévue pour l'entrée en vigueur des nouveaux codes ?\n\nLe transfert de détenus vers le Salvador est-il sur la table, oui ou non ?\n\nVous avez un sujet sur lequel vous aimeriez que je donne mon avis ? Écrivez-moi via la chaîne WhatsApp d'Opak News.",
+      "ht": "Depi oktòb, fòs k ap goumen kont gang yo, PNH, FAd'H, Task Force, FRG ak sòlda salvadoryen yo, ap fè operasyon sou operasyon. Dapre Me René St-Fort, ki te pibliye yon tèks nan Le Nouvelliste 14 desanm, operasyon sa yo ta mennen plis pase 500 arestasyon. Apre sa, li poze yon kesyon gouvènman an poko reponn piblikman: ki kote yo pral mete tout nouvo prevni sa yo? Mwen reprann kesyon li a, paske li touche kè seri m ap mennen isit la sou detansyon preventiv.\n\nChif yo deja montre sistèm nan pa ka suiv. Nan rapò li pibliye 8 desanm, RNDDH konte 6038 moun nan detansyon preventiv nan dat 28 oktòb 2026, sou 7565 prizonye, sa vle di prèske 8 sou 10. Yon ane anvan, 4 novanm 2025, te gen 5969. Odyans kriminèl de dènye ane jidisyè yo te jije 1010 moun, pandan 436 lòt akize te retounen nan prizon san desizyon final, jan Réalité Info rapòte l apati menm rapò a. Sa vle di machin nan jije pi dousman pase l ap fèmen moun.\n\nMinistè Jistis la te lanse 23 novanm, nan Jacmel, yon inisyativ mobil kont detansyon preventiv ki dire twòp, PNUD finanse l e CARDH ap aplike l. Yon nòt ministè a, ki te sikile 4 desanm, di 85 prizonye jwenn libète yo Okay ak Jacmel. Lè yo te lanse inisyativ la, ministè a te di tou 69 prizonye te jwenn òdonans liberasyon nan Pòtoprens, e apeprè karant ladan yo te egzekite. Mwen pa minimize liberasyon sa yo, paske chak moun ki soti apre plizyè mwa san wè jij konte. Men devan plis pase 500 arestasyon nan de mwa, kèk dizèn liberasyon sanble ak yon bokit w ap vide pandan tiyo a rete louvri.\n\nPwoblèm plas la menm jan konkrè. Penitansye nasyonal la pa gen prizonye depi atak gang yo 2 mas 2024. FAd'H reprann li kòmansman desanm e yo enstale yon pòs avanse ladan l, men pèsonn pa bay dat pou aktivite prizon yo rekòmanse, dapre NAGO News. Prizon Kwadebouke a pa fonksyone ankò non plis, Me St-Fort fè remake, e prizon ki toujou louvri yo chaje depase kapasite yo. Pou akò gouvènman ayisyen an ak gouvènman salvadoryen an ta anonse an novanm pou konstwi twa nouvo prizon, otè a menm rekonèt l ap pran tan e li pa reponn ijans lan.\n\nMwen pa vize pèsonn an patikilye. Mwen vize yon sistèm ki arete moun pou l montre rezilta, epi ki bliye moun li arete yo. Chak moun yo arete nan operasyon sa yo prezime inosan jiskaske yon jij deside lòt bagay, menm sa yo prezante kòm manm gang. Konstitisyon an, nan atik 26, egzije pou yo parèt devan yon jij nan 48 èdtan. Poutan Me St-Fort raple gen moun ki pase plizyè ane nan prizon san yo pa janm parèt devan yon jij. Si Leta vle arestasyon sa yo sèvi yon bagay, fòk li jije. Sinon, l ap prepare pwochen gwo evazyon an, oswa pwochen liberasyon an gwo paske pa gen dosye.\n\nMe St-Fort poze menm yon kesyon delika: èske li ta posib pou yo konfye otorite salvadoryen yo yon pati nan prizonye ayisyen yo pou yon tan? Mwen konprann poukisa moun poze l lè selil yo manke. Poutan, anvan nou pale de voye Ayisyen nan prizon yon lòt peyi, tankou CECOT, ke òganizasyon dwa moun kritike, fòk nou omwen konnen ki moun ki nan prizon lakay nou, depi konbyen tan e pou ki motif. Rejis sa a, mwen pa wè l pibliye okenn kote.\n\nMen sa mwen ta renmen Ministè Jistis la di nou, ak chif devan:\n\nKonbyen moun yo arete depi operasyon oktòb yo te kòmanse, e konbyen ladan yo ki te wè yon jij nan 48 èdtan?\n\nNan ki prizon yo ye jodi a, e konbyen plas prizon sa yo genyen?\n\nKonbyen dosye inisyativ mobil la planifye pou l trete anvan 1ye janvye 2027, dat nouvo kòd yo dwe antre an vigè?\n\nÈske transfè prizonye nan Salvador sou tab la, wi oswa non?\n\nOu gen yon sijè ou ta renmen mwen bay opinyon m sou li? Ekri m nan chanèl WhatsApp Opak News la."
+    },
+    "sources": [
+      "Le Nouvelliste, tribune de Me René St-Fort (14 décembre 2026)",
+      "RNDDH, rapport sur la justice 2024-2026 (8 décembre 2026)",
+      "Réalité Info (9 décembre 2026)",
+      "NAGO News (3 et 7 décembre 2026)",
+      "Note du MJSP relayée par Le Nouvelliste (4 décembre 2026)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste, Me René St-Fort sur l'incarcération des nouveaux prévenus (14 décembre 2026)",
+        "url": "https://lenouvelliste.com/article/274905/le-probleme-de-lincarceration-des-nouveaux-prevenus-en-haiti-entre-incapacite-et-mauvaise-gestion"
+      },
+      {
+        "name": "RNDDH, rapport sur le fonctionnement de l'appareil judiciaire 2024-2026 (8 décembre 2026)",
+        "url": "https://web.rnddh.org/wp-content/uploads/2026/12/9-Rap-Justice-2024-2025-2026-08Dec2026.FR_.pdf"
+      },
+      {
+        "name": "Réalité Info, 6038 personnes en attente de jugement (9 décembre 2026)",
+        "url": "https://realiteinfo.com/haiti-6-038-personnes-en-attente-de-jugement-le-rnddh-denonce-les-defaillances-de-la-justice/"
+      },
+      {
+        "name": "NAGO News, 85 détenus libérés aux Cayes et à Jacmel (7 décembre 2026)",
+        "url": "https://news.nago.tv/grand-sud-85-detenus-liberes-aux-cayes-et-a-jacmel-contre-la-detention-preventive-prolongee"
+      },
+      {
+        "name": "NAGO News, les FAd'H au Pénitencier national (3 décembre 2026)",
+        "url": "https://news.nago.tv/les-fadh-prennent-le-controle-du-penitencier-national-et-y-installent-un-poste-avance"
+      }
+    ],
+    "readMoreLink": {
+      "fr": {
+        "before": "Pour lire mon texte du 25 novembre sur la détention préventive, ",
+        "link": "cliquez ici",
+        "after": ".",
+        "href": "/story/opinion-detention-avocats-defense-2026-11-25"
+      },
+      "ht": {
+        "before": "Pou li tèks mwen 25 novanm nan sou detansyon preventiv, ",
+        "link": "klike la a",
+        "after": ".",
+        "href": "/ht/story/opinion-detention-avocats-defense-2026-11-25"
+      }
+    }
+  },
+  {
     "id": "opinion-juge-elysee-decret-haute-cour-non-elus-2026-12-15",
     "tier": "need-to-know",
     "topic": "justice",
