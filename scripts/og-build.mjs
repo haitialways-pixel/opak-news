@@ -6,7 +6,7 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const SITE = "https://opak-news.haitialways.workers.dev";
+const SITE = "https://opaknews.com";
 const load = async (f, n) => { const o = await build({ entryPoints: [path.join(root, f)], bundle: true, write: false, format: "esm", platform: "node" });
   return (await import("data:text/javascript;base64," + Buffer.from(o.outputFiles[0].text).toString("base64")))[n]; };
 const stories = (await load("src/data/stories.ts", "STORIES")).filter((s) => !s.isSample);
@@ -56,7 +56,7 @@ function portrait(P, sec, h, b, out) { const W = 960; let ph = 64; while (ph > 3
       "(", "-background", "none", "-size", `${W}x`, `pango:<span font="DejaVu Sans ${ts}" foreground="${P.teaser}">${esc(pt)}</span>`, ")", "-geometry", `+60+${ty}`, "-composite",
       "(", "-background", "none", `pango:<span font="DejaVu Sans Bold 21" foreground="${P.more}">Lire la suite <span font="Noto Color Emoji">👇🏼</span></span>`, ")", "-geometry", "+790+1188", "-composite",
       "(", "-size", "960x2", `xc:${P.rule}`, ")", "-geometry", "+60+1225", "-composite",
-      "(", "-background", "none", "-size", "800x", `pango:<span font="DejaVu Sans 24" foreground="${P.url}">opak-news.haitialways.workers.dev</span>`, ")", "-geometry", "+60+1262", "-composite",
+      "(", "-background", "none", "-size", "800x", `pango:<span font="DejaVu Sans 24" foreground="${P.url}">opaknews.com</span>`, ")", "-geometry", "+60+1262", "-composite",
       out]);
 }
 // Verbatim quote split across N portrait cards (same font size on each, k/N marker, "Lire la suite" on last only)
@@ -84,7 +84,7 @@ function quoteCards(P, sec, h, q, id) { const W = 960, QF = "DejaVu Sans Oblique
       "(", "-background", "none", "-size", `${W}x`, `pango:<span font="${QF}" foreground="${P.teaser}">${esc(shown)}</span>`, ")", "-geometry", `+60+${qy}`, "-composite",
       ...(i === N - 1 ? ["(", "-background", "none", `pango:<span font="DejaVu Sans Bold 21" foreground="${P.more}">Lire la suite <span font="Noto Color Emoji">👇🏼</span></span>`, ")", "-geometry", "+790+1188", "-composite"] : []),
       "(", "-size", "960x2", `xc:${P.rule}`, ")", "-geometry", "+60+1225", "-composite",
-      "(", "-background", "none", "-size", "800x", `pango:<span font="DejaVu Sans 24" foreground="${P.url}">opak-news.haitialways.workers.dev</span>`, ")", "-geometry", "+60+1262", "-composite",
+      "(", "-background", "none", "-size", "800x", `pango:<span font="DejaVu Sans 24" foreground="${P.url}">opaknews.com</span>`, ")", "-geometry", "+60+1262", "-composite",
       out]); outs.push(out); });
   return outs; }
 for (const s of stories) {
@@ -109,7 +109,7 @@ for (const s of stories) {
   const hh = +execFileSync("convert", ["-background", "none", "-size", "1080x", `pango:<span font="Gelasio Bold ${hs}">${esc(h)}</span>`, "-format", "%h", "info:"]).toString();
   execFileSync("convert", [png,
     "(", "-background", "none", "-size", "940x", `pango:<span font="DejaVu Sans 23" foreground="${P.teaser}">${esc(bt)}</span>`, ")", "-geometry", `+60+${245 + hh}`, "-composite",
-    "(", "-background", "none", "-size", "900x", `pango:<span font="DejaVu Sans 18" foreground="${P.url}">opak-news.haitialways.workers.dev</span>`, ")", "-geometry", "+60+580", "-composite",
+    "(", "-background", "none", "-size", "900x", `pango:<span font="DejaVu Sans 18" foreground="${P.url}">opaknews.com</span>`, ")", "-geometry", "+60+580", "-composite",
     png]);
   portrait(P, sec, h, b, path.join(dist, "og", `${s.id}-portrait.png`));
   if (s.quote) console.log("quote cards:", quoteCards(P, sec, h, s.quote, s.id).join(" "));

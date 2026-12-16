@@ -9,7 +9,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const stateFile = path.join(root, "scripts/fb-posted.json");
-const SITE = "https://opak-news.haitialways.workers.dev";
+const SITE = "https://opaknews.com";
 const dry = process.argv.includes("--dry-run");
 const seed = process.argv.includes("--seed");
 
@@ -43,7 +43,7 @@ let failed = 0;
 for (const s of pending) {
   const body = new URLSearchParams({
     url: `${SITE}/og/${s.id}-portrait.png`,
-    caption: `${s.headline.fr}\n\n${s.brief.fr}\n\n${SITE}/story/${s.id}\n\nPlus d’actualités sur opak-news.haitialways.workers.dev`,
+    caption: `${s.headline.fr}\n\n${s.brief.fr}\n\n${SITE}/story/${s.id}\n\nPlus d’actualités sur opaknews.com`,
     access_token: token,
   });
   const res = await fetch(`https://graph.facebook.com/v21.0/${pageId}/photos`, { method: "POST", body });

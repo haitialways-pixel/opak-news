@@ -3,6 +3,12 @@
   "name": "opak-news",
   // Compatibility date for Workers runtime
   "compatibility_date": "2026-10-26",
+  "workers_dev": true,
+  "preview_urls": true,
+  "routes": [
+    { "pattern": "opaknews.com", "custom_domain": true },
+    { "pattern": "www.opaknews.com", "custom_domain": true }
+  ],
   "assets": {
     // Vite build output
     "directory": "./dist",

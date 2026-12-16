@@ -13728,7 +13728,7 @@ export const STORIES: Story[] = [
     sourceLinks: [
       { name: "AGERCA (bulletin UHM)", url: "https://agerca.ht/2026/11/01/bulletin-meteo-dimanche-1er-novembre-2026-valable-jusquau-3-novembre-2026/" },
       { name: "NAGO Météo", url: "https://nago.tv/news/la-meteo-en-haiti-ce-lundi-2-novembre-2026" },
-      { name: "Opak News : pluies sur le Grand Sud", url: "https://opak-news.haitialways.workers.dev/story/ntk-grand-sud-downpours-2026-10-28" },
+      { name: "Opak News : pluies sur le Grand Sud", url: "https://opaknews.com/story/ntk-grand-sud-downpours-2026-10-28" },
     ],
   },
   {
@@ -13788,7 +13788,7 @@ export const STORIES: Story[] = [
     sourceLinks: [
       { name: "UNESCO", url: "https://www.unesco.org/en/days/end-impunity" },
       { name: "ONU", url: "https://www.un.org/en/observances/end-impunity-crimes-against-journalists" },
-      { name: "Opak News : Richard Alexandre (Caonabo)", url: "https://opak-news.haitialways.workers.dev/story/qh-caonabo-richard-alexandre-2026-10-29" },
+      { name: "Opak News : Richard Alexandre (Caonabo)", url: "https://opaknews.com/story/qh-caonabo-richard-alexandre-2026-10-29" },
     ],
   },
   {
@@ -14005,7 +14005,7 @@ export const STORIES: Story[] = [
     ],
     sourceLinks: [
       { name: "RTS", url: "https://www.rts.ch/info/monde/2026/article/haiti-pourquoi-le-salvador-y-deploie-au-moins-2-000-soldats-29401781.html" },
-      { name: "Opak News : soldats salvadoriens en Haïti", url: "https://opak-news.haitialways.workers.dev/story/ntk-salvador-2000-soldats-2026-10-29" },
+      { name: "Opak News : soldats salvadoriens en Haïti", url: "https://opaknews.com/story/ntk-salvador-2000-soldats-2026-10-29" },
       { name: "Infobae", url: "https://www.infobae.com/el-salvador/2026/11/14/el-salvador-y-otras-cuatro-fuerzas-nacionales-y-extranjeras-enfrentan-a-las-bandas-armadas-en-haiti/" },
       { name: "The Haitian Times", url: "https://haitiantimes.com/2026/11/14/el-salvador-bukele-model-haiti-gang-offensive/" },
       { name: "The Haitian Times, stade Sylvio Cator", url: "https://haitiantimes.com/2026/11/12/haiti-el-salvador-forces-retake-sylvio-cator-stadium/" },
@@ -14116,7 +14116,7 @@ export const STORIES: Story[] = [
     sourceLinks: [
       { name: "Nayib Bukele (X)", url: "https://x.com/nayibbukele/status/2116635646739554417" },
       { name: "Drop Site News (X)", url: "https://x.com/dropsitenews/status/2116031975630782900" },
-      { name: "Opak News : soldats salvadoriens en Haïti", url: "https://opak-news.haitialways.workers.dev/story/ntk-salvador-2000-soldats-2026-10-29" },
+      { name: "Opak News : soldats salvadoriens en Haïti", url: "https://opaknews.com/story/ntk-salvador-2000-soldats-2026-10-29" },
     ],
   },
   {
@@ -14729,7 +14729,7 @@ export const STORIES: Story[] = [
       { name: "Drop Site News (X)", url: "https://x.com/DropSiteNews/status/2116710581142954432" },
       { name: "Infobae (El Tiempo)", url: "https://www.infobae.com/colombia/2026/10/31/tropas-militares-de-el-salvador-fueron-trasladadas-a-haiti-en-un-avion-de-la-fuerza-aerea-colombiana-esta-fue-la-razon/" },
       { name: "N Digital", url: "https://n.com.do/2026/10/31/estados-unidos-600-toneladas-equipos-pandillas-haiti/" },
-      { name: "Opak News : Bukele dément les bombardements", url: "https://opak-news.haitialways.workers.dev/story/qh-bukele-dement-bombardements-2026-10-31" },
+      { name: "Opak News : Bukele dément les bombardements", url: "https://opaknews.com/story/qh-bukele-dement-bombardements-2026-10-31" },
       { name: "Infobae (EFE)", url: "https://www.infobae.com/el-salvador/2026/10/31/militares-salvadorenos-montan-base-cerca-de-embajada-de-ee-uu-e-inician-patrullajes-en-puerto-principe-haiti/" },
       { name: "Rosemon / X", url: "https://x.com/JounalRosemonV/status/2116628003107086504" },
       { name: "RFI", url: "https://www.rfi.fr/fr/am%C3%A9riques/20261031-ha%C3%AFti-le-d%C3%A9ploiement-de-nouveaux-soldats-salvadoriens-soul%C3%A8ve-des-questions" },
