@@ -11,10 +11,8 @@ interface Props {
 
 function storyAbsoluteUrl(storyId: string, lang: "fr" | "ht" = "fr"): string {
   const p = lang === "ht" ? `/ht/story/${storyId}` : `/story/${storyId}`;
-  if (typeof window === "undefined") {
-    return `https://opaknews.com${p}`;
-  }
-  return `${window.location.origin}${p}`;
+  // Always share the canonical domain, even when the page is opened on workers.dev or www.
+  return `https://opaknews.com${p}`;
 }
 
 function IconX({ className }: { className?: string }) {
