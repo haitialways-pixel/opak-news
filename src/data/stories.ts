@@ -217,6 +217,206 @@ export const STORIES: Story[] = [
   },
 
   {
+    id: "ntk-plus-30000-deplaces-carrefour-port-au-prince-onu-2026-12-17",
+    tier: "need-to-know",
+    topic: "security",
+    publishedAt: "2026-12-17",
+    publishedTime: "2026-12-17T08:40:00-05:00",
+    headline: {
+      ht: "Plis pase 30000 moun kouri kite kay yo nan zòn Pòtoprens ak Kafou depi 30 novanm, dapre ONI",
+      fr: "Plus de 30000 personnes ont fui les violences à Port-au-Prince et Carrefour depuis le 30 novembre, selon l'ONU",
+    },
+    teaser: {
+      ht: "Chif la prèske double an kèk jou. 90% lekòl nan zòn Kafou fèmen.",
+      fr: "Le chiffre a presque doublé en quelques jours. 90% des écoles de la zone de Carrefour sont fermées.",
+    },
+    brief: {
+      ht: "Plis pase 30000 moun oblije kite kay yo nan zòn Pòtoprens, sitou Kafou, depi 30 novanm 2026, dapre yon bilan pasyèl ONI pibliye mèkredi 16 desanm, Le Nouvelliste ak NAGO News rapòte. Chif la te anviwon 17000 le 13 desanm.",
+      fr: "Plus de 30000 personnes ont été contraintes de fuir les violences armées dans la région de Port-au-Prince, notamment à Carrefour, depuis le 30 novembre 2026, selon un bilan partiel de l'ONU publié le mercredi 16 décembre, rapportent Le Nouvelliste et NAGO News. Le chiffre était d'environ 17000 le 13 décembre.",
+    },
+    body: {
+      ht: "Plis pase mwatye moun ki deplase yo nan sit akèy, lòt yo lakay fanmi. Yo te sitou nan Kafou, Site Solèy, Petyonvil, Pòtoprens ak Leyogàn, dapre Le Nouvelliste. Plis pase 1200 moun ki soti Kafou nan twa sant nan zòn metwopoliten an, e otorite yo ap fè evakyasyon pa lanmè ak de bato pou mennen moun Miragwàn, Leyogàn ak Ti Gwav, dapre OCHA NAGO News site.\n\nOCHA di vyolans lan ap kraze sèvis esansyèl yo. Lopital advantis Diquini sispann travay depi 11 desanm, e nan lopital Raoul Pierre-Louis se sèlman matènite ak ijans ki toujou ap mache. Anviwon 90% lekòl nan zòn Kafou te fèmen 14 desanm: plis pase 127000 timoun pa gen lekòl e plis pase 4200 pwofesè touche. PAM di manje ap manke, sa fè pri yo monte.\n\nDe sous wo plase di Le Nouvelliste mèkredi operasyon yo ap kontinye nan Kafou, wout Kafou rive Gressier louvri, men gen kèk pòch rezistans. Youn nan sous yo di PNH pa pèdi okenn ajan. ONI te deja konte omwen 297 mò ant 2 ak 10 desanm.",
+      fr: "Plus de la moitié des déplacés ont trouvé refuge dans des sites d'accueil, les autres sont hébergés par des familles. Ils se trouvaient principalement à Carrefour, Cité Soleil, Pétion-Ville, Port-au-Prince et Léogâne, selon Le Nouvelliste. Plus de 1200 déplacés de Carrefour sont accueillis dans trois centres de l'aire métropolitaine, et les autorités organisent des évacuations par la mer à bord de deux embarcations affrétées vers Miragoâne, Léogâne et Petit-Goâve, selon l'OCHA cité par NAGO News.\n\nL'OCHA avertit que la violence perturbe gravement les services essentiels. L'hôpital adventiste de Diquini a suspendu ses activités le 11 décembre, et à l'hôpital Raoul Pierre-Louis seuls la maternité et les urgences fonctionnent encore. Environ 90% des écoles de la zone de Carrefour étaient fermées au 14 décembre : plus de 127000 enfants n'ont plus classe et plus de 4200 enseignants sont touchés. Le PAM signale que la pénurie de vivres fait grimper les prix.\n\nDeux sources haut placées ont affirmé mercredi au Nouvelliste que les opérations se poursuivent à Carrefour, que la route de Carrefour à Gressier est ouverte et qu'il reste des poches de résistance. L'une d'elles a assuré que la PNH n'a subi aucune perte. L'ONU avait déjà recensé au moins 297 morts entre le 2 et le 10 décembre.",
+    },
+    sources: ["Le Nouvelliste", "NAGO News", "ONU", "OCHA"],
+    sourceLinks: [
+      { name: "Le Nouvelliste (16 décembre)", url: "https://lenouvelliste.com/article/274994/les-violences-a-port-au-prince-contraignent-plus-de-30-000-personnes-a-fuir" },
+      { name: "NAGO News (17 décembre)", url: "https://news.nago.tv/plus-de-30-000-deplaces-en-deux-semaines-a-port-au-prince-et-carrefour" },
+      { name: "Le Nouvelliste (16 décembre)", url: "https://lenouvelliste.com/article/275026/carrefour-les-operations-se-poursuivent-et-la-reponse-humanitaire-va-sameliorer-selon-les-autorites-haitiennes" },
+    ],
+  },
+
+  {
+    id: "ntk-cepel-huit-candidats-presidence-demission-fils-aime-2026-12-17",
+    tier: "need-to-know",
+    topic: "politics",
+    publishedAt: "2026-12-17",
+    publishedTime: "2026-12-17T08:36:00-05:00",
+    headline: {
+      ht: "Uit kandida pou prezidans fòme CEPEL e yo mande Premye minis Fils-Aimé demisyone",
+      fr: "Huit candidats à la présidence forment la CEPEL et réclament la démission d'Alix Didier Fils-Aimé",
+    },
+    teaser: {
+      ht: "Yo mande yon egzekitif net pou eleksyon yo. Se uit sou 31 dosye ki depoze.",
+      fr: "Ils réclament un exécutif neutre pour les élections. Ils représentent 8 des 31 dossiers déposés.",
+    },
+    brief: {
+      ht: "Uit nan 31 moun ki depoze dosye pou prezidans mande, nan yon konferans pou laprès mèkredi 16 desanm 2026, pou Premye minis Alix Didier Fils-Aimé demisyone e pou yo mete yon nouvo achitekti tranzisyon, dapre Gazette Haïti. Yo fòme Konsètasyon kandida pou prezidans pou eleksyon lib e kredib (CEPEL).",
+      fr: "Huit des 31 prétendants à la présidence ayant déposé leur dossier ont réclamé, lors d'une conférence de presse le mercredi 16 décembre 2026, la démission du Premier ministre Alix Didier Fils-Aimé et une nouvelle architecture de transition, rapporte Gazette Haïti. Ils se sont regroupés dans la Concertation des candidats à la présidence pour des élections libres et crédibles (CEPEL).",
+    },
+    body: {
+      ht: "Manm CEPEL yo di ekip gouvènman an pa net, kidonk li pa ka garanti eleksyon kredib. Walson Sanon (ANFÒS) di inisyativ la pa la pou bloke pwosesis elektoral la, men pou mete yon egzekitif net. Clarens Renois (UNIR) mande pou fòs vif nasyon an mete ansanm. Ansyen minis Lajistis Lucmane Delille (Debout Citoyen) akize Premye minis la pwoteje enterè pati e sèvi ak zouti Leta pou politik.\n\nGazette Haïti fè remake gwoup la pa prezante okenn sondaj ni rezilta elektoral ki montre li gen gwo baz popilè. CEP la prevwa pibliye lis pwovizwa kandida yo 26 desanm e lis definitif la 18 janvye 2027.",
+      fr: "Les membres de la CEPEL estiment que l'équipe gouvernementale manque de neutralité et ne peut garantir un scrutin crédible. Walson Sanon (ANFÒS) a précisé que l'initiative ne vise pas à entraver le processus électoral, mais à obtenir un exécutif neutre. Clarens Renois (UNIR) a appelé à rassembler les forces vives de la nation. L'ancien ministre de la Justice Lucmane Delille (Debout Citoyen) a accusé le chef du gouvernement de privilégier des intérêts partisans et d'instrumentaliser les leviers de l'État.\n\nGazette Haïti relève que le regroupement n'a présenté ni sondage ni résultat électoral attestant d'une large assise populaire. Le CEP prévoit de publier la liste préliminaire des candidats le 26 décembre et la liste définitive le 18 janvier 2027.",
+    },
+    sources: ["Gazette Haïti", "Vant Bèf Info", "NAGO News"],
+    sourceLinks: [
+      { name: "Gazette Haïti (16 décembre)", url: "https://gazettehaiti.com/node/14710" },
+    ],
+  },
+
+  {
+    id: "qh-fcn-recours-armes-candidature-muscadin-rejetee-2026-12-17",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-17",
+    publishedTime: "2026-12-17T08:32:00-05:00",
+    headline: {
+      ht: "Dirijan FCN pale de pran zam si CEP rejte kandidati Jean Ernest Muscadin",
+      fr: "Des dirigeants du FCN évoquent le recours aux armes si la candidature de Jean Ernest Muscadin est rejetée",
+    },
+    teaser: {
+      ht: "Pati a di se rimè ak manèv. CEP ap pibliye lis pwovizwa a 26 desanm.",
+      fr: "Le parti dénonce des rumeurs et des manœuvres. Le CEP publiera la liste préliminaire le 26 décembre.",
+    },
+    brief: {
+      ht: "Dirijan pati Fòs Chanjman Nasyonal (FCN) pale mèkredi 16 desanm 2026, nan yon konferans pou laprès Petyonvil, de posiblite pou yo pran zam si Konsèy elektoral pwovizwa (CEP) rejte kandidati Jean Ernest Muscadin pou prezidans, dapre Juno7.",
+      fr: "Des responsables du parti Fòs Chanjman Nasyonal (FCN) ont évoqué le mercredi 16 décembre 2026, lors d'une conférence de presse à Pétion-Ville, le recours aux armes si le Conseil électoral provisoire (CEP) rejetait la candidature de Jean Ernest Muscadin à la présidence, rapporte Juno7.",
+    },
+    body: {
+      ht: "Depi kòmansman semèn nan, enfòmasyon ap sikile sou rezo sosyal yo ki di ansyen komisè gouvènman Miragwàn nan ta ka elimine. Sekretè jeneral FCN Jean Junior Rémy, avoka Reynold Georges ak sekretè jeneral adjwen Gardy Forges te nan konferans lan. Yo di se rimè ak manèv politik, e Muscadin ranpli kondisyon dekrè elektoral 6 oktòb 2026 la.\n\nGardy Forges raple, dapre li, moun Okay te mobilize an 2010 kont mete Michel Martelly deyò nan dezyèm tou a. Menm lè l ap pale de zam, pati a mande popilasyon an tann desizyon ofisyèl CEP la. Lis pwovizwa a ap soti 26 desanm, kontestasyon ap fèt 26 rive 28 desanm, e lis definitif la 18 janvye 2027.",
+      fr: "Depuis le début de la semaine, des informations circulent sur les réseaux sociaux selon lesquelles l'ancien commissaire du gouvernement de Miragoâne pourrait être écarté. Le secrétaire général du FCN Jean Junior Rémy, l'avocat Reynold Georges et le secrétaire général adjoint Gardy Forges ont participé à la rencontre. Ils dénoncent des rumeurs et des manœuvres politiques, et affirment que Muscadin remplit les conditions du décret électoral du 6 octobre 2026.\n\nGardy Forges a rappelé qu'en 2010, selon lui, les habitants des Cayes s'étaient mobilisés contre la mise à l'écart de Michel Martelly du second tour. Tout en évoquant les armes, le parti appelle la population à attendre la décision officielle du CEP. La liste préliminaire est attendue le 26 décembre, les contestations du 26 au 28 décembre, et la liste définitive le 18 janvier 2027.",
+    },
+    sources: ["Juno7"],
+    sourceLinks: [
+      { name: "Juno7 (16 décembre)", url: "https://www.juno7.ht/fcn-candidature-jean-ernest-muscadin/" },
+    ],
+  },
+
+  {
+    id: "qh-ede-elections-fin-2027-dialogue-fils-aime-2026-12-17",
+    tier: "quick-hit",
+    topic: "politics",
+    publishedAt: "2026-12-17",
+    publishedTime: "2026-12-17T08:28:00-05:00",
+    headline: {
+      ht: "Pati EDE mande eleksyon nan fen 2027 ak yon dyalòg politik",
+      fr: "Le parti EDE réclame des élections à la fin de 2027 et un dialogue politique",
+    },
+    teaser: {
+      ht: "Pati a mande Premye minis la pale ak fòs politik yo ak sosyete sivil la.",
+      fr: "Le parti demande au Premier ministre d'ouvrir le dialogue avec les forces politiques et la société civile.",
+    },
+    brief: {
+      ht: "Nan yon nòt li pibliye madi 15 desanm 2026, pati Les Engagés pour le développement (EDE) mande Premye minis Alix Didier Fils-Aimé pou l òganize eleksyon lib, enklizif e demokratik nan fen ane 2027, dapre Le Nouvelliste ak Juno7.",
+      fr: "Dans un communiqué publié le mardi 15 décembre 2026, le parti Les Engagés pour le développement (EDE) a exhorté le Premier ministre Alix Didier Fils-Aimé à organiser des élections libres, inclusives et démocratiques à la fin de l'année 2027, rapportent Le Nouvelliste et Juno7.",
+    },
+    body: {
+      ht: "EDE regrèt peyi a fè yon dizèn ane san eleksyon. Li mande chèf gouvènman an pou l kòmanse yon dyalòg rapid ak fòs politik yo ak òganizasyon sosyete sivil yo, pou fòme yon gouvènman ki ka reponn ak ijans sekirite yo ak eleksyon yo. Pou pati a, okenn fòmil tranzisyon pa ka ranplase volonte pèp la pou tout tan.\n\nCEP la te fikse premye tou eleksyon yo pou jiyè 2027.",
+      fr: "EDE déplore une décennie sans élections. Il appelle le chef du gouvernement à engager rapidement un dialogue avec les forces politiques et les organisations de la société civile, en vue d'un gouvernement capable de répondre aux urgences sécuritaires et électorales. Pour le parti, aucune formule de transition ne saurait durablement remplacer la volonté populaire.\n\nLe CEP a fixé le premier tour des élections à juillet 2027.",
+    },
+    sources: ["Le Nouvelliste", "Juno7", "NAGO News"],
+    sourceLinks: [
+      { name: "Le Nouvelliste (16 décembre)", url: "https://lenouvelliste.com/article/275007/elections-le-parti-ede-reclame-des-scrutins-a-la-fin-de-2027" },
+      { name: "Juno7 (16 décembre)", url: "https://www.juno7.ht/parti-ede-elections-2027-dialogue-politique/" },
+    ],
+  },
+
+  {
+    id: "qh-justice-solidarite-report-codes-penaux-janvier-2028-2026-12-17",
+    tier: "quick-hit",
+    topic: "justice",
+    publishedAt: "2026-12-17",
+    publishedTime: "2026-12-17T08:24:00-05:00",
+    headline: {
+      ht: "Justice et Solidarité mande ranvwaye nouvo kòd penal yo jiska janvye 2028",
+      fr: "Justice et Solidarité demande de repousser à janvier 2028 les nouveaux codes pénaux",
+    },
+    teaser: {
+      ht: "Apre APM, yon lòt vwa mande plis tan. Kòd yo dwe antre an vigè 1e janvye 2027.",
+      fr: "Après l'APM, une autre voix réclame un délai. Les codes doivent entrer en vigueur le 1er janvier 2027.",
+    },
+    brief: {
+      ht: "Òganizasyon Justice et Solidarité (JS) mande otorite yo ranvwaye jiska janvye 2028 aplikasyon nouvo Kòd penal la ak nouvo Kòd pwosedi penal la, ki prevwa pou janvye 2027, dapre NAGO News ak Rezo Nòdwès.",
+      fr: "L'organisation Justice et Solidarité (JS) a demandé aux autorités de reporter à janvier 2028 l'entrée en vigueur du nouveau Code pénal et du nouveau Code de procédure pénale, prévue pour janvier 2027, rapportent NAGO News et Rezo Nòdwès.",
+    },
+    body: {
+      ht: "Nan yon nòt li pibliye madi swa 15 desanm, direktè jeneral la, avoka Ebens Exantus, denonse yon « egzekisyon fòse e twò bonè » refòm lan. Li di pa gen vrè pwogram fòmasyon, ni ase enfòmasyon ak sansibilizasyon. JS mande yon lane anplis pou pwofesyonèl dwa yo ka aprann tèks yo, mezire efè yo e korije sa ki pa bon.\n\nAsosyasyon pwofesyonèl majistra yo (APM) te deja mande yon nouvo ranvwa. Bò kote pa l, 219 polisye ak manm Polis jidisyè fini yon fòmasyon fòmatè sou de kòd yo 11 desanm nan Akademi nasyonal polis la.",
+      fr: "Dans une note publiée mardi soir 15 décembre, son directeur général, l'avocat Ebens Exantus, a dénoncé une « exécution forcée et prématurée » de la réforme. Il déplore l'absence de véritables programmes de formation et le manque d'information et de sensibilisation. JS demande un an de plus pour permettre aux professionnels du droit de se familiariser avec les textes, d'en mesurer les effets et d'y apporter les corrections nécessaires.\n\nL'Association professionnelle des magistrats (APM) avait déjà réclamé un nouveau report. De son côté, 219 policiers et membres de la Police judiciaire ont terminé le 11 décembre, à l'Académie nationale de police, une formation de formateurs sur les deux codes.",
+    },
+    sources: ["NAGO News", "Rezo Nòdwès"],
+    sourceLinks: [
+      { name: "NAGO News (16 décembre)", url: "https://news.nago.tv/justice-et-solidarite-demande-de-repousser-a-janvier-2028-les-nouveaux" },
+      { name: "Rezo Nòdwès (16 décembre)", url: "https://rezonodwes.com/2026/12/haiti-justice-et-solidarite-reclame-le-report-de-lentree-en-vigueur-des-nouveaux-codes-penal-et-de-procedure-penale-a-janvier-2028/" },
+    ],
+  },
+
+  {
+    id: "qh-leogane-melissa-edouard-compagne-chef-gang-bizoton-51-2026-12-17",
+    tier: "quick-hit",
+    topic: "security",
+    publishedAt: "2026-12-17",
+    publishedTime: "2026-12-17T08:20:00-05:00",
+    headline: {
+      ht: "Leyogàn : PNH arete Melissa Édouard, yo prezante kòm konpay yon chèf gang Bizoton 51",
+      fr: "Léogâne : la PNH interpelle Melissa Édouard, présentée comme la compagne d'un chef de gang de Bizoton 51",
+    },
+    teaser: {
+      ht: "Dapre DICOP, li ta gen relasyon ak plizyè lòt chèf gang tou.",
+      fr: "Selon la DICOP, elle aurait aussi entretenu des relations avec plusieurs autres chefs de gang.",
+    },
+    brief: {
+      ht: "Polis nasyonal d Ayiti (PNH) arete madi 15 desanm 2026, Leyogàn, Melissa Édouard, yon DJ yo prezante kòm konpay chèf gang ki opere Bizoton 51, Kafou, nan kad yon ankèt sou aktivite kriminèl, dapre Le Nouvelliste ki site DICOP.",
+      fr: "La Police nationale d'Haïti (PNH) a interpellé le mardi 15 décembre 2026 à Léogâne Melissa Édouard, une DJ présentée comme la compagne du chef de gang opérant à Bizoton 51, à Carrefour, dans le cadre d'une enquête sur des activités criminelles, rapporte Le Nouvelliste citant la DICOP.",
+    },
+    body: {
+      ht: "Dapre Direksyon kominikasyon polis la (DICOP), fanm 27 an an, ki rete Torcel 10 nan komin Kafou, ta gen relasyon tou ak plizyè lòt chèf gang. Li anba kontwòl fòs lòd yo pou ankèt la kontinye. Li pa jije, e li gen dwa pou yo konsidere l inosan.",
+      fr: "Selon la Direction de la communication de la police (DICOP), la jeune femme de 27 ans, domiciliée à Torcel 10, dans la commune de Carrefour, aurait également entretenu des relations avec plusieurs autres chefs de gang. Elle a été placée sous le contrôle des forces de l'ordre pour les suites de l'enquête. Elle n'a pas été jugée et bénéficie de la présomption d'innocence.",
+    },
+    sources: ["Le Nouvelliste", "DICOP"],
+    sourceLinks: [
+      { name: "Le Nouvelliste (16 décembre)", url: "https://lenouvelliste.com/article/275009/leogane-la-pnh-interpelle-melissa-edouard-presentee-comme-la-compagne-dun-chef-de-gang-de-bizoton-51" },
+    ],
+  },
+
+  {
+    id: "qh-brh-taux-reference-130-75-2026-12-17",
+    tier: "quick-hit",
+    topic: "economy",
+    publishedAt: "2026-12-17",
+    publishedTime: "2026-12-17T08:16:00-05:00",
+    headline: {
+      ht: "BRH fikse to referans lan a 130,75 goud pou yon dola",
+      fr: "La BRH fixe son taux de référence à 130,75 gourdes pour un dollar",
+    },
+    teaser: {
+      ht: "Goud la pran yon ti fòs: to a te 130,81 goud jou anvan an.",
+      fr: "Léger raffermissement de la gourde : le taux était de 130,81 gourdes la veille.",
+    },
+    brief: {
+      ht: "Bank Repiblik d Ayiti (BRH) fikse to referans jedi 17 desanm 2026 la a 130,75 goud pou yon dola ameriken, dapre Juno7. Li te 130,81 goud mèkredi.",
+      fr: "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du jeudi 17 décembre 2026 à 130,75 gourdes pour un dollar américain, rapporte Juno7. Il était de 130,81 gourdes mercredi.",
+    },
+    body: {
+      ht: "BRH kalkile to sa a apati acha deviz yo anrejistre jou anvan an sou mache chanj lan. Se referans ofisyèl bank yo ak aktè ekonomik yo.",
+      fr: "La BRH calcule ce taux à partir des achats de devises enregistrés la veille sur le marché des changes. Il sert de référence officielle aux banques et aux acteurs économiques.",
+    },
+    sources: ["Juno7", "BRH"],
+    sourceLinks: [
+      { name: "Juno7 (17 décembre)", url: "https://www.juno7.ht/haiti-taux-de-reference-brh-jeudi-17-decembre-2026/" },
+    ],
+  },
+
+  {
     id: "ntk-trois-militaires-salvadoriens-tues-deux-blesses-operation-2026-12-16",
     tier: "need-to-know",
     topic: "security",
