@@ -217,6 +217,330 @@ export const STORIES: Story[] = [
   },
 
   {
+    "id": "ntk-conseil-ministres-etat-urgence-trois-departements-nominations-2026-12-18",
+    "tier": "need-to-know",
+    "topic": "politics",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:20:00-05:00",
+    "headline": {
+      "ht": "Konsèy minis : eta dijans nan twa depatman, ijans agrikòl ak nouvo nominasyon",
+      "fr": "Conseil des ministres : état d'urgence dans trois départements, urgence agricole et nouvelles nominations"
+    },
+    "teaser": {
+      "ht": "Lwès, Latibonit ak Sant anba eta dijans pou twa mwa. Harold Julien nonmen minis delege pou Eleksyon.",
+      "fr": "L'Ouest, l'Artibonite et le Centre passent sous état d'urgence pour trois mois. Harold Julien devient ministre délégué aux Élections."
+    },
+    "brief": {
+      "ht": "Konsèy minis ki te reyini jedi 17 desanm 2026 la sou prezidans Premye minis Alix Didier Fils-Aimé adopte yon dekrè ki deklare eta dijans pou twa mwa nan depatman Lwès, Latibonit ak Sant, dapre Gazette Haïti ak Le Médiateur. Gouvènman an deklare tou yon eta dijans agrikòl nasyonal pou sis mwa akoz sechrès El Niño.",
+      "fr": "Réuni le jeudi 17 décembre 2026 sous la présidence du Premier ministre Alix Didier Fils-Aimé, le Conseil des ministres a adopté un décret instaurant l'état d'urgence pour trois mois dans les départements de l'Ouest, de l'Artibonite et du Centre, rapportent Gazette Haïti et Le Médiateur. L'exécutif a aussi décrété un état d'urgence agricole national de six mois face à la sécheresse liée au phénomène El Niño."
+    },
+    "body": {
+      "ht": "Plizyè nominasyon ak desizyon administratif te pran nan menm seyans lan. Harold Julien nonmen minis delege bò kote Premye minis la, chaje ak Eleksyon, pandan Jean Hervé Adce pran direksyon jeneral Otorite Nasyonal Jwèt Aza ak Lajan (ANJHA). Élysé Colagène nonmen direktè jeneral Konsèy elektoral pwovizwa (CEP).\n\nSou plan teritoryal, Konsèy la valide nominasyon Eliodore Guileme kòm vis-delege awondisman Miragwàn, ansanm ak komisyon minisipal pou komin Ench, Benè ak Sen Mak jiska pwochen eleksyon yo. Li valide tou yon pwojè dekrè sou aplikasyon Konvansyon Belém do Pará kont vyolans sou fanm.\n\nNan domèn ekonomik, Konsèy minis yo apwouve yon rezolisyon ki otorize minis Ekonomi ak Finans lan fasilite antre konpayi South Energy Company S.A. nan sektè petwolye ayisyen an.",
+      "fr": "Plusieurs nominations et décisions administratives ont accompagné la séance. Harold Julien a été nommé ministre délégué auprès du Premier ministre, chargé des Élections, tandis que Jean Hervé Adce prend la direction générale de l'Autorité nationale des jeux de hasard et d'argent (ANJHA). Élysé Colagène a par ailleurs été nommé directeur général du Conseil électoral provisoire (CEP).\n\nSur le plan territorial, le Conseil a validé la nomination d'Eliodore Guileme comme vice-délégué de l'arrondissement de Miragoâne, ainsi que des commissions municipales chargées de gérer Hinche, Bainet et Saint-Marc jusqu'aux prochaines élections. Un projet de décret portant sur l'application de la Convention de Belém do Pará contre les violences faites aux femmes a également été adopté.\n\nSur le volet économique, le Conseil des ministres a validé une résolution autorisant le ministre de l'Économie et des Finances à faciliter l'entrée de la société South Energy Company S.A. dans le secteur pétrolier haïtien."
+    },
+    "sources": [
+      "Gazette Haïti",
+      "Le Médiateur",
+      "Le Louverture"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Gazette Haïti (17 décembre)",
+        "url": "https://gazettehaiti.com/node/14718"
+      },
+      {
+        "name": "Le Médiateur (17 décembre)",
+        "url": "https://lemediateurhaiti.com/haiti-politique-le-gouvernement-decrete-letat-durgence-dans-trois-departements-et-procede-a-des-nominations/"
+      }
+    ]
+  },
+
+  {
+    "id": "ntk-cep-elyse-colagene-remplace-uder-antoine-36-millions-pnud-2026-12-18",
+    "tier": "need-to-know",
+    "topic": "politics",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:18:00-05:00",
+    "headline": {
+      "ht": "CEP : Élysé Colagène ranplase Uder Antoine nan mitan polemik sou 36 milyon goud PNUD",
+      "fr": "CEP : Élysé Colagène remplace Uder Antoine sur fond de controverse autour de 36 millions de gourdes du PNUD"
+    },
+    "teaser": {
+      "ht": "Uder Antoine te anba kritik RNDDH pou yon transfè sou kont pèsonèl li. Rezo Nòdwès raple yon demann ankèt ULCC te fèt sou jesyon Colagène nan FNE.",
+      "fr": "Uder Antoine était critiqué par le RNDDH pour un transfert sur son compte personnel. Rezo Nòdwès rappelle qu'une demande d'enquête à l'ULCC vise la gestion de son successeur au FNE."
+    },
+    "brief": {
+      "ht": "Gouvènman an nonmen Élysé Colagène kòm nouvo direktè jeneral Konsèy elektoral pwovizwa (CEP) jedi 17 desanm 2026, nan plas Uder Antoine, dapre Juno7 ak Vant Bèf Info. Ranplasman sa a fèt kèk jou apre polemik sou transfè plis pase 36 milyon goud PNUD sou kont bankè pèsonèl Uder Antoine, Rezo Nòdwès rapòte.",
+      "fr": "Le gouvernement a nommé Élysé Colagène directeur général du Conseil électoral provisoire (CEP) le jeudi 17 décembre 2026, en remplacement d'Uder Antoine, rapportent Juno7 et Vant Bèf Info. Ce changement intervient quelques jours après la controverse autour du transfert de plus de 36 millions de gourdes du PNUD sur le compte bancaire personnel d'Uder Antoine, rappelle Rezo Nòdwès."
+    },
+    "body": {
+      "ht": "Primati a pa presize rezon revokasyon Uder Antoine, men direktè egzekitif RNDDH la, Pierre Espérance, te konteste regilarite transfè lajan sansibilizasyon elektoral sa a sou yon kont pèsonèl. Lendi, Uder Antoine te defann tèt li, li di se yon pwopozisyon PNUD Konsèy elektoral la te apwouve, e li te remèt tout lajan an 16 novanm 2026 apre pwotokòl la te fin kraze.\n\nEnjenyè sivil ak espesyalis nan jeni lojisyèl, Élysé Colagène te dirije Fon nasyonal edikasyon (FNE) soti septanm 2025 rive out 2026, dapre biyografi li. Primati a prezante l kòm yon jesyonè ki gen eksperyans pou ranfòse administrasyon CEP la nan preparasyon eleksyon 2027 yo.\n\nMen, dapre Rezo Nòdwès ki site Alternance Média, Kolektif nasyonal pwofesè ayisyen yo (CONEHQ) ak òganizasyon Nou Konsyan te voye yon demann ankèt bay ULCC 28 septanm 2026 sou jesyon Sterline Civil ak Élysé Colagène nan FNE. Jiska prezan, ULCC pa pibliye okenn rezilta sou dosye sa a.",
+      "fr": "La Primature n'a pas précisé les motifs du départ d'Uder Antoine. Le directeur exécutif du RNDDH, Pierre Espérance, avait dénoncé le transfert sur un compte personnel de fonds destinés à la sensibilisation électorale. Lundi, Uder Antoine s'était défendu en affirmant qu'il s'agissait d'une formule proposée par le PNUD et validée par les conseillers électoraux, et qu'il avait restitué l'intégralité de la somme le 16 novembre 2026 après la résiliation du protocole d'accord.\n\nIngénieur civil et spécialiste en génie logiciel, Élysé Colagène a dirigé le Fonds national de l'éducation (FNE) de septembre 2025 à août 2026. La Primature indique qu'il aura pour mission de renforcer la gestion administrative du CEP en vue des élections prévues en 2027.\n\nRezo Nòdwès, citant Alternance Média, souligne toutefois que le Collectif national des enseignants haïtiens pour une éducation de qualité (CONEHQ) et l'organisation Nou Konsyan ont adressé le 28 septembre 2026 une demande d'enquête à l'ULCC sur les gestions successives de Sterline Civil et d'Élysé Colagène au FNE. Aucune suite publique n'a été annoncée depuis."
+    },
+    "sources": [
+      "Juno7",
+      "Vant Bèf Info",
+      "Rezo Nòdwès"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (17 décembre)",
+        "url": "https://www.juno7.ht/elyse-colagene-directeur-general-cep/"
+      },
+      {
+        "name": "Rezo Nòdwès, affaire PNUD (17 décembre)",
+        "url": "https://rezonodwes.com/2026/12/cep-laffaire-des-36-millions-de-gourdes-du-pnud-eclabousse-linstitution-electorale-uder-antoine-revoque/"
+      },
+      {
+        "name": "Rezo Nòdwès, demande d'enquête ULCC (17 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-nomme-a-la-direction-generale-du-cep-elyse-colagene-fait-deja-lobjet-dune-demande-denquete-adressee-le-28-septembre-2026-a-lulcc-concernant-sa-gest/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-salvador-formation-600-soldats-haitiens-fadh-2026-12-18",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:14:00-05:00",
+    "headline": {
+      "ht": "Koperasyon militè : Salvadò pwopoze pou l fòme 600 sòlda ayisyen chak ane",
+      "fr": "Coopération militaire : le Salvador propose de former 600 soldats haïtiens par an"
+    },
+    "teaser": {
+      "ht": "De gwoup 300 militè chak ane, ak Inite chòk FAd'H la an premye. Yon gwoup travay konjwen ap defini kondisyon yo.",
+      "fr": "Deux groupes de 300 militaires par an, en commençant par l'Unité choc des FAd'H. Un groupe de travail conjoint doit fixer les modalités."
+    },
+    "brief": {
+      "ht": "Salvadò pwopoze pou l fòme 600 sòlda Fòs lame d Ayiti (FAd'H) chak ane nan lit kont gwoup ame yo, apre yon rankont ant minis Defans Mario Andrésol ak jeneral José Edgar Campos Rivas, kòmandan kontenjan salvadoryen an ann Ayiti, dapre Juno7.",
+      "fr": "Le Salvador propose de former 600 soldats des Forces armées d'Haïti (FAd'H) par an à la lutte contre les groupes armés, à la suite d'une rencontre entre le ministre de la Défense Mario Andrésol et le général José Edgar Campos Rivas, commandant du contingent salvadorien en Haïti, rapporte Juno7."
+    },
+    "body": {
+      "ht": "Dapre ministè Defans lan, pwogram nan prevwa de gwoup 300 militè chak ane. Inite chòk FAd'H la, ki fèk kreye, ta dwe premye benefisyè fòmasyon an. Manm gwo eta-majò FAd'H te patisipe tou nan echanj yo.\n\nDe pati yo dakò pou yo mete yon gwoup travay konjwen ki gen reprezantan tou de lame yo, pou presize domèn fòmasyon yo ak kalandriye aplikasyon an.",
+      "fr": "Selon le ministère de la Défense, le programme envisagé prévoit deux cohortes de 300 militaires par an. L'Unité choc récemment créée au sein des FAd'H devrait être la première à en bénéficier. Des membres du haut état-major des FAd'H ont également participé à la rencontre.\n\nLes deux parties ont convenu de former un groupe de travail conjoint afin de définir les domaines de formation, les modalités pratiques et le calendrier de mise en œuvre."
+    },
+    "sources": [
+      "Juno7",
+      "Ministère de la Défense"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (17 décembre)",
+        "url": "https://www.juno7.ht/salvador-formation-600-soldats-haitiens/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-etats-unis-deportation-78-haitiens-cap-haitien-hrw-tps-2026-12-18",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:12:00-05:00",
+    "headline": {
+      "ht": "Etazini depòte 78 Ayisyen nan Okap, pandan Human Rights Watch denonse ranvwa yo",
+      "fr": "Les États-Unis expulsent 78 Haïtiens vers le Cap-Haïtien, alors que Human Rights Watch dénonce les renvois"
+    },
+    "teaser": {
+      "ht": "Avyon an ateri nan Ayewopò Entènasyonal Okap jedi. HRW avèti sou danje lanmò pou moun yo depòte yo.",
+      "fr": "L'avion a atterri jeudi à l'aéroport international du Cap-Haïtien. HRW alerte sur les risques mortels encourus par les personnes renvoyées."
+    },
+    "brief": {
+      "ht": "Otorite amerikèn yo depòte 78 sitwayen ayisyen jedi 17 desanm 2026 nan yon vòl espesyal ki ateri nan Ayewopò Entènasyonal Okap, dapre Haiti News Channel. Pandan tan sa a, Human Rights Watch pibliye yon rapò kote li denonse ranvwa yo e li mande Washington retabli TPS la, La Presse rapòte.",
+      "fr": "Les autorités américaines ont expulsé 78 ressortissants haïtiens le jeudi 17 décembre 2026 à bord d'un vol spécial qui a atterri à l'aéroport international du Cap-Haïtien, rapporte Haiti News Channel. Parallèlement, Human Rights Watch (HRW) dénonce ces renvois dans un rapport relayé par La Presse et demande à Washington de rétablir le TPS."
+    },
+    "body": {
+      "ht": "Dapre Haiti News Channel, vòl jedi a pote a 1373 kantite Ayisyen Etazini depòte depi fen pwogram TPS la an jiyè. Rapò Human Rights Watch la baze sou antretyen ak anviwon ven moun yo te depòte ant oktòb ak desanm.\n\nChèchèz HRW Nathalye Cotrino di anpil nan migran sa yo wè lavi yo menase pa gang ame yo ann Ayiti e li estime Etazini ap vyole obligasyon entènasyonal li yo lè l ap kontinye ekspilsyon sa yo. Òganizasyon an rele Kongrè ameriken an pou l kanpe ranvwa yo epi bay moun sa yo pwoteksyon imedya.",
+      "fr": "Selon Haiti News Channel, ce nouveau vol porte à 1373 le nombre de ressortissants haïtiens renvoyés depuis la fin du statut de protection temporaire (TPS) en juillet. De son côté, Human Rights Watch s'appuie sur des entretiens menés entre octobre et décembre auprès d'une vingtaine de personnes expulsées.\n\nLa chercheuse de HRW Nathalye Cotrino indique que nombre de ces migrants voient leur vie menacée par les gangs une fois revenus en Haïti, et estime que Washington contrevient à ses obligations internationales. L'organisation exhorte les autorités américaines à suspendre les expulsions et à rétablir une protection immédiate."
+    },
+    "sources": [
+      "Haiti News Channel",
+      "La Presse",
+      "Human Rights Watch"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Haiti News Channel (17 décembre)",
+        "url": "https://haitinewstv.com/etazini-depote-78-sitwayen-ayisyen-nan-peyi-a/"
+      },
+      {
+        "name": "La Presse (18 décembre)",
+        "url": "https://www.lapresse.ca/international/caraibes/2026-12-18/haiti/des-migrants-refoules-par-les-etats-unis-en-situation-de-detresse.php"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-opposition-progressiste-depart-gouvernement-executif-bicephale-2026-12-18",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:10:00-05:00",
+    "headline": {
+      "ht": "Opozisyon pwogresis la mande depa gouvènman an ak yon egzekitif bisefal",
+      "fr": "L'Opposition progressiste réclame le départ du gouvernement et un exécutif bicéphale"
+    },
+    "teaser": {
+      "ht": "Gwoupman an reyini responsab politik ak sosyete sivil nan otèl Oasis, Petyonvil.",
+      "fr": "Le regroupement a réuni responsables politiques et société civile à l'hôtel Oasis, à Pétion-Ville."
+    },
+    "brief": {
+      "ht": "Gwoup Opozisyon pwogresis d Ayiti a mande depa gouvènman an ak fòmasyon yon nouvo egzekitif bisefal pou yon lòt tranzisyon, dapre Vant Bèf Info. Li te prezante pozisyon sa a nan yon rankont nan otèl Oasis, Petyonvil, ak responsab politik epi reprezantan sosyete sivil la.",
+      "fr": "Le Groupe de l'Opposition progressiste d'Haïti réclame le départ du gouvernement et la mise en place d'un nouvel exécutif bicéphale pour mener une autre transition, rapporte Vant Bèf Info. Le regroupement a présenté cette position lors d'une rencontre à l'hôtel Oasis, à Pétion-Ville, avec des dirigeants politiques et des représentants de la société civile."
+    },
+    "body": {
+      "ht": "Nan deklarasyon yo, patisipan yo di yo enkyè devan sitiyasyon politik, ekonomik ak sekiritè peyi a. Yo lonje dwèt sou gouvènman Alix Didier Fils-Aimé pou degradasyon kondisyon lavi ak ensekirite a, e yo mande yon nouvo akò tranzisyon anvan nenpòt eleksyon.",
+      "fr": "Dans une déclaration solennelle, les participants ont fait part de leur inquiétude face à la situation politique, économique et sécuritaire. Ils imputent au gouvernement d'Alix Didier Fils-Aimé la dégradation du climat général et réclament un nouvel arrangement de transition avant la tenue des scrutins."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (17 décembre)",
+        "url": "https://vantbefinfo.com/lopposition-progressiste-reclame-le-depart-dalix-didier-fils-aime-et-un-executif-bicephale/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-oni-centre-regional-impression-cin-cap-haitien-2026-12-18",
+    "tier": "quick-hit",
+    "topic": "governance",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:06:00-05:00",
+    "headline": {
+      "ht": "Okap : ONI louvri yon sant rejyonal pou enprime kat idantifikasyon nasyonal",
+      "fr": "Cap-Haïtien : l'ONI ouvre un centre régional d'impression de cartes d'identification nationale"
+    },
+    "teaser": {
+      "ht": "Enstalasyon an koute 300000 dola nan Vaudreuil e li pral sèvi Nò, Nòdès, Nòdwès, Wo Latibonit ak Wo Plato.",
+      "fr": "L'équipement, installé à Vaudreuil pour 300000 dollars, desservira cinq zones du Grand Nord, du Haut-Artibonite et du Haut-Plateau."
+    },
+    "brief": {
+      "ht": "Ofis Nasyonal Idantifikasyon (ONI) inogire vandredi 18 desanm 2026 Sant rejyonal enpresyon CIN (CRICIN) li a nan Konplèks administratif Vaudreuil, nan Okap, dapre HaitiLibre. Pwojè a koute 300000 dola ameriken pou mete fen ak monopòl Pòtoprens nan enpresyon kat yo.",
+      "fr": "L'Office national d'identification (ONI) inaugure le vendredi 18 décembre 2026 son Centre régional d'impression des CIN (CRICIN) au Complexe administratif de Vaudreuil, au Cap-Haïtien, rapporte HaitiLibre. L'infrastructure, d'un coût de 300000 dollars, vise à mettre fin à la centralisation de l'impression à Port-au-Prince."
+    },
+    "body": {
+      "ht": "Ajans Fransèz Devlopman (AFD) finanse 80000 dola atravè pwogram Poto mitan, e ONI mete 220000 dola sou fon pwòp li. Sant lan pral sèvi depatman Nò, Nòdès, Nòdwès, Wo Latibonit ak Wo Plato.\n\nJiska prezan, tout kat idantifikasyon nasyonal yo te enprime Pòtoprens, sa ki te kreye gwo reta ak pwoblèm lojistik poutèt ensekirite sou wout nasyonal yo.",
+      "fr": "Sur les 300000 dollars investis, 80000 dollars proviennent de l'Agence française de développement (AFD) via le programme Poto mitan, et 220000 dollars des fonds propres de l'ONI. Le centre couvrira le Nord, le Nord-Est, le Nord-Ouest, le Haut-Artibonite et le Haut-Plateau.\n\nJusqu'ici, l'impression des cartes restait concentrée à Port-au-Prince, ce qui ralentissait leur acheminement vers les bureaux provinciaux en raison de l'insécurité sur les axes routiers."
+    },
+    "sources": [
+      "HaitiLibre",
+      "ONI"
+    ],
+    "sourceLinks": [
+      {
+        "name": "HaitiLibre (17 décembre)",
+        "url": "https://www.haitilibre.com/article-49132-haiti-regionalisation-l-oni-met-fin-au-monopole-de-port-au-prince.html"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-ueh-fonds-solidarite-etudiants-janvier-2027-2026-12-18",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:04:00-05:00",
+    "headline": {
+      "ht": "UEH kreye yon « Fon Solidarite-etidyan » pou etidyan ki nan gwo difikilte",
+      "fr": "L'UEH crée un « Fonds de Solidarité-étudiants » pour les étudiants en grande difficulté"
+    },
+    "teaser": {
+      "ht": "Fon an antre nan bidjè 2026-2027 la. Etidyan yo ap ka depoze dosye nan Rektora a apati 11 janvye 2027.",
+      "fr": "Inscrit au budget 2026-2027, le dispositif ouvrira aux demandes auprès du Rectorat à partir du 11 janvier 2027."
+    },
+    "brief": {
+      "ht": "Rektora Inivèsite Leta d Ayiti (UEH), ki dirije pa rektè Dieuseul Prédelus, anonse kreyasyon yon « Fon Solidarite-etidyan » pou ede etidyan ki ap fè fas ak gwo difikilte sosyo-ekonomik, dapre iciHaïti.",
+      "fr": "Le Rectorat de l'Université d'État d'Haïti (UEH), dirigé par le recteur Dieuseul Prédelus, a annoncé la création d'un « Fonds de Solidarité-étudiants » destiné aux étudiants confrontés à de graves difficultés socio-économiques, rapporte iciHaïti."
+    },
+    "body": {
+      "ht": "Fon sa a, ki enskri nan bidjè 2026-2027 UEH la, te vote a linanimite pa Konsèy Inivèsite a nan sesyon òdinè oktòb la. Yon komisyon espesyal ap egzamine demann yo selon kritè ijans ak bezwen.\n\nEtidyan ki konsène yo ap ka depoze dosye yo nan Rektora a apati lendi 11 janvye 2027.",
+      "fr": "Inscrit dans le budget 2026-2027 de l'UEH, ce fonds a été voté à l'unanimité par le Conseil de l'Université lors de sa session ordinaire d'octobre. Une commission est chargée d'examiner les dossiers selon des critères définis et le degré d'urgence.\n\nLes étudiants pourront soumettre leur demande auprès du Rectorat à compter du lundi 11 janvier 2027."
+    },
+    "sources": [
+      "iciHaïti",
+      "UEH"
+    ],
+    "sourceLinks": [
+      {
+        "name": "iciHaïti (17 décembre)",
+        "url": "https://www.icihaiti.com/article-49133-icihaiti-ueh-creation-du-fonds-de-solidarite-etudiants.html"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-brh-taux-reference-130-79-2026-12-18",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:02:00-05:00",
+    "headline": {
+      "ht": "BRH fikse to referans li a 130,79 goud pou yon dola",
+      "fr": "La BRH fixe son taux de référence à 130,79 gourdes pour un dollar"
+    },
+    "teaser": {
+      "ht": "Yon ti bès pou goud la : to a te 130,75 goud jou anvan an.",
+      "fr": "Léger recul de la gourde : le taux était de 130,75 gourdes la veille."
+    },
+    "brief": {
+      "ht": "Bank Repiblik d Ayiti (BRH) fikse to referans vandredi 18 desanm 2026 la a 130,79 goud pou yon dola ameriken, dapre Juno7. Li te 130,75 goud jedi.",
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du vendredi 18 décembre 2026 à 130,79 gourdes pour un dollar américain, rapporte Juno7. Il était de 130,75 gourdes jeudi."
+    },
+    "body": {
+      "ht": "BRH kalkile to sa a apati acha deviz yo anrejistre jou anvan an sou mache chanj lan. Se referans ofisyèl bank yo ak aktè ekonomik yo.",
+      "fr": "La BRH calcule ce taux à partir des achats de devises enregistrés la veille sur le marché des changes. Il sert de référence officielle aux banques et aux acteurs économiques."
+    },
+    "sources": [
+      "Juno7",
+      "BRH"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (18 décembre)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-vendredi-18-decembre-2026-2/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-d1-violette-ac-bat-america-cayes-3-0-sainte-therese-2026-12-18",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-18",
+    "publishedTime": "2026-12-18T08:00:00-05:00",
+    "headline": {
+      "ht": "Foutbòl D1 : Violette AC bat America Okay (3-0) nan pak Sent Terèz",
+      "fr": "Foot D1 : le Violette AC domine l'America des Cayes (3-0) au parc Sainte-Thérèse"
+    },
+    "teaser": {
+      "ht": "Nan match an reta senkyèm jounen an, ekip Rony Attimy a pran tèt gwoup Gran Sid la.",
+      "fr": "Dans ce match en retard de la cinquième journée, les joueurs de Rony Attimy s'imposent dans le choc du groupe Grand Sud."
+    },
+    "brief": {
+      "ht": "Violette Athletic Club bat America Okay (3-0) jedi 17 desanm 2026 nan pak Sent Terèz, nan yon match an reta senkyèm jounen chanpyona nasyonal premye divizyon an (D1), dapre Le Nouvelliste.",
+      "fr": "Le Violette Athletic Club a battu l'America des Cayes (3-0) le jeudi 17 décembre 2026 au parc Sainte-Thérèse, en match en retard de la cinquième journée du championnat national de première division (D1), rapporte Le Nouvelliste."
+    },
+    "body": {
+      "ht": "Nan rankont sa a ant de lidè gwoup Gran Sid la, jwè Rony Attimy yo, ki se doub chanpyon an tit, te fè diferans lan devan yon ekip America ki pa t rive jwenn wout filè a malgre yon premye okazyon danjere Clergé Ernst te jwenn nan kòmansman match la.\n\nApre yon kòmansman byen sere nan mitan teren an, Violette AC pran kontwòl jwèt la epi ranpòte yon viktwa klè pandan faz final chanpyona a ap pwoche.",
+      "fr": "Dans cette affiche entre les deux leaders du groupe Grand Sud, les hommes de Rony Attimy, doubles tenants du titre, ont pris le dessus face à une équipe de l'America restée muette malgré une première occasion dangereuse de Clergé Ernst en début de partie.\n\nAprès une entame disputée au milieu de terrain, le Violette AC a imposé son rythme pour décrocher un succès net à l'approche de la phase finale du championnat."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "Haiti-Tempo"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (17 décembre)",
+        "url": "https://lenouvelliste.com/article/275063/foot-d1-le-violette-ac-domine-lamerica-des-cayes-dans-le-choc-du-groupe-sud"
+      }
+    ]
+  },
+
+  {
     id: "ntk-plus-30000-deplaces-carrefour-port-au-prince-onu-2026-12-17",
     tier: "need-to-know",
     topic: "security",
@@ -275,31 +599,46 @@ export const STORIES: Story[] = [
   },
 
   {
-    id: "qh-fcn-recours-armes-candidature-muscadin-rejetee-2026-12-17",
-    tier: "quick-hit",
-    topic: "politics",
-    publishedAt: "2026-12-17",
-    publishedTime: "2026-12-17T08:32:00-05:00",
-    headline: {
-      ht: "Dirijan FCN pale de pran zam si CEP rejte kandidati Jean Ernest Muscadin",
-      fr: "Des dirigeants du FCN évoquent le recours aux armes si la candidature de Jean Ernest Muscadin est rejetée",
+    "id": "qh-fcn-recours-armes-candidature-muscadin-rejetee-2026-12-17",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "isFollowUp": true,
+    "publishedAt": "2026-12-17",
+    "publishedTime": "2026-12-18T08:08:00-05:00",
+    "headline": {
+      "ht": "SWIVI : pakè Okay konvoke Jean Gardy Forges (FCN) apre deklarasyon sou pran zam yo",
+      "fr": "SUIVI : le parquet des Cayes convoque Jean Gardy Forges (FCN) après les propos sur le recours aux armes"
     },
-    teaser: {
-      ht: "Pati a di se rimè ak manèv. CEP ap pibliye lis pwovizwa a 26 desanm.",
-      fr: "Le parti dénonce des rumeurs et des manœuvres. Le CEP publiera la liste préliminaire le 26 décembre.",
+    "teaser": {
+      "ht": "Komisè gouvènman Pierre Wilner Dormevil tann sekretè jeneral adjwen FCN nan lendi 21 desanm a 11 è.",
+      "fr": "Le commissaire du gouvernement Pierre Wilner Dormevil attend le secrétaire général adjoint du FCN le lundi 21 décembre à 11 h."
     },
-    brief: {
-      ht: "Dirijan pati Fòs Chanjman Nasyonal (FCN) pale mèkredi 16 desanm 2026, nan yon konferans pou laprès Petyonvil, de posiblite pou yo pran zam si Konsèy elektoral pwovizwa (CEP) rejte kandidati Jean Ernest Muscadin pou prezidans, dapre Juno7.",
-      fr: "Des responsables du parti Fòs Chanjman Nasyonal (FCN) ont évoqué le mercredi 16 décembre 2026, lors d'une conférence de presse à Pétion-Ville, le recours aux armes si le Conseil électoral provisoire (CEP) rejetait la candidature de Jean Ernest Muscadin à la présidence, rapporte Juno7.",
+    "brief": {
+      "ht": "Pakè Okay voye yon lèt jedi 17 desanm 2026 pou konvoke Jean Gardy Forges, sekretè jeneral adjwen pati Fòs Chanjman Nasyonal (FCN), lendi 21 desanm a 11 è, dapre Juno7 ak Vant Bèf Info. Konvokasyon sa a swiv konferans pou laprès kote dirijan FCN yo te pale de pran zam si CEP rejte kandidati Jean Ernest Muscadin.",
+      "fr": "Le parquet des Cayes a convoqué par lettre datée du jeudi 17 décembre 2026 Jean Gardy Forges, secrétaire général adjoint du parti Fòs Chanjman Nasyonal (FCN), pour le lundi 21 décembre à 11 h, rapportent Juno7 et Vant Bèf Info. Cette convocation fait suite à la conférence de presse au cours de laquelle des responsables du parti ont évoqué le recours aux armes si le CEP rejetait la candidature de Jean Ernest Muscadin."
     },
-    body: {
-      ht: "Depi kòmansman semèn nan, enfòmasyon ap sikile sou rezo sosyal yo ki di ansyen komisè gouvènman Miragwàn nan ta ka elimine. Sekretè jeneral FCN Jean Junior Rémy, avoka Reynold Georges ak sekretè jeneral adjwen Gardy Forges te nan konferans lan. Yo di se rimè ak manèv politik, e Muscadin ranpli kondisyon dekrè elektoral 6 oktòb 2026 la.\n\nGardy Forges raple, dapre li, moun Okay te mobilize an 2010 kont mete Michel Martelly deyò nan dezyèm tou a. Menm lè l ap pale de zam, pati a mande popilasyon an tann desizyon ofisyèl CEP la. Lis pwovizwa a ap soti 26 desanm, kontestasyon ap fèt 26 rive 28 desanm, e lis definitif la 18 janvye 2027.",
-      fr: "Depuis le début de la semaine, des informations circulent sur les réseaux sociaux selon lesquelles l'ancien commissaire du gouvernement de Miragoâne pourrait être écarté. Le secrétaire général du FCN Jean Junior Rémy, l'avocat Reynold Georges et le secrétaire général adjoint Gardy Forges ont participé à la rencontre. Ils dénoncent des rumeurs et des manœuvres politiques, et affirment que Muscadin remplit les conditions du décret électoral du 6 octobre 2026.\n\nGardy Forges a rappelé qu'en 2010, selon lui, les habitants des Cayes s'étaient mobilisés contre la mise à l'écart de Michel Martelly du second tour. Tout en évoquant les armes, le parti appelle la population à attendre la décision officielle du CEP. La liste préliminaire est attendue le 26 décembre, les contestations du 26 au 28 décembre, et la liste définitive le 18 janvier 2027.",
+    "body": {
+      "ht": "Nan lèt li a, komisè gouvènman Okay la, Mèt Pierre Wilner Dormevil, mande Jean Gardy Forges vin bay eksplikasyon sou deklarasyon ki sikile sou rezo sosyal yo. Li estime pawòl sa yo menase lapè, lòd piblik ak sekirite enteryè Leta a, san l pa site okenn fraz presi.\n\nLèt la soti yon jou apre konferans pou laprès FCN te bay Petyonvil mèkredi 16 desanm nan, kote Jean Junior Rémy, Reynold Georges ak Gardy Forges te denonse rimè sou eliminasyon posib Muscadin. CEP ap pibliye lis pwovizwa kandida yo 26 desanm, peryòd kontestasyon an ap dire soti 26 rive 28 desanm, epi lis definitif la prevwa pou 18 janvye 2027.",
+      "fr": "Dans sa correspondance, le commissaire du gouvernement des Cayes, Me Pierre Wilner Dormevil, demande à Jean Gardy Forges de s'expliquer sur des déclarations diffusées sur les réseaux sociaux, qu'il juge de nature à menacer la paix, l'ordre public et la sûreté intérieure de l'État, sans toutefois citer de propos précis.\n\nCette convocation intervient au lendemain de la conférence de presse tenue à Pétion-Ville le mercredi 16 décembre par Jean Junior Rémy, Reynold Georges et Gardy Forges, qui dénonçaient des rumeurs d'exclusion de Jean Ernest Muscadin. La liste préliminaire du CEP est attendue le 26 décembre, les contestations du 26 au 28 décembre, et la liste définitive le 18 janvier 2027."
     },
-    sources: ["Juno7"],
-    sourceLinks: [
-      { name: "Juno7 (16 décembre)", url: "https://www.juno7.ht/fcn-candidature-jean-ernest-muscadin/" },
+    "sources": [
+      "Juno7",
+      "Vant Bèf Info"
     ],
+    "sourceLinks": [
+      {
+        "name": "Juno7, convocation parquet des Cayes (17 décembre)",
+        "url": "https://www.juno7.ht/parquet-cayes-jean-gardy-forges-invitation/"
+      },
+      {
+        "name": "Vant Bèf Info (17 décembre)",
+        "url": "https://vantbefinfo.com/menaces-de-recours-aux-armes-le-parquet-des-cayes-convoque-jean-gardy-forges/"
+      },
+      {
+        "name": "Juno7, conférence FCN (16 décembre)",
+        "url": "https://www.juno7.ht/fcn-candidature-jean-ernest-muscadin/"
+      }
+    ]
   },
 
   {
@@ -417,33 +756,47 @@ export const STORIES: Story[] = [
   },
 
   {
-    id: "ntk-trois-militaires-salvadoriens-tues-deux-blesses-operation-2026-12-16",
-    tier: "need-to-know",
-    topic: "security",
-    publishedAt: "2026-12-16",
-    publishedTime: "2026-12-16T09:00:00-05:00",
-    headline: {
-      ht: "Twa militè salvadoryen mouri, de lòt blese pandan yon operasyon kont gang yo",
-      fr: "Trois militaires salvadoriens tués et deux blessés lors d'une opération contre les gangs",
+    "id": "ntk-trois-militaires-salvadoriens-tues-deux-blesses-operation-2026-12-16",
+    "tier": "need-to-know",
+    "topic": "security",
+    "isFollowUp": true,
+    "publishedAt": "2026-12-16",
+    "publishedTime": "2026-12-18T08:16:00-05:00",
+    "headline": {
+      "ht": "SWIVI : Bukele kreye yon fon yon milyon dola e li otorize sòlda salvadoryen ki vle retounen ale touswit",
+      "fr": "SUIVI : Bukele crée un fonds d'un million de dollars et autorise le retour immédiat des soldats salvadoriens"
     },
-    teaser: {
-      ht: "Lame salvadoryen an pa di ki kote sa te pase. Kontenjan an konte sis mò depi novanm, dapre Rezo Nòdwès.",
-      fr: "L'armée salvadorienne n'a précisé ni le lieu ni l'identité des victimes. Le contingent compte six morts depuis novembre, selon Rezo Nòdwès.",
+    "teaser": {
+      "ht": "Chak fanmi twa militè ki mouri yo ap resevwa 200000 dola imedyatman. Sòlda ki chwazi kite Ayiti pap pran sanksyon.",
+      "fr": "Chaque famille des trois militaires tués recevra 200000 dollars immédiatement. Les soldats souhaitant rentrer ne subiront aucune sanction."
     },
-    brief: {
-      ht: "Twa manm kontenjan salvadoryen ki deplwaye ann Ayiti mouri, de lòt blese, pandan yon konfwontasyon ak manm gang nan yon « operasyon enkizyon », lame salvadoryen an anonse sou X madi 15 desanm 2026, dapre Le Nouvelliste ak Juno7.",
-      fr: "Trois membres du contingent salvadorien déployé en Haïti ont été tués et deux autres blessés lors d'affrontements avec des membres de gangs au cours d'une « opération d'incursion », a annoncé l'armée salvadorienne sur X le mardi 15 décembre 2026, rapportent Le Nouvelliste et Juno7.",
+    "brief": {
+      "ht": "Prezidan salvadoryen Nayib Bukele anonse jedi 17 desanm 2026 kreyasyon yon fon yon milyon dola pou fanmi twa militè salvadoryen ki mouri nan konfwontasyon ak gang ann Ayiti, e li otorize tout sòlda ki vle retounen Salvadò fè sa imedyatman san sanksyon, dapre Rezo Nòdwès.",
+      "fr": "Le président salvadorien Nayib Bukele a annoncé le jeudi 17 décembre 2026 un fonds d'un million de dollars pour les familles des trois militaires tués en Haïti, et autorisé tout soldat déployé qui souhaite rentrer au Salvador à le faire immédiatement et sans sanction, rapporte Rezo Nòdwès."
     },
-    body: {
-      ht: "Lame a pa bay ni kote operasyon an te fèt, ni sikonstans yo, ni kijan blese yo ye, ni non viktim yo. Dapre sous lokal Radio Graphie site, Rezo Nòdwès rapòte batay la ta fèt nan zòn Fontamara, Kafou.\n\nDapre Rezo Nòdwès, lanmò sa yo fè sis militè salvadoryen ki mouri ann Ayiti, apre twa lòt ki te mouri an novanm nan yon eksplozyon aksidantèl nan kan yo. Kat Salvadoryen disparèt depi 18 oktòb. Kontenjan an gen anviwon 2500 militè; yo patisipe nan operasyon Kafou yo depi kòmansman desanm e yo kenbe pozisyon nan estad Sylvio-Cator, Juno7 raple.\n\nGouvènman ayisyen an eksprime « gwo tristès » li madi swa e li voye kondoleyans bay pèp salvadoryen an.",
-      fr: "L'armée n'a précisé ni le lieu de l'opération, ni les circonstances, ni l'état de santé des blessés, et n'a pas divulgué l'identité des victimes. D'après des sources locales citées par Radio Graphie, les combats auraient eu lieu dans le secteur de Fontamara, à Carrefour, rapporte Rezo Nòdwès.\n\nSelon Rezo Nòdwès, ces décès portent à six le nombre de militaires salvadoriens morts en Haïti, après trois soldats tués en novembre dans une explosion accidentelle dans leur campement. Quatre Salvadoriens sont portés disparus depuis le 18 octobre. Le contingent compte environ 2500 hommes; ils participent aux opérations à Carrefour depuis début décembre et tiennent des positions au stade Sylvio-Cator, rappelle Juno7.\n\nLe gouvernement haïtien a exprimé mardi soir sa « profonde consternation » et présenté ses condoléances au peuple salvadorien.",
+    "body": {
+      "ht": "Prezidans salvadoryèn nan bay non twa militè ki mouri madi 15 desanm yo : sou-sèjan Fernando José Cruz Linares, sòlda Yoni Alfredo García García ak sòlda Julio César Ordoñez Rivas. De lòt militè ki te blese lejèman yo deja retounen Salvadò epi lavi yo pa an danje, dapre Bukele.\n\nChak fanmi ap resevwa 200000 dola imedyatman (600000 dola an total), epi 400000 dola ki rete yo ap sèvi pou asire yo yon revni chak mwa, anplis alokasyon lame a. Bukele raple misyon an volontè e li di pèsonn pap mete presyon sou sòlda ki vle retounen, ni karyè yo pap pran kou.\n\nLanmò sa yo fè sis militè salvadoryen ki mouri depi deplwaman kontenjan an ann Ayiti, apre twa sòlda ki te peri an novanm nan yon eksplozyon nan kan yo. Kat lòt militè toujou disparèt depi oktòb 2026.",
+      "fr": "La présidence salvadorienne a rendu publique l'identité des trois militaires tombés le mardi 15 décembre : le sous-sergent Fernando José Cruz Linares, le soldat Yoni Alfredo García García et le soldat Julio César Ordoñez Rivas. Les deux autres militaires, légèrement blessés, sont hors de danger et ont déjà regagné le Salvador, selon Nayib Bukele.\n\nChaque famille recevra immédiatement 200000 dollars, soit 600000 dollars au total, tandis que les 400000 dollars restants financeront un revenu mensuel en plus des prestations statutaires de l'armée. À l'approche des fêtes, le chef de l'État a rappelé le caractère volontaire de la mission et assuré qu'aucune pression ni sanction disciplinaire ne viserait les militaires décidant de rentrer.\n\nCes pertes portent à six le nombre de militaires salvadoriens morts depuis le déploiement en Haïti, après les trois soldats tués en novembre lors d'une explosion dans un campement. Quatre militaires demeurent portés disparus depuis octobre 2026."
     },
-    sources: ["Le Nouvelliste", "Juno7", "Rezo Nòdwès"],
-    sourceLinks: [
-      { name: "Le Nouvelliste (15 décembre)", url: "https://lenouvelliste.com/en/article/274974/three-salvadoran-soldiers-killed-and-two-others-injured-during-operation-in-port-au-prince" },
-      { name: "Juno7 (15 décembre)", url: "https://www.juno7.ht/militaires-salvadoriens-tues-haiti/" },
-      { name: "Rezo Nòdwès (15 décembre)", url: "https://rezonodwes.com/2026/12/haiti-trois-nouveaux-soldats-salvadoriens-tues-dans-des-affrontements-avec-les-gangs-le-bilan-porte-a-six-morts-et-quatre-disparus/" },
+    "sources": [
+      "Rezo Nòdwès",
+      "Le Nouvelliste",
+      "Juno7"
     ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès, annonce de Nayib Bukele (17 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-apres-la-mort-de-trois-autres-militaires-bukele-annonce-un-million-de-dollars-pour-leurs-familles-et-autorise-les-soldats-desireux-de-rentrer-au-salvador-a-le-faire-immediatement-san/"
+      },
+      {
+        "name": "Le Nouvelliste (15 décembre)",
+        "url": "https://lenouvelliste.com/en/article/274974/three-salvadoran-soldiers-killed-and-two-others-injured-during-operation-in-port-au-prince"
+      },
+      {
+        "name": "Juno7 (15 décembre)",
+        "url": "https://www.juno7.ht/militaires-salvadoriens-tues-haiti/"
+      }
+    ]
   },
 
   {
