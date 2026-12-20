@@ -217,6 +217,432 @@ export const STORIES: Story[] = [
   },
 
   {
+    "id": "ntk-11-drones-explosifs-martissant-carrefour-pnh-2026-12-20",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:15:00-05:00",
+    "headline": {
+      "fr": "Martissant et Carrefour : 11 drones explosifs lancés en deux jours contre des positions présumées de gangs",
+      "ht": "Matisan ak Kafou : 11 dwòn eksplozif lage nan de jou sou pozisyon prezime gang yo"
+    },
+    "teaser": {
+      "fr": "Entre vendredi et samedi, la PNH et la Task Force ont visé plusieurs quartiers de l'entrée sud de la capitale, rapporte Vant Bèf Info. Aucun bilan officiel n'a été communiqué.",
+      "ht": "Ant vandredi ak samdi, PNH ak Task Force la vize plizyè katye nan antre sid kapital la, dapre Vant Bèf Info. Okenn bilan ofisyèl poko soti."
+    },
+    "brief": {
+      "fr": "Onze drones explosifs ont été lancés entre le vendredi 18 et le samedi 19 décembre 2026 sur des positions présumées de gangs à Martissant et à Carrefour, lors d'opérations conjointes de la PNH et de la Task Force, rapporte Vant Bèf Info.",
+      "ht": "Onz dwòn eksplozif te lage ant vandredi 18 ak samdi 19 desanm 2026 sou pozisyon prezime gang ame nan Matisan ak Kafou, nan operasyon konjwen PNH ak Task Force la, dapre Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Selon des informations préliminaires recueillies par Vant Bèf Info, ces frappes menées à l'entrée sud de Port-au-Prince ont visé Martissant 2A et 2B, Fontamara 43 et 47, Mont-Carmel et Bizoton.\n\nLes autorités policières n'avaient publié aucun bilan officiel de ces deux journées d'opérations au moment de la publication. Ces frappes prolongent les offensives engagées depuis plusieurs semaines par la Police nationale d'Haïti et la Task Force autour de la sortie sud de la capitale, où la population reste durement exposée aux affrontements.",
+      "ht": "Dapre enfòmasyon preliminè Vant Bèf Info jwenn, frap sa yo nan antre sid Pòtoprens te vize Matisan 2A ak 2B, Fontamara 43 ak 47, Mon-Kamèl ak Bizoton.\n\nOtorite polis yo pa t pibliye okenn bilan ofisyèl sou de jou operasyon sa yo. Frap sa yo vini nan kontinyite ofansif PNH ak Task Force la ap mennen depi plizyè semèn nan zòn sid kapital la, kote popilasyon an rete bloke nan mitan afwontman yo."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (19 décembre)",
+        "url": "https://vantbefinfo.com/11-drones-explosifs-lances-en-deux-jours-a-martissant-et-a-carrefour/"
+      }
+    ]
+  },
+
+  {
+    "id": "ntk-carrefour-population-piegee-msf-fuite-par-mer-2026-12-20",
+    "tier": "need-to-know",
+    "topic": "society",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:14:00-05:00",
+    "headline": {
+      "fr": "Carrefour : MSF alerte sur une population prise au piège, des familles fuient par la mer",
+      "ht": "Kafou : MSF bay alèt sou popilasyon ki bloke a, plizyè fanmi ap kouri sou lanmè"
+    },
+    "teaser": {
+      "fr": "Médecins sans frontières dénonce un accès aux soins très réduit après la suspension de son centre d'urgence le 28 novembre. Au port Abraham, des habitants attendent jusqu'à sept jours pour embarquer vers le Grand Sud.",
+      "ht": "Medisen san fwontyè denonse difikilte pou moun jwenn swen apre sant ijans li te fèmen 28 novanm. Nan pò Abraham, fanmi ap tann jiska sèt jou pou yo pran bato pou Gran Sid."
+    },
+    "brief": {
+      "fr": "Médecins sans frontières (MSF) a alerté sur X sur l'intensification des violences à Carrefour, où des habitants restent coincés entre forces de l'État et groupes armés, rapporte Le Nouvelliste. Parallèlement, Gazette Haiti décrit l'exode par la mer depuis le port Abraham vers le Grand Sud.",
+      "ht": "Medisen san fwontyè (MSF) lanse yon alèt sou X sou vyolans k ap ogmante nan Kafou, kote popilasyon an pran nan pyèj ant fòs leta ak gwoup ame, dapre Le Nouvelliste. An menm tan, Gazette Haiti rakonte ki jan anpil fanmi ap chèche kite komin nan sou lanmè nan pò Abraham."
+    },
+    "body": {
+      "fr": "Dans son message, MSF indique que l'accès aux soins est fortement limité à Carrefour et rappelle avoir suspendu les activités de son centre d'urgence depuis le 28 novembre dernier. Son coordinateur en Haïti, Maxime Seaynaeve, a appelé toutes les parties à protéger les civils et les structures sanitaires, ainsi qu'à garantir l'accès aux soins.\n\nSur le terrain, des centaines de résidents cherchent à quitter la commune par voie maritime. D'après Gazette Haiti, des familles arrivées avec enfants et bagages au port Abraham patientent trois, quatre, voire sept jours avant d'obtenir une place sur un bateau en direction du Grand Sud. Plusieurs voyageurs cités par le média dénoncent aussi des bousculades et des mauvais traitements présumés de la part de certains agents de sécurité aux points de contrôle du port.",
+      "ht": "Nan mesaj li a, MSF fè konnen aksè a swen sante trè limite nan Kafou epi li raple li te sispann aktivite sant ijans li depi 28 novanm. Kowòdonatè li an Ayiti, Maxime Seaynaeve, mande tout pati yo pou yo pwoteje sivil yo ak sant sante yo.\n\nSou teren an, plizyè santèn moun ap eseye kite komin nan sou lanmè. Dapre Gazette Haiti, fanmi ki rive ak timoun ak valiz nan pò Abraham ap tann twa, kat oswa jiska sèt jou pou yo jwenn plas nan bato pou ale nan Gran Sid. Plizyè vwayajè denonse tou bouskilad ak move tretman prezime kèk ajan sekirite ta fè yo sibi nan pò a."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "Gazette Haiti",
+      "MSF"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (18 décembre)",
+        "url": "https://lenouvelliste.com/article/275092/msf-alerte-sur-la-degradation-de-la-situation-securitaire-et-sanitaire-a-carrefour"
+      },
+      {
+        "name": "Gazette Haiti (19 décembre)",
+        "url": "https://www.gazettehaiti.com/index.php/node/14727"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-penurie-kerosene-cap-haitien-sunrise-american-airlines-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:13:00-05:00",
+    "headline": {
+      "fr": "Cap-Haïtien : la pénurie de kérosène persiste, American Airlines fait le plein à Puerto Plata et Sunrise Airways adapte ses vols",
+      "ht": "Okap : mank gaz avyon ap kontinye, American Airlines oblije pran gaz Puerto Plata epi Sunrise Airways chanje orè"
+    },
+    "teaser": {
+      "fr": "Cinq jours après l'annonce de reprise par l'OFNAC, l'approvisionnement en Jet A-1 n'est pas revenu à la normale dans le Nord. Des vols subissent des retards ou des escales techniques.",
+      "ht": "Senk jou apre OFNAC te anonse gaz Jet A-1 tounen, pwoblèm nan poko rezoud nan ayewopò Okap. Gen vòl ki an reta oswa ki oblije fè eskal."
+    },
+    "brief": {
+      "fr": "Malgré l'annonce par l'OFNAC, le 13 décembre, d'un retour du carburant Jet A-1 à Port-au-Prince et au Cap-Haïtien, les difficultés persistent à l'aéroport international Hugo Chávez, rapportent HaitiLibre et Rezo Nòdwès.",
+      "ht": "Malgre OFNAC te anonse 13 desanm gaz Jet A-1 disponib ankò Pòtoprens ak Okap, difikilte yo kontinye nan ayewopò entènasyonal Hugo Chávez la, dapre HaitiLibre ak Rezo Nòdwès."
+    },
+    "body": {
+      "fr": "L'Office national de l'aviation civile avait levé le 13 décembre les avis A0071/26 et A0072/26 émis deux jours plus tôt à la suite d'une rupture au terminal de la DINASA. Pourtant, dans un communiqué daté du vendredi 18 décembre et cité par HaitiLibre, la compagnie haïtienne Sunrise Airways affirme que l'approvisionnement n'est toujours pas revenu à la normale au Cap-Haïtien et prévient que certains vols peuvent subir des retards ou des changements d'horaires.\n\nRezo Nòdwès rapporte de son côté que, vendredi 18 décembre, un vol d'American Airlines reliant le Cap-Haïtien à Miami a dû faire escale à Puerto Plata, en République dominicaine, après plusieurs heures d'attente, afin de faire le plein de carburant, selon deux passagers présents à bord.",
+      "ht": "OFNAC te anile 13 desanm avi A0071/26 ak A0072/26 li te pibliye de jou anvan poutèt yon pwoblèm nan tèminal DINASA. Men nan yon kominike vandredi 18 desanm HaitiLibre site, Sunrise Airways di gaz la poko tounen nòmal Okap epi li avèti plizyè vòl ka gen reta oswa chanjman orè.\n\nBò kote pa l, Rezo Nòdwès rapòte vandredi 18 desanm yon vòl American Airlines ki t ap kite Okap pou Miami te oblije pase Puerto Plata, nan Repiblik dominikèn, pou l pran gaz apre plizyè èdtan ap tann, dapre temwayaj de pasaje."
+    },
+    "sources": [
+      "HaitiLibre",
+      "Rezo Nòdwès"
+    ],
+    "sourceLinks": [
+      {
+        "name": "HaitiLibre (19 décembre)",
+        "url": "https://www.haitilibre.com/article-49149-haiti-voyages-la-penurie-de-carburant-pour-avions-se-poursuit.html"
+      },
+      {
+        "name": "Rezo Nòdwès (19 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-penurie-de-kerosene-au-cap-haitien-alix-didier-fils-aime-et-son-ministre-des-travaux-publics-ont-ils-cache-la-verite-a-la-nation/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-elus-americains-interrogent-youtube-paiements-izo-jeff-gwo-lwa-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "tech",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:11:00-05:00",
+    "headline": {
+      "fr": "Des élus américains interrogent YouTube sur d'éventuels paiements liés à Izo et Jeff Gwo Lwa",
+      "ht": "De palmantè ameriken mande YouTube kont sou posib lajan ki ta peye pou videyo Izo ak Jeff Gwo Lwa"
+    },
+    "teaser": {
+      "fr": "Brian Mast et French Hill demandent au PDG de YouTube si des chaînes liées à Viv Ansanm ou Gran Grif ont perçu des revenus depuis le 20 février 2025.",
+      "ht": "Brian Mast ak French Hill mande direktè YouTube la si gen chèn ki lye ak Viv Ansanm oswa Gran Grif ki te resevwa lajan depi 20 fevriye 2025."
+    },
+    "brief": {
+      "fr": "Deux présidents de commissions de la Chambre américaine des représentants ont écrit le 17 décembre 2026 au PDG de YouTube, Neal Mohan, pour savoir si des comptes liés aux chefs de gangs haïtiens sous sanctions ont touché des revenus publicitaires, rapporte Juno7.",
+      "ht": "De prezidan komisyon nan Chanm reprezantan ameriken an ekri direktè YouTube la, Neal Mohan, 17 desanm 2026 pou konnen si gen kont ki lye ak chèf gang ayisyen anba sanksyon ki touche lajan sou platfòm nan, dapre Juno7."
+    },
+    "body": {
+      "fr": "Dans leur courrier, Brian Mast (Affaires étrangères) et French Hill (Services financiers) citent Johnson André, alias Izo (chef du gang 5 Segond de Village-de-Dieu), et Jeff Larose, alias Jeff Gwo Lwa (chef du gang de Canaan). Ils demandent les noms des propriétaires, les pays associés et les montants éventuellement versés depuis le 20 février 2025, y compris par l'intermédiaire de tiers, pour des comptes liés à la coalition Viv Ansanm et au gang Gran Grif.\n\nLes deux élus pointent trois chaînes en particulier : « Full Package GwoLwa », où un clip du 5 décembre 2025 créditant Jeff Gwo Lwa dépassait déjà 1,5 million de vues selon leur lettre, ainsi que « UV Media » et « Atis mafia ». Ils rappellent que YouTube a supprimé la chaîne personnelle d'Izo en avril 2023 pour incitation à la violence, mais relèvent que « UV Media », ouverte en septembre 2024, et « Atis mafia » continuent de diffuser ses productions et disposent du statut de chaîne d'artiste officielle.",
+      "ht": "Nan lèt yo a, Brian Mast (Afè etranjè) ak French Hill (Sèvis finansye) site Johnson André, alyas Izo (chèf gang 5 Segond nan Vilaj Dedye), ak Jeff Larose, alyas Jeff Gwo Lwa (chèf gang Kanaran). Yo mande non pwopriyetè yo, peyi kote yo ye ak montan ki ta peye depi 20 fevriye 2025, menm si lajan an ta pase pa lòt moun, pou kont ki lye ak Viv Ansanm ak Gran Grif.\n\nDe palmantè yo site twa chèn : « Full Package GwoLwa », kote yon videyo 5 desanm 2025 ki mete Jeff Gwo Lwa kòm atis te deja gen plis pase 1,5 milyon vi, ansanm ak « UV Media » ak « Atis mafia ». Yo raple YouTube te fèmen chèn pèsonèl Izo an avril 2023, men « UV Media » (ki ouvè an septanm 2024) ak « Atis mafia » kontinye pibliye mizik li yo."
+    },
+    "sources": [
+      "Juno7"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (18 décembre)",
+        "url": "https://www.juno7.ht/izo-jeff-gwo-lwa-revenus-youtube-gangs-haitiens/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-etats-unis-ancien-missionnaire-jeriah-mast-33-ans-prison-haiti-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "justice",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:10:00-05:00",
+    "headline": {
+      "fr": "États-Unis : l'ancien missionnaire Jeriah Mast condamné à 33 ans de prison pour abus sexuels sur plus de 30 enfants en Haïti",
+      "ht": "Etazini : ansyen misyonè Jeriah Mast kondane pou 33 lane prizon pou abi seksyèl sou plis pase 30 timoun an Ayiti"
+    },
+    "teaser": {
+      "fr": "Un tribunal fédéral américain a condamné cet homme de 45 ans originaire de l'Ohio pour des faits commis entre 2002 et 2019 lors de missions en Haïti. Il devra aussi verser 31200 dollars aux victimes.",
+      "ht": "Yon tribinal federal ameriken kondane nonm 45 lane sa a ki soti Ohio pou zak li te komèt ant 2002 ak 2019 pandan misyon li an Ayiti. Li dwe peye 31200 dola bay viktim yo tou."
+    },
+    "brief": {
+      "fr": "Un tribunal fédéral américain a condamné Jeriah Mast, 45 ans, originaire de Millersburg (Ohio), à 33 ans de prison pour avoir abusé sexuellement de plus de 30 enfants en Haïti entre 2002 et 2019, rapporte Le Nouvelliste en citant le ministère américain de la Justice.",
+      "ht": "Yon tribinal federal ameriken kondane Jeriah Mast, 45 lane, ki soti Millersburg (Ohio), pou 33 lane prizon paske li te abize seksyèlman plis pase 30 timoun an Ayiti ant 2002 ak 2019, dapre Le Nouvelliste ki site Depatman Jistis ameriken."
+    },
+    "body": {
+      "fr": "Outre sa peine de 33 ans de prison, Jeriah Mast devra purger 15 ans de liberté surveillée et verser 31200 dollars de dédommagement aux victimes. Selon le ministère américain de la Justice, l'ancien missionnaire, qui avait notamment voyagé en Haïti avec l'organisation Christian Aid Ministries, avait plaidé coupable le 8 septembre dernier à deux chefs d'accusation liés à des actes sexuels illicites commis à l'étranger.\n\nJeriah Mast avait déjà été condamné en 2019 à neuf ans de prison dans l'Ohio pour des abus sexuels sur des mineurs. Libéré en 2025, il avait ensuite été placé en détention fédérale dans le cadre de cette nouvelle procédure.",
+      "ht": "Anplis 33 lane prizon an, Jeriah Mast ap gen 15 lane libète siveye epi li dwe peye 31200 dola konpansasyon bay viktim yo. Dapre Depatman Jistis ameriken, ansyen misyonè a, ki te konn vin Ayiti sitou ak òganizasyon Christian Aid Ministries, te plede koupab 8 septanm pase pou de chèf akizasyon ki lye ak zak seksyèl ilegal aletranje.\n\nYo te deja kondane Jeriah Mast an 2019 pou nèf lane prizon nan Ohio pou abi seksyèl sou minè. Apre li te fin libere an 2025, lajistis federal te arete l pou nouvo dosye sa a."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "DOJ"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (18 décembre)",
+        "url": "https://lenouvelliste.com/article/275072/etats-unis-un-ancien-missionnaire-condamne-a-33-ans-de-prison-pour-des-abus-sexuels-sur-plus-de-30-enfants-en-haiti"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-republique-dominicaine-expulsion-8343-haitiens-semaine-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:09:00-05:00",
+    "headline": {
+      "fr": "République dominicaine : 8343 Haïtiens expulsés en une semaine",
+      "ht": "Repiblik dominikèn : 8343 Ayisyen depòte nan yon sèl semèn"
+    },
+    "teaser": {
+      "fr": "Entre le 10 et le 17 décembre, la Direction générale de la migration dominicaine recense aussi 9571 interpellations, dont 1474 à Dajabón.",
+      "ht": "Ant 10 ak 17 desanm, Direksyon jeneral migrasyon dominikèn nan konte 9571 arestasyon tou, pami yo 1474 nan Dajabón."
+    },
+    "brief": {
+      "fr": "La Direction générale de la migration (DGM) dominicaine a annoncé l'expulsion de 8343 Haïtiens en situation irrégulière entre le jeudi 10 et le jeudi 17 décembre 2026, rapporte iciHaïti.",
+      "ht": "Direksyon jeneral migrasyon (DGM) nan Repiblik dominikèn anonse li depòte 8343 Ayisyen san papye ant jedi 10 ak jedi 17 desanm 2026, dapre iciHaïti."
+    },
+    "body": {
+      "fr": "Selon les chiffres communiqués par la DGM et relayés par iciHaïti, les opérations menées avec les forces militaires et de sécurité ont abouti à l'interpellation de 9571 personnes à travers le pays durant la même période. La province de Dajabón arrive en tête avec 1474 personnes appréhendées.\n\nPour la seule journée du jeudi 17 décembre, 1562 ressortissants haïtiens ont été interpellés, dont 234 à Saint-Domingue (Manoguayabo, Villa Duarte, Los Casabes, Villa Mella et Jacagua) et 229 dans la région Nord. Les renvois ont été effectués par les postes-frontières officiels.",
+      "ht": "Dapre chif DGM yo iciHaïti rapòte, operasyon ki fèt ansanm ak lame epi fòs sekirite yo mennen a 9571 arestasyon nan tout peyi a pandan menm semèn nan. Zòn Dajabón anrejistre plis ka ak 1474 moun.\n\nPou sèl jounen jedi 17 desanm nan, 1562 Ayisyen te arete, pami yo 234 nan Sendomeng ak 229 nan rejyon Nò a. Tout depòtasyon yo pase pa pòs fwontyè ofisyèl yo."
+    },
+    "sources": [
+      "iciHaïti",
+      "DGM"
+    ],
+    "sourceLinks": [
+      {
+        "name": "iciHaïti (20 décembre)",
+        "url": "https://www.icihaiti.com/article-49155-icihaiti-rep-dom-expulsion-de-8-343-haitiens-en-une-semaine.html"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-solino-1500-maisons-zone-rouge-reconstruction-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "governance",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:08:00-05:00",
+    "headline": {
+      "fr": "Solino : 1500 maisons classées en zone rouge lors du recensement pour la reconstruction",
+      "ht": "Solino : 1500 kay klase an zòn wouj nan resansman pou rekonstriksyon an"
+    },
+    "teaser": {
+      "fr": "Une vingtaine d'ingénieurs ont mené une enquête technique du 19 novembre au 18 décembre pour préparer le plan de reconstruction du quartier.",
+      "ht": "Anviwon ven enjenyè te fè yon ankèt teknik soti 19 novanm rive 18 desanm pou prepare plan rekonstriksyon katye a."
+    },
+    "brief": {
+      "fr": "Quelque 1500 maisons ont été classées en zone rouge à Solino à l'issue d'une enquête technique réalisée du 19 novembre au 18 décembre 2026, a annoncé la coordonnatrice du programme « Retour aux Quartiers Solino », Pascale Oriol, selon un communiqué de la Primature relayé par Le Nouvelliste.",
+      "ht": "Anviwon 1500 kay klase an zòn wouj nan Solino apre yon ankèt teknik ki te fèt soti 19 novanm rive 18 desanm 2026, dapre sa kowòdonatris pwogram « Retour aux Quartiers Solino » a, Pascale Oriol, anonse nan yon kominike Primati a Le Nouvelliste site."
+    },
+    "body": {
+      "fr": "Mené avec l'appui d'une vingtaine d'ingénieurs, ce recensement doit servir de base au plan de reconstruction de ce quartier de Port-au-Prince lourdement touché par les violences des gangs.\n\nLes résultats ont été présentés le 18 décembre lors d'une visite de terrain en compagnie de la représentante spéciale adjointe du secrétaire général de l'ONU en Haïti, Nicole Flora Boni Kouassi. Celle-ci a plaidé pour une approche d'autoreconstruction impliquant directement les habitants. Le communiqué mentionne également la reprise des services du Centre de santé communautaire depuis septembre.",
+      "ht": "Resansman sa a, ki fèt ak anviwon ven enjenyè, dwe sèvi kòm baz pou plan rekonstriksyon katye sa a nan Pòtoprens ki te pran gwo kou anba vyolans gang yo.\n\nYo prezante rezilta yo 18 desanm pandan yon vizit teren ak reprezantan espesyal adjwen sekretè jeneral Loni an Ayiti, Nicole Flora Boni Kouassi, ki mande yon modèl otorekonstriksyon kote moun nan katye a patisipe dirèkteman. Kominike a note tou Sant sante kominotè a reprann sèvis li depi septanm."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "Primature"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (18 décembre)",
+        "url": "https://lenouvelliste.com/article/275089/solino-1-500-maisons-classees-en-zone-rouge-dans-le-cadre-du-processus-de-reconstruction"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-en-avant-pour-haiti-sortie-transition-urnes-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:07:00-05:00",
+    "headline": {
+      "fr": "« En Avant pour Haïti » rejette toute nouvelle transition et réclame le respect du calendrier électoral",
+      "ht": "« En Avant pour Haïti » di non ak nenpòt nouvo tranzisyon epi li mande respè kalandriye elektoral la"
+    },
+    "teaser": {
+      "fr": "Ce regroupement de 17 structures politiques demande la tenue du premier tour le 18 juillet 2027 et critique près de sept ans de gouvernance par décrets.",
+      "ht": "Gwoupman 17 estrikti politik sa a mande pou premye tou eleksyon yo fèt 18 jiyè 2027 epi li kritike prèske sèt lane gouvènans pa dekrè."
+    },
+    "brief": {
+      "fr": "Dans un communiqué du 19 décembre 2026, le regroupement « En Avant pour Haïti », composé de 17 structures politiques, s'est opposé à toute nouvelle transition et a réclamé des élections libres, honnêtes et transparentes dans les délais fixés par le CEP, rapportent Juno7 et Vant Bèf Info.",
+      "ht": "Nan yon kominike 19 desanm 2026, gwoupman « En Avant pour Haïti » ki rasanble 17 estrikti politik kanpe kont nenpòt nouvo tranzisyon epi li mande eleksyon lib, onèt ak transparan nan delè CEP la fikse a, dapre Juno7 ak Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Selon le calendrier publié par le Conseil électoral provisoire, le premier tour de la présidentielle et des législatives est prévu le 18 juillet 2027. Pour « En Avant pour Haïti », le respect de cette échéance reste la seule issue pour rétablir l'ordre constitutionnel.\n\nLa coalition dresse un bilan sévère de la période ouverte depuis janvier 2020, pointant près de sept ans de transition, l'absence de scrutins, la gouvernance par décrets et l'affaiblissement des institutions publiques.",
+      "ht": "Dapre kalandriye Konsèy elektoral pwovizwa a pibliye, premye tou prezidansyèl ak lejislatif yo fikse pou 18 jiyè 2027. Pou « En Avant pour Haïti », respè dat sa a se sèl chemen pou retabli lòd konstitisyonèl la.\n\nKowalisyon an fè yon bilan kritik sou peryòd ki kòmanse depi janvye 2020 an, kote li site prèske sèt lane tranzisyon, mank eleksyon, gouvènans pa dekrè ak feblès enstitisyon leta yo."
+    },
+    "sources": [
+      "Juno7",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (19 décembre)",
+        "url": "https://www.juno7.ht/en-avant-pour-haiti-elections-sortie-transition/"
+      },
+      {
+        "name": "Vant Bèf Info (20 décembre)",
+        "url": "https://vantbefinfo.com/haiti-en-avant-pour-haiti-rejette-toute-nouvelle-transition-et-fait-des-urnes-sa-priorite/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-fcn-eventz-guerrier-porte-parole-muscadin-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:06:00-05:00",
+    "headline": {
+      "fr": "Le FCN nomme Eventz Guerrier comme unique porte-parole de Jean Ernest Muscadin",
+      "ht": "FCN nonmen Eventz Guerrier kòm sèl pòtpawòl ofisyèl Jean Ernest Muscadin"
+    },
+    "teaser": {
+      "fr": "Le parti Fòs Chanjman Nasyonal entend encadrer la communication de son candidat à la présidence.",
+      "ht": "Pati Fòs Chanjman Nasyonal la di li vle mete plis lòd nan kominikasyon kandida prezidansyèl li a."
+    },
+    "brief": {
+      "fr": "Le parti Fòs Chanjman Nasyonal (FCN) a annoncé samedi 19 décembre 2026 la nomination d'Eventz Guerrier comme seul porte-parole habilité à s'exprimer au nom de Jean Ernest Muscadin, son candidat à la présidence, rapportent Juno7 et Gazette Haiti.",
+      "ht": "Pati Fòs Chanjman Nasyonal (FCN) anonse samdi 19 desanm 2026 li nonmen Eventz Guerrier kòm sèl pòtpawòl ki otorize pale nan non Jean Ernest Muscadin, kandida li pou prezidans lan, dapre Juno7 ak Gazette Haiti."
+    },
+    "body": {
+      "fr": "La décision figure dans une correspondance signée par Jean Junior Remy, secrétaire général et président par intérim du FCN. Le Bureau exécutif national indique vouloir mieux coordonner la communication du candidat et assurer une plus grande cohérence dans ses prises de parole publiques.\n\nLe parti met en avant la formation d'Eventz Guerrier en sciences juridiques et en sociologie, ainsi que son passage au ministère de la Justice et de la Sécurité publique, au ministère de la Défense et au Consulat général d'Haïti à Boston.",
+      "ht": "Desizyon an parèt nan yon lèt Jean Junior Remy, sekretè jeneral ak prezidan pa enterim FCN, siyen. Biwo egzekitif nasyonal la di li vle pi byen kowòdone kominikasyon kandida a pou pawòl piblik li yo gen plis koyerans.\n\nPati a mete aksan sou fòmasyon Eventz Guerrier nan syans jiridik ak sosyoloji, ansanm ak travay li te fè nan ministè Jistis, ministè Defans ak nan Konsila jeneral Ayiti nan Boston."
+    },
+    "sources": [
+      "Juno7",
+      "Gazette Haiti"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (19 décembre)",
+        "url": "https://www.juno7.ht/eventz-guerrier-porte-parole-jean-ernest-muscadin/"
+      },
+      {
+        "name": "Gazette Haiti (19 décembre)",
+        "url": "https://www.gazettehaiti.com/index.php/node/14728"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-saint-louis-du-sud-demantelement-reseau-marijuana-baie-dumesle-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:05:00-05:00",
+    "headline": {
+      "fr": "Saint-Louis-du-Sud : un réseau de trafic de marijuana démantelé à Baie Dumesle, un suspect tué et cinq arrestations",
+      "ht": "Sen Lwi di Sid : lapolis demantle yon rezo trafik mariwana nan Bè Dimèl, yon sispèk mouri ak senk arestasyon"
+    },
+    "teaser": {
+      "fr": "Le SDPJ et l'UDMO-Sud ont arrêté quatre Haïtiens et un ressortissant jamaïcain, et saisi un fusil calibre 12, deux chargeurs M4, 16 téléphones et quatre passeports.",
+      "ht": "SDPJ ak UDMO-Sid arete kat Ayisyen ak yon Jamayiken, epi yo sezi yon fizi kalib 12, de chajè M4, 16 telefòn ak kat paspò."
+    },
+    "brief": {
+      "fr": "Une opération conjointe du SDPJ et de l'UDMO-Sud à Baie Dumesle, dans la commune de Saint-Louis-du-Sud, a permis de démanteler un réseau de trafic de marijuana, faisant un mort lors d'échanges de tirs et cinq arrestations, rapporte iciHaïti.",
+      "ht": "Yon operasyon konjwen SDPJ ak UDMO-Sid nan Bè Dimèl, nan komin Sen Lwi di Sid, pèmèt lapolis demantle yon rezo trafik mariwana, kote yon moun mouri nan echanj kout zam epi senk lòt arete, dapre iciHaïti."
+    },
+    "body": {
+      "fr": "Selon iciHaïti, les cinq personnes interpellées pour possession et trafic présumés de stupéfiants sont Besner Thomas (né à Miragoâne), King-love Eveillar (Saint-Louis-du-Sud), Jordalie Bernard (Gonaïves), Stelancia Pierre (Île-à-Vache) et Erron Santineo Blake, de nationalité jamaïcaine.\n\nD'après l'inventaire dressé par le juge de paix Sylvain Pierre, les forces de l'ordre ont saisi un fusil de calibre 12, deux chargeurs M4, des munitions de divers calibres, 16 téléphones portables, quatre passeports, six pièces d'identité ainsi que des billets en dollars américains.",
+      "ht": "Dapre iciHaïti, senk moun yo arete pou posesyon ak trafik prezime dwòg yo se Besner Thomas, King-love Eveillar, Jordalie Bernard, Stelancia Pierre ak Erron Santineo Blake, yon sitwayen jamayiken.\n\nSelon envantè jij depè Sylvain Pierre te fè, fòs lòd yo sezi yon fizi kalib 12, de chajè M4, minisyon, 16 telefòn pòtab, kat paspò, sis pyès idantite ak lajan an dola ameriken."
+    },
+    "sources": [
+      "iciHaïti"
+    ],
+    "sourceLinks": [
+      {
+        "name": "iciHaïti (19 décembre)",
+        "url": "https://www.icihaiti.com/article-49148-icihaiti-saint-louis-du-sud-demantelement-dun-reseau-de-trafic-de-marijuana.html"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-brh-taux-reference-130-86-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:04:00-05:00",
+    "headline": {
+      "fr": "La BRH fixe son taux de référence à 130,86 gourdes pour un dollar",
+      "ht": "BRH fikse to referans lan a 130,86 goud pou yon dola"
+    },
+    "teaser": {
+      "fr": "Le taux officiel s'établit à 130,8622 gourdes ce week-end, en légère hausse par rapport aux 130,79 gourdes de vendredi.",
+      "ht": "To ofisyèl la monte tou piti a 130,8622 goud wikenn sa a, parapò ak 130,79 goud vandredi."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a établi son taux de référence à 130,86 gourdes pour un dollar américain (130,8622 HTG) pour le week-end des 19 et 20 décembre 2026, rapportent Juno7 et Vant Bèf Info.",
+      "ht": "Bank Repiblik Ayiti (BRH) fikse to referans li a 130,86 goud pou yon dola ameriken (130,8622 HTG) pou wikenn 19 ak 20 desanm 2026 la, dapre Juno7 ak Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Ce taux, calculé à partir des transactions et opérations d'achat de devises enregistrées la veille sur le marché des changes, marque une légère progression par rapport aux 130,79 gourdes affichées le vendredi 18 décembre. Il sert de référence officielle aux banques commerciales et aux acteurs économiques du pays.",
+      "ht": "To sa a, ki kalkile sou baz tranzaksyon achte deviz ki fèt lavèy sou mache chanj lan, montre yon ti ogmantasyon parapò ak 130,79 goud vandredi 18 desanm. Li sèvi kòm referans ofisyèl pou bank yo ak aktè ekonomik yo nan peyi a."
+    },
+    "sources": [
+      "BRH",
+      "Juno7",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (19 décembre)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-samedi-19-decembre-2026/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-foot-ol-lyonnes-corventina-but-fleury-shelton-guillaume-coupe-france-2026-12-20",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-20",
+    "publishedTime": "2026-12-20T08:03:00-05:00",
+    "headline": {
+      "fr": "Foot : Melchie Dumornay ouvre le score avec l'OL Lyonnes, Shelton Guillaume qualifie Versailles contre Nantes",
+      "ht": "Foutbòl : Melchie Dumornay ouvri skò a ak OL Lyonnes, Shelton Guillaume ede Versailles elimine Nantes"
+    },
+    "teaser": {
+      "fr": "Corventina a inscrit son 13e but de la saison lors du succès lyonnais contre Fleury (5-0). En Coupe de France, Shelton Guillaume a marqué dans la victoire surprise de Versailles face à Nantes (3-0).",
+      "ht": "Corventina make 13yèm gòl li pou sezon an nan viktwa Lyon sou Fleury (5-0). Nan Koup de Frans, Shelton Guillaume make nan viktwa Versailles sou Nantes (3-0)."
+    },
+    "brief": {
+      "fr": "Les internationaux haïtiens se sont illustrés en France ce week-end : Melchie Daëlle Dumornay a ouvert la marque lors de la victoire de l'OL Lyonnes contre Fleury (5-0), tandis que Shelton Guillaume a contribué à l'élimination du FC Nantes par le FC Versailles (3-0) en Coupe de France, rapporte Haiti-Tempo.",
+      "ht": "Jwè ayisyen yo briye an Frans wikenn sa a : Melchie Daëlle Dumornay ouvri skò a nan viktwa OL Lyonnes sou Fleury (5-0), epi Shelton Guillaume ede FC Versailles elimine FC Nantes (3-0) nan Koup de Frans, dapre Haiti-Tempo."
+    },
+    "body": {
+      "fr": "Samedi 19 décembre, lors de la 12e journée de Première Ligue féminine, Melchie Daëlle Dumornay (« Corventina ») a profité d'un rebond à la 12e minute pour lancer l'OL Lyonnes vers une 12e victoire consécutive (5-0). Il s'agit du 13e but de la saison pour l'internationale haïtienne, dont le club reste leader avec 36 points.\n\nLa veille, vendredi 18 décembre, l'attaquant haïtien Shelton Guillaume (29 ans) a marqué de la tête à la 41e minute sur un centre de Jérémi Santini, permettant au FC Versailles de faire le break et de créer la surprise face au FC Nantes (3-0) en 32es de finale de la Coupe de France.",
+      "ht": "Samdi 19 desanm, nan 12yèm jounen Premyè Lig feminin an, Melchie Daëlle Dumornay (« Corventina ») pwofite yon rebon nan 12yèm minit pou mete OL Lyonnes sou wout yon 12yèm viktwa youn apre lòt (5-0). Se 13yèm gòl entènasyonal ayisyèn nan pou sezon an, e klib li a rete premye ak 36 pwen.\n\nLavèy, vandredi 18 desanm, atakan ayisyen Shelton Guillaume (29 lane) make yon gòl ak tèt nan 41yèm minit sou yon sant Jérémi Santini, sa ki ede FC Versailles kreye sipriz kont FC Nantes (3-0) nan 32yèm de final Koup de Frans."
+    },
+    "sources": [
+      "Haiti-Tempo"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Haiti-Tempo, OL Lyonnes (19 décembre)",
+        "url": "https://haititempo.com/foot-fem-france-une-promenade-de-sante-pour-lol-lyonnes-corventina-decisive-2/"
+      },
+      {
+        "name": "Haiti-Tempo, FC Versailles (19 décembre)",
+        "url": "https://haititempo.com/foot-france-shelton-guillaume-fait-tomber-nantes-et-confirme-son-excellente-forme-avec-versailles/"
+      }
+    ]
+  },
+
+  {
     "id": "ntk-conseil-ministres-etat-urgence-trois-departements-nominations-2026-12-18",
     "tier": "need-to-know",
     "topic": "politics",
@@ -259,41 +685,48 @@ export const STORIES: Story[] = [
     "id": "ntk-cep-elyse-colagene-remplace-uder-antoine-36-millions-pnud-2026-12-18",
     "tier": "need-to-know",
     "topic": "politics",
+    "isFollowUp": true,
     "publishedAt": "2026-12-18",
-    "publishedTime": "2026-12-18T08:18:00-05:00",
+    "publishedTime": "2026-12-20T08:12:00-05:00",
     "headline": {
-      "ht": "CEP : Élysé Colagène ranplase Uder Antoine nan mitan polemik sou 36 milyon goud PNUD",
-      "fr": "CEP : Élysé Colagène remplace Uder Antoine sur fond de controverse autour de 36 millions de gourdes du PNUD"
+      "ht": "SWIVI : Élysé Colagène pran fonksyon ofisyèlman nan CEP, ANF di li kite pati a depi septanm 2025",
+      "fr": "SUIVI : Élysé Colagène installé à la direction générale du CEP, Ansanm Nou Fò assure qu'il a quitté le parti en 2025"
     },
     "teaser": {
-      "ht": "Uder Antoine te anba kritik RNDDH pou yon transfè sou kont pèsonèl li. Rezo Nòdwès raple yon demann ankèt ULCC te fèt sou jesyon Colagène nan FNE.",
-      "fr": "Uder Antoine était critiqué par le RNDDH pour un transfert sur son compte personnel. Rezo Nòdwès rappelle qu'une demande d'enquête à l'ULCC vise la gestion de son successeur au FNE."
+      "ht": "Nouvo direktè jeneral CEP la enstale vandredi 18 desanm, pandan enstitisyon an nan retrèt nan Petyonvil. Pati Ansanm Nou Fò presize li pa manm li ankò.",
+      "fr": "Le nouveau directeur général du CEP a pris ses fonctions vendredi 18 décembre alors que l'institution tient sa retraite à Pétion-Ville. Ansanm Nou Fò précise qu'il a démissionné du parti en septembre 2025."
     },
     "brief": {
-      "ht": "Gouvènman an nonmen Élysé Colagène kòm nouvo direktè jeneral Konsèy elektoral pwovizwa (CEP) jedi 17 desanm 2026, nan plas Uder Antoine, dapre Juno7 ak Vant Bèf Info. Ranplasman sa a fèt kèk jou apre polemik sou transfè plis pase 36 milyon goud PNUD sou kont bankè pèsonèl Uder Antoine, Rezo Nòdwès rapòte.",
-      "fr": "Le gouvernement a nommé Élysé Colagène directeur général du Conseil électoral provisoire (CEP) le jeudi 17 décembre 2026, en remplacement d'Uder Antoine, rapportent Juno7 et Vant Bèf Info. Ce changement intervient quelques jours après la controverse autour du transfert de plus de 36 millions de gourdes du PNUD sur le compte bancaire personnel d'Uder Antoine, rappelle Rezo Nòdwès."
+      "ht": "Konsèy elektoral pwovizwa (CEP) enstale ofisyèlman Élysé Colagène kòm nouvo direktè jeneral li vandredi 18 desanm 2026 nan plas Uder Antoine, dapre Le Nouvelliste. Menm jou a, pati Ansanm Nou Fò pibliye yon kominike pou di Colagène te demisyone nan pati a an septanm 2025, Vant Bèf Info rapòte.",
+      "fr": "Le Conseil électoral provisoire (CEP) a installé officiellement Élysé Colagène à sa direction générale le vendredi 18 décembre 2026 en remplacement d'Uder Antoine, rapporte Le Nouvelliste. Le même jour, le parti Ansanm Nou Fò a affirmé qu'il avait quitté ses rangs en septembre 2025, selon Vant Bèf Info."
     },
     "body": {
-      "ht": "Primati a pa presize rezon revokasyon Uder Antoine, men direktè egzekitif RNDDH la, Pierre Espérance, te konteste regilarite transfè lajan sansibilizasyon elektoral sa a sou yon kont pèsonèl. Lendi, Uder Antoine te defann tèt li, li di se yon pwopozisyon PNUD Konsèy elektoral la te apwouve, e li te remèt tout lajan an 16 novanm 2026 apre pwotokòl la te fin kraze.\n\nEnjenyè sivil ak espesyalis nan jeni lojisyèl, Élysé Colagène te dirije Fon nasyonal edikasyon (FNE) soti septanm 2025 rive out 2026, dapre biyografi li. Primati a prezante l kòm yon jesyonè ki gen eksperyans pou ranfòse administrasyon CEP la nan preparasyon eleksyon 2027 yo.\n\nMen, dapre Rezo Nòdwès ki site Alternance Média, Kolektif nasyonal pwofesè ayisyen yo (CONEHQ) ak òganizasyon Nou Konsyan te voye yon demann ankèt bay ULCC 28 septanm 2026 sou jesyon Sterline Civil ak Élysé Colagène nan FNE. Jiska prezan, ULCC pa pibliye okenn rezilta sou dosye sa a.",
-      "fr": "La Primature n'a pas précisé les motifs du départ d'Uder Antoine. Le directeur exécutif du RNDDH, Pierre Espérance, avait dénoncé le transfert sur un compte personnel de fonds destinés à la sensibilisation électorale. Lundi, Uder Antoine s'était défendu en affirmant qu'il s'agissait d'une formule proposée par le PNUD et validée par les conseillers électoraux, et qu'il avait restitué l'intégralité de la somme le 16 novembre 2026 après la résiliation du protocole d'accord.\n\nIngénieur civil et spécialiste en génie logiciel, Élysé Colagène a dirigé le Fonds national de l'éducation (FNE) de septembre 2025 à août 2026. La Primature indique qu'il aura pour mission de renforcer la gestion administrative du CEP en vue des élections prévues en 2027.\n\nRezo Nòdwès, citant Alternance Média, souligne toutefois que le Collectif national des enseignants haïtiens pour une éducation de qualité (CONEHQ) et l'organisation Nou Konsyan ont adressé le 28 septembre 2026 une demande d'enquête à l'ULCC sur les gestions successives de Sterline Civil et d'Élysé Colagène au FNE. Aucune suite publique n'a été annoncée depuis."
+      "ht": "Seremoni enstalasyon an fèt devan minis Jistis ak Sekirite piblik la, Mèt Patrick Pélissier, konseye elektoral yo ak patnè nasyonal ak entènasyonal. Patrick Pélissier ensiste sou sekirite kòm kondisyon esansyèl pou eleksyon kredib ak transparan. Chanjman sa a vini pandan CEP la ap mennen yon retrèt enstitisyonèl nan otèl Palm Résidence, nan Petyonvil, pou prepare eleksyon jeneral ki fikse pou 18 jiyè 2027, dapre HaitiLibre.\n\nNan yon kominike vandredi 18 desanm, pati Ansanm Nou Fò (ANF) fè konnen Élysé Colagène te voye lèt demisyon li an septanm 2025, touswit apre nominasyon li nan tèt Fon nasyonal edikasyon (FNE), pou reponn ak kesyon sou endepandans li.\n\nRanplasman Uder Antoine te fèt 17 desanm apre polemik sou transfè plis pase 36 milyon goud PNUD sou kont bankè pèsonèl ansyen direktè jeneral la, ki te di li remèt tout lajan an 16 novanm 2026. Rezo Nòdwès, ki site Alternance Média, raple tou CONEHQ ak Nou Konsyan te voye yon demann ankèt bay ULCC 28 septanm 2026 sou jesyon Sterline Civil ak Élysé Colagène nan FNE.",
+      "fr": "La cérémonie d'installation s'est tenue en présence du ministre de la Justice et de la Sécurité publique, Me Patrick Pélissier, des conseillers électoraux et de partenaires nationaux et internationaux. Patrick Pélissier a rappelé que la sécurité reste une condition indispensable à des élections crédibles et transparentes. Cette prise de fonction intervient alors que le CEP tient une retraite institutionnelle à l'hôtel Palm Résidence, à Pétion-Ville, pour préparer les élections générales prévues le 18 juillet 2027, rapporte HaitiLibre.\n\nDans un communiqué publié le même jour et relayé par Vant Bèf Info, le parti politique Ansanm Nou Fò (ANF) a affirmé qu'Élysé Colagène avait remis sa démission en septembre 2025, peu après sa nomination à la direction du Fonds national de l'éducation (FNE), et qu'il n'est plus membre de la formation.\n\nNommé le 17 décembre pour remplacer Uder Antoine, mis en cause par le RNDDH après le transfert de plus de 36 millions de gourdes du PNUD sur son compte personnel (somme qu'il dit avoir restituée le 16 novembre 2026), Élysé Colagène a dirigé le FNE de septembre 2025 à août 2026. Rezo Nòdwès, citant Alternance Média, rappelle que le CONEHQ et l'organisation Nou Konsyan ont adressé le 28 septembre 2026 une demande d'enquête à l'ULCC sur les gestions successives de Sterline Civil et d'Élysé Colagène au FNE."
     },
     "sources": [
-      "Juno7",
+      "Le Nouvelliste",
       "Vant Bèf Info",
+      "HaitiLibre",
+      "Juno7",
       "Rezo Nòdwès"
     ],
     "sourceLinks": [
       {
+        "name": "Le Nouvelliste (18 décembre)",
+        "url": "https://lenouvelliste.com/article/275100/elyse-colagene-prend-officiellement-ses-fonctions-de-directeur-general-du-cep"
+      },
+      {
+        "name": "Vant Bèf Info, ANF (18 décembre)",
+        "url": "https://vantbefinfo.com/ansanm-nou-fo-affirme-quelyse-colagene-a-quitte-le-parti-en-septembre-2025/"
+      },
+      {
+        "name": "HaitiLibre, retraite CEP (19 décembre)",
+        "url": "https://www.haitilibre.com/article-49151-haiti-elections-le-cep-en-retraite.html"
+      },
+      {
         "name": "Juno7 (17 décembre)",
         "url": "https://www.juno7.ht/elyse-colagene-directeur-general-cep/"
-      },
-      {
-        "name": "Rezo Nòdwès, affaire PNUD (17 décembre)",
-        "url": "https://rezonodwes.com/2026/12/cep-laffaire-des-36-millions-de-gourdes-du-pnud-eclabousse-linstitution-electorale-uder-antoine-revoque/"
-      },
-      {
-        "name": "Rezo Nòdwès, demande d'enquête ULCC (17 décembre)",
-        "url": "https://rezonodwes.com/2026/12/haiti-nomme-a-la-direction-generale-du-cep-elyse-colagene-fait-deja-lobjet-dune-demande-denquete-adressee-le-28-septembre-2026-a-lulcc-concernant-sa-gest/"
       }
     ]
   },
