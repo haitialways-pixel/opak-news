@@ -7,7 +7,7 @@ import { Masthead } from "../components/Masthead";
 import { useLanguage } from "../context/LanguageContext";
 import { homePath } from "../data/topics";
 import { STORIES } from "../data/stories";
-import type { Lang, Story } from "../types";
+import { localized, type Lang, type Story } from "../types";
 
 const HT_DAYS = ["dimanch", "lendi", "madi", "mèkredi", "jedi", "vandredi", "samdi"];
 const HT_MONTHS = ["janvye", "fevriye", "mas", "avril", "me", "jen", "jiyè", "out", "septanm", "oktob", "novanm", "desanm"];
@@ -64,7 +64,7 @@ export function ArchivesPage({ pageLang }: { pageLang: Lang }) {
                   <Link to={storyPath(s.id, lang)} className="archive-item">
                     <strong>
                       {s.isOpinion && <span className="badge badge-opinion">{ui.opinionBadge}</span>}
-                      {s.headline[lang]}
+                      {localized(s.headline, lang)}
                     </strong>
                     <span>{cardTeaser(s, lang)}</span>
                   </Link>

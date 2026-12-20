@@ -41,7 +41,7 @@ export function ShareBar({ storyId, headline, variant = "detail" }: Props) {
   const { lang, ui, t } = useLanguage();
 
   const url = storyAbsoluteUrl(storyId, lang);
-  const shareText = headline.fr || headline.ht;
+  const shareText = headline.fr || headline.ht || "";
 
   const xHref = `https://twitter.com/intent/tweet?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(url)}`;
   const facebookHref = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(url)}`;

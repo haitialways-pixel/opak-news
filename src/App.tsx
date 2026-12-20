@@ -1,15 +1,25 @@
-import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from "react-router-dom";
+import { CREOLE_HIDDEN } from "./config";
+import { frenchPathForCreole } from "./data/topics";
 import { LanguageProvider } from "./context/LanguageContext";
 import { ArchivesPage } from "./pages/ArchivesPage";
 import { HomePage } from "./pages/HomePage";
 import { SectionPage } from "./pages/SectionPage";
 import { StoryPage } from "./pages/StoryPage";
 
+/** While Creole is hidden, send any /ht/... URL to the same page in French. */
+function CreoleToFrench() {
+  const location = useLocation();
+  return <Navigate to={frenchPathForCreole(location.pathname) + location.search + location.hash} replace />;
+}
+
 export default function App() {
   return (
     <LanguageProvider>
       <BrowserRouter>
         <Routes>
+          {CREOLE_HIDDEN && <Route path="/ht" element={<CreoleToFrench />} />}
+          {CREOLE_HIDDEN && <Route path="/ht/*" element={<CreoleToFrench />} />}
           <Route path="/" element={<HomePage pageLang="fr" />} />
           <Route path="/ht" element={<HomePage pageLang="ht" />} />
           <Route path="/archives" element={<ArchivesPage pageLang="fr" />} />

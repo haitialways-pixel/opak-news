@@ -9,6 +9,9 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://opaknews.com";
 const load = async (f, n) => { const o = await build({ entryPoints: [path.join(root, f)], bundle: true, write: false, format: "esm", platform: "node" });
   return (await import("data:text/javascript;base64," + Buffer.from(o.outputFiles[0].text).toString("base64")))[n]; };
+// Mirrors CREOLE_HIDDEN in src/config.ts: while true, no Creole pages are generated and
+// every /ht/... path gets a static page that redirects to its French equivalent.
+const CREOLE_HIDDEN = /export const CREOLE_HIDDEN\s*=\s*true/.test(fs.readFileSync(path.join(root, "src/config.ts"), "utf8"));
 const stories = (await load("src/data/stories.ts", "STORIES")).filter((s) => !s.isSample);
 const topics = await load("src/data/topics.ts", "TOPICS");
 const dist = path.join(root, "dist");
@@ -113,8 +116,8 @@ for (const s of stories) {
     png]);
   portrait(P, sec, h, b, path.join(dist, "og", `${s.id}-portrait.png`));
   if (s.quote) console.log("quote cards:", quoteCards(P, sec, h, s.quote, s.id).join(" "));
-  for (const L of ["fr", "ht"]) {
-    const hL = s.headline[L], bL = s.brief[L];
+  for (const L of CREOLE_HIDDEN ? ["fr"] : ["fr", "ht"]) {
+    const hL = s.headline[L] || s.headline.fr, bL = s.brief[L] || s.brief.fr;
     const rel = L === "ht" ? `/ht/story/${s.id}` : `/story/${s.id}`;
     const url = `${SITE}${rel}`, img = `${SITE}/og/${s.id}.png`;
     const alt = `${SITE}${L === "ht" ? `/story/${s.id}` : `/ht/story/${s.id}`}`;
@@ -122,7 +125,7 @@ for (const s of stories) {
     <meta property="og:url" content="${url}" /><meta property="og:title" content="${escH(hL)}" /><meta property="og:description" content="${escH(bL)}" />
     <meta property="og:image" content="${img}" /><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" /><meta name="twitter:title" content="${escH(hL)}" /><meta name="twitter:description" content="${escH(bL)}" /><meta name="twitter:image" content="${img}" />
-    <link rel="canonical" href="${url}" /><link rel="alternate" hreflang="${L === "ht" ? "fr" : "ht"}" href="${alt}" />
+    <link rel="canonical" href="${url}" />${CREOLE_HIDDEN ? "" : `<link rel="alternate" hreflang="${L === "ht" ? "fr" : "ht"}" href="${alt}" />`}
     <meta name="description" content="${escH(bL)}" /><title>${escH(hL)} | Opak News</title>`;
     const html = tpl.replace(/<html lang="[^"]*">/, `<html lang="${L}">`).replace(/<meta property="og:[^>]*>\s*/g, "").replace(/<meta name="twitter:[^>]*>\s*/g, "")
       .replace(/<meta\s+name="description"[\s\S]*?\/>\s*/, "").replace(/<title>.*?<\/title>/, meta);
@@ -149,7 +152,7 @@ function writeShell(rel, lang, title, description, altRel) {
     <meta property="og:url" content="${url}" /><meta property="og:title" content="${escH(title)}" /><meta property="og:description" content="${escH(description)}" />
     <meta property="og:image" content="${SITE}/opak-logo-1024.png" /><meta property="og:image:width" content="1024" /><meta property="og:image:height" content="1024" />
     <meta name="twitter:card" content="summary" /><meta name="twitter:title" content="${escH(title)}" /><meta name="twitter:description" content="${escH(description)}" /><meta name="twitter:image" content="${SITE}/opak-logo-1024.png" />
-    <link rel="canonical" href="${url}" /><link rel="alternate" hreflang="${lang === "ht" ? "fr" : "ht"}" href="${alt}" />
+    <link rel="canonical" href="${url}" />${CREOLE_HIDDEN ? "" : `<link rel="alternate" hreflang="${lang === "ht" ? "fr" : "ht"}" href="${alt}" />`}
     <meta name="description" content="${escH(description)}" /><title>${escH(title)}</title>`;
   const html = tpl.replace(/<html lang="[^"]*">/, `<html lang="${lang}">`).replace(/<meta property="og:[^>]*>\s*/g, "").replace(/<meta name="twitter:[^>]*>\s*/g, "")
     .replace(/<meta\s+name="description"[\s\S]*?\/>\s*/, "").replace(/<title>.*?<\/title>/, meta);
@@ -162,12 +165,12 @@ const desc = {
   ht: "Nouvel Ayiti Kout e klè.",
 };
 writeShell("/", "fr", "Opak News", desc.fr, "/ht");
-writeShell("/ht", "ht", "Opak News", desc.ht, "/");
+if (!CREOLE_HIDDEN) writeShell("/ht", "ht", "Opak News", desc.ht, "/");
 writeShell("/archives", "fr", "Archives | Opak News", desc.fr, "/ht/archives");
-writeShell("/ht/archives", "ht", "Achiv | Opak News", desc.ht, "/archives");
+if (!CREOLE_HIDDEN) writeShell("/ht/archives", "ht", "Achiv | Opak News", desc.ht, "/archives");
 for (const topic of topics) {
   writeShell(`/${topic.slug.fr}`, "fr", `${topic.label.fr} | Opak News`, desc.fr, `/ht/${topic.slug.ht}`);
-  writeShell(`/ht/${topic.slug.ht}`, "ht", `${topic.label.ht} | Opak News`, desc.ht, `/${topic.slug.fr}`);
+  if (!CREOLE_HIDDEN) writeShell(`/ht/${topic.slug.ht}`, "ht", `${topic.label.ht} | Opak News`, desc.ht, `/${topic.slug.fr}`);
 }
 function patchRedirectShell(rel, destUrl) {
   const f = path.join(dist, rel.replace(/^\//, ""), "index.html");
@@ -185,13 +188,38 @@ function writeRedirect(rel, lang, destRel, title, altRel) {
 const justice = topics.find((t) => t.id === "justice");
 if (justice) {
   writeRedirect("/opinion", "fr", `/${justice.slug.fr}`, `${justice.label.fr} | Opak News`, `/ht/${justice.slug.ht}`);
-  writeRedirect("/ht/opinyon", "ht", `/ht/${justice.slug.ht}`, `${justice.label.ht} | Opak News`, `/${justice.slug.fr}`);
+  if (!CREOLE_HIDDEN) writeRedirect("/ht/opinyon", "ht", `/ht/${justice.slug.ht}`, `${justice.label.ht} | Opak News`, `/${justice.slug.fr}`);
 }
 const economy = topics.find((t) => t.id === "economy");
 if (economy) {
   writeRedirect("/commerce", "fr", `/${economy.slug.fr}`, `${economy.label.fr} | Opak News`, `/ht/${economy.slug.ht}`);
-  writeRedirect("/ht/komes", "ht", `/ht/${economy.slug.ht}`, `${economy.label.ht} | Opak News`, `/${economy.slug.fr}`);
+  if (!CREOLE_HIDDEN) writeRedirect("/ht/komes", "ht", `/ht/${economy.slug.ht}`, `${economy.label.ht} | Opak News`, `/${economy.slug.fr}`);
   writeRedirect("/developpement", "fr", `/${economy.slug.fr}`, `${economy.label.fr} | Opak News`, `/ht/${economy.slug.ht}`);
-  writeRedirect("/ht/devlopman", "ht", `/ht/${economy.slug.ht}`, `${economy.label.ht} | Opak News`, `/${economy.slug.fr}`);
+  if (!CREOLE_HIDDEN) writeRedirect("/ht/devlopman", "ht", `/ht/${economy.slug.ht}`, `${economy.label.ht} | Opak News`, `/${economy.slug.fr}`);
 }
 console.log(`OG: ${stories.length} cards + pages; section shells written`);
+
+// Creole hidden: static redirect pages for every old Creole URL, pointing at the French equivalent.
+if (CREOLE_HIDDEN) {
+  const redirectPage = (file, destRel) => {
+    const dest = `${SITE}${destRel === "/" ? "/" : destRel}`;
+    const html = `<!doctype html>\n<html lang="fr">\n  <head>\n    <meta charset="UTF-8" />\n    <meta http-equiv="refresh" content="0;url=${dest}" />\n    <link rel="canonical" href="${dest}" />\n    <meta name="robots" content="noindex" />\n    <title>Opak News</title>\n    <script>location.replace(${JSON.stringify(destRel)} + location.search + location.hash);</script>\n  </head>\n  <body>\n    <p><a href="${dest}">Opak News</a></p>\n  </body>\n</html>\n`;
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, html);
+  };
+  const ht = path.join(dist, "ht");
+  fs.rmSync(ht, { recursive: true, force: true });
+  redirectPage(path.join(ht, "index.html"), "/");
+  redirectPage(path.join(ht, "archives", "index.html"), "/archives");
+  const alias = { opinyon: "justice", komes: "economy", devlopman: "economy" };
+  for (const t of topics) redirectPage(path.join(ht, t.slug.ht, "index.html"), `/${t.slug.fr}`);
+  for (const [slug, id] of Object.entries(alias)) {
+    const t = topics.find((x) => x.id === id);
+    if (t) redirectPage(path.join(ht, slug, "index.html"), `/${t.slug.fr}`);
+  }
+  for (const s of stories) {
+    redirectPage(path.join(ht, "story", `${s.id}.html`), `/story/${s.id}`);
+    redirectPage(path.join(ht, "story", s.id, "index.html"), `/story/${s.id}`);
+  }
+  console.log(`OG: Creole hidden, ${stories.length} /ht/story redirects + section redirects written`);
+}

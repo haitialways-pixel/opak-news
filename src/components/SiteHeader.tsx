@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { SITE } from "../config";
+import { CREOLE_HIDDEN, SITE } from "../config";
 import { useLanguage } from "../context/LanguageContext";
 import { homePath } from "../data/topics";
 import { LanguageToggle } from "./LanguageToggle";
@@ -13,7 +13,7 @@ export function SiteHeader() {
         <img className="brand-logo" src="/opak-logo-512.png" alt={SITE.name} width="44" height="44" />
         <span className="brand-name">{SITE.name}</span>
       </Link>
-      <LanguageToggle />
+      {!CREOLE_HIDDEN && <LanguageToggle />}
     </div>
   );
 }

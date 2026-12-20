@@ -6,8 +6,8 @@ import {
   useState,
   type ReactNode,
 } from "react";
-import { SITE } from "../config";
-import type { Lang, LocalizedText } from "../types";
+import { CREOLE_HIDDEN } from "../config";
+import { localized, type Lang, type LocalizedText } from "../types";
 
 interface LanguageContextValue {
   lang: Lang;
@@ -97,13 +97,20 @@ const UI = {
 } as const;
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
-  const [lang, setLang] = useState<Lang>(SITE.defaultLang);
+  // Creole hidden: always start in French and ignore any request to switch to Creole.
+  const [langState, setLangState] = useState<Lang>("fr");
+  const lang: Lang = CREOLE_HIDDEN ? "fr" : langState;
 
-  const toggle = useCallback(() => {
-    setLang((prev) => (prev === "ht" ? "fr" : "ht"));
+  const setLang = useCallback((next: Lang) => {
+    setLangState(CREOLE_HIDDEN ? "fr" : next);
   }, []);
 
-  const t = useCallback((text: LocalizedText) => text[lang], [lang]);
+  const toggle = useCallback(() => {
+    if (CREOLE_HIDDEN) return;
+    setLangState((prev) => (prev === "ht" ? "fr" : "ht"));
+  }, []);
+
+  const t = useCallback((text: LocalizedText) => localized(text, lang), [lang]);
 
   const value = useMemo(
     () => ({

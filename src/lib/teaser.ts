@@ -1,4 +1,4 @@
-import type { Lang, Story } from "../types";
+import { localized, type Lang, type Story } from "../types";
 
 /** Max characters for a feed/card teaser. Full text lives on the story page only. */
 export const TEASER_MAX = 220;
@@ -9,9 +9,9 @@ export const TEASER_MAX = 220;
  * "Mise à jour … :" / "Mizajou … :" label removed, clamped to TEASER_MAX.
  */
 export function cardTeaser(story: Story, lang: Lang): string {
-  const explicit = story.teaser?.[lang];
+  const explicit = localized(story.teaser, lang);
   if (explicit) return clamp(explicit);
-  let text = (story.brief[lang] || "").split(/\n\s*\n/)[0].replace(/\s+/g, " ").trim();
+  let text = (localized(story.brief, lang) || "").split(/\n\s*\n/)[0].replace(/\s+/g, " ").trim();
   text = text.replace(/^(Mise à jour|Mizajou)[\s\S]{0,60}?:\s+/i, "");
   const sentences = text.split(/(?<=(?<!\.)[.!?](?!\.)["»”’)]*)\s+(?=[A-ZÀ-Ý«“"])/).map((x) => x + " ");
   let out = "";

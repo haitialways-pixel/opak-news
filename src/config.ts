@@ -43,6 +43,14 @@ export function obelikaFeaturedEmbedUrl(): string {
   return `https://www.youtube.com/embed/videoseries?list=${encodeURIComponent(list)}`;
 }
 
+/**
+ * Haitian Creole side hidden until further notice (Steeve, Dec 20, 2026).
+ * While true: only French is shown, the language switchers are hidden, and every
+ * /ht/... URL redirects to its French equivalent. Set back to false to restore
+ * the bilingual site (Creole texts are kept in src/data/stories.ts).
+ */
+export const CREOLE_HIDDEN = true;
+
 export const SITE = {
   name: "Opak News",
   taglineHt: "Nouvel Ayiti Kout e klè",

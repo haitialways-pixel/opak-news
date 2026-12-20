@@ -13,8 +13,15 @@ export type TopicId =
   | "gossip";
 
 export interface LocalizedText {
-  ht: string;
+  /** Haitian Creole text. Optional since Dec 20, 2026 (Creole side hidden); falls back to French when missing. */
+  ht?: string;
   fr: string;
+}
+
+/** Text in the requested language, falling back to French (then Creole) when that language is missing. */
+export function localized(text: LocalizedText | undefined, lang: Lang): string {
+  if (!text) return "";
+  return (lang === "ht" ? text.ht : text.fr) || text.fr || text.ht || "";
 }
 
 export interface Story {
@@ -52,7 +59,7 @@ export interface Story {
   /** URGENT / IJAN badge; no expiry unless urgentHours is set (counted from publishedTime). */
   isUrgent?: boolean;
   /** Internal "read more" line shown after the body, per language. */
-  readMoreLink?: { fr: { before: string; link: string; after: string; href: string }; ht: { before: string; link: string; after: string; href: string } };
+  readMoreLink?: { fr: { before: string; link: string; after: string; href: string }; ht?: { before: string; link: string; after: string; href: string } };
   /** Follow-up piece: shows the SUIVI / SWIVI badge (no expiry, not BREAKING). */
   isFollowUp?: boolean;
   /** Manual early archive. Stories also leave the front and section lists automatically 7 days after publishedTime (opinions and pins included). Still listed on /archives and reachable at the story URL. */

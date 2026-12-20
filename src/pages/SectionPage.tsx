@@ -7,6 +7,7 @@ import { useLanguage } from "../context/LanguageContext";
 import { sectionPageStories, nextArchiveMs } from "../data/stories";
 import { useLiveNow } from "../hooks/useLiveNow";
 import { homePath, sectionPath, topicBySlug } from "../data/topics";
+import { CREOLE_HIDDEN } from "../config";
 import type { Lang } from "../types";
 
 export function SectionPage({ pageLang }: { pageLang: Lang }) {
@@ -31,7 +32,7 @@ export function SectionPage({ pageLang }: { pageLang: Lang }) {
           </Link>
         </p>
         <main>
-          <p>Seksyon an pa jwenn / Rubrique introuvable.</p>
+          <p>{CREOLE_HIDDEN ? "Rubrique introuvable." : "Seksyon an pa jwenn / Rubrique introuvable."}</p>
         </main>
         <SiteFooter />
       </div>
@@ -48,9 +49,11 @@ export function SectionPage({ pageLang }: { pageLang: Lang }) {
         <Link to={homePath(lang)} className="back-link">
           ← {ui.backToFeed}
         </Link>
-        <Link to={sectionPath(topic.id, otherLang)} className="lang-switch" lang={otherLang}>
-          {lang === "ht" ? "Lire en français" : "Li an Kreyòl"}
-        </Link>
+        {!CREOLE_HIDDEN && (
+          <Link to={sectionPath(topic.id, otherLang)} className="lang-switch" lang={otherLang}>
+            {lang === "ht" ? "Lire en français" : "Li an Kreyòl"}
+          </Link>
+        )}
       </p>
       <main className="section-page">
         <h1 className="section-page-title">{topic.label[lang]}</h1>

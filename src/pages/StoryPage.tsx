@@ -10,7 +10,8 @@ import { useLanguage } from "../context/LanguageContext";
 import { KeepNumbers } from "../lib/keepNumbers";
 import { storyPath } from "../lib/storyPath";
 import { useEffect } from "react";
-import type { Lang } from "../types";
+import { CREOLE_HIDDEN } from "../config";
+import { localized, type Lang, type LocalizedText } from "../types";
 
 export function StoryPage({ pageLang }: { pageLang: Lang }) {
   const { id } = useParams<{ id: string }>();
@@ -21,7 +22,7 @@ export function StoryPage({ pageLang }: { pageLang: Lang }) {
   }, [pageLang, ctxLang, setLang]);
   const lang = pageLang;
   const ui = ctxUi;
-  const t = (x: { fr: string; ht: string }) => x[pageLang];
+  const t = (x: LocalizedText) => localized(x, pageLang);
   const story = id ? getStoryById(id) : undefined;
   const now = useLiveNow(story ? [newStoryExpiresMs(story), breakingExpiresMs(story)] : []);
 
@@ -35,7 +36,7 @@ export function StoryPage({ pageLang }: { pageLang: Lang }) {
           </Link>
         </p>
         <main>
-          <p>Atik la pa jwenn / Article introuvable.</p>
+          <p>{CREOLE_HIDDEN ? "Article introuvable." : "Atik la pa jwenn / Article introuvable."}</p>
         </main>
       </div>
     );
@@ -50,9 +51,11 @@ export function StoryPage({ pageLang }: { pageLang: Lang }) {
         <Link to={homePath(lang)} className="back-link">
           ← {ui.backToFeed}
         </Link>
-        <Link to={storyPath(story.id, lang === "ht" ? "fr" : "ht")} className="lang-switch" lang={lang === "ht" ? "fr" : "ht"}>
-          {lang === "ht" ? "Lire en français" : "Li an Kreyòl"}
-        </Link>
+        {!CREOLE_HIDDEN && (
+          <Link to={storyPath(story.id, lang === "ht" ? "fr" : "ht")} className="lang-switch" lang={lang === "ht" ? "fr" : "ht"}>
+            {lang === "ht" ? "Lire en français" : "Li an Kreyòl"}
+          </Link>
+        )}
       </p>
 
       <main className="story-detail">
@@ -121,13 +124,16 @@ export function StoryPage({ pageLang }: { pageLang: Lang }) {
                   <KeepNumbers text={para} />
                 </p>
               ))}
-            {story.readMoreLink && (
-              <p className="read-more-link">
-                {story.readMoreLink[pageLang].before}
-                <Link to={story.readMoreLink[pageLang].href}>{story.readMoreLink[pageLang].link}</Link>
-                {story.readMoreLink[pageLang].after}
-              </p>
-            )}
+            {(() => {
+              const rm = story.readMoreLink && (story.readMoreLink[pageLang] ?? story.readMoreLink.fr);
+              return rm ? (
+                <p className="read-more-link">
+                  {rm.before}
+                  <Link to={rm.href}>{rm.link}</Link>
+                  {rm.after}
+                </p>
+              ) : null;
+            })()}
           </div>
         )}
 

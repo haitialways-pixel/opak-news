@@ -78,6 +78,25 @@ export function sectionPath(id: TopicId, lang: Lang): string {
   return lang === "ht" ? `/ht/${slug}` : `/${slug}`;
 }
 
+/**
+ * French equivalent of a Creole (/ht/...) pathname, used while the Creole side is hidden.
+ * /ht -> /, /ht/archives -> /archives, /ht/story/<id> -> /story/<id>,
+ * /ht/<creole section slug> -> /<french section slug>; anything unknown under /ht -> /.
+ */
+export function frenchPathForCreole(pathname: string): string {
+  const parts = pathname.replace(/\/+$/, "") || "/";
+  if (parts === "/ht") return "/";
+  if (!parts.startsWith("/ht/")) return parts;
+  const rest = parts.slice("/ht".length); // e.g. "/story/x", "/politik"
+  if (rest === "/archives") return "/archives";
+  const story = rest.match(/^\/story\/([^/]+)$/);
+  if (story) return `/story/${story[1]}`;
+  const aliases: Record<string, TopicId> = { opinyon: "justice", komes: "economy", devlopman: "economy" };
+  const slug = rest.slice(1);
+  const topic = topicBySlug(slug, "ht") ?? TOPICS.find((t) => t.id === aliases[slug]);
+  return topic ? `/${topic.slug.fr}` : "/";
+}
+
 /** Map a site pathname to the same page in another language. */
 export function pathForLang(pathname: string, lang: Lang): string {
   const parts = pathname.replace(/\/+$/, "") || "/";
