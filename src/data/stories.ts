@@ -16,6 +16,61 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "opinion-carrefour-297-morts-enquete-bilan-officiel-2026-12-21",
+    "tier": "need-to-know",
+    "topic": "security",
+    "isOpinion": true,
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:05:00-05:00",
+    "headline": {
+      "fr": "297 morts à Carrefour : qui va compter les victimes et qui va enquêter ?"
+    },
+    "author": {
+      "fr": "Par Blaise Antoine Joseph (BAJ)"
+    },
+    "teaser": {
+      "fr": "L'ONU recense 297 morts en neuf jours à Carrefour et réclame une enquête indépendante. Six jours plus tard, les autorités haïtiennes n'ont toujours publié ni bilan détaillé ni mandat d'enquête."
+    },
+    "brief": {
+      "fr": "Opinion. Le 15 décembre, le Haut-Commissariat de l'ONU aux droits de l'homme a recensé 297 morts et 150 blessés en neuf jours lors des opérations antigangs à Carrefour, et a réclamé une enquête indépendante. Ce texte demande aux autorités haïtiennes de publier un bilan vérifiable et de dire qui répond des frappes menées au nom de l'État."
+    },
+    "body": {
+      "fr": "Le 15 décembre, le Haut-Commissariat des Nations unies aux droits de l'homme a posé un chiffre que personne à Port-au-Prince n'avait encore prononcé à voix haute : 297 personnes tuées et 150 blessées à Carrefour entre le 2 et le 10 décembre, selon le décompte du BINUH. Le communiqué précise même que le bilan réel est probablement plus élevé, parce que l'accès au terrain reste difficile.\n\nJe ne nie pas la réalité de ce que subissent les habitants de Carrefour. Depuis 2024, les gangs y ont imposé ce que l'ONU appelle un système de gouvernance criminelle, fait de meurtres, de violences sexuelles et d'extorsion. D'après le même communiqué, relayé par RFI et la BBC, des groupes armés ont forcé des résidents, dont des enfants, à dresser des barricades contre les forces de sécurité, et certains habitants ont été abattus alors qu'ils cherchaient de la nourriture ou de l'eau. Personne ne demande à l'État de laisser un demi-million de personnes aux mains de bandes armées.\n\nMais combattre des gangs ne dispense pas un État de dire qui il tue, et comment. Les opérations menées début décembre ont mêlé la Police nationale d'Haïti, des soldats salvadoriens et des contractuels privés de Vectus Global, avec des tirs d'hélicoptères et des drones armés, rapportent l'AP et Al Jazeera. Devant un bilan proche de trois cents morts en neuf jours, le Haut-Commissaire Volker Türk a demandé une enquête rapide, indépendante et transparente sur les violations présumées des droits humains, quelle que soit l'identité de la victime ou de l'auteur présumé.\n\nSix jours plus tard, qu'ont répondu les autorités haïtiennes ? À ma connaissance, aucun bilan officiel détaillé n'a été publié. On ne sait toujours pas, du côté du gouvernement, combien de personnes tuées étaient des hommes armés présumés et combien étaient des civils pris entre deux feux. Aucune commission d'enquête indépendante n'a été annoncée non plus. Pendant ce temps, les frappes continuent : entre le 18 et le 19 décembre, la PNH et la Task Force ont lancé onze nouveaux drones explosifs sur des positions présumées de gangs à Martissant et à Carrefour, sans communiquer de bilan officiel, selon Vant Bèf Info et HaitiLibre.\n\nAutour des combats, la commune se vide et s'effondre. Le 16 décembre, ONU Info et OCHA comptaient déjà plus de 30 000 personnes déplacées depuis le 30 novembre dans la région de Port-au-Prince, contre près de 17 000 trois jours plus tôt. Au 14 décembre, environ 90 % des écoles de Carrefour étaient fermées, privant de cours plus de 127 000 enfants, d'après le Cluster Éducation. L'Hôpital adventiste de Diquini a suspendu ses activités le 11 décembre faute de carburant et d'oxygène, et l'Hôpital Raoul Pierre-Louis ne fait plus tourner que les urgences et la maternité.\n\nLe 14 décembre, j'ai demandé ici un registre officiel des familles évacuées par bateau. Aujourd'hui, le silence est encore plus lourd : il porte sur les morts. Quand une opération associe une police nationale, une armée étrangère et une société privée, le flou sur la chaîne de commandement arrange tout le monde, sauf les familles qui cherchent un proche. Si l'État ne publie pas ses propres chiffres et n'ouvre aucune enquête crédible, il laisse le terrain au doute et à la rumeur, et il enlève toute légitimité à sa propre riposte.\n\nJe vous laisse avec quatre questions :\n• Sur les 297 morts recensés par le BINUH entre le 2 et le 10 décembre à Carrefour, quel est le bilan officiel du gouvernement, et combien de civils y figurent ?\n• Qui a validé les cibles des frappes aériennes et des drones explosifs, et quelle juridiction est compétente lorsqu'une frappe implique des soldats étrangers ou des contractuels privés ?\n• Les autorités haïtiennes comptent-elles ouvrir l'enquête indépendante demandée par l'ONU, et si oui, avec quel mandat et quel calendrier ?\n• Combien d'opérations de cette ampleur seront encore menées à Martissant et à Carrefour sans bilan officiel ni protocole public de protection des civils ?\n\nVous avez un sujet sur lequel vous aimeriez que je donne mon avis ? Écrivez-moi via la chaîne WhatsApp d'Opak News."
+    },
+    "sources": [
+      "OHCHR / BINUH",
+      "ONU Info / OCHA",
+      "RFI",
+      "AP",
+      "Al Jazeera",
+      "BBC",
+      "Vant Bèf Info",
+      "HaitiLibre"
+    ],
+    "sourceLinks": [
+      {
+        "name": "OHCHR (15 décembre)",
+        "url": "https://www.ohchr.org/en/press-releases/2026/12/haiti-turk-decries-high-death-toll-operation-against-gangs-and-abuses-gangs"
+      },
+      {
+        "name": "RFI (15 décembre)",
+        "url": "https://www.rfi.fr/fr/am%C3%A9riques/20261215-ha%C3%AFti-l-onu-d%C3%A9nonce-pr%C3%A8s-de-300-morts-en-9-jours-dans-une-op%C3%A9ration-des-autorit%C3%A9s-contre-les-gangs"
+      },
+      {
+        "name": "ONU Info (16 décembre)",
+        "url": "https://news.un.org/fr/story/2026/12/1160024"
+      },
+      {
+        "name": "Al Jazeera (15 décembre)",
+        "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive"
+      },
+      {
+        "name": "Vant Bèf Info (19 décembre)",
+        "url": "https://vantbefinfo.com/11-drones-explosifs-lances-en-deux-jours-a-martissant-et-a-carrefour/"
+      }
+    ]
+  },
+  {
     "id": "opinion-carves-jean-prise-a-partie-jemley-2026-12-16",
     "tier": "need-to-know",
     "topic": "justice",
