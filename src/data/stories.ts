@@ -71,6 +71,369 @@ export const STORIES: Story[] = [
     ]
   },
   {
+    "id": "ntk-austin-holmes-confirme-senat-ambassadeur-etats-unis-haiti-2026-12-21",
+    "tier": "need-to-know",
+    "topic": "politics",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:15:00-05:00",
+    "headline": {
+      "fr": "Austin Holmes confirmé par le Sénat américain au poste d'ambassadeur des États-Unis en Haïti"
+    },
+    "teaser": {
+      "fr": "Le Sénat américain a validé la nomination d'Austin Holmes par 50 voix contre 47. Entrepreneur de Floride, créolophone, il fixe trois priorités : démanteler les gangs, soutenir un retour aux urnes et développer les échanges commerciaux."
+    },
+    "brief": {
+      "fr": "Le Sénat des États-Unis a confirmé Austin Holmes comme ambassadeur américain en Haïti par 50 voix contre 47, a salué l'ambassade américaine à Port-au-Prince dimanche 20 décembre 2026, rapportent Le Nouvelliste et Le Quotidien 509."
+    },
+    "body": {
+      "fr": "Désigné par le président Donald Trump en septembre 2026, Austin K. Holmes quitte le secteur privé pour prendre la tête de la mission diplomatique américaine à Port-au-Prince. Originaire de Jacksonville, en Floride, cet entrepreneur dirige RallyX, un portefeuille d'entreprises dans la santé, la construction, la défense et les transports, et préside le conseil d'administration de Mission of Hope, indique Le Quotidien 509. Il a également cofondé Caribbean Security Group.\n\nSans être diplomate de carrière, il connaît déjà le terrain haïtien : il y travaille depuis 2009, a vécu dans le pays avec sa famille entre 2017 et 2019 et parle le créole haïtien. Lors de son audition devant la commission des Affaires étrangères du Sénat le 19 novembre 2026, il a articulé sa feuille de route autour de trois axes : protéger les citoyens américains et démanteler les gangs, tenir pour responsables ceux qui les arment tout en accompagnant le retour à un gouvernement élu, puis élargir le commerce et les investissements bilatéraux, rapporte Le Nouvelliste.\n\nSa date d'arrivée à Port-au-Prince et celle de la remise de ses lettres de créance n'ont pas encore été communiquées."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "Le Quotidien 509",
+      "Ambassade des États-Unis en Haïti",
+      "Congress.gov"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (20 décembre)",
+        "url": "https://lenouvelliste.com/article/275106/austin-holmes-confirme-au-poste-dambassadeur-des-usa-en-haiti"
+      },
+      {
+        "name": "Le Quotidien 509 (20 décembre)",
+        "url": "https://lequotidien509.com/austin-holmes-confirme-ambassadeur-des-etats-unis-en-haiti-un-entrepreneur-face-a-la-crise/"
+      },
+      {
+        "name": "Congress.gov (PN1273-7)",
+        "url": "https://www.congress.gov/nomination/119th-congress/1273/7"
+      }
+    ]
+  },
+
+  {
+    "id": "ntk-exportations-republique-dominicaine-haiti-1-28-milliard-2026-12-21",
+    "tier": "need-to-know",
+    "topic": "economy",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:14:00-05:00",
+    "headline": {
+      "fr": "Commerce : les exportations dominicaines vers Haïti atteignent 1,28 milliard de dollars en onze mois"
+    },
+    "teaser": {
+      "fr": "Entre janvier et novembre 2026, les ventes de la République dominicaine vers le marché haïtien ont bondi de 20,95 % par rapport à 2025, portées par les matériaux de construction et les produits alimentaires."
+    },
+    "brief": {
+      "fr": "Les exportations de la République dominicaine vers Haïti ont totalisé 1277,45 millions de dollars entre janvier et novembre 2026, soit une hausse de 20,95 % sur un an, selon les données de la Direction générale des douanes dominicaine (DGA) relayées par HaitiLibre et El Día."
+    },
+    "body": {
+      "fr": "Sur les onze premiers mois de 2026, les ventes dominicaines vers Haïti ont progressé de 221,25 millions de dollars par rapport aux 1056,20 millions enregistrés sur la même période en 2025. Cette progression repose sur le régime national, qui dépasse le milliard de dollars (+34,75 % contre 742,72 millions en 2025). À l'inverse, les exportations issues des zones franches ont reculé de 29,36 %, passant de 238,48 millions à 168,46 millions de dollars.\n\nEn tête des produits vendus à Haïti figurent les barres en fer ou en acier non allié (140,42 millions de dollars, +71,77 %), les ciments hydrauliques et le clinker (103,03 millions, +44,44 %), ainsi que la farine de blé (58,45 millions, +34,40 %). Suivent les sauces et condiments (51,68 millions), les emballages et bouchons en plastique (46,43 millions), les produits de boulangerie (37,79 millions) et les boissons non alcoolisées (30,20 millions). L'huile de palme enregistre l'une des plus fortes accélérations, passant de 4,13 millions à 30,67 millions de dollars (+641,82 %)."
+    },
+    "sources": [
+      "DGA (République dominicaine)",
+      "HaitiLibre",
+      "El Día"
+    ],
+    "sourceLinks": [
+      {
+        "name": "HaitiLibre (21 décembre)",
+        "url": "https://www.haitilibre.com/article-49161-haiti-rep-dominicaine-pres-de-1-3-milliard-us-d-exportations-en-haiti-en-11-mois-2026.html"
+      },
+      {
+        "name": "El Día",
+        "url": "https://eldia.com.do/exportaciones-dominicanas-hacia-haiti-aumentan-20-95-y-superan-los-us1277-millones/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-panne-electrique-aeroport-cap-haitien-retards-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:13:00-05:00",
+    "headline": {
+      "fr": "Cap-Haïtien : une panne électrique perturbe les contrôles et les vols à l'aéroport Hugo Chávez"
+    },
+    "teaser": {
+      "fr": "Une coupure de courant survenue dimanche dès 6 h a mis hors service les scanners à bagages, obligeant à des contrôles manuels et entraînant retards et annulations de vols."
+    },
+    "brief": {
+      "fr": "Une panne d'électricité a frappé dimanche 20 décembre 2026 l'aéroport international Hugo Chávez du Cap-Haïtien, perturbant le contrôle des passagers et des bagages, rapportent Vant Bèf Info et NAGO News."
+    },
+    "body": {
+      "fr": "Selon Sunrise Airways et les médias locaux, la panne a commencé vers 6 h du matin et a mis hors service les équipements de contrôle aux rayons X. Les équipes sur place ont dû procéder à des vérifications manuelles, ce qui a allongé les files d'attente et provoqué des retards importants ainsi que des annulations de vols en pleine période d'affluence des fêtes de fin d'année.\n\nL'Autorité aéroportuaire nationale (AAN) n'a publié aucune précision sur l'origine de la défaillance ni sur le délai de remise en service. Ce nouvel incident s'ajoute à la pénurie de carburant aviation qui touche déjà l'aéroport du Cap-Haïtien depuis deux semaines et qui avait poussé Sunrise Airways à prévenir ses clients de perturbations le 18 décembre."
+    },
+    "sources": [
+      "Vant Bèf Info",
+      "NAGO News",
+      "Sunrise Airways"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (20 décembre)",
+        "url": "https://vantbefinfo.com/haiti-une-panne-electrique-perturbe-les-operations-a-laeroport-international-du-cap-haitien/"
+      },
+      {
+        "name": "NAGO News (20 décembre)",
+        "url": "https://news.nago.tv/une-panne-electrique-ralentit-les-controles-a-l-aeroport-du-cap-haitie"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-faim-malnutrition-infantile-haiti-irc-npr-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:12:00-05:00",
+    "headline": {
+      "fr": "Crise alimentaire : la faim et la malnutrition infantile s'aggravent en Haïti, alerte l'IRC"
+    },
+    "teaser": {
+      "fr": "Plus de la moitié de la population haïtienne souffre de la faim, alors que moins de 19 % des besoins humanitaires ont été financés en 2026, selon l'International Rescue Committee sur NPR."
+    },
+    "brief": {
+      "fr": "La faim et la malnutrition infantile continuent de s'aggraver en Haïti sous l'effet des violences des gangs et de la chute des financements humanitaires, a alerté dimanche 20 décembre 2026 Allie Pasieka, directrice adjointe des programmes de l'International Rescue Committee (IRC) en Haïti, sur NPR."
+    },
+    "body": {
+      "fr": "Interrogée dans l'émission All Things Considered de la radio publique américaine NPR, Allie Pasieka indique que plus de la moitié de la population haïtienne ne mange pas à sa faim. Le contrôle des axes routiers par les groupes armés coupe l'approvisionnement alimentaire et fait grimper les prix ; certaines familles racontent n'avoir mangé que du riz pendant sept jours d'affilée.\n\nSelon l'IRC, moins de 19 % des besoins humanitaires pour Haïti ont été financés en 2026. La suppression de l'USAID a particulièrement frappé les programmes de nutrition, de vaccination et de santé maternelle, déjà fragilisés par la fermeture d'hôpitaux et le déplacement de centaines de milliers d'habitants."
+    },
+    "sources": [
+      "NPR",
+      "International Rescue Committee (IRC)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NPR (20 décembre)",
+        "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-dcpj-arrestation-jn-junior-naissance-village-de-dieu-lalue-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:11:00-05:00",
+    "headline": {
+      "fr": "Enlèvements à Lalue : la DCPJ révèle l'arrestation d'un suspect présumé lié à Village-de-Dieu"
+    },
+    "teaser": {
+      "fr": "La Cellule contre les enlèvements a présenté le dossier de Jn Junior Naissance, interpellé dans un supermarché de Lalue dans le cadre d'une enquête sur sept kidnappings et des transferts de rançons."
+    },
+    "brief": {
+      "fr": "La Direction centrale de la police judiciaire (DCPJ) a communiqué dimanche 20 décembre 2026 sur l'arrestation de Jn Junior Naissance, présenté comme un membre présumé du gang de Village-de-Dieu, dans une enquête portant sur sept enlèvements à Lalue, rapportent Vant Bèf Info et Lune News."
+    },
+    "body": {
+      "fr": "Selon la Cellule contre les enlèvements (CCE), le suspect a été interpellé le 20 octobre 2026 dans un supermarché de Lalue, après une filature, alors qu'il s'apprêtait à récupérer une livraison destinée au groupe armé. L'enquête porte sur le rapt de sept personnes, quatre femmes et trois hommes.\n\nD'après la DCPJ, Jn Junior Naissance aurait reconnu lors de son audition avoir collecté des rançons à quatre reprises et participé à l'acheminement d'une quinzaine de motocyclettes, de douze téléphones iPhone 17 et d'autres marchandises. La police affirme que le réseau utilisait de faux profils sur les réseaux sociaux, notamment de fausses offres d'emploi à l'étranger ou de prétendues agences de voyages, pour approcher des victimes ou faire transiter des rançons par des comptes bancaires. L'enquête se poursuit et le suspect reste présumé innocent jusqu'à décision de justice."
+    },
+    "sources": [
+      "PNH / DCPJ",
+      "Vant Bèf Info",
+      "Lune News"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (20 décembre)",
+        "url": "https://vantbefinfo.com/sept-personnes-enlevees-a-lalue-un-suspect-lie-au-gang-de-village-de-dieu-interpelle/"
+      },
+      {
+        "name": "Lune News (20 décembre)",
+        "url": "https://lunenews.com/securite/jn-junior-naissance-presente-par-la-dcpj-comme-un-membre-du-gang-operant-a-village-de-dieu-arrete-a-lalue/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-sud-est-cinq-arrestations-liens-presumes-gang-croix-des-bouquets-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:10:00-05:00",
+    "headline": {
+      "fr": "Sud-Est : cinq personnes arrêtées pour liens présumés avec un gang de Croix-des-Bouquets"
+    },
+    "teaser": {
+      "fr": "La police du Sud-Est a interpellé cinq suspects remis à la justice, sans détailler les circonstances de l'opération ni les éléments retenus contre eux."
+    },
+    "brief": {
+      "fr": "La Police nationale d'Haïti (PNH) a annoncé dimanche 20 décembre 2026 l'arrestation dans le Sud-Est de cinq personnes soupçonnées de liens avec un groupe armé actif à Croix-des-Bouquets, rapporte Vant Bèf Info en citant la DICOP."
+    },
+    "body": {
+      "fr": "L'opération a été conduite par la Direction départementale de la police du Sud-Est. Les cinq personnes interpellées ont été identifiées par la police comme Ledoit Breviil, Bernadette Sanon, Angeline Jean-Baptiste (alias Sendy), Lamy Jean-Luc et Edeline Surin (alias Meya).\n\nLa PNH n'a précisé ni le lieu exact, ni les circonstances des interpellations, ni les charges détaillées retenues contre les suspects. Tous ont été mis à la disposition de la justice et bénéficient de la présomption d'innocence jusqu'à un jugement."
+    },
+    "sources": [
+      "PNH / DICOP",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (20 décembre)",
+        "url": "https://vantbefinfo.com/haiti-securite-cinq-personnes-soupconnees-de-liens-avec-un-gang-arretees-dans-le-sud-est/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-gonaives-avocat-toril-derlin-arrete-faux-documents-kokorat-san-ras-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "justice",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:09:00-05:00",
+    "headline": {
+      "fr": "Gonaïves : un avocat arrêté, soupçonné de faux documents pour le gang « Kokorat San Ras »"
+    },
+    "teaser": {
+      "fr": "Me Toril Derlin, membre du barreau des Gonaïves, a été interpellé par le SDPJ de l'Artibonite. Il est soupçonné d'avoir confectionné de faux titres fonciers et des pièces d'identité pour des membres du gang."
+    },
+    "brief": {
+      "fr": "Le Service départemental de la police judiciaire (SDPJ) de l'Artibonite a interpellé Me Toril Derlin, avocat au barreau des Gonaïves, soupçonné d'avoir fabriqué de faux documents pour le gang « Kokorat San Ras », rapporte Rezo Nòdwès dimanche 20 décembre 2026 en citant AAP News."
+    },
+    "body": {
+      "fr": "Originaire de Gros-Morne, Me Toril Derlin est soupçonné d'avoir confectionné de faux titres de propriété et de fausses pièces d'identité au profit de membres de « Kokorat San Ras », groupe armé particulièrement actif à Tibwadòm, dans la commune de Gros-Morne. Son arrestation intervient quelques jours après une attaque meurtrière attribuée à ce gang dans la zone.\n\nSelon Le Tout au Pluriel Magazine, cité par Rezo Nòdwès, l'avocat collaborait au cabinet de Me Néhémy Joseph, époux de l'actuelle bâtonnière du barreau des Gonaïves, Me Youdeline Chérizard. Aucun élément rendu public à ce stade ne met en cause ces deux professionnels. Me Toril Derlin reste présumé innocent jusqu'à décision judiciaire."
+    },
+    "sources": [
+      "Rezo Nòdwès",
+      "AAP News",
+      "Le Tout au Pluriel Magazine"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (20 décembre)",
+        "url": "https://rezonodwes.com/2026/12/gonaives-faux-documents-pour-le-gang-criminel-kokorat-san-ras-la-police-arrete-un-avocat-du-cabinet-de-me-nehemy-joseph/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-ena-denonce-obstacles-administratifs-inscription-candidats-elections-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:08:00-05:00",
+    "headline": {
+      "fr": "Élections : l'ENA dénonce les obstacles administratifs et sécuritaires pour inscrire les candidats"
+    },
+    "teaser": {
+      "fr": "Le parti Entente Nationale pointe la difficulté d'accéder à la DCPJ pour obtenir les pièces exigées dans plusieurs communes de l'Ouest et de l'Artibonite."
+    },
+    "brief": {
+      "fr": "Le parti politique Entente Nationale (ENA) a dénoncé dimanche 20 décembre 2026 les obstacles administratifs et sécuritaires que rencontrent les citoyens souhaitant se porter candidats aux prochaines élections législatives, municipales et locales, rapporte Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Dans sa déclaration, l'ENA souligne que l'insécurité et les difficultés de circulation compliquent l'accès à la Direction centrale de la police judiciaire (DCPJ), indispensable pour obtenir certaines pièces exigées dans les dossiers de candidature.\n\nLa formation politique cite particulièrement plusieurs communes de l'Ouest (Ganthier, Fonds-Verrettes, Arcahaie, Gressier, Léogâne, Cornillon et Cabaret) ainsi que l'Artibonite, notamment Montrouis, Saint-Marc, Deschapelles, La Chapelle, Verrettes, Liancourt et Petite-Rivière-de-l'Artibonite."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (20 décembre)",
+        "url": "https://vantbefinfo.com/haiti-lena-denonce-les-obstacles-administratifs-a-linscription-des-candidats-aux-elections/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-carrefour-employes-mairie-dix-mois-arrieres-salaire-mict-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "governance",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:07:30-05:00",
+    "headline": {
+      "fr": "Carrefour : les employés municipaux réclament au MICT plus de dix mois d'arriérés de salaire"
+    },
+    "teaser": {
+      "fr": "Alors que les opérations policières se poursuivent dans la commune, les agents de la mairie demandent au ministre de l'Intérieur Paul Antoine Bien-Aimé de débloquer leur dossier de paiement."
+    },
+    "brief": {
+      "fr": "Les employés de la mairie de Carrefour réclament plus de dix mois d'arriérés de salaire auprès du ministère de l'Intérieur et des Collectivités territoriales (MICT), rapporte Vant Bèf Info dimanche 20 décembre 2026."
+    },
+    "body": {
+      "fr": "Alors que la commune de Carrefour reste le théâtre d'opérations armées contre les gangs et de déplacements de population, le personnel municipal demande aux autorités de régulariser sa situation financière en urgence.\n\nSelon les employés, leur dossier de paiement se trouve déjà au bureau du ministre de l'Intérieur, Paul Antoine Bien-Aimé. Ils appellent le ministère à débloquer le décaissement pour leur permettre de percevoir les sommes dues."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (20 décembre)",
+        "url": "https://vantbefinfo.com/carrefour-les-employes-municipaux-interpellent-le-mict-sur-leurs-arrieres-de-salaire/"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-brh-taux-reference-130-86-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:07:00-05:00",
+    "headline": {
+      "fr": "La BRH maintient son taux de référence à 130,86 gourdes pour un dollar ce lundi 21 décembre"
+    },
+    "teaser": {
+      "fr": "La Banque centrale laisse son taux de référence stable à 130,86 gourdes pour un dollar américain au début de la semaine."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé le taux de référence du lundi 21 décembre 2026 à 130,86 gourdes pour un dollar américain, stable par rapport à la veille, rapportent Juno7 et NAGO News."
+    },
+    "body": {
+      "fr": "Calculé à partir des transactions et achats de devises enregistrés la veille sur le marché des changes, le taux officiel reste au niveau de dimanche (130,8622 gourdes). Il sert de référence aux banques commerciales et aux opérateurs économiques du pays."
+    },
+    "sources": [
+      "BRH",
+      "Juno7",
+      "NAGO News"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (21 décembre)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-lundi-21-decembre-2026/"
+      },
+      {
+        "name": "NAGO News (21 décembre)",
+        "url": "https://news.nago.tv/la-brh-fixe-le-dollar-a-130-86-gourdes-ce-lundi-21-decembre"
+      }
+    ]
+  },
+
+  {
+    "id": "qh-foot-d1-9e-journee-tempete-racing-real-hope-qualifies-playoffs-2026-12-21",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-21",
+    "publishedTime": "2026-12-21T08:06:00-05:00",
+    "headline": {
+      "fr": "Foot : Tempête FC, Racing FC et Real Hope FA valident leur billet pour les playoffs en D1"
+    },
+    "teaser": {
+      "fr": "La 9e journée du championnat national de D1 a livré ses premiers qualifiés dans le groupe Nord, tandis que l'AS Capoise a été tenue en échec 1-1 par Tempête FC au Parc Saint-Victor."
+    },
+    "brief": {
+      "fr": "Lors de la 9e journée de la Ligue haïtienne de football (D1) disputée dimanche 20 décembre 2026, Tempête FC, Racing FC des Gonaïves et Real Hope FA ont décroché leur qualification pour les playoffs, rapportent Haiti-Tempo et Sport Passion Info."
+    },
+    "body": {
+      "fr": "Au Parc Saint-Victor, l'AS Capoise n'a pas réussi à s'imposer devant son public face au Tempête FC (1-1). Boutros Orelus a ouvert le score pour les Saint-Marcois en première période avant que Rivaldo Jean-Noël n'égalise sur penalty après la pause, rapporte Sport Passion Info. Ce nul complique la tâche de l'ASC avant la dernière journée, d'autant que son match inachevé contre le FICA reste en attente.\n\nDans les autres rencontres de dimanche, Real Hope FA et le FICA se sont quittés sur un score nul et vierge (0-0) au Parc Résigné, Ouanaminthe FC et Racing FC ont partagé les points (1-1), et Cavaly AS s'est imposé 1-0 sur le terrain de la Juventus des Cayes pour poursuivre sa série positive. Huit équipes au total disputeront les playoffs de la série d'ouverture, réparties en deux groupes de quatre."
+    },
+    "sources": [
+      "Sport Passion Info",
+      "Haiti-Tempo"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Sport Passion Info (20 décembre)",
+        "url": "https://sportpassioninfo.com/lasc-tenue-en-echec-au-parc-saint-victor-par-le-tempete-fc/"
+      },
+      {
+        "name": "Haiti-Tempo (20 décembre)",
+        "url": "https://haititempo.com/category/national/d1/"
+      }
+    ]
+  },
+
+  {
     "id": "opinion-carves-jean-prise-a-partie-jemley-2026-12-16",
     "tier": "need-to-know",
     "topic": "justice",
