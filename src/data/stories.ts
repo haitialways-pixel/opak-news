@@ -70,6 +70,343 @@ export const STORIES: Story[] = [
       }
     ]
   },
+
+  {
+    "id": "qh-oim-297-000-haitiens-renvoyes-force-ameriques-2026-12-22",
+    "tier": "need-to-know",
+    "topic": "society",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:18:00-05:00",
+    "headline": {
+      "fr": "Migrations : plus de 297 000 Haïtiens renvoyés de force vers leur pays en 2026, selon l'OIM"
+    },
+    "teaser": {
+      "fr": "L'agence onusienne dénombre aussi 30 000 nouveaux déplacés depuis fin novembre et près de 1,5 million de personnes déplacées à l'intérieur du pays. Elle réclame 76,8 millions de dollars."
+    },
+    "brief": {
+      "fr": "Plus de 297 000 Haïtiens ont été renvoyés de force vers Haïti en 2026 depuis d'autres pays des Amériques, a annoncé lundi 21 décembre 2026 l'Organisation internationale pour les migrations (OIM), rapporte Vant Bèf Info. Dans le même temps, la violence armée a poussé 30 000 personnes à quitter leur domicile depuis fin novembre."
+    },
+    "body": {
+      "fr": "Selon l'OIM, près de 1,5 million de personnes, soit une sur huit, sont aujourd'hui déplacées à l'intérieur du pays. L'organisation estime avoir besoin de 76,8 millions de dollars pour financer une aide d'urgence et s'attaquer aux causes profondes des déplacements, alors que son plan d'urgence pour 2026 n'a été financé qu'à moins de la moitié de ses 60 millions de dollars.\n\nL'OIM cite parmi les principaux facteurs de déplacement le manque d'emplois, l'accès limité aux services de base, l'exclusion sociale et les phénomènes météorologiques extrêmes. Elle rappelle aussi que les combats se sont intensifiés ces dernières semaines entre les forces de sécurité, appuyées par des troupes internationales, et les groupes armés, faisant près de 300 morts et 150 blessés, notamment à Carrefour.\n\nDes familles commencent à rentrer chez elles, par exemple à Solino, malgré des maisons et des infrastructures endommagées. Le chef de mission de l'OIM en Haïti, Grégoire Goodstein, souligne que beaucoup souhaitent reconstruire leur vie, mais l'agence craint que ces retours ne durent pas, faute de sécurité, de logements, de services et d'emplois. Elle prévoit d'aider plus de 600 000 personnes en Haïti l'an prochain."
+    },
+    "sources": [
+      "OIM",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (21 décembre)",
+        "url": "https://vantbefinfo.com/haiti-plus-de-297-000-haitiens-expulses-des-ameriques-en-2026-selon-loim/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-pnh-policier-interpelle-renseignements-chefs-gangs-lazarre-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:15:00-05:00",
+    "headline": {
+      "fr": "La PNH annonce l'interpellation d'un policier soupçonné d'avoir transmis des renseignements à des chefs de gangs"
+    },
+    "teaser": {
+      "fr": "Le porte-parole adjoint Lionel Lazarre assure que l'institution traquera tous les agents soupçonnés de connivence avec les groupes armés."
+    },
+    "brief": {
+      "fr": "La Police nationale d'Haïti (PNH) a interpellé un agent soupçonné d'avoir transmis des renseignements à des chefs de gangs, a annoncé son porte-parole adjoint, Lionel Lazarre, invité de l'émission Panel Magik lundi 21 décembre 2026, rapporte Le Nouvelliste. L'arrestation aurait eu lieu au cours de la semaine écoulée."
+    },
+    "body": {
+      "fr": "Alors que les opérations se poursuivent à Carrefour et dans d'autres zones du pays, la PNH affirme vouloir sanctionner les policiers qui entretiennent des relations avec les gangs. « Quel que soit le policier qui entretient des connivences avec les gangs, la police prendra ses responsabilités », a déclaré Lionel Lazarre, en précisant que les agents impliqués devront répondre de leurs actes.\n\nLa police n'a pas communiqué l'identité de l'agent interpellé ni le détail des faits qui lui sont reprochés."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "PNH"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (21 décembre)",
+        "url": "https://lenouvelliste.com/article/275123/un-policier-qui-partageait-des-informations-avec-des-groupes-criminels-apprehende-par-la-pnh"
+      },
+      {
+        "name": "Le Nouvelliste, Lionel Lazarre (21 décembre)",
+        "url": "https://lenouvelliste.com/article/275110/un-policier-interpelle-pour-avoir-transmis-des-renseignements-a-des-chefs-de-gangs-informe-lionel-lazarre"
+      }
+    ]
+  },
+
+{
+    "id": "qh-viktwa-20-partis-remaniement-depart-gouvernement-fils-aime-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:13:00-05:00",
+    "headline": {
+      "fr": "VIKTWA : 20 des 52 partis de la plateforme réclament un remaniement ou le départ du gouvernement Fils-Aimé d'ici au 7 février 2027"
+    },
+    "teaser": {
+      "fr": "La contestation gagne une plateforme réputée proche du gouvernement. Le candidat Léopold Évariste évoque aussi, sous toutes réserves, de présumées fuites d'informations depuis la Primature."
+    },
+    "brief": {
+      "fr": "Vingt des 52 partis qui composent la plateforme électorale VIKTWA, réputée proche du gouvernement, réclament un remaniement ministériel immédiat ou, à défaut, le départ du gouvernement d'Alix Didier Fils-Aimé au plus tard le 7 février 2027, rapporte Rezo Nòdwès. Le collectif comptait initialement onze formations."
+    },
+    "body": {
+      "fr": "Invité de l'émission Matin Débat, Léopold Évariste, candidat à la députation, a dénoncé ce qu'il décrit comme l'insouciance de responsables gouvernementaux, les réceptions fastueuses et les privilèges accordés aux hauts fonctionnaires, alors que les déplacés et les familles démunies luttent pour leur survie. Il a notamment mis en cause l'efficacité du ministère de l'Intérieur, de la Caisse d'assistance sociale (CAS) et du Fonds d'assistance économique et sociale (FAES), et s'est interrogé sur les résultats des sommes consacrées aux prestations de la société d'Erik Prince.\n\nLe candidat a par ailleurs évoqué, sous toutes réserves et en précisant poursuivre ses investigations, de présumées fuites d'informations confidentielles depuis la Primature, susceptibles selon lui de compromettre la lutte contre les gangs. « Alix Didier Fils-Aimé finira par partir, mais le pays restera », a-t-il déclaré, tout en s'interrogeant sur la tenue effective des élections et sur le respect de l'échéance du 18 juillet."
+    },
+    "sources": [
+      "Rezo Nòdwès"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (21 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-fronde-au-sein-de-viktwa-20-des-52-partis-reclament-un-remaniement-ou-le-depart-du-gouvernement-fils-aime-dici-au-7-fevrier-2027/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-transferts-diaspora-plus-5-milliards-dollars-2026-kesner-pharel-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:12:00-05:00",
+    "headline": {
+      "fr": "Économie : les transferts de la diaspora devraient dépasser 5 milliards de dollars en 2026, en hausse de 15,6 %"
+    },
+    "teaser": {
+      "fr": "Selon l'économiste Kesner Pharel, une partie de ces ressources finance les importations, notamment celles venues de la République dominicaine, au détriment de la production nationale."
+    },
+    "brief": {
+      "fr": "Les transferts de la diaspora haïtienne devraient franchir le seuil des 5 milliards de dollars en 2026, soit une progression de 15,6 % par rapport à 2025, selon des estimations présentées par l'économiste Kesner Pharel à partir des données de la Banque interaméricaine de développement (BID), rapporte Le Nouvelliste."
+    },
+    "body": {
+      "fr": "Ces chiffres témoignent de la place grandissante des transferts dans une économie confrontée à une contraction prolongée. L'économiste souligne toutefois qu'une partie de ces ressources sert à financer les importations, notamment celles en provenance de la République dominicaine, plutôt qu'à soutenir la production nationale.\n\nCette analyse fait écho aux données douanières dominicaines publiées ces derniers jours, qui font état de 1,28 milliard de dollars d'exportations de la République dominicaine vers Haïti entre janvier et novembre 2026."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "Kesner Pharel",
+      "BID"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (21 décembre)",
+        "url": "https://lenouvelliste.com/article/275134/haiti-les-transferts-de-la-diaspora-devraient-depasser-5-milliards-de-dollars-en-2026"
+      }
+    ]
+  },
+
+{
+    "id": "qh-ennery-quatre-enseignants-tues-accident-circulation-salaires-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:11:00-05:00",
+    "headline": {
+      "fr": "Ennery : quatre enseignants tués dans un accident de la route alors qu'ils allaient chercher leurs salaires"
+    },
+    "teaser": {
+      "fr": "Deux autres enseignants ont été blessés dimanche dans l'Artibonite. Le syndicat CONEHQ dénonce la gestion des enseignants par l'État."
+    },
+    "brief": {
+      "fr": "Quatre enseignants, dont un couple, ont perdu la vie et deux autres ont été blessés dans un accident de la circulation survenu dimanche 20 décembre 2026 à Ennery, dans le département de l'Artibonite, rapporte Le Quotidien 509. L'information a été confirmée lundi par le porte-parole du Collectif national des enseignants haïtiens pour une éducation de qualité (CONEHQ), Jean Ronald Olycé."
+    },
+    "body": {
+      "fr": "Selon le syndicaliste, les enseignants victimes venaient de Marmelade et se rendaient à Ennery pour récupérer leurs salaires du mois d'octobre. Il a dénoncé la mauvaise gestion des enseignants par l'État et estimé que les autorités auraient pu recourir à d'autres mécanismes pour leur éviter de tels déplacements.\n\nJean Ronald Olycé a exhorté l'État à assumer ses responsabilités envers l'ensemble des victimes et a plaidé pour l'application de l'accord du 20 janvier 2025, qui prévoit notamment un ajustement salarial, la mise à disposition de cartes de débit et la régularisation du paiement des salaires."
+    },
+    "sources": [
+      "Le Quotidien 509",
+      "CONEHQ"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Quotidien 509 (21 décembre)",
+        "url": "https://lequotidien509.com/haiti-education-quatre-enseignants-meurent-dans-un-accident-de-la-circulation-a-ennery/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-republique-dominicaine-dizaines-voyageurs-haitiens-interpelles-autobus-noel-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:10:00-05:00",
+    "headline": {
+      "fr": "République dominicaine : des dizaines de voyageurs haïtiens interpellés à bord d'un autobus à quelques jours de Noël"
+    },
+    "teaser": {
+      "fr": "Des images de l'opération de la Direction générale de la migration circulent sur les réseaux sociaux. Le nombre total de personnes interpellées et leur sort restent à déterminer."
+    },
+    "brief": {
+      "fr": "À quatre jours de Noël, des agents de la Direction générale de la migration (DGM) dominicaine ont interpellé des dizaines de voyageurs haïtiens, dont des femmes, qui circulaient à bord d'un autobus avec de nombreuses valises et des colis, rapporte Juno7 à partir d'un reportage du média dominicain La Vega Mundial diffusé sur les réseaux sociaux."
+    },
+    "body": {
+      "fr": "Le nombre de voyageurs et le volume de leurs bagages ont obligé les agents à organiser plusieurs transferts. Selon les consignes données sur place, un premier groupe de 35 personnes devait être formé. Le reporter dominicain a indiqué que des femmes enceintes figuraient parmi les personnes interpellées et qu'elles avaient pris place dans des véhicules climatisés.\n\nÀ cette période de l'année, de nombreux Haïtiens établis en République dominicaine regagnent leur pays pour les fêtes, mais le reportage ne précise pas la destination initiale des passagers. Le nombre total d'Haïtiens interpellés et les suites données à l'opération restent à déterminer."
+    },
+    "sources": [
+      "Juno7",
+      "La Vega Mundial"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (21 décembre)",
+        "url": "https://www.juno7.ht/republique-dominicaine-voyageurs-haitiens-interpelles-noel/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-soley-neutralite-gouvernement-cep-garanties-elections-etzer-emile-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:09:00-05:00",
+    "headline": {
+      "fr": "Élections : le regroupement Solèy exige des garanties de neutralité du gouvernement et du CEP"
+    },
+    "teaser": {
+      "fr": "La structure qui porte la candidature d'Etzer Emile à la présidence réclame un traitement équitable des partis et des conditions de sécurité permettant de faire campagne librement."
+    },
+    "brief": {
+      "fr": "Le Gwoupman Solèy conditionne son attachement au processus électoral à des garanties concrètes de neutralité de la part du gouvernement et du Conseil électoral provisoire (CEP), indique-t-il dans une note de presse signée lundi 21 décembre 2026 par son coordonnateur national, Wadner Édouard, rapporte Juno7."
+    },
+    "body": {
+      "fr": "Le regroupement demande qu'« aucun groupe politique ne [puisse] bénéficier d'un avantage indu, influencer les décisions administratives ou institutionnelles, ni instrumentaliser l'appareil et les ressources de l'État à des fins particulières ». Il réclame un traitement équitable et impartial de toutes les forces politiques en lice.\n\nSur la sécurité, Solèy salue l'engagement des forces de l'ordre contre les gangs et leurs premiers résultats, tout en jugeant ces progrès insuffisants. « Tant que chaque Haïtien ne pourra pas circuler librement d'un bout à l'autre du pays, le combat n'est pas gagné », écrit-il. Le regroupement, qui participe aux élections sous le numéro 78, présente l'économiste Etzer Emile à la présidence."
+    },
+    "sources": [
+      "Juno7",
+      "Gwoupman Solèy"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (21 décembre)",
+        "url": "https://www.juno7.ht/soley-neutralite-gouvernement-cep-elections-haiti/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-abdoul-feczil-prix-jean-metellus-2026-poesie-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:08:00-05:00",
+    "headline": {
+      "fr": "Littérature : Abdoul Feczil remporte le Prix Jean Métellus 2026 pour son recueil « À ma langue blessée des caravelles »"
+    },
+    "teaser": {
+      "fr": "Ce premier recueil publié du jeune poète originaire de Carrefour explore les blessures historiques et linguistiques héritées de la colonisation."
+    },
+    "brief": {
+      "fr": "Le Prix Jean Métellus 2026 a été décerné au jeune écrivain haïtien Abdoul Feczil pour son recueil de poèmes « À ma langue blessée des caravelles », rapporte Le Nouvelliste. Cette distinction consacre la première œuvre publiée du natif de Carrefour."
+    },
+    "body": {
+      "fr": "« Recevoir ce prix, c'est une reconnaissance qui me donne pour responsabilité de travailler davantage sur mes imperfections, et de continuer à faire vivre le battement de mon cœur dans la littérature », a déclaré le poète, qui se dit d'autant plus honoré que l'écrivaine Yanick Lahens figure parmi les parrains et marraines du prix.\n\nSon recueil, œuvre polyphonique, donne notamment la parole aux Taïnos, premières victimes de la colonisation, pour raconter l'effacement de leur langue."
+    },
+    "sources": [
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (21 décembre)",
+        "url": "https://lenouvelliste.com/article/275117/abdoul-feczil-remporte-le-prix-jean-metellus-2026-avec-une-poesie-de-memoire-et-de-resis"
+      }
+    ]
+  },
+
+{
+    "id": "qh-brh-taux-reference-130-76-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:07:00-05:00",
+    "headline": {
+      "fr": "La BRH fixe son taux de référence à 130,76 gourdes pour un dollar ce mardi 22 décembre"
+    },
+    "teaser": {
+      "fr": "Le taux recule légèrement par rapport aux 130,86 gourdes de lundi, soit une baisse de 0,08 % sur un jour."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé son taux de référence à 130,76 gourdes pour un dollar américain ce mardi 22 décembre 2026, contre 130,86 gourdes la veille, selon les données publiées sur son site et relayées par Juno7."
+    },
+    "body": {
+      "fr": "Ce taux, calculé à partir des transactions de change de la veille, sert de référence officielle aux institutions financières et aux acteurs économiques. Sur le marché bancaire, la BRH affiche 130,50 gourdes à l'achat et 131,84 gourdes à la vente, tandis que le marché informel se situe autour de 131,15 gourdes à l'achat et 136 gourdes à la vente."
+    },
+    "sources": [
+      "BRH",
+      "Juno7"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      },
+      {
+        "name": "Juno7 (22 décembre)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-mardi-22-decembre-2026/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-concacaf-violette-ac-pachuca-premier-tour-ligue-champions-2027-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:06:00-05:00",
+    "headline": {
+      "fr": "Foot : le Violette AC affrontera le Pachuca, sextuple vainqueur, au premier tour de la Ligue des champions de la Concacaf 2027"
+    },
+    "teaser": {
+      "fr": "Le tirage au sort a eu lieu lundi soir à Miami. La double confrontation se jouera en février 2027."
+    },
+    "brief": {
+      "fr": "Le Violette AC affrontera le CF Pachuca au premier tour de la Ligue des champions de la Concacaf 2027, selon le tirage au sort organisé lundi 21 décembre 2026 à Miami et le communiqué officiel de la Concacaf, rapporte NAGO."
+    },
+    "body": {
+      "fr": "Le club mexicain a remporté la compétition à six reprises, la dernière fois en 2024 contre le Columbus Crew. Il figurait dans le premier chapeau du tirage, tandis que le Violette se trouvait dans le second. La double confrontation est prévue en février 2027.\n\nEn cas de qualification, le club haïtien retrouverait en huitièmes de finale le vainqueur du duel entre le CD Guadalajara et le Deportivo Saprissa. La finale, sur un seul match, est fixée au 5 juin 2027. La Concacaf doit encore annoncer les dates exactes et les stades."
+    },
+    "sources": [
+      "NAGO",
+      "Concacaf"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (21 décembre)",
+        "url": "https://news.nago.tv/ligue-des-champions-de-la-concacaf-2027-le-violette-ac-tire-pachuca-six-fois-sacre-au-premier-tour"
+      }
+    ]
+  },
+
+{
+    "id": "qh-ricardo-ade-signe-universitario-de-deportes-perou-2026-12-22",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-22",
+    "publishedTime": "2026-12-22T08:05:00-05:00",
+    "headline": {
+      "fr": "Foot : le défenseur haïtien Ricardo Adé s'engage pour deux saisons avec l'Universitario de Deportes au Pérou"
+    },
+    "teaser": {
+      "fr": "Libre après la fin de son contrat avec la Liga de Quito, l'ancien capitaine de la sélection rejoint le club de Lima."
+    },
+    "brief": {
+      "fr": "Le défenseur central haïtien Ricardo Adé, 36 ans, s'est engagé pour deux saisons avec l'Universitario de Deportes, club de Lima, qui a annoncé son arrivée lundi 21 décembre 2026, rapporte NAGO. Il rejoint le club péruvien comme joueur libre après la fin de son contrat avec la Liga Deportiva Universitaria de Quito."
+    },
+    "body": {
+      "fr": "Mondialiste en 2026 avec la sélection d'Haïti, dont il a été l'un des capitaines, Adé a également disputé cinq Gold Cup entre 2013 et 2025. Passé par le Chili, il a rejoint l'Équateur en 2021, remporté le championnat avec Aucas en 2022, puis gagné avec la Liga de Quito la Copa Sudamericana 2023 et les championnats 2023 et 2024.\n\nIl devient la quatrième recrue de l'Universitario pour 2027. Le club de Lima, champion du Pérou en 2023, 2024 et 2025, a terminé deuxième en 2026."
+    },
+    "sources": [
+      "NAGO",
+      "Universitario de Deportes"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (21 décembre)",
+        "url": "https://news.nago.tv/le-defenseur-haitien-ricardo-ade-signe-deux-saisons-a-l-universitario"
+      }
+    ]
+  },
   {
     "id": "ntk-austin-holmes-confirme-senat-ambassadeur-etats-unis-haiti-2026-12-21",
     "tier": "need-to-know",
@@ -671,28 +1008,30 @@ export const STORIES: Story[] = [
     "id": "ntk-carrefour-population-piegee-msf-fuite-par-mer-2026-12-20",
     "tier": "need-to-know",
     "topic": "society",
+    "isFollowUp": true,
     "publishedAt": "2026-12-20",
-    "publishedTime": "2026-12-20T08:14:00-05:00",
+    "publishedTime": "2026-12-22T08:14:00-05:00",
     "headline": {
-      "fr": "Carrefour : MSF alerte sur une population prise au piège, des familles fuient par la mer",
+      "fr": "SUIVI : à Carrefour, un navire de grande capacité affrété pour évacuer les habitants bloqués au terminal",
       "ht": "Kafou : MSF bay alèt sou popilasyon ki bloke a, plizyè fanmi ap kouri sou lanmè"
     },
     "teaser": {
-      "fr": "Médecins sans frontières dénonce un accès aux soins très réduit après la suspension de son centre d'urgence le 28 novembre. Au port Abraham, des habitants attendent jusqu'à sept jours pour embarquer vers le Grand Sud.",
+      "fr": "Des milliers de personnes auraient attendu plusieurs jours un départ. Les déplacés sont dirigés vers le Sud et, pour ceux originaires du Nord, vers les Gonaïves.",
       "ht": "Medisen san fwontyè denonse difikilte pou moun jwenn swen apre sant ijans li te fèmen 28 novanm. Nan pò Abraham, fanmi ap tann jiska sèt jou pou yo pran bato pou Gran Sid."
     },
     "brief": {
-      "fr": "Médecins sans frontières (MSF) a alerté sur X sur l'intensification des violences à Carrefour, où des habitants restent coincés entre forces de l'État et groupes armés, rapporte Le Nouvelliste. Parallèlement, Gazette Haiti décrit l'exode par la mer depuis le port Abraham vers le Grand Sud.",
+      "fr": "SUIVI, 22 décembre : le gouvernement haïtien a affrété un navire de grande capacité pour accélérer l'évacuation des habitants de Carrefour, confrontés à une pénurie de vivres et aux violences des gangs, rapporte NAGO. Selon les informations disponibles, des milliers de personnes sont restées bloquées plusieurs jours au Terminal Abraham, dans l'attente d'un transport vers un site d'accueil.",
       "ht": "Medisen san fwontyè (MSF) lanse yon alèt sou X sou vyolans k ap ogmante nan Kafou, kote popilasyon an pran nan pyèj ant fòs leta ak gwoup ame, dapre Le Nouvelliste. An menm tan, Gazette Haiti rakonte ki jan anpil fanmi ap chèche kite komin nan sou lanmè nan pò Abraham."
     },
     "body": {
-      "fr": "Dans son message, MSF indique que l'accès aux soins est fortement limité à Carrefour et rappelle avoir suspendu les activités de son centre d'urgence depuis le 28 novembre dernier. Son coordinateur en Haïti, Maxime Seaynaeve, a appelé toutes les parties à protéger les civils et les structures sanitaires, ainsi qu'à garantir l'accès aux soins.\n\nSur le terrain, des centaines de résidents cherchent à quitter la commune par voie maritime. D'après Gazette Haiti, des familles arrivées avec enfants et bagages au port Abraham patientent trois, quatre, voire sept jours avant d'obtenir une place sur un bateau en direction du Grand Sud. Plusieurs voyageurs cités par le média dénoncent aussi des bousculades et des mauvais traitements présumés de la part de certains agents de sécurité aux points de contrôle du port.",
+      "fr": "Le secrétaire d'État à la communication, Lucien Jura, a indiqué que les déplacés sont acheminés en priorité vers la péninsule Sud, notamment par les ports de Miragoâne et de Petit-Goâve. Ils sont accueillis à Gressier, à Léogâne et à Petit-Goâve, d'où ceux qui viennent du Sud peuvent regagner leur ville d'origine s'ils le souhaitent. Un autre navire emmène les personnes originaires du Nord vers les Gonaïves, dans l'Artibonite, précise NAGO.\n\nSur le terrain, les habitants continuent de fuir par les mornes, par la mer ou par la route, et des milliers de personnes ont rejoint la capitale à pied. Un habitant cité par NAGO décrit un trajet risqué à travers des quartiers contrôlés par des hommes armés, dont certains exigeraient un droit de passage. Des affrontements restent signalés à Bizoton, Thorland, Fontamarra et Martissant.\n\nSelon l'Institut haïtien de statistique et d'informatique, plus de 500 000 personnes vivent à Carrefour, et de nombreux observateurs jugent sous-estimé le chiffre de 30 000 déplacés avancé pour les dernières semaines. Le ministre de l'Intérieur, Paul Antoine Bien Aimé, envisage de prépositionner des kits alimentaires et d'hygiène dans la commune. De son côté, le porte-parole adjoint de la PNH, Lionel Lazarre, a indiqué lundi que les policiers, la Task Force et les militaires salvadoriens poursuivaient leurs opérations à Carrefour, rapporte Le Nouvelliste.",
       "ht": "Nan mesaj li a, MSF fè konnen aksè a swen sante trè limite nan Kafou epi li raple li te sispann aktivite sant ijans li depi 28 novanm. Kowòdonatè li an Ayiti, Maxime Seaynaeve, mande tout pati yo pou yo pwoteje sivil yo ak sant sante yo.\n\nSou teren an, plizyè santèn moun ap eseye kite komin nan sou lanmè. Dapre Gazette Haiti, fanmi ki rive ak timoun ak valiz nan pò Abraham ap tann twa, kat oswa jiska sèt jou pou yo jwenn plas nan bato pou ale nan Gran Sid. Plizyè vwayajè denonse tou bouskilad ak move tretman prezime kèk ajan sekirite ta fè yo sibi nan pò a."
     },
     "sources": [
       "Le Nouvelliste",
       "Gazette Haiti",
-      "MSF"
+      "MSF",
+      "NAGO"
     ],
     "sourceLinks": [
       {
@@ -702,6 +1041,14 @@ export const STORIES: Story[] = [
       {
         "name": "Gazette Haiti (19 décembre)",
         "url": "https://www.gazettehaiti.com/index.php/node/14727"
+      },
+      {
+        "name": "NAGO (21 décembre)",
+        "url": "https://nago.tv/news/carrefour-un-navire-affrete-pour-evacuer-des-milliers-d-habitants-vers"
+      },
+      {
+        "name": "Le Nouvelliste, opérations à Carrefour (21 décembre)",
+        "url": "https://lenouvelliste.com/article/275109/les-forces-de-securite-poursuivent-les-operations-antigangs-a-carrefour-selon-la-pnh"
       }
     ]
   },
@@ -1455,26 +1802,29 @@ export const STORIES: Story[] = [
     "topic": "politics",
     "isFollowUp": true,
     "publishedAt": "2026-12-17",
-    "publishedTime": "2026-12-18T08:08:00-05:00",
+    "publishedTime": "2026-12-22T08:20:00-05:00",
     "headline": {
       "ht": "SWIVI : pakè Okay konvoke Jean Gardy Forges (FCN) apre deklarasyon sou pran zam yo",
-      "fr": "SUIVI : le parquet des Cayes convoque Jean Gardy Forges (FCN) après les propos sur le recours aux armes"
+      "fr": "SUIVI : aux Cayes, le parquet place en détention Jean Gardy Forges (FCN) après ses propos sur le recours aux armes"
     },
     "teaser": {
       "ht": "Komisè gouvènman Pierre Wilner Dormevil tann sekretè jeneral adjwen FCN nan lendi 21 desanm a 11 è.",
-      "fr": "Le commissaire du gouvernement Pierre Wilner Dormevil attend le secrétaire général adjoint du FCN le lundi 21 décembre à 11 h."
+      "fr": "Le secrétaire général adjoint du FCN s'était présenté lundi 21 décembre au parquet pour répondre à sa convocation. Son parti dénonce une arrestation sans audition préalable et exige sa libération."
     },
     "brief": {
       "ht": "Pakè Okay voye yon lèt jedi 17 desanm 2026 pou konvoke Jean Gardy Forges, sekretè jeneral adjwen pati Fòs Chanjman Nasyonal (FCN), lendi 21 desanm a 11 è, dapre Juno7 ak Vant Bèf Info. Konvokasyon sa a swiv konferans pou laprès kote dirijan FCN yo te pale de pran zam si CEP rejte kandidati Jean Ernest Muscadin.",
-      "fr": "Le parquet des Cayes a convoqué par lettre datée du jeudi 17 décembre 2026 Jean Gardy Forges, secrétaire général adjoint du parti Fòs Chanjman Nasyonal (FCN), pour le lundi 21 décembre à 11 h, rapportent Juno7 et Vant Bèf Info. Cette convocation fait suite à la conférence de presse au cours de laquelle des responsables du parti ont évoqué le recours aux armes si le CEP rejetait la candidature de Jean Ernest Muscadin."
+      "fr": "Le commissaire du gouvernement près le tribunal de première instance des Cayes, Me Pierre Wilner Dormevil, a fait placer en détention lundi 21 décembre 2026 Jean Gardy Forges, secrétaire général adjoint du Fòs Chanjman Nasyonal (FCN) et candidat au Sénat pour le Sud, rapportent Le Nouvelliste, Le Quotidien 509 et Gazette Haiti. Le responsable politique s'était rendu au parquet pour répondre à la convocation liée à ses déclarations du 16 décembre, dans lesquelles il avait évoqué un recours aux armes si le CEP écartait la candidature présidentielle de Jean Ernest Muscadin."
     },
     "body": {
       "ht": "Nan lèt li a, komisè gouvènman Okay la, Mèt Pierre Wilner Dormevil, mande Jean Gardy Forges vin bay eksplikasyon sou deklarasyon ki sikile sou rezo sosyal yo. Li estime pawòl sa yo menase lapè, lòd piblik ak sekirite enteryè Leta a, san l pa site okenn fraz presi.\n\nLèt la soti yon jou apre konferans pou laprès FCN te bay Petyonvil mèkredi 16 desanm nan, kote Jean Junior Rémy, Reynold Georges ak Gardy Forges te denonse rimè sou eliminasyon posib Muscadin. CEP ap pibliye lis pwovizwa kandida yo 26 desanm, peryòd kontestasyon an ap dire soti 26 rive 28 desanm, epi lis definitif la prevwa pou 18 janvye 2027.",
-      "fr": "Dans sa correspondance, le commissaire du gouvernement des Cayes, Me Pierre Wilner Dormevil, demande à Jean Gardy Forges de s'expliquer sur des déclarations diffusées sur les réseaux sociaux, qu'il juge de nature à menacer la paix, l'ordre public et la sûreté intérieure de l'État, sans toutefois citer de propos précis.\n\nCette convocation intervient au lendemain de la conférence de presse tenue à Pétion-Ville le mercredi 16 décembre par Jean Junior Rémy, Reynold Georges et Gardy Forges, qui dénonçaient des rumeurs d'exclusion de Jean Ernest Muscadin. La liste préliminaire du CEP est attendue le 26 décembre, les contestations du 26 au 28 décembre, et la liste définitive le 18 janvier 2027."
+      "fr": "Selon Le Quotidien 509, le chef du parquet reproche notamment à Jean Gardy Forges un complot contre la sûreté intérieure de l'État, un trouble à la paix publique, une incitation à la violence et une violation du décret électoral. Me Dormevil a rappelé que ce décret prévoit les voies de contestation des candidatures et jugé inadmissible qu'un citoyen appelle la population à prendre les armes. Il a précisé avoir entendu l'intéressé en tant que citoyen et non comme candidat, le CEP n'ayant pas encore publié la liste des candidatures retenues, rapporte le même quotidien.\n\nLes versions divergent sur le déroulement de l'audition. Le commissaire du gouvernement affirme, selon Le Nouvelliste, que l'avocat de Jean Gardy Forges ne souhaitait pas que son client soit entendu, ce qui l'aurait conduit à ordonner son incarcération. Le FCN soutient au contraire que son dirigeant a été placé en détention sans avoir été préalablement entendu ni avoir pu s'expliquer.\n\nDans un communiqué, le bureau politique du FCN estime que cette arrestation soulève de sérieuses interrogations sur le respect des droits de la défense et invoque les articles 24, 25 et 28 de la Constitution. Il soutient que les propos contestés relevaient de la mobilisation citoyenne pacifique, appelle ses membres et la population au calme, et exige la libération immédiate de Jean Gardy Forges, rapporte Gazette Haiti. L'intéressé bénéficie de la présomption d'innocence. La liste préliminaire des candidats du CEP est attendue le 26 décembre."
     },
     "sources": [
       "Juno7",
-      "Vant Bèf Info"
+      "Vant Bèf Info",
+      "Le Nouvelliste",
+      "Le Quotidien 509",
+      "Gazette Haiti"
     ],
     "sourceLinks": [
       {
@@ -1488,6 +1838,22 @@ export const STORIES: Story[] = [
       {
         "name": "Juno7, conférence FCN (16 décembre)",
         "url": "https://www.juno7.ht/fcn-candidature-jean-ernest-muscadin/"
+      },
+      {
+        "name": "Le Nouvelliste (21 décembre)",
+        "url": "https://lenouvelliste.com/article/275139/cayes-le-candidat-au-senat-jean-gardy-forge-arrete-aux-cayes-pour-incitation-a-la-violence"
+      },
+      {
+        "name": "Le Quotidien 509 (21 décembre)",
+        "url": "https://lequotidien509.com/les-cayes-jean-gardy-forge-ecroue-apres-avoir-menace-de-prendre-les-armes-en-cas-de-mise-a-lecart-de-muscadin/"
+      },
+      {
+        "name": "Gazette Haiti, réaction du FCN",
+        "url": "https://gazettehaiti.com/node/14738"
+      },
+      {
+        "name": "Juno7 (21 décembre)",
+        "url": "https://www.juno7.ht/jean-gardy-forges-interpelle-parquet-cayes/"
       }
     ]
   },
@@ -2380,29 +2746,32 @@ export const STORIES: Story[] = [
     id: "qh-bangladesh-317-militaires-policiers-frg-depart-dhaka-2026-12-14",
     tier: "quick-hit",
     topic: "security",
+    isFollowUp: true,
     publishedAt: "2026-12-14",
-    publishedTime: "2026-12-14T08:50:00-05:00",
+    publishedTime: "2026-12-22T08:16:00-05:00",
     headline: {
       ht: "317 militè ak polisye bangladè pati Dhaka jodi a pou FRG an Ayiti",
-      fr: "317 militaires et policiers du Bangladesh quittent Dhaka ce lundi pour la FRG en Haïti",
+      fr: "SUIVI : plus de 300 militaires et policiers bangladais arrivés en Haïti pour rejoindre la FRG",
     },
     teaser: {
       ht: "Yon ekip 87 moun deja Ayiti. Bangladèch pwomèt anviwon 1600 moun antou.",
-      fr: "Une équipe avancée de 87 membres est déjà en Haïti. Le Bangladesh a promis environ 1600 personnels au total.",
+      fr: "La Force de répression des gangs a annoncé leur arrivée lundi 21 décembre et organisé une cérémonie de levée des couleurs en présence des FAd'H.",
     },
     brief: {
       ht: "Yon kontenjan 317 militè ak polisye bangladè dwe kite Dhaka lendi 14 desanm 2026 nan yon avyon Nasyonzini afrete pou rantre nan Fòs pou reprime gang yo (FRG) an Ayiti, dapre sèvis relasyon piblik lame bangladè a (ISPR), Jamaica Observer ak The Defense Post rapòte.",
-      fr: "Un contingent de 317 militaires et policiers bangladais doit quitter Dhaka ce lundi 14 décembre 2026 à bord d'un avion affrété par l'ONU pour rejoindre la Force de répression des gangs (FRG) en Haïti, selon le service de relations publiques de l'armée bangladaise (ISPR), cité par le Jamaica Observer et The Defense Post.",
+      fr: "SUIVI, 22 décembre : plus de 300 militaires et policiers bangladais sont arrivés en Haïti pour rejoindre la Force de répression des gangs (FRG), a annoncé la force lundi 21 décembre 2026 dans une publication sur son compte X, rapportent Le Nouvelliste et Gazette Haiti. Le 14 décembre, un contingent de 317 membres avait quitté Dhaka à bord d'un avion affrété par l'ONU.",
     },
     body: {
       ht: "Yon ekip avanse 87 moun deja rive Ayiti e li fin prepare deplwaman an. Konseye defans premye minis bangladè a, brigadye jeneral retrete AKM Shamsul Islam, te pale ak kontenjan an samdi nan kazèn Dhaka, kote li mande yo pwoteje sivil yo, sitou fanm ak timoun, e respekte tolerans zewo sou eksplwatasyon ak abi seksyèl.\n\nDapre The Asian Age, Bangladèch ap prepare antou 1557 moun (725 nan lame, 302 nan marin ak 530 polisye), pou yon kontribisyon anviwon 1600 moun Ayiti ak Bangladèch te anonse an septanm. Kontenjan an ap mennen operasyon kont gang yo, sekirize enfrastrikti enpòtan e bay PNH ak FAd'H yon kout men.",
-      fr: "Une équipe avancée de 87 membres est déjà arrivée en Haïti et a achevé les préparatifs. Le conseiller à la défense du Premier ministre bangladais, le général de brigade à la retraite AKM Shamsul Islam, s'est adressé samedi au contingent à la caserne de Dhaka, en insistant sur la protection des civils, en particulier des femmes et des enfants, et sur la tolérance zéro face à l'exploitation et aux abus sexuels.\n\nSelon The Asian Age, le Bangladesh prépare au total 1557 personnels (725 de l'armée, 302 de la marine et 530 policiers), pour une contribution d'environ 1600 personnes annoncée en septembre par Haïti et le Bangladesh. Le contingent mènera des opérations ciblées contre les gangs, sécurisera des infrastructures clés et appuiera la PNH et les FAd'H.",
+      fr: "Une cérémonie de levée des couleurs a été organisée le même jour pour marquer leur arrivée, en présence des responsables de la FRG, des représentants de ses différents contingents et des Forces armées d'Haïti (FAd'H), indique Le Nouvelliste.\n\nAvant ce départ, une équipe avancée de 87 membres était déjà sur place. Le Bangladesh s'est engagé à fournir environ 1600 personnels au total à la force internationale chargée d'appuyer la lutte contre les gangs.",
     },
-    sources: ["ISPR", "Jamaica Observer", "The Defense Post", "The Asian Age"],
+    sources: ["ISPR", "Jamaica Observer", "The Defense Post", "The Asian Age", "Le Nouvelliste", "Gazette Haiti"],
     sourceLinks: [
       { name: "Jamaica Observer (CMC)", url: "https://www.jamaicaobserver.com/2026/12/13/bangladesh-deploy-317-military-police-personnel-haiti/" },
       { name: "The Defense Post", url: "https://thedefensepost.com/2026/12/14/bangladesh-troops-haiti/" },
       { name: "The Asian Age", url: "https://dailyasianage.com/news/361164/defence-adviser--addresses-bangladeshi-troops-bound-for-haiti" },
+      { name: "Le Nouvelliste (21 décembre)", url: "https://lenouvelliste.com/article/275120/plus-de-300-nouveaux-militaires-et-policiers-bangladais-rejoignent-la-frg" },
+      { name: "Gazette Haiti (21 décembre)", url: "https://gazettehaiti.com/node/14737" },
     ],
   },
 
