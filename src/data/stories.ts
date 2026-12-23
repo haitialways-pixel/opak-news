@@ -72,6 +72,423 @@ export const STORIES: Story[] = [
   },
 
   {
+    "id": "ntk-ti-bwadom-bus-sans-souci-tours-28-passagers-kidnappes-kokorat-san-ras-2026-12-23",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:20:00-05:00",
+    "headline": {
+      "fr": "Ti-Bwadòm : 28 passagers d'un autobus Sans-Souci Tours kidnappés, le gang « Kokorat San Ras » mis en cause"
+    },
+    "teaser": {
+      "fr": "Le bus, parti de Port-au-Prince lundi après-midi, a été intercepté dans l'Artibonite. Les ravisseurs ont contacté les familles pour réclamer des rançons, selon la compagnie."
+    },
+    "brief": {
+      "fr": "Des hommes armés ont détourné lundi 21 décembre 2026, dans l'après-midi, un autobus de la compagnie Sans-Souci Tours dans la localité de Ti-Bwadòm et kidnappé ses 28 passagers, rapportent Le Quotidien 509, Rezo Nòdwès et Vant Bèf Info. Le responsable de la communication de la compagnie, Jeanty Técieux, attribue l'enlèvement collectif au gang « Kokorat San Ras », actif entre l'Artibonite et le Nord-Ouest."
+    },
+    "body": {
+      "fr": "Selon Le Quotidien 509, le chauffeur et son aide ont également été enlevés. Les ravisseurs ont obligé les occupants à descendre du véhicule avant de les emmener dans un lieu où ils sont retenus. La destination du bus varie selon les sources : Port-de-Paix pour Le Quotidien 509, le Cap-Haïtien pour Rezo Nòdwès, tandis que Vant Bèf Info situe le détournement à Carrefour Telle, dans la commune de Gros-Morne.\n\nLes ravisseurs ont déjà pris contact avec les proches des otages pour exiger de fortes rançons, selon Jeanty Técieux, cité par Rezo Nòdwès. Interrogé mercredi matin sur les ondes de Radio Kiskeya, il a indiqué que des négociations étaient engagées avec le gang pour récupérer l'autobus et libérer les personnes enlevées. Il a déploré que la situation des routes nationales occupées par les gangs décourage les transporteurs, tout en rappelant que le trafic vers le Nord-Ouest avait repris récemment en raison de la forte demande.\n\nLe même lundi, près du pont de l'Acul à Gros-Morne, le propriétaire d'une camionnette a été tué de trois balles, rapporte Vant Bèf Info. Le maire de Gros-Morne, Hubert Cénéac, a confirmé ce décès sur Radio Galaxie mardi, sans pouvoir confirmer les informations sur des passagers pris en otage, et a appelé chauffeurs et passagers à éviter ce tronçon toujours contrôlé par les gangs."
+    },
+    "sources": [
+      "Le Quotidien 509",
+      "Rezo Nòdwès",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Quotidien 509 (22 décembre)",
+        "url": "https://lequotidien509.com/haiti-insecurite-28-personnes-enlevees-a-bord-dun-bus-de-la-compagnie-sans-souci-tours/"
+      },
+      {
+        "name": "Rezo Nòdwès (22 décembre)",
+        "url": "https://rezonodwes.com/2026/12/ti-bwadom-operations-de-bluff-de-la-frg-un-autobus-detourne-vingt-huit-passagers-kidnappes/"
+      },
+      {
+        "name": "Vant Bèf Info (22 décembre)",
+        "url": "https://vantbefinfo.com/gros-morne-une-double-attaque-armee-fait-un-mort-et-une-vingtaine-de-passagers-pris-en-otage/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-moise-avocat-palvin-phizema-arrete-dcpj-juge-cyprien-2026-12-23",
+    "tier": "need-to-know",
+    "topic": "moise-trials",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:18:00-05:00",
+    "headline": {
+      "fr": "Assassinat de Jovenel Moïse : l'avocat Palvin Phizéma arrêté par la DCPJ"
+    },
+    "teaser": {
+      "fr": "L'interpellation est intervenue mardi matin, neuf jours après celle du pasteur Gérard Forges. Les motifs de l'arrestation n'ont pas été rendus publics."
+    },
+    "brief": {
+      "fr": "L'avocat Palvin Phizéma a été arrêté mardi 22 décembre 2026 au matin par des agents de la Direction centrale de la police judiciaire (DCPJ), dans le cadre de l'enquête sur l'assassinat du président Jovenel Moïse, rapportent Juno7 et Vant Bèf Info. Selon Vant Bèf Info, l'arrestation a été effectuée en exécution d'un mandat émis par le juge d'instruction Jean Denis Cyprien, chargé de l'instruction du dossier."
+    },
+    "body": {
+      "fr": "Selon les informations rapportées par Juno7, l'interpellation a eu lieu sur la route des Frères. Le média présente Me Phizéma comme soupçonné d'implication dans le dossier.\n\nLes autorités judiciaires n'ont pas communiqué les motifs précis de l'arrestation ni les faits qui seraient reprochés à l'avocat, souligne Vant Bèf Info. Cette interpellation survient neuf jours après celle du pasteur Gérard Forges, responsable de l'église Roc Solide, arrêté le 13 décembre dans le cadre de la même enquête. Jovenel Moïse a été assassiné le 7 juillet 2021 dans sa résidence de Pèlerin 5, à Pétion-Ville. Me Palvin Phizéma bénéficie de la présomption d'innocence."
+    },
+    "sources": [
+      "Juno7",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (22 décembre)",
+        "url": "https://www.juno7.ht/assassinat-jovenel-moise-palvin-phizema-arrete-dcpj/"
+      },
+      {
+        "name": "Vant Bèf Info (22 décembre)",
+        "url": "https://vantbefinfo.com/assassinat-de-jovenel-moise-me-palvin-phizema-arrete-par-la-dcpj/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-protocole-kinam-300-organisations-depart-fils-aime-executif-bicephale-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:16:00-05:00",
+    "headline": {
+      "fr": "Plus de 300 organisations signent un protocole réclamant le départ du Premier ministre Fils-Aimé et un exécutif bicéphale"
+    },
+    "teaser": {
+      "fr": "Réunis à Pétion-Ville lundi, Delivrans, CEPEL, Solèy, Pitit Dessalines, DVNH et d'autres formations proposent un président provisoire et un Premier ministre issus de secteurs distincts."
+    },
+    "brief": {
+      "fr": "Plusieurs figures et représentants d'organisations politiques réunis au sein du Congrès des acteurs des partis et des structures de la société civile ont signé lundi 21 décembre 2026, à l'hôtel Kinam à Pétion-Ville, un « protocole d'entente politique » réclamant le départ du Premier ministre Alix Didier Fils-Aimé, rapporte Rezo Nòdwès. La plateforme Delivrans, le collectif CEPEL, Solèy, Pitit Dessalines, DVNH et UNIR-Haïti figurent parmi les signataires, et le média titre que plus de 300 organisations appellent au départ du chef du gouvernement."
+    },
+    "body": {
+      "fr": "Dans leur résolution, les signataires jugent que le gouvernement actuel « n'arrive pas à rétablir la sécurité publique et à créer un climat apaisé et équitable » en vue des élections. Ils exigent « le départ immédiat et sans condition » du Premier ministre ainsi que la démission collective de l'ensemble de son cabinet.\n\nIls proposent à la place un exécutif bicéphale composé d'un président provisoire de la transition, chef de l'État, et d'un Premier ministre, issus l'un de la société civile et l'autre du secteur politique. Le président provisoire serait désigné dans les 48 heures suivant la démission du gouvernement, et le Premier ministre dans les 72 heures suivant la signature de l'accord politique prévu par le protocole.\n\nCette démarche s'ajoute aux appels au remaniement ou au départ du gouvernement formulés ces derniers jours par d'autres formations, dont une partie des partis de la plateforme VIKTWA."
+    },
+    "sources": [
+      "Rezo Nòdwès"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (22 décembre)",
+        "url": "https://rezonodwes.com/2026/12/plus-de-300-organisations-appellent-au-depart-de-fils-aime/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-codes-penaux-mjsp-lancement-7-janvier-comadh-contre-report-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "justice",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:15:00-05:00",
+    "headline": {
+      "fr": "Nouveaux codes pénaux : le ministère de la Justice prévoit leur lancement le 7 janvier, tandis que le COMADH s'oppose à tout report"
+    },
+    "teaser": {
+      "fr": "Le MJSP a convié les parquets et le personnel judiciaire à une cérémonie à l'hôtel Karibe. Des associations de magistrats et le CSPJ réclament toujours un délai."
+    },
+    "brief": {
+      "fr": "Le ministère de la Justice et de la Sécurité publique (MJSP) a annoncé une cérémonie de lancement des nouveaux Codes pénal et de procédure pénale le jeudi 7 janvier 2027, à 9 h 30, à l'hôtel Karibe, rapporte Le Quotidien 509. L'invitation, signée par le ministre Patrick Pélissier, est adressée notamment aux commissaires du gouvernement, à leurs substituts, aux greffiers et aux huissiers."
+    },
+    "body": {
+      "fr": "Cette annonce intervient alors que plusieurs associations de magistrats demandent le report de l'entrée en vigueur des deux codes, prévue le 1er janvier 2027. Selon l'Association professionnelle des magistrats (APM), seuls quelque 200 magistrats sur un millier ont été formés à ces textes, et la majorité des greffiers, huissiers et officiers de police judiciaire n'ont pas reçu la formation requise. Certaines fonctions créées par la réforme, comme le juge des libertés et le juge de l'application des peines, ne sont pas encore opérationnelles, rappelle le quotidien. Le Conseil supérieur du pouvoir judiciaire (CSPJ) et le Bureau des droits humains en Haïti mettent en garde contre les risques de paralysie des tribunaux et d'insécurité juridique.\n\nLe Collectif des magistrats debout d'Haïti (COMADH) défend une position inverse. Dans une note publiée le 21 décembre, il soutient le maintien de l'échéance et estime que les difficultés d'application doivent donner lieu à des mesures d'accompagnement plutôt qu'à un nouveau report, rapporte Le Nouvelliste. Un nouveau décret sur l'organisation judiciaire, destiné à remplacer celui de 1995, doit entrer en vigueur en même temps que les nouveaux codes."
+    },
+    "sources": [
+      "Le Quotidien 509",
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Quotidien 509 (22 décembre)",
+        "url": "https://lequotidien509.com/haiti-politique-le-gouvernement-maintient-le-cap-sur-lentree-en-vigueur-des-nouveaux-codes-penal-et-de-procedure-penale/"
+      },
+      {
+        "name": "Le Nouvelliste, COMADH (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275175/entree-en-vigueur-des-nouveaux-codes-le-comadh-soppose-a-tout-report"
+      },
+      {
+        "name": "Le Nouvelliste, décret sur l'organisation judiciaire (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275191/reforme-penale-les-dix-changements-majeurs-du-nouveau-decret-sur-lorganisation-judiciaire"
+      }
+    ]
+  },
+
+{
+    "id": "qh-union-europeenne-900-000-euros-aide-humanitaire-carrefour-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:13:00-05:00",
+    "headline": {
+      "fr": "Carrefour : l'Union européenne débloque 900 000 euros supplémentaires d'aide humanitaire"
+    },
+    "teaser": {
+      "fr": "L'enveloppe doit financer la protection, la santé, l'eau, la nutrition et l'hébergement des familles touchées par les violences et des déplacés."
+    },
+    "brief": {
+      "fr": "L'Union européenne (UE) a annoncé mardi 22 décembre 2026 une aide humanitaire supplémentaire de 900 000 euros pour les populations touchées par la crise sécuritaire et humanitaire à Carrefour, rapportent Vant Bèf Info, Juno7 et Rezo Nòdwès. Selon le communiqué de l'UE, cette enveloppe doit répondre aux besoins urgents des familles touchées par les violences et des personnes déplacées dans les communes voisines."
+    },
+    "body": {
+      "fr": "L'assistance portera notamment sur la protection, les soins de santé, l'accès à l'eau potable, l'assainissement, la nutrition et l'hébergement. Elle s'inscrit dans la réponse coordonnée par l'Équipe humanitaire pays, sous l'égide des Nations unies, et s'aligne sur le plan national de réponse du ministère de l'Intérieur.\n\nSelon l'Organisation internationale pour les migrations (OIM), 30 421 personnes étaient déplacées au 18 décembre. Plusieurs établissements de santé ont fermé, dont l'hôpital de Médecins sans frontières et l'Hôpital adventiste de Diquini, et environ 90 % des écoles restent fermées, privant plus de 127 000 enfants de leur accès habituel à l'éducation, selon les chiffres cités par Vant Bèf Info. L'UE appelle à renforcer la protection des civils et à garantir un accès humanitaire sans entrave."
+    },
+    "sources": [
+      "Vant Bèf Info",
+      "Juno7",
+      "Rezo Nòdwès",
+      "Union européenne"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (22 décembre)",
+        "url": "https://vantbefinfo.com/carrefour-lunion-europeenne-debloque-900-000-euros-supplementaires-pour-laide-humanitaire/"
+      },
+      {
+        "name": "Juno7",
+        "url": "https://www.juno7.ht/union-europeenne-900-000-euros-aide-humanitaire-carrefour/"
+      },
+      {
+        "name": "Rezo Nòdwès (22 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-lunion-europeenne-debloque-900-000-euros-supplementaires-pour-les-populations-affectees-par-les-violences-a-carrefour"
+      }
+    ]
+  },
+
+{
+    "id": "qh-martelly-societe-miami-acompte-lobbying-levee-sanctions-americaines-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:12:00-05:00",
+    "headline": {
+      "fr": "Sanctions contre Martelly : une société de Miami a versé l'acompte d'une campagne de lobbying à Washington"
+    },
+    "teaser": {
+      "fr": "Des documents déposés auprès du département américain de la Justice désignent l'ancien président comme bénéficiaire, sans indiquer qui finance l'opération en dernier ressort."
+    },
+    "brief": {
+      "fr": "Une société de Miami, Invisible Investigations LLC, a versé l'acompte d'une campagne de lobbying menée à Washington pour obtenir la levée des sanctions américaines visant l'ancien président Michel Martelly, selon des documents déposés auprès du département américain de la Justice et rapportés par NAGO. Ces documents n'indiquent pas qui fournit, en dernier ressort, l'argent."
+    },
+    "body": {
+      "fr": "Les pièces, déposées le 5 novembre 2026 au titre de la loi sur l'enregistrement des agents étrangers, portent sur un accord daté du 22 octobre 2026 entre le cabinet Liberty Government Affairs LLC, dirigé par Brian Darling, et Invisible Investigations, représentée par Edward Haynes. Le contrat désigne Michel Martelly comme bénéficiaire. Il prévoit un acompte initial de 125 000 dollars, des honoraires mensuels de 50 000 dollars et des frais remboursables plafonnés en principe à 5 000 dollars par mois.\n\nLiberty a déclaré avoir reçu 75 000 dollars d'Invisible Investigations le 10 septembre 2026. Les documents identifient cette source immédiate, mais pas la source ultime, et ne font apparaître aucune activité illégale, précise NAGO. L'accord court jusqu'au 31 décembre 2026, avec une reconduction possible de mois en mois.\n\nLe département du Trésor américain a sanctionné Michel Martelly le 20 août 2024, l'accusant d'avoir facilité le trafic de drogue et soutenu des gangs armés. L'ancien président conteste ces accusations, et ces sanctions administratives ne constituent pas une condamnation pénale. Le Canada l'a sanctionné en novembre 2022 et l'Union européenne en décembre 2025."
+    },
+    "sources": [
+      "NAGO"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (22 décembre)",
+        "url": "https://news.nago.tv/fr/une-societe-de-miami-a-verse-un-acompte-pour-une-campagne-de-lobbying-visant"
+      }
+    ]
+  },
+
+{
+    "id": "qh-mar-a-lago-29-decembre-haiti-absente-invites-trump-abinader-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:11:00-05:00",
+    "headline": {
+      "fr": "Mar-a-Lago : Haïti ne figure pas parmi les invités de Donald Trump à la réunion régionale du 29 décembre"
+    },
+    "teaser": {
+      "fr": "Le président dominicain Luis Abinader a confirmé sa participation à cette rencontre consacrée à la sécurité régionale. Rien n'indique si la crise haïtienne sera abordée."
+    },
+    "brief": {
+      "fr": "Haïti ne figure pas sur la liste des invités à la réunion de dirigeants de la région que Donald Trump doit tenir le 29 décembre à Mar-a-Lago, sa résidence de Palm Beach, en Floride, rapporte NAGO. Le président dominicain Luis Abinader a confirmé qu'il y participerait."
+    },
+    "body": {
+      "fr": "La rencontre s'inscrit dans l'initiative de sécurité régionale de l'administration Trump baptisée « Shield of the Americas » (Bouclier des Amériques). Selon des informations publiées mardi, quatorze dirigeants étrangers ont été invités, dont le président salvadorien Nayib Bukele, dont la venue n'a pas été confirmée officiellement. Le programme détaillé n'a pas été rendu public, mais la réunion devrait porter surtout sur la sécurité régionale, le crime organisé, le trafic de drogue et la coopération internationale.\n\nAucune source officielle n'a indiqué si la crise sécuritaire haïtienne serait abordée. La République dominicaine, qui partage une frontière terrestre avec Haïti, est directement concernée par l'instabilité de son voisin, notamment pour la sécurité frontalière et la migration."
+    },
+    "sources": [
+      "NAGO"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (22 décembre)",
+        "url": "https://news.nago.tv/fr/trump-invite-14-dirigeants-a-mar-a-lago-le-29-decembre-mais-haiti-ne-figure-pas"
+      }
+    ]
+  },
+
+{
+    "id": "qh-syndicats-appel-mobilisation-27-decembre-routes-deplaces-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:10:00-05:00",
+    "headline": {
+      "fr": "Des syndicats appellent à une mobilisation le 27 décembre pour la réouverture des routes et le retour des déplacés"
+    },
+    "teaser": {
+      "fr": "Les organisations syndicales et populaires réclament aussi le respect de l'accord salarial du 20 janvier 2025 et un « nouveau gouvernement de rupture »."
+    },
+    "brief": {
+      "fr": "Des organisations syndicales, populaires et progressistes ont appelé à renforcer la mobilisation le 27 décembre 2026 pour exiger la réouverture des grands axes routiers, le retour des déplacés et un changement de gouvernement, rapporte Rezo Nòdwès, qui a publié leur déclaration datée du 22 décembre."
+    },
+    "body": {
+      "fr": "Dans ce texte, les signataires saluent la mobilisation du 20 décembre dans l'Ouest, le Nord et la Grand'Anse. Ils exigent la réouverture « immédiate et sans condition » de tous les grands axes bloqués depuis plusieurs années par les groupes armés, ainsi que le retour sécurisé des personnes déplacées dans leurs quartiers avant le 1er janvier 2027.\n\nIls demandent aussi le respect intégral de l'accord du 20 janvier 2025 conclu avec les syndicats, notamment l'alignement salarial et les avantages sociaux des enseignants, ainsi que des mesures contre la vie chère. Enfin, ils réclament « un nouveau gouvernement de rupture » composé de responsables qu'ils jugent intègres et sans liens avec les gangs."
+    },
+    "sources": [
+      "Rezo Nòdwès"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (23 décembre)",
+        "url": "https://rezonodwes.com/2026/12/mobilisation-des-syndicats-de-la-fonction-publique-du-secteur-prive-et-allies/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-savane-pistache-task-force-operation-ti-lapli-kempes-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:09:00-05:00",
+    "headline": {
+      "fr": "Savane Pistache : la Task Force mène une opération contre des hommes armés liés à Ti Lapli et Kempès"
+    },
+    "teaser": {
+      "fr": "Des drones et des véhicules blindés ont été mobilisés mardi dans les hauteurs de Carrefour-Feuilles. Aucun bilan officiel n'était disponible."
+    },
+    "brief": {
+      "fr": "Une opération policière était en cours mardi 22 décembre 2026 à Savane Pistache, dans les hauteurs de Carrefour-Feuilles, avec des drones et des véhicules blindés, rapporte Vant Bèf Info. Selon les informations parvenues à la rédaction, elle visait des hommes armés affiliés aux chefs de gangs Ti Lapli et Kempès, qui auraient trouvé refuge dans cette zone."
+    },
+    "body": {
+      "fr": "Les forces de l'ordre cherchaient à déloger ces hommes armés de leurs positions de repli en combinant moyens aériens et terrestres, précise le média. Savane Pistache avait déjà été visée par des frappes de drones le 2 décembre, lors d'une opération destinée notamment à neutraliser des positions en hauteur.\n\nCette offensive intervient alors que la pression s'accentue sur les groupes armés dans les quartiers sud de la capitale, notamment à Martissant, Fontamara et Carrefour. Au moment de la publication, Vant Bèf Info ne disposait d'aucun bilan officiel de l'opération."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (22 décembre)",
+        "url": "https://vantbefinfo.com/les-forces-de-lordre-traquent-les-hommes-de-ti-lapli-et-de-kempes-a-savane-pistache/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-hope-help-georges-sassine-renouvellement-dix-ans-21-000-emplois-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:08:30-05:00",
+    "headline": {
+      "fr": "Textile : Georges Sassine plaide pour un renouvellement de dix ans de la loi Hope/Help, le secteur comptant plus de 21 000 emplois"
+    },
+    "teaser": {
+      "fr": "Le membre de l'ADIH estime que la prolongation de deux ans et demi accordée en décembre 2025 a stoppé les pertes d'emplois, sans offrir de visibilité à long terme."
+    },
+    "brief": {
+      "fr": "Georges Sassine, membre de l'Association des industries d'Haïti (ADIH), a plaidé pour un renouvellement permanent ou d'au moins dix ans de la loi américaine Hope/Help, qui accorde un accès préférentiel au marché américain aux vêtements assemblés en Haïti, rapporte Le Nouvelliste. Il s'exprimait la semaine dernière sur les ondes de Magik9."
+    },
+    "body": {
+      "fr": "Selon lui, le renouvellement de deux ans et demi obtenu en décembre 2025 a stoppé « l'hémorragie » dans la sous-traitance, où les pertes d'emplois s'étaient accélérées\n\nLa grande majorité de ces ouvriers, soit 18 000, travaillent à CODEVI, le parc industriel de Ouanaminthe, à la frontière dominicaine. Le parc industriel de Caracol, dans le Nord, et le parc industriel métropolitain de Port-au-Prince emploient le reste des 21 000 ouvriers, précise le quotidien."
+    },
+    "sources": [
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275181/georges-sassine-plaide-pour-un-renouvellement-de-dix-ans-de-la-loi-hopehelp"
+      }
+    ]
+  },
+
+{
+    "id": "qh-centre-dart-catalogue-wozo-80-ans-collections-sauvees-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:08:00-05:00",
+    "headline": {
+      "fr": "Le Centre d'Art lance « Wozo », un catalogue pour ses 80 ans, après avoir sauvé ses collections menacées par les gangs"
+    },
+    "teaser": {
+      "fr": "Fondée en 1944, l'institution retrace dans cet ouvrage plus de huit décennies au service de l'art haïtien."
+    },
+    "brief": {
+      "fr": "Le Centre d'Art a lancé « Wozo », un catalogue qui commémore ses 80 ans et met en lumière une partie des œuvres d'une institution éprouvée par l'insécurité, rapporte Le Nouvelliste. L'institution a sauvé ses collections, menacées par les gangs. « C'est un grand témoignage. Nous avons plié, mais nous ne romprons jamais », a déclaré son directeur exécutif, Allenby Augustin, lundi 21 décembre 2026 dans la matinale Panel Magik sur Radio Magik9."
+    },
+    "body": {
+      "fr": "Le Centre d'Art a été fondé en 1944 par l'aquarelliste américain DeWitt Peters, avec des intellectuels haïtiens. Des artistes comme Hector Hyppolite, Philomé Obin, Castera Bazile et Luce Tournier sont liés à son histoire. L'institution accompagne aussi les créateurs : « Nous travaillons pour permettre à des artistes d'avoir les moyens de fonctionner », explique Allenby Augustin."
+    },
+    "sources": [
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275149/le-centre-dart-lance-le-catalogue-wozo-pour-commemorer-ses-80-ans"
+      }
+    ]
+  },
+
+{
+    "id": "qh-foot-armstrong-leconte-retour-real-hope-fa-fracture-cheville-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:07:30-05:00",
+    "headline": {
+      "fr": "Foot : Armstrong Leconte rejoue avec le Real Hope FA cinq mois après sa fracture à la cheville"
+    },
+    "teaser": {
+      "fr": "L'attaquant a disputé 26 minutes lors du derby nul 0-0 contre le FICA, dimanche 20 décembre, pour la 9e journée de la D1."
+    },
+    "brief": {
+      "fr": "L'attaquant Armstrong Leconte a fait son retour en compétition dimanche 20 décembre 2026 sous le maillot du Real Hope FA, cinq mois après une fracture à la cheville droite, rapporte NAGO. Il a joué 26 minutes lors du derby contre le FICA, conclu sur un score nul et vierge (0-0), pour la 9e journée du championnat national de première division."
+    },
+    "body": {
+      "fr": "Au parc Résigné, l'entraîneur Harry Louis l'a fait entrer à la 68e minute à la place d'Angelot Exilus. Leconte s'était blessé le 25 juillet 2026 à Puebla, au Mexique, lors du match d'ouverture du Championnat U-20 de la Concacaf entre Haïti et les États-Unis, perdu 0-3 par les Haïtiens. La fracture l'avait écarté du reste du tournoi.\n\nLe Real Hope FA a officialisé son arrivée le 27 novembre 2026, en prêt du Baltimore SC. Le joueur souhaitait notamment remercier la direction du club capois, qui avait pris en charge ses soins après sa blessure en sélection. Il doit encore retrouver son rythme après plusieurs mois sans jouer."
+    },
+    "sources": [
+      "NAGO"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (23 décembre)",
+        "url": "https://news.nago.tv/armstrong-leconte-rejoue-cinq-mois-apres-sa-fracture-dans-un-derby-nul"
+      }
+    ]
+  },
+
+{
+    "id": "qh-brh-taux-reference-130-83-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:07:00-05:00",
+    "headline": {
+      "fr": "La BRH fixe son taux de référence à 130,83 gourdes pour un dollar ce mercredi 23 décembre"
+    },
+    "teaser": {
+      "fr": "Le taux remonte légèrement par rapport aux 130,76 gourdes de mardi, soit une hausse de 0,06 % sur un jour."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé son taux de référence à 130,8375 gourdes pour un dollar américain ce mercredi 23 décembre 2026, soit 130,83 gourdes, contre 130,76 gourdes la veille, selon les données publiées sur son site et relayées par Juno7."
+    },
+    "body": {
+      "fr": "Ce taux, calculé à partir des transactions de change de la veille, sert de référence officielle aux institutions financières et aux acteurs économiques. Sur le marché bancaire, la BRH affiche 130,62 gourdes à l'achat et 131,75 gourdes à la vente, tandis que le marché informel se situe autour de 131,15 gourdes à l'achat et 136 gourdes à la vente."
+    },
+    "sources": [
+      "BRH",
+      "Juno7"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      },
+      {
+        "name": "Juno7 (23 décembre)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-mercredi-23-decembre-2026/"
+      }
+    ]
+  },
+
+  {
     "id": "qh-oim-297-000-haitiens-renvoyes-force-ameriques-2026-12-22",
     "tier": "need-to-know",
     "topic": "society",
@@ -1010,21 +1427,21 @@ export const STORIES: Story[] = [
     "topic": "society",
     "isFollowUp": true,
     "publishedAt": "2026-12-20",
-    "publishedTime": "2026-12-22T08:14:00-05:00",
+    "publishedTime": "2026-12-23T08:19:00-05:00",
     "headline": {
-      "fr": "SUIVI : à Carrefour, un navire de grande capacité affrété pour évacuer les habitants bloqués au terminal",
+      "fr": "SUIVI : à Carrefour, le gouvernement annonce des couloirs humanitaires pour permettre aux civils d'évacuer",
       "ht": "Kafou : MSF bay alèt sou popilasyon ki bloke a, plizyè fanmi ap kouri sou lanmè"
     },
     "teaser": {
-      "fr": "Des milliers de personnes auraient attendu plusieurs jours un départ. Les déplacés sont dirigés vers le Sud et, pour ceux originaires du Nord, vers les Gonaïves.",
+      "fr": "Les forces de l'ordre et la Protection civile commencent à ouvrir des passages dans les zones de combat. Le MICT et le FAES prennent en charge les déplacés à Tara's, au port et à Gressier.",
       "ht": "Medisen san fwontyè denonse difikilte pou moun jwenn swen apre sant ijans li te fèmen 28 novanm. Nan pò Abraham, fanmi ap tann jiska sèt jou pou yo pran bato pou Gran Sid."
     },
     "brief": {
-      "fr": "SUIVI, 22 décembre : le gouvernement haïtien a affrété un navire de grande capacité pour accélérer l'évacuation des habitants de Carrefour, confrontés à une pénurie de vivres et aux violences des gangs, rapporte NAGO. Selon les informations disponibles, des milliers de personnes sont restées bloquées plusieurs jours au Terminal Abraham, dans l'attente d'un transport vers un site d'accueil.",
+      "fr": "SUIVI, 23 décembre : les forces de l'ordre et la Direction générale de la protection civile (DGPC) commencent à établir des couloirs humanitaires dans les zones de combat à Carrefour pour permettre à la population civile d'évacuer, a annoncé mardi 22 décembre 2026 le ministre de la Culture et de la Communication, Emmanuel Ménard, invité de l'émission Panel Magik, rapporte Le Nouvelliste. La veille, le gouvernement avait affrété un navire de grande capacité pour accélérer l'évacuation des habitants bloqués au Terminal Abraham.",
       "ht": "Medisen san fwontyè (MSF) lanse yon alèt sou X sou vyolans k ap ogmante nan Kafou, kote popilasyon an pran nan pyèj ant fòs leta ak gwoup ame, dapre Le Nouvelliste. An menm tan, Gazette Haiti rakonte ki jan anpil fanmi ap chèche kite komin nan sou lanmè nan pò Abraham."
     },
     "body": {
-      "fr": "Le secrétaire d'État à la communication, Lucien Jura, a indiqué que les déplacés sont acheminés en priorité vers la péninsule Sud, notamment par les ports de Miragoâne et de Petit-Goâve. Ils sont accueillis à Gressier, à Léogâne et à Petit-Goâve, d'où ceux qui viennent du Sud peuvent regagner leur ville d'origine s'ils le souhaitent. Un autre navire emmène les personnes originaires du Nord vers les Gonaïves, dans l'Artibonite, précise NAGO.\n\nSur le terrain, les habitants continuent de fuir par les mornes, par la mer ou par la route, et des milliers de personnes ont rejoint la capitale à pied. Un habitant cité par NAGO décrit un trajet risqué à travers des quartiers contrôlés par des hommes armés, dont certains exigeraient un droit de passage. Des affrontements restent signalés à Bizoton, Thorland, Fontamarra et Martissant.\n\nSelon l'Institut haïtien de statistique et d'informatique, plus de 500 000 personnes vivent à Carrefour, et de nombreux observateurs jugent sous-estimé le chiffre de 30 000 déplacés avancé pour les dernières semaines. Le ministre de l'Intérieur, Paul Antoine Bien Aimé, envisage de prépositionner des kits alimentaires et d'hygiène dans la commune. De son côté, le porte-parole adjoint de la PNH, Lionel Lazarre, a indiqué lundi que les policiers, la Task Force et les militaires salvadoriens poursuivaient leurs opérations à Carrefour, rapporte Le Nouvelliste.",
+      "fr": "Le ministre a indiqué que le ministère de l'Intérieur et des Collectivités territoriales (MICT) et d'autres instances de l'État, dont le Fonds d'assistance économique et sociale (FAES), ont pris des dispositions pour prendre en charge les déplacés de Carrefour. Ces instances sont déployées à Tara's, dans les installations de l'Autorité portuaire nationale (APN) et à Gressier, où arrivent les déplacés, a-t-il précisé.\n\nSelon Emmanuel Ménard, aucun nouveau camp n'est aménagé dans les rues ou sur les places publiques des villes d'accueil. L'aide comprend des kits sanitaires, des repas chauds, des installations temporaires pour se reposer et, dans certains cas, un accompagnement médical. « Des zones spéciales ont été aménagées pour l'accueil des déplacés avant leur retour dans leur maison à la fin des combats à Carrefour », a-t-il déclaré.\n\nAu 14 décembre, l'Office national de la migration (ONM) chiffrait à 10 785 le nombre de déplacés de Carrefour, tandis que l'ONU estimait à près de 16 000 le nombre d'habitants ayant fui la commune, rappelle Le Nouvelliste. L'ONU a également fait état de 297 morts et de plus de 150 blessés dans les affrontements entre les forces de l'ordre et les groupes armés. L'Union européenne a annoncé mardi une aide humanitaire supplémentaire de 900 000 euros pour les populations touchées.",
       "ht": "Nan mesaj li a, MSF fè konnen aksè a swen sante trè limite nan Kafou epi li raple li te sispann aktivite sant ijans li depi 28 novanm. Kowòdonatè li an Ayiti, Maxime Seaynaeve, mande tout pati yo pou yo pwoteje sivil yo ak sant sante yo.\n\nSou teren an, plizyè santèn moun ap eseye kite komin nan sou lanmè. Dapre Gazette Haiti, fanmi ki rive ak timoun ak valiz nan pò Abraham ap tann twa, kat oswa jiska sèt jou pou yo jwenn plas nan bato pou ale nan Gran Sid. Plizyè vwayajè denonse tou bouskilad ak move tretman prezime kèk ajan sekirite ta fè yo sibi nan pò a."
     },
     "sources": [
@@ -1049,6 +1466,10 @@ export const STORIES: Story[] = [
       {
         "name": "Le Nouvelliste, opérations à Carrefour (21 décembre)",
         "url": "https://lenouvelliste.com/article/275109/les-forces-de-securite-poursuivent-les-operations-antigangs-a-carrefour-selon-la-pnh"
+      },
+      {
+        "name": "Le Nouvelliste (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275153/le-gouvernement-met-en-place-un-couloir-humanitaire-a-carrefour-annonce-emmanuel-menard"
       }
     ]
   },
