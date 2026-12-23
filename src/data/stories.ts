@@ -16,6 +16,89 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "opinion-nouveaux-codes-penaux-report-1er-janvier-2026-12-23",
+    "tier": "need-to-know",
+    "topic": "justice",
+    "isFollowUp": true,
+    "isOpinion": true,
+    "publishedAt": "2026-12-23",
+    "publishedTime": "2026-12-23T08:25:00-05:00",
+    "headline": {
+      "fr": "Nouveaux codes pénaux : à neuf jours du 1er janvier, le gouvernement doit dire si la date tient"
+    },
+    "author": {
+      "fr": "Par Blaise Antoine Joseph (BAJ)"
+    },
+    "teaser": {
+      "fr": "Barreaux, associations de magistrats, BDHH et CSPJ demandent de reporter l'entrée en vigueur des nouveaux codes, prévue le 1er janvier 2027. Le ministère de la Justice a seulement annoncé une cérémonie de lancement le 7 janvier."
+    },
+    "brief": {
+      "fr": "Opinion. À neuf jours de l'entrée en vigueur des nouveaux Codes pénal et de procédure pénale, prévue le 1er janvier 2027, la Fédération des barreaux, l'APM, le RENAMAH, le BDHH, Justice et Solidarité et le CSPJ demandent un report, alors que le COMADH s'y oppose. Selon le CSPJ, moins de 40 % des magistrats de première instance ont été formés. Ce texte demande au gouvernement de dire publiquement si la date tient, et comment seront traités les prévenus déjà en détention."
+    },
+    "body": {
+      "fr": "Le 2 décembre, j'ai demandé ici, à un mois de l'entrée en vigueur des nouveaux Codes pénal et de procédure pénale, où étaient les juges des libertés. À neuf jours du 1er janvier 2027, je n'ai toujours pas de réponse publique. En revanche, la plupart des institutions judiciaires demandent maintenant un report.\n\nLe 7 décembre, la Fédération des barreaux d'Haïti a adopté une résolution demandant le report, rapporte RHINEWS. Deux jours plus tard, l'Association professionnelle des magistrats (APM) a adressé au Premier ministre une lettre ouverte dans le même sens, d'après Gazette Haiti, tandis que le Réseau national des magistrats haïtiens (RENAMAH) demande un report à octobre 2027, selon Le National. Le Bureau des droits humains en Haïti (BDHH) a écrit dans le même sens au Premier ministre le 14 décembre, et Justice et Solidarité a réclamé le 16 décembre un report à janvier 2028, d'après Rezo Nòdwès. Enfin, vendredi 18 décembre, le Conseil supérieur du pouvoir judiciaire (CSPJ) lui-même a demandé au gouvernement de reporter l'échéance, rapporte Le Nouvelliste.\n\nCes institutions ne rejettent pas la réforme, puisque la Fédération des barreaux et le CSPJ s'y déclarent favorables. Ce qu'elles contestent, ce sont les conditions. Selon les données présentées par le CSPJ, moins de 40 % des magistrats des tribunaux de première instance ont été formés aux nouveaux codes, et aucun magistrat des cours d'appel ou des tribunaux de paix ne l'aurait été, rapporte Gazette Haiti. L'APM, de son côté, compte près de 200 magistrats formés sur un millier environ.\n\nLes moyens manquent aussi. Le BDHH écrit que « les textes d'application nécessaires font encore défaut, les nouveaux services n'ont pas été organisés et les moyens humains et matériels n'ont pas été mobilisés ». La Fédération des barreaux estime qu'une quarantaine de textes d'application restent à adopter, et elle affirme qu'« aucune mesure de formation n'a été prévue au bénéfice des avocats ». L'APM ajoute que le juge des libertés et le juge de l'application des peines ne sont pas encore opérationnels. Quatre décrets d'application sont prévus, dont un nouveau sur l'organisation judiciaire, a rappelé Le Nouvelliste mardi, sans que j'aie trouvé de liste publique de ceux qui sont déjà publiés.\n\nTout le monde ne demande pas d'attendre. Dans une note du 21 décembre, le Collectif des magistrats debout d'Haïti (COMADH) soutient le maintien de l'échéance et préfère des mesures d'accompagnement à un nouveau report, rapporte Le Nouvelliste. Je comprends cette position, car l'entrée en vigueur a déjà été repoussée plusieurs fois depuis 2022, alors que des milliers de prévenus attendent leur juge.\n\nLa réponse du gouvernement, jusqu'ici, est venue sous la forme d'une invitation : le ministère de la Justice a convié les commissaires du gouvernement, les greffiers et les huissiers à une cérémonie de lancement le jeudi 7 janvier 2027, à l'hôtel Karibe, rapporte Le Quotidien 509, qui y voit le signe que le gouvernement maintient le cap. Or le 7 janvier tombe six jours après le 1er janvier. Si la date est maintenue, pourquoi ne pas le dire dans un texte publié, avec un calendrier clair ?\n\nC'est surtout pour les détenus que cette question compte. La Fédération des barreaux demande des orientations sur les affaires en cours, notamment sur le calcul des délais et le réexamen des mesures de détention. Le 16 décembre, le CSPJ a demandé par mémorandum aux doyens des tribunaux de première instance de tenir un registre spécifique des détentions préventives, rapporte Gazette Haiti. C'est une bonne initiative, mais elle arrive à deux semaines de l'échéance. Si les nouveaux délais maximaux de détention entrent en vigueur le 1er janvier, personne n'a encore dit publiquement comment on comptera le temps déjà passé en prison sous l'ancien code.\n\nJe ne vise personne en particulier. Je ne reproche rien à ceux qui demandent un report ni à ceux qui le refusent, et les juges ont droit, comme les prévenus, à la présomption d'innocence. Je vise un silence. Si tout est prêt, la réponse est simple : qu'on publie, avant le 1er janvier, le nombre de magistrats formés, la liste des juridictions où siégera un juge des libertés, les textes d'application déjà parus et les règles prévues pour les dossiers en cours.\n\nAvant le 1er janvier, j'attends quatre réponses :\n• Le gouvernement maintient-il l'entrée en vigueur au 1er janvier 2027, et par quel acte publié au Moniteur le fera-t-il savoir ?\n• Combien de juges des libertés seront en fonction ce jour-là, et dans quelles juridictions ?\n• Comment seront calculés les délais de détention des personnes déjà en préventive au 1er janvier ?\n• Pourquoi la cérémonie de lancement est-elle fixée au 7 janvier, six jours après la date d'entrée en vigueur annoncée ?\n\nVous avez un sujet sur lequel vous aimeriez que je donne mon avis ? Écrivez-moi via la chaîne WhatsApp d'Opak News."
+    },
+    "sources": [
+      "Le Nouvelliste (18 et 22 décembre 2026)",
+      "Gazette Haiti (15 et 18 décembre 2026)",
+      "RHINEWS (17 décembre 2026)",
+      "Le National (décembre 2026)",
+      "Rezo Nòdwès (16 décembre 2026)",
+      "Le Quotidien 509 (22 décembre 2026)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste, le CSPJ réclame un report (18 décembre)",
+        "url": "https://lenouvelliste.com/article/275074/nouveaux-codes-penaux-le-cspj-reclame-un-report-de-leur-entree-en-vigueur-et-alerte-sur-les-risques-de-paralysie-de-la-justice"
+      },
+      {
+        "name": "Gazette Haiti, le CSPJ et la formation des magistrats (18 décembre)",
+        "url": "https://www.gazettehaiti.com/node/14724"
+      },
+      {
+        "name": "Gazette Haiti, l'APM réclame un nouveau report (15 décembre)",
+        "url": "https://www.gazettehaiti.com/index.php/node/14694"
+      },
+      {
+        "name": "RHINEWS, la Fédération des barreaux demande le report (17 décembre)",
+        "url": "https://www.rhinews.com/actualites/haiti-la-federation-des-barreaux-demande-le-report-de-lapplication-des-nouveaux-codes-penaux/"
+      },
+      {
+        "name": "RHINEWS, le BDHH demande le report (17 décembre)",
+        "url": "https://www.rhinews.com/actualites/haiti-le-bdhh-demande-le-report-de-lentree-en-vigueur-des-nouveaux-codes-penal-et-de-procedure-penale/"
+      },
+      {
+        "name": "Le National, le RENAMAH demande un report à octobre 2027",
+        "url": "https://www.lenational.org/article/politique/8754/nouveaux-codes-penal-et-de-procedure-penale-le-renamah-invoque-linsuffisance-des-conditions-de-mise-en-application-et-reclame-un-report-a-octobre-2027"
+      },
+      {
+        "name": "Rezo Nòdwès, Justice et Solidarité demande un report à janvier 2028 (16 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-justice-et-solidarite-reclame-le-report-de-lentree-en-vigueur-des-nouveaux-codes-penal-et-de-procedure-penale-a-janvier-2028/"
+      },
+      {
+        "name": "Le Nouvelliste, le COMADH s'oppose à tout report (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275175/entree-en-vigueur-des-nouveaux-codes-le-comadh-soppose-a-tout-report"
+      },
+      {
+        "name": "Le Quotidien 509, le gouvernement maintient le cap (22 décembre)",
+        "url": "https://lequotidien509.com/haiti-politique-le-gouvernement-maintient-le-cap-sur-lentree-en-vigueur-des-nouveaux-codes-penal-et-de-procedure-penale/"
+      },
+      {
+        "name": "Le Nouvelliste, le nouveau décret sur l'organisation judiciaire (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275191/reforme-penale-les-dix-changements-majeurs-du-nouveau-decret-sur-lorganisation-judiciaire"
+      }
+    ],
+    "readMoreLink": {
+      "fr": {
+        "before": "Pour lire mon texte du 2 décembre sur les nouveaux codes pénaux, ",
+        "link": "cliquez ici",
+        "after": ".",
+        "href": "/story/opinion-nouveaux-codes-penaux-juge-des-libertes-2026-12-02"
+      }
+    }
+  },
+
+  {
     "id": "opinion-carrefour-297-morts-enquete-bilan-officiel-2026-12-21",
     "tier": "need-to-know",
     "topic": "security",
