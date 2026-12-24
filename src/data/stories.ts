@@ -16,6 +16,39 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "opinion-hans-joseph-juges-instruction-ulcc-2026-12-24",
+    "tier": "need-to-know",
+    "topic": "justice",
+    "isOpinion": true,
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T11:55:00-05:00",
+    "headline": {
+      "fr": "Juges d'instruction et ULCC : la déclaration de Hans Joseph est grave"
+    },
+    "author": {
+      "fr": "Par Blaise Antoine Joseph (BAJ)"
+    },
+    "teaser": {
+      "fr": "Dans une entrevue avec Rudy Sanon, rediffusée le 24 décembre, l'ancien directeur général de l'ULCC a affirmé que des juges d'instruction réputés demandent à l'ULCC de faire l'instruction pour eux. L'entrevue a aussi repris plusieurs accusations de corruption contre lui. Faut-il enquêter sur ces allégations ?"
+    },
+    "brief": {
+      "fr": "Dans une entrevue avec Rudy Sanon, rediffusée le 24 décembre, l'ancien directeur général de l'ULCC a affirmé que des juges d'instruction réputés demandent à l'ULCC de faire l'instruction pour eux. L'entrevue a aussi repris plusieurs accusations de corruption contre lui. Faut-il enquêter sur ces allégations ?"
+    },
+    "body": {
+      "fr": "Ce jeudi 24 décembre, l'émission « Se sa nou vle » de Rudy Sanon a rediffusé une entrevue de Hans Joseph, ancien directeur général de l'Unité de lutte contre la corruption (ULCC). Dans cette entrevue, il a déclaré qu'il existe des juges d'instruction qui travaillent sur des dossiers de l'ULCC, des juges connus pour leur bonne réputation dans le pays, qui disent à l'ULCC de faire l'instruction pour eux, parce qu'il y a beaucoup de détails. Il n'a nommé ni juge, ni dossier, ni date.\n\nComment un juge qui a une bonne réputation peut-il formuler une telle demande ? La réputation d'un juge d'instruction repose sur son impartialité. Il doit examiner le dossier à charge et à décharge, et garder ses distances avec ceux qui ont mené l'enquête. L'ULCC enquête et transmet ses dossiers à la justice. Quand un juge demande à cet organe de faire l'instruction pour lui, la séparation entre celui qui accuse et celui qui instruit s'efface.\n\nHans Joseph a tenu ce propos après avoir vanté la qualité du travail des enquêteurs de l'ULCC et expliqué que leurs rapports donnent à la justice des données à exploiter. Un juge peut lire un rapport de l'ULCC et s'en servir. Il ne peut pas confier à l'ULCC le soin de mener l'instruction à sa place. Le premier geste laisse le juge maître du dossier. Le second remet le dossier entre les mains de l'organe qui a construit l'accusation.\n\nL'explication donnée, qu'il y a beaucoup de détails, ne justifie rien. Les dossiers de corruption sont souvent lourds. C'est justement là que le juge doit regarder lui-même les pièces, vérifier les affirmations et entendre les personnes concernées. Si la complexité d'un dossier permet de s'en remettre à l'ULCC, les affaires les plus importantes sont celles où le contrôle du juge disparaît en premier.\n\nQue doit penser la personne mise en cause si des magistrats présentés comme réputés demandent à l'organe d'accusation de les guider dans l'instruction ? Elle a le droit d'attendre que le juge examine le dossier de façon indépendante. Qui vérifie alors le travail de l'ULCC, et qui cherche les éléments à décharge ?\n\nLa même entrevue a repris plusieurs accusations de corruption contre Hans Joseph. Rudy Sanon a rapporté que des gens disent que Hans Joseph aurait fourni à Ronny Célestin des papiers, ou validé que l'argent de Ronny Célestin était propre, pour lui permettre d'acheter une maison au Canada. Hans Joseph a répondu que ce sont des histoires inventées, et qu'un dossier de l'ULCC concernant Ronny Célestin se trouve au tribunal de première instance de Hinche.\n\nL'animateur a aussi cité Smith Augustin, ancien membre du Conseil présidentiel de transition, qui a accusé Hans Joseph de l'avoir marginalisé dans le dossier de la BNC et d'avoir fait un faux rapport. Hans Joseph a répondu que le rapport n'était pas favorable et qu'il était impossible de l'instrumentaliser.\n\nRudy Sanon a ensuite évoqué une montre qui vaudrait 120 000 dollars américains et des vêtements coûteux. Hans Joseph a répondu qu'il ne pense pas que sa montre coûte 1 200 dollars, et qu'il a déposé sa déclaration de patrimoine au greffe. Quand l'animateur lui a demandé d'où venait cet argent, il a renvoyé vers cette déclaration.\n\nUn médecin, selon Rudy Sanon, a présenté Hans Joseph comme quelqu'un qui volait à l'ULCC, qui persécutait des gens, et qui avait acheté une propriété à Laboule pendant qu'il était en poste. Hans Joseph a dit qu'il n'est pas le propriétaire de Laboule dont on parle, puis qu'une propriété a été achetée en 2018, avant qu'il ne prenne son poste en 2020. Il a qualifié ces propos d'histoires inventées et a dit qu'il ne s'y attarderait pas.\n\nInterrogé sur d'éventuelles tentatives de pot-de-vin pendant ses enquêtes, Hans Joseph a dit que c'était monnaie courante et que des proches avaient essayé de l'approcher. Il n'a pas dit avoir accepté un pot-de-vin. Plus loin, l'animateur a rapporté une accusation selon laquelle Hans Joseph aurait agi par vengeance contre un proche. Hans Joseph a répondu que cette personne pouvait aller devant la justice.\n\nUn ancien responsable de la lutte contre la corruption, aujourd'hui candidat à la présidence, doit pouvoir répondre directement à ces questions. Renvoyer l'auditeur vers une déclaration de patrimoine, ou traiter ces accusations d'inventions, laisse le public sans explication.\n\nJe demande des précisions publiques :\n\n• Comment un juge d'instruction réputé peut-il demander à l'ULCC de faire l'instruction pour lui ?\n\n• Quels juges l'ont fait, et dans quels dossiers ?\n\n• L'ULCC a-t-elle accepté de le faire ?\n\n• Le Conseil supérieur du pouvoir judiciaire a-t-il été informé de cette pratique, et qu'a-t-il fait ?\n\n• Pourquoi Hans Joseph n'a-t-il pas répondu clairement aux questions sur sa montre et ses propriétés ?\n\n• Faut-il ouvrir une enquête sur l'ensemble de ces allégations de corruption contre Hans Joseph : l'affaire Ronny Célestin, le dossier de la BNC, la montre, les vêtements, la propriété de Laboule, les tentatives de pot-de-vin et l'accusation de vengeance ?\n\nVous avez un sujet sur lequel vous aimeriez que je donne mon avis ? Écrivez-moi via la chaîne WhatsApp d'Opak News.\n\nSource : Entrevue de Hans Joseph avec Rudy Sanon, rediffusion sur TEAM RUDY OFFICIEL, 24 décembre 2026. https://www.youtube.com/watch?v=4TlkEBLHeCc"
+    },
+    "sources": [
+      "TEAM RUDY OFFICIEL, rediffusion du 24 décembre 2026"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Entrevue de Hans Joseph avec Rudy Sanon (TEAM RUDY OFFICIEL, rediffusion du 24 décembre 2026)",
+        "url": "https://www.youtube.com/watch?v=4TlkEBLHeCc"
+      }
+    ]
+  },
+
+  {
     "id": "opinion-nouveaux-codes-penaux-report-1er-janvier-2026-12-23",
     "tier": "need-to-know",
     "topic": "justice",
@@ -18510,6 +18543,12 @@ export const FRONT_PAGE_LEAD_COUNT = 4;
 function frontPageLeadIds(now = Date.now()): string[] {
   const featured = newestBajOpinion(now);
   const ids: string[] = featured ? [featured.id] : [];
+  // Editorial choice (Steeve, 24 Dec 2026): while the 24 Dec Hans Joseph opinion is #1,
+  // the 23 Dec nouveaux codes pénaux opinion stays #2 on the front page.
+  if (featured?.id === "opinion-hans-joseph-juges-instruction-ulcc-2026-12-24") {
+    const second = STORIES.find((s) => s.id === "opinion-nouveaux-codes-penaux-report-1er-janvier-2026-12-23");
+    if (second && !isArchived(second, now)) ids.push(second.id);
+  }
   const rest = sortByPublishedTime(
     STORIES.filter((s) => !isArchived(s, now) && s.topic !== "sports" && !isBajOpinion(s) && s.id !== featured?.id),
   );
