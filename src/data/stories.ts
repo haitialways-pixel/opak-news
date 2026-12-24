@@ -155,6 +155,445 @@ export const STORIES: Story[] = [
   },
 
   {
+    "id": "ntk-martissant-village-de-dieu-offensive-forces-ordre-blindes-drones-2026-12-24",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:20:00-05:00",
+    "headline": {
+      "fr": "Martissant : la PNH, la Task Force et les forces salvadoriennes lancent une nouvelle offensive dans le fief de Village-de-Dieu"
+    },
+    "teaser": {
+      "fr": "Le dispositif comprend 16 véhicules blindés, plusieurs drones et des unités au sol, selon la PNH. Aucun bilan officiel n'était disponible."
+    },
+    "brief": {
+      "fr": "La Police nationale d'Haïti (PNH), la Task Force et les forces salvadoriennes ont lancé tôt mercredi 23 décembre 2026 une importante opération dans le fief du gang de Village-de-Dieu, dans le secteur de Martissant, rapporte Le Nouvelliste. Selon les informations communiquées par la PNH, le dispositif déployé comprend notamment 16 véhicules blindés, plusieurs drones et des équipements tactiques."
+    },
+    "body": {
+      "fr": "L'intervention vise à mettre en échec les groupes armés et à permettre à la population de passer les fêtes de fin d'année dans des conditions de sécurité améliorées, indique la PNH. Juno7 rapporte que, vers 10 h 15, des détonations attribuées à des drones explosifs ont été entendues à Martissant et à Village-de-Dieu, dans la troisième circonscription de Port-au-Prince. La Task Force utilise ces drones pour cibler à distance des membres de gangs armés, précise le média.\n\nLe Quotidien 509 fait état de près d'une vingtaine de véhicules blindés déployés sur ce front. Selon James Méralus, responsable de la Ligue haïtienne des droits humains (LHDDH), cité par ce quotidien, plusieurs bandits armés auraient été tués au cours des interventions. Aucun bilan officiel n'avait toutefois été publié mercredi.\n\nCette offensive s'inscrit dans une série d'opérations menées depuis plusieurs semaines à Village-de-Dieu, à Martissant et à Carrefour. Entre les 18 et 19 décembre, au moins 11 drones explosifs avaient été lancés contre des positions présumées de gangs à Martissant, Fontamara et Bizoton, rappelle Vant Bèf Info. La reconquête de ces territoires reste un enjeu majeur pour le rétablissement de la circulation à l'entrée sud de la capitale et pour la sécurisation des déplacements vers le Grand Sud."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "Juno7",
+      "Le Quotidien 509",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275217/martissant-nouvelle-offensive-des-forces-de-lordre-dans-le-fief-du-gang-de-village-de-dieu"
+      },
+      {
+        "name": "Juno7 (23 décembre)",
+        "url": "https://www.juno7.ht/operation-antigang-martissant-village-de-dieu/"
+      },
+      {
+        "name": "Le Quotidien 509 (23 décembre)",
+        "url": "https://lequotidien509.com/haiti-securite-293-militaires-salvadoriens-rentrent-au-pays-et-sont-vite-remplaces-par-autant-de-soldats/"
+      },
+      {
+        "name": "Vant Bèf Info (23 décembre)",
+        "url": "https://vantbefinfo.com/drones-blindes-et-unites-au-sol-mobilises-contre-les-gangs-a-martissant-et-a-village-de-dieu/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-salvador-293-militaires-rentrent-remplaces-volontaires-bukele-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:18:00-05:00",
+    "headline": {
+      "fr": "Mission de sécurité : 293 militaires salvadoriens quittent Haïti et sont remplacés par autant de volontaires, annonce Bukele"
+    },
+    "teaser": {
+      "fr": "Selon le président salvadorien, ces soldats ont choisi de rentrer sans risque de sanction. Leurs remplaçants ont été sélectionnés parmi plus de 5000 volontaires."
+    },
+    "brief": {
+      "fr": "Le président salvadorien Nayib Bukele a annoncé mercredi 23 décembre 2026, sur X, le retour au Salvador de 293 militaires déployés en Haïti dans le cadre de la mission de soutien à la sécurité, rapportent Le Nouvelliste et Le Quotidien 509. Selon lui, ces soldats ont choisi de rentrer volontairement, sans risque de sanction, et seront remplacés par 293 autres volontaires sélectionnés parmi plus de 5000 militaires."
+    },
+    "body": {
+      "fr": "« La participation à la mission en Haïti relève d'un double volontariat, puisque le déploiement comme la décision de rester en Haïti se font sur une base volontaire », a expliqué Nayib Bukele, cité par Le Quotidien 509. Il affirme que chaque militaire peut demander à rentrer à tout moment, notamment pour des raisons de fatigue ou pour passer les fêtes de fin d'année en famille.\n\nEnviron 2500 militaires salvadoriens sont déployés en Haïti, selon Le Quotidien 509. Six d'entre eux ont perdu la vie depuis le début de leur engagement, dont trois dans l'explosion d'un engin sur l'une de leurs bases et trois lors d'affrontements avec des gangs à Carrefour. Quatre techniciens salvadoriens sont par ailleurs portés disparus depuis le 18 novembre dans la Plaine du Cul-de-Sac.\n\nCe départ intervient alors que les forces de l'ordre, appuyées par la Task Force et les militaires salvadoriens, ont mené mercredi de nouvelles opérations à Carrefour et à Martissant."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "Le Quotidien 509",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275214/293-militaires-salvadoriens-deployes-en-haiti-choisissent-de-rentrer-dans-leur-pays-annonce-nayib-bukele"
+      },
+      {
+        "name": "Le Quotidien 509 (23 décembre)",
+        "url": "https://lequotidien509.com/haiti-securite-293-militaires-salvadoriens-rentrent-au-pays-et-sont-vite-remplaces-par-autant-de-soldats/"
+      },
+      {
+        "name": "Vant Bèf Info (23 décembre)",
+        "url": "https://vantbefinfo.com/haiti-293-nouveaux-militaires-salvadoriens-rejoignent-le-contingent-en-remplacement-de-volontaires-rentres-au-pays/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-moise-cinq-organisations-denoncent-procedure-juge-denis-pierre-cyprien-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "moise-trials",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:16:00-05:00",
+    "headline": {
+      "fr": "Assassinat de Jovenel Moïse : cinq organisations de la société civile dénoncent la procédure suivie par le juge Denis Pierre Cyprien"
+    },
+    "teaser": {
+      "fr": "Elles accusent le magistrat chargé du supplément d'information d'avoir inculpé des personnes non visées par l'ordonnance de clôture et de faire exécuter lui-même ses mandats."
+    },
+    "brief": {
+      "fr": "Cinq organisations de la société civile, la Commission épiscopale nationale Justice et Paix (CE-JILAP), le CONHANE, le Cercle de réflexion et d'analyse (CRA), la POHDH et le RNDDH, ont dénoncé mercredi 23 décembre 2026 ce qu'elles considèrent comme une violation des règles de procédure pénale par le juge Denis Pierre Cyprien, chargé du supplément d'information dans le dossier de l'assassinat de Jovenel Moïse, rapportent Rezo Nòdwès et Gazette Haiti."
+    },
+    "body": {
+      "fr": "Selon les signataires, le magistrat procède de son propre chef, sans réquisitoire supplétif du parquet près la Cour d'appel, à l'inculpation d'individus qui n'étaient pas visés par l'ordonnance de clôture rendue en première instance. Il cumulerait ainsi les prérogatives du ministère public et celles du juge d'instruction, ce qui entacherait ses actes de nullité, estiment-elles.\n\nLes organisations reprochent également au juge de transmettre directement ses mandats d'amener à la Direction centrale de la police judiciaire (DCPJ), alors que l'article 18 du Code d'instruction criminelle réserve au ministère public l'exécution des mandats. Elles rappellent que la recherche de la vérité ne saurait justifier la violation des garanties judiciaires et avertissent que la procédure s'expose à de nouvelles annulations.\n\nElles demandent au juge le strict respect des limites de sa saisine et appellent le parquet près la Cour d'appel à assumer ses prérogatives. La veille, l'avocat Palvin Phizéma avait été arrêté par la DCPJ dans le cadre de ce dossier."
+    },
+    "sources": [
+      "Rezo Nòdwès",
+      "Gazette Haiti"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (23 décembre)",
+        "url": "https://rezonodwes.com/2026/12/assassinat-du-president-jovenel-moise-cinq-organisations-de-la-societe-civile-denoncent-la-violation-flagrante-des-regles-de-procedure-penale-par-le-juge-denis-pierre-cyprien/"
+      },
+      {
+        "name": "Gazette Haiti",
+        "url": "https://gazettehaiti.com/node/14748"
+      }
+    ]
+  },
+
+{
+    "id": "qh-cep-liste-preliminaire-candidats-agrees-26-decembre-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:15:00-05:00",
+    "headline": {
+      "fr": "Élections : le CEP promet de publier le 26 décembre la liste préliminaire des candidats agréés"
+    },
+    "teaser": {
+      "fr": "À deux jours de l'échéance, un conseiller électoral assure que les dossiers sont examinés au regard de l'article 153 du décret électoral."
+    },
+    "brief": {
+      "fr": "À quelques jours de l'échéance du 26 décembre, le Conseil électoral provisoire (CEP) accélère l'examen des dossiers de candidature afin de publier à la date prévue la liste préliminaire des candidats agréés à la présidence et aux législatives de 2027, rapporte Le Nouvelliste."
+    },
+    "body": {
+      "fr": "« Nous allons nous assurer que les candidats respectent les prescrits de l'article 153 du décret électoral », a assuré mercredi 23 décembre 2026 au soir un conseiller électoral au quotidien. « Après le rapport du conseil juridique du CEP, nous travaillons maintenant sur chacun des dossiers de candidature afin de rendre public le 26 décembre la liste préliminaire des candidats agréés », a-t-il ajouté.\n\nLa publication de cette liste ouvre la période de contestation des candidatures, alors que plusieurs partis, dont le FCN de Jean Ernest Muscadin, redoutent l'exclusion de leurs candidats."
+    },
+    "sources": [
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275238/liste-preliminaire-des-candidats-agrees-le-cep-promet-de-respecter-la-date-du-26-decembre"
+      }
+    ]
+  },
+
+{
+    "id": "qh-alliance-derniere-transition-40-partis-organisations-depart-gouvernement-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:14:00-05:00",
+    "headline": {
+      "fr": "Plus de 40 partis et organisations lancent l'alliance « Dernière Transition », qui réclame le départ du gouvernement"
+    },
+    "teaser": {
+      "fr": "Les signataires, parmi lesquels le VIP, le PIN et le PANAH, disent vouloir rétablir la sécurité et créer les conditions des élections."
+    },
+    "brief": {
+      "fr": "Plus de 40 partis politiques et organisations de la société civile ont signé mercredi 23 décembre 2026 une alliance baptisée « Alliance conjoncturelle stratégique pour la dernière transition », également appelée « Dernière Transition », rapporte Vant Bèf Info. Les signataires disent vouloir lutter contre la mauvaise gouvernance, contribuer au rétablissement de la sécurité et favoriser l'organisation des élections."
+    },
+    "body": {
+      "fr": "Les initiateurs réclament notamment le départ du gouvernement et la formation d'un nouvel exécutif, qui devrait rétablir la sécurité sur le territoire et créer les conditions nécessaires à l'organisation des élections. Ils souhaitent également mettre fin au cycle des transitions politiques répétitives.\n\nParmi les structures ayant adhéré figurent Voix des indépendants patriotes (VIP), le Parti de l'intégration nationale (PIN), le Parti nationaliste haïtien (PANAH), Solidarité des unités D.D (SUDD), Aba Koripsyon, Zéro Impunité, Kri Nasyonal et l'Association des motocyclistes d'Haïti (AMH). Lors de la présentation, Léonard Jean Rénal Lau, membre initiateur, et Élysée Jean-Baptiste, coordonnateur général, ont dénoncé ce qu'ils considèrent comme une mauvaise gouvernance persistante et évoqué les enlèvements, les massacres et les déplacements forcés."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (23 décembre)",
+        "url": "https://vantbefinfo.com/haiti-plus-de-40-partis-et-organisations-lancent-lalliance-derniere-transition/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-inflation-novembre-2026-17-9-ihsi-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:12:00-05:00",
+    "headline": {
+      "fr": "Inflation : la hausse annuelle des prix repart à 17,9 % en novembre, selon l'IHSI"
+    },
+    "teaser": {
+      "fr": "L'indice des prix à la consommation a progressé de 2,4 % sur un mois, contre 1,4 % en octobre, dans un contexte d'intensification des opérations contre les gangs."
+    },
+    "brief": {
+      "fr": "Le rythme d'augmentation de l'indice des prix à la consommation (IPC) s'est accéléré en novembre 2026, à la fois sur un mois et sur un an, selon les données de l'Institut haïtien de statistique et d'informatique (IHSI) relevées par Le Nouvelliste."
+    },
+    "body": {
+      "fr": "L'IPC est passé de 656,5 en octobre à 672,4 en novembre, soit une hausse mensuelle de 2,4 % et une hausse annuelle de 17,9 %, contre respectivement 1,4 % et 16,2 % en octobre. Cette accélération s'inscrit dans un contexte marqué par l'intensification, depuis la fin octobre, des opérations contre les groupes armés dans plusieurs zones du pays, note le quotidien."
+    },
+    "sources": [
+      "IHSI",
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275219/linflation-repart-a-la-hausse-en-novembre-2026-affichant-un-taux-de-179"
+      }
+    ]
+  },
+
+{
+    "id": "qh-fort-liberte-desrosiers-d-joseph-ancien-policier-mort-en-detention-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "justice",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:11:00-05:00",
+    "headline": {
+      "fr": "Fort-Liberté : l'ancien inspecteur Desrosiers D. Joseph meurt en détention après plus de trois ans d'incarcération"
+    },
+    "teaser": {
+      "fr": "L'ancien responsable de la prison civile 1 de Fort-Liberté est décédé dimanche 20 décembre au centre pénitentiaire du Nord-Est, où il était détenu."
+    },
+    "brief": {
+      "fr": "Desrosiers D. Joseph, ancien inspecteur divisionnaire de la Police nationale d'Haïti (PNH) et ex-responsable de la prison civile 1 de Fort-Liberté, est décédé dimanche 20 décembre 2026 au centre pénitentiaire du Nord-Est, où il était incarcéré, rapporte Le Nouvelliste. La nouvelle a été confirmée par son épouse, Chérie Flor. Il est mort aux environs de 23 heures, après avoir passé plus de trois ans en détention."
+    },
+    "body": {
+      "fr": "Âgé de 64 ans et père de cinq enfants, l'ancien policier souffrait notamment de diabète et d'hypertension artérielle. Il aurait également été victime d'un accident vasculaire cérébral durant son incarcération. Selon des responsables de la police du département, cités par le quotidien, son état de santé s'était dégradé au cours de sa détention, et il avait été admis au centre hospitalier de la prison."
+    },
+    "sources": [
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275233/fort-liberte-lancien-inspecteur-desrosiers-d-joseph-ancien-responsable-de-la-prison-civile-1-meurt-en-detention"
+      }
+    ]
+  },
+
+{
+    "id": "qh-sunrise-airways-bagages-cap-haitien-plaintes-passagers-mtptc-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:10:00-05:00",
+    "headline": {
+      "fr": "Sunrise Airways : des passagers du Cap-Haïtien toujours sans leurs bagages, la compagnie promet des améliorations après une rencontre avec le MTPTC"
+    },
+    "teaser": {
+      "fr": "Des voyageurs arrivés entre le 17 et le 21 décembre attendent toujours leurs valises. Le ministre des Transports a rencontré mercredi les responsables de la compagnie."
+    },
+    "brief": {
+      "fr": "Des passagers de Sunrise Airways arrivés au Cap-Haïtien entre le 17 et le 21 décembre attendent toujours leurs valises, rapporte NAGO, qui s'appuie sur des vidéos relayées mercredi 23 décembre 2026 montrant des bagages entassés sur des chariots et dans des conteneurs à l'aéroport international du Cap-Haïtien. Le même jour, le ministre des Travaux publics, des Transports et des Communications (MTPTC), Joseph Almathe Pierre Louis, a rencontré des responsables de la compagnie, qui a promis des améliorations, rapporte Le Nouvelliste."
+    },
+    "body": {
+      "fr": "Selon un passager cité par NAGO, arrivé le 21 décembre, l'une de ses deux valises n'était toujours pas arrivée deux jours plus tard, et on lui avait indiqué que le bagage pouvait mettre « cinq jours maximum ». NAGO n'a pas pu établir combien de passagers sont concernés. Le 18 décembre, Sunrise avait expliqué que certains de ses vols faisaient escale en République dominicaine pour se ravitailler, faute de kérosène suffisant au Cap-Haïtien, et que certains bagages pourraient être transportés sur des vols ultérieurs.\n\nLe ministre était accompagné des directeurs généraux de l'Autorité aéroportuaire nationale (AAN) et de l'Office national de l'aviation civile (OFNAC). La rencontre visait à « examiner les préoccupations récurrentes des voyageurs quant à la qualité des services offerts et à identifier des mesures concrètes », a indiqué le ministère dans un communiqué, selon Le Nouvelliste. Les retards d'acheminement des bagages, le manque d'information et les difficultés sur la liaison Miami-Cap-Haïtien étaient au centre des échanges."
+    },
+    "sources": [
+      "NAGO",
+      "Le Nouvelliste",
+      "Rezo Nòdwès"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (23 décembre)",
+        "url": "https://nago.tv/news/cap-haitien-des-passagers-de-sunrise-airways-toujours-sans-leurs-valises-bagages-entasses-a-l-aeroport"
+      },
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275243/interpellee-sur-les-plaintes-des-passagers-sunrise-airways-promet-des-ameliorations"
+      },
+      {
+        "name": "Rezo Nòdwès (23 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-le-gouvernement-interpelle-sunrise-airways-sur-les-plaintes-des-passagers/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-awo-airlines-vols-charters-cap-haitien-cancun-30-janvier-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:09:30-05:00",
+    "headline": {
+      "fr": "AWO Airlines annonce des vols charters entre Haïti et Cancún à partir du 30 janvier"
+    },
+    "teaser": {
+      "fr": "La compagnie veut répondre aux difficultés des voyageurs qui doivent aujourd'hui passer par des pays tiers pour se rendre au Mexique."
+    },
+    "brief": {
+      "fr": "La compagnie AWO Airlines a annoncé mercredi 23 décembre 2026, lors d'une conférence de presse à l'hôtel Kinam, à Pétion-Ville, le lancement prochain de vols charters entre Haïti et Cancún, au Mexique, rapporte Le Nouvelliste. Les opérations doivent débuter le 30 janvier 2027."
+    },
+    "body": {
+      "fr": "Selon NAGO, la liaison reliera le Cap-Haïtien à Cancún. Les responsables de la compagnie indiquent que cette nouvelle liaison entend répondre aux difficultés des voyageurs qui doivent actuellement passer par des pays tiers pour se rendre au Mexique, précise Le Nouvelliste."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "NAGO"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275242/awo-airlines-annonce-une-liaison-directe-entre-haiti-et-mexique-a-partir-du-30-janvier"
+      }
+    ]
+  },
+
+{
+    "id": "qh-culture-marie-andree-manuel-etienne-veuve-franketienne-deces-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:09:00-05:00",
+    "headline": {
+      "fr": "Culture : décès de Marie-Andrée Manuel Étienne, enseignante, romancière et veuve de Frankétienne, à 81 ans"
+    },
+    "teaser": {
+      "fr": "Elle est morte mercredi matin à Port-au-Prince. Auteure du roman « Déchirures », elle avait partagé plus d'un demi-siècle de vie avec l'écrivain disparu en février 2025."
+    },
+    "brief": {
+      "fr": "Marie-Andrée Manuel Étienne, veuve de l'écrivain Frankétienne, est morte dans la matinée du mercredi 23 décembre 2026, à l'âge de 81 ans, rapporte Le Nouvelliste. Elle est l'auteure de « Déchirures » (Vents d'Ailleurs, 2001), un roman centré sur Alexandra, une jeune femme haïtienne confrontée à la violence, aux crises et à l'exil."
+    },
+    "body": {
+      "fr": "Son décès a été annoncé par la maison C3 Éditions, qui salue une femme ayant servi la culture haïtienne avec constance, rapporte NAGO. Née le 5 décembre 1945 à Port-au-Prince, elle avait épousé Frankétienne en 1970 et enseigné de 1970 à 1992, tout en menant sa propre œuvre de romancière. Elle était aussi la gardienne de la mémoire de son mari, disparu le 20 février 2025. La cause du décès n'a pas été rendue publique, et les dispositions pour les funérailles n'ont pas encore été annoncées."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "NAGO",
+      "Le Quotidien 509"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275231/deces-de-marie-andree-manuel-etienne"
+      },
+      {
+        "name": "NAGO (24 décembre)",
+        "url": "https://nago.tv/news/marie-andree-manuel-etienne-enseignante-romanciere-et-compagne-de-franketienne-est-morte-a-81-ans"
+      },
+      {
+        "name": "Le Quotidien 509 (23 décembre)",
+        "url": "https://lequotidien509.com/haiti-necrologie-deces-a-81-ans-de-marie-andree-emmanuel-etienne-veuve-de-franketienne/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-foot-racing-bat-violette-2-1-mackenson-rosier-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:08:00-05:00",
+    "headline": {
+      "fr": "Foot : le Racing Club Haïtien bat le Violette AC (2-1) et met fin à sa série de victoires"
+    },
+    "teaser": {
+      "fr": "Grâce à un doublé de Mackenson Rosier, élu meilleur joueur du match, le Racing a infligé au Violette sa première défaite de la saison en championnat."
+    },
+    "brief": {
+      "fr": "Le Racing Club Haïtien s'est imposé 2 buts à 1 face au Violette Athletic Club mercredi 23 décembre 2026 au parc Sainte-Thérèse de Pétion-Ville, rapporte Le Nouvelliste. Grâce à deux buts signés Mackenson Rosier en l'espace de trois minutes (55e et 58e), le Racing a stoppé le Violette AC, qui restait sur sept victoires consécutives en championnat cette saison. Michenaider Chery avait inscrit l'unique but du Violette en première période."
+    },
+    "body": {
+      "fr": "Auteur d'un doublé, Mackenson Rosier a été élu meilleur joueur du match. L'attaquant du Racing porte son total à 7 buts, à égalité avec Rapha Intervil, du Real Hope FA, en tête du classement des buteurs de la compétition, précise le quotidien."
+    },
+    "sources": [
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275253/championnat-national-le-racing-club-haitien-renverse-le-violette-ac-et-brise-sa-serie"
+      },
+      {
+        "name": "Le Nouvelliste, Mackenson Rosier élu MVP (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275254/championnat-national-double-buteur-face-au-vac-mackenson-rosier-elu-mvp"
+      }
+    ]
+  },
+
+{
+    "id": "qh-foot-melchie-dumornay-4e-espn-barrage-ghana-rabat-26-fevrier-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:07:30-05:00",
+    "headline": {
+      "fr": "Foot féminin : Melchie Dumornay classée 4e meilleure joueuse du monde par ESPN, le barrage Haïti-Ghana se jouera à Rabat"
+    },
+    "teaser": {
+      "fr": "Seules Alexia Putellas, Ewa Pajor et Khadija Shaw devancent la Haïtienne. Le match contre le Ghana, prévu le 26 février 2027, désignera un qualifié pour le Mondial au Brésil."
+    },
+    "brief": {
+      "fr": "Melchie Dumornay a été classée 4e meilleure joueuse de football du monde par ESPN, rapporte NAGO. Seules l'Espagnole Alexia Putellas, la Polonaise Ewa Pajor et la Jamaïcaine Khadija Shaw la devancent. ESPN décrit la milieu de l'OL Lyonnes comme une pièce « indispensable » du système de l'entraîneur Jonatan Giráldez."
+    },
+    "body": {
+      "fr": "Par ailleurs, la FIFA a fixé mercredi 23 décembre 2026 le lieu du barrage intercontinental entre Haïti et le Ghana. Le match aura lieu le vendredi 26 février 2027 au Complexe Mohammed VI de football de Maâmora, près de Rabat, à 20 heures, heure locale, selon Haiti-Tempo, cité par NAGO. Le vainqueur se qualifiera pour la Coupe du monde 2027 au Brésil. Les Grenadières visent une deuxième participation consécutive, après celle de 2023."
+    },
+    "sources": [
+      "NAGO",
+      "Haiti-Tempo"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (24 décembre)",
+        "url": "https://nago.tv/news/melchie-dumornay-classee-4e-meilleure-joueuse-du-monde-par-espn-haiti-connait-le-lieu-de-son-barrage"
+      }
+    ]
+  },
+
+{
+    "id": "qh-brh-taux-reference-130-81-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-24",
+    "publishedTime": "2026-12-24T08:07:00-05:00",
+    "headline": {
+      "fr": "La BRH fixe son taux de référence à 130,81 gourdes pour un dollar ce jeudi 24 décembre"
+    },
+    "teaser": {
+      "fr": "Le taux recule légèrement par rapport aux 130,83 gourdes de mercredi, soit une baisse de 0,02 % sur un jour."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé son taux de référence à 130,8138 gourde pour un dollar américain ce jeudi 24 décembre 2026, soit 130,81 gourdes, contre 130,83 gourdes la veille, selon les données publiées sur son site et relayées par Juno7."
+    },
+    "body": {
+      "fr": "Ce taux, calculé à partir des transactions de change de la veille, sert de référence officielle aux institutions financières et aux acteurs économiques. Sur le marché bancaire, la BRH affiche 130,59 gourdes à l'achat et 131,70 gourdes à la vente, tandis que le marché informel se situe autour de 131,15 gourdes à l'achat et 136 gourdes à la vente."
+    },
+    "sources": [
+      "BRH",
+      "Juno7"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      },
+      {
+        "name": "Juno7 (24 décembre)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-jeudi-24-decembre-2026/"
+      }
+    ]
+  },
+
+  {
     "id": "ntk-ti-bwadom-bus-sans-souci-tours-28-passagers-kidnappes-kokorat-san-ras-2026-12-23",
     "tier": "need-to-know",
     "topic": "security",
@@ -1510,28 +1949,30 @@ export const STORIES: Story[] = [
     "topic": "society",
     "isFollowUp": true,
     "publishedAt": "2026-12-20",
-    "publishedTime": "2026-12-23T08:19:00-05:00",
+    "publishedTime": "2026-12-24T08:19:00-05:00",
     "headline": {
-      "fr": "SUIVI : à Carrefour, le gouvernement annonce des couloirs humanitaires pour permettre aux civils d'évacuer",
+      "fr": "SUIVI : Carrefour, l'ONU estime que 340 000 personnes ont besoin d'une aide urgente et lance un appel de plus de 60 millions de dollars",
       "ht": "Kafou : MSF bay alèt sou popilasyon ki bloke a, plizyè fanmi ap kouri sou lanmè"
     },
     "teaser": {
-      "fr": "Les forces de l'ordre et la Protection civile commencent à ouvrir des passages dans les zones de combat. Le MICT et le FAES prennent en charge les déplacés à Tara's, au port et à Gressier.",
+      "fr": "Plus de 39 000 personnes ont fui la commune depuis le 30 novembre, et des milliers d'habitants restent piégés, privés d'eau, de nourriture et de soins.",
       "ht": "Medisen san fwontyè denonse difikilte pou moun jwenn swen apre sant ijans li te fèmen 28 novanm. Nan pò Abraham, fanmi ap tann jiska sèt jou pou yo pran bato pou Gran Sid."
     },
     "brief": {
-      "fr": "SUIVI, 23 décembre : les forces de l'ordre et la Direction générale de la protection civile (DGPC) commencent à établir des couloirs humanitaires dans les zones de combat à Carrefour pour permettre à la population civile d'évacuer, a annoncé mardi 22 décembre 2026 le ministre de la Culture et de la Communication, Emmanuel Ménard, invité de l'émission Panel Magik, rapporte Le Nouvelliste. La veille, le gouvernement avait affrété un navire de grande capacité pour accélérer l'évacuation des habitants bloqués au Terminal Abraham.",
+      "fr": "SUIVI, 24 décembre : environ 340 000 personnes ont besoin d'une aide urgente en Haïti, a alerté mercredi 23 décembre 2026 l'ONU, trois semaines après le début d'une vaste offensive des forces de sécurité contre les gangs qui a provoqué un important déplacement de population, rapporte Le Nouvelliste. Depuis le 30 novembre, plus de 39 000 personnes ont été contraintes de fuir leur domicile en raison des violences à Carrefour, selon ONU Info, cité par le quotidien.",
       "ht": "Medisen san fwontyè (MSF) lanse yon alèt sou X sou vyolans k ap ogmante nan Kafou, kote popilasyon an pran nan pyèj ant fòs leta ak gwoup ame, dapre Le Nouvelliste. An menm tan, Gazette Haiti rakonte ki jan anpil fanmi ap chèche kite komin nan sou lanmè nan pò Abraham."
     },
     "body": {
-      "fr": "Le ministre a indiqué que le ministère de l'Intérieur et des Collectivités territoriales (MICT) et d'autres instances de l'État, dont le Fonds d'assistance économique et sociale (FAES), ont pris des dispositions pour prendre en charge les déplacés de Carrefour. Ces instances sont déployées à Tara's, dans les installations de l'Autorité portuaire nationale (APN) et à Gressier, où arrivent les déplacés, a-t-il précisé.\n\nSelon Emmanuel Ménard, aucun nouveau camp n'est aménagé dans les rues ou sur les places publiques des villes d'accueil. L'aide comprend des kits sanitaires, des repas chauds, des installations temporaires pour se reposer et, dans certains cas, un accompagnement médical. « Des zones spéciales ont été aménagées pour l'accueil des déplacés avant leur retour dans leur maison à la fin des combats à Carrefour », a-t-il déclaré.\n\nAu 14 décembre, l'Office national de la migration (ONM) chiffrait à 10 785 le nombre de déplacés de Carrefour, tandis que l'ONU estimait à près de 16 000 le nombre d'habitants ayant fui la commune, rappelle Le Nouvelliste. L'ONU a également fait état de 297 morts et de plus de 150 blessés dans les affrontements entre les forces de l'ordre et les groupes armés. L'Union européenne a annoncé mardi une aide humanitaire supplémentaire de 900 000 euros pour les populations touchées.",
+      "fr": "Les habitants coincés par les combats à Carrefour font face à des problèmes d'accès à l'eau, à la nourriture et aux soins, précise Le Nouvelliste. Face à cette situation, l'ONU et ses partenaires humanitaires ont lancé mercredi un appel de fonds de plus de 60 millions de dollars afin de venir en aide aux populations touchées.\n\nSelon Wisly Simeon, porte-parole du Parti révolutionnaire pour l'organisation et le progrès (PROP), cité par Le Quotidien 509, Prospère Estimé, âgé de 75 ans et souffrant de problèmes cardiaques, est décédé la semaine dernière faute d'avoir pu se rendre à l'hôpital. Plusieurs centaines de personnes qui ont fui Carrefour et trouvé refuge au Champ-de-Mars réclament l'intervention des autorités, demandant à l'État de leur fournir les moyens de s'installer ailleurs ou de leur permettre de regagner leur domicile, ajoute le quotidien.\n\nMardi 22 décembre, le ministre de la Culture et de la Communication, Emmanuel Ménard, avait annoncé que les forces de l'ordre et la Direction générale de la protection civile commençaient à établir des couloirs humanitaires pour permettre aux civils d'évacuer. Le ministre a indiqué que le ministère de l'Intérieur et des Collectivités territoriales (MICT) et d'autres instances de l'État, dont le Fonds d'assistance économique et sociale (FAES), ont pris des dispositions pour prendre en charge les déplacés de Carrefour. Ces instances sont déployées à Tara's, dans les installations de l'Autorité portuaire nationale (APN) et à Gressier, où arrivent les déplacés, a-t-il précisé.\n\nSelon Emmanuel Ménard, aucun nouveau camp n'est aménagé dans les rues ou sur les places publiques des villes d'accueil. L'aide comprend des kits sanitaires, des repas chauds, des installations temporaires pour se reposer et, dans certains cas, un accompagnement médical. « Des zones spéciales ont été aménagées pour l'accueil des déplacés avant leur retour dans leur maison à la fin des combats à Carrefour », a-t-il déclaré.\n\nAu 14 décembre, l'Office national de la migration (ONM) chiffrait à 10 785 le nombre de déplacés de Carrefour, tandis que l'ONU estimait à près de 16 000 le nombre d'habitants ayant fui la commune, rappelle Le Nouvelliste. L'ONU a également fait état de 297 morts et de plus de 150 blessés dans les affrontements entre les forces de l'ordre et les groupes armés. L'Union européenne a annoncé mardi une aide humanitaire supplémentaire de 900 000 euros pour les populations touchées.",
       "ht": "Nan mesaj li a, MSF fè konnen aksè a swen sante trè limite nan Kafou epi li raple li te sispann aktivite sant ijans li depi 28 novanm. Kowòdonatè li an Ayiti, Maxime Seaynaeve, mande tout pati yo pou yo pwoteje sivil yo ak sant sante yo.\n\nSou teren an, plizyè santèn moun ap eseye kite komin nan sou lanmè. Dapre Gazette Haiti, fanmi ki rive ak timoun ak valiz nan pò Abraham ap tann twa, kat oswa jiska sèt jou pou yo jwenn plas nan bato pou ale nan Gran Sid. Plizyè vwayajè denonse tou bouskilad ak move tretman prezime kèk ajan sekirite ta fè yo sibi nan pò a."
     },
     "sources": [
       "Le Nouvelliste",
       "Gazette Haiti",
       "MSF",
-      "NAGO"
+      "NAGO",
+      "ONU Info",
+      "Le Quotidien 509"
     ],
     "sourceLinks": [
       {
@@ -1553,6 +1994,18 @@ export const STORIES: Story[] = [
       {
         "name": "Le Nouvelliste (22 décembre)",
         "url": "https://lenouvelliste.com/article/275153/le-gouvernement-met-en-place-un-couloir-humanitaire-a-carrefour-annonce-emmanuel-menard"
+      },
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275213/plus-de-39-000-personnes-ont-fui-les-violences-a-carrefour-depuis-fin-novembre-2026-selon-lonu"
+      },
+      {
+        "name": "Le Nouvelliste, alerte de l'ONU (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275234/haiti-340000-personnes-ont-besoin-dune-aide-urgente-alerte-lonu"
+      },
+      {
+        "name": "Le Quotidien 509 (23 décembre)",
+        "url": "https://lequotidien509.com/haiti-securite-293-militaires-salvadoriens-rentrent-au-pays-et-sont-vite-remplaces-par-autant-de-soldats/"
       }
     ]
   },
@@ -2306,22 +2759,22 @@ export const STORIES: Story[] = [
     "topic": "politics",
     "isFollowUp": true,
     "publishedAt": "2026-12-17",
-    "publishedTime": "2026-12-22T08:20:00-05:00",
+    "publishedTime": "2026-12-24T08:17:00-05:00",
     "headline": {
       "ht": "SWIVI : pakè Okay konvoke Jean Gardy Forges (FCN) apre deklarasyon sou pran zam yo",
-      "fr": "SUIVI : aux Cayes, le parquet place en détention Jean Gardy Forges (FCN) après ses propos sur le recours aux armes"
+      "fr": "SUIVI : dossier Jean Gardy Forges (FCN), le parquet des Cayes transmet le dossier au cabinet d'instruction"
     },
     "teaser": {
       "ht": "Komisè gouvènman Pierre Wilner Dormevil tann sekretè jeneral adjwen FCN nan lendi 21 desanm a 11 è.",
-      "fr": "Le secrétaire général adjoint du FCN s'était présenté lundi 21 décembre au parquet pour répondre à sa convocation. Son parti dénonce une arrestation sans audition préalable et exige sa libération."
+      "fr": "Le commissaire du gouvernement Pierre Wilner Dormevil défend la légalité de l'arrestation et cite plusieurs infractions possibles, dont l'incitation à la violence et le complot contre la sûreté de l'État."
     },
     "brief": {
       "ht": "Pakè Okay voye yon lèt jedi 17 desanm 2026 pou konvoke Jean Gardy Forges, sekretè jeneral adjwen pati Fòs Chanjman Nasyonal (FCN), lendi 21 desanm a 11 è, dapre Juno7 ak Vant Bèf Info. Konvokasyon sa a swiv konferans pou laprès kote dirijan FCN yo te pale de pran zam si CEP rejte kandidati Jean Ernest Muscadin.",
-      "fr": "Le commissaire du gouvernement près le tribunal de première instance des Cayes, Me Pierre Wilner Dormevil, a fait placer en détention lundi 21 décembre 2026 Jean Gardy Forges, secrétaire général adjoint du Fòs Chanjman Nasyonal (FCN) et candidat au Sénat pour le Sud, rapportent Le Nouvelliste, Le Quotidien 509 et Gazette Haiti. Le responsable politique s'était rendu au parquet pour répondre à la convocation liée à ses déclarations du 16 décembre, dans lesquelles il avait évoqué un recours aux armes si le CEP écartait la candidature présidentielle de Jean Ernest Muscadin."
+      "fr": "SUIVI, 24 décembre : le commissaire du gouvernement près le tribunal de première instance des Cayes, Me Pierre Wilner Dormevil, a défendu la légalité de l'arrestation du candidat au Sénat Jean Gardy Forges, également secrétaire général adjoint du Fòs Chanjman Nasyonal (FCN), rapporte Le Nouvelliste. Le dossier a été transféré par le parquet au cabinet d'instruction. Le commissaire du gouvernement près le tribunal de première instance des Cayes, Me Pierre Wilner Dormevil, a fait placer en détention lundi 21 décembre 2026 Jean Gardy Forges, secrétaire général adjoint du Fòs Chanjman Nasyonal (FCN) et candidat au Sénat pour le Sud, rapportent Le Nouvelliste, Le Quotidien 509 et Gazette Haiti. Le responsable politique s'était rendu au parquet pour répondre à la convocation liée à ses déclarations du 16 décembre, dans lesquelles il avait évoqué un recours aux armes si le CEP écartait la candidature présidentielle de Jean Ernest Muscadin."
     },
     "body": {
       "ht": "Nan lèt li a, komisè gouvènman Okay la, Mèt Pierre Wilner Dormevil, mande Jean Gardy Forges vin bay eksplikasyon sou deklarasyon ki sikile sou rezo sosyal yo. Li estime pawòl sa yo menase lapè, lòd piblik ak sekirite enteryè Leta a, san l pa site okenn fraz presi.\n\nLèt la soti yon jou apre konferans pou laprès FCN te bay Petyonvil mèkredi 16 desanm nan, kote Jean Junior Rémy, Reynold Georges ak Gardy Forges te denonse rimè sou eliminasyon posib Muscadin. CEP ap pibliye lis pwovizwa kandida yo 26 desanm, peryòd kontestasyon an ap dire soti 26 rive 28 desanm, epi lis definitif la prevwa pou 18 janvye 2027.",
-      "fr": "Selon Le Quotidien 509, le chef du parquet reproche notamment à Jean Gardy Forges un complot contre la sûreté intérieure de l'État, un trouble à la paix publique, une incitation à la violence et une violation du décret électoral. Me Dormevil a rappelé que ce décret prévoit les voies de contestation des candidatures et jugé inadmissible qu'un citoyen appelle la population à prendre les armes. Il a précisé avoir entendu l'intéressé en tant que citoyen et non comme candidat, le CEP n'ayant pas encore publié la liste des candidatures retenues, rapporte le même quotidien.\n\nLes versions divergent sur le déroulement de l'audition. Le commissaire du gouvernement affirme, selon Le Nouvelliste, que l'avocat de Jean Gardy Forges ne souhaitait pas que son client soit entendu, ce qui l'aurait conduit à ordonner son incarcération. Le FCN soutient au contraire que son dirigeant a été placé en détention sans avoir été préalablement entendu ni avoir pu s'expliquer.\n\nDans un communiqué, le bureau politique du FCN estime que cette arrestation soulève de sérieuses interrogations sur le respect des droits de la défense et invoque les articles 24, 25 et 28 de la Constitution. Il soutient que les propos contestés relevaient de la mobilisation citoyenne pacifique, appelle ses membres et la population au calme, et exige la libération immédiate de Jean Gardy Forges, rapporte Gazette Haiti. L'intéressé bénéficie de la présomption d'innocence. La liste préliminaire des candidats du CEP est attendue le 26 décembre."
+      "fr": "Selon le chef du parquet des Cayes, les déclarations de Jean Gardy Forges ont révélé plusieurs infractions susceptibles de faire l'objet de poursuites judiciaires, notamment l'incitation à la violence, les menaces graves, le complot contre la sûreté intérieure de l'État ainsi que des troubles à la paix et à l'ordre publics. Invité de l'émission Panel Magik sur Magik 9, il est revenu sur les circonstances de l'interpellation et a estimé que ces propos ne pouvaient être ignorés par les autorités judiciaires, rapporte Le Nouvelliste.\n\nSelon Le Quotidien 509, le chef du parquet reproche notamment à Jean Gardy Forges un complot contre la sûreté intérieure de l'État, un trouble à la paix publique, une incitation à la violence et une violation du décret électoral. Me Dormevil a rappelé que ce décret prévoit les voies de contestation des candidatures et jugé inadmissible qu'un citoyen appelle la population à prendre les armes. Il a précisé avoir entendu l'intéressé en tant que citoyen et non comme candidat, le CEP n'ayant pas encore publié la liste des candidatures retenues, rapporte le même quotidien.\n\nLes versions divergent sur le déroulement de l'audition. Le commissaire du gouvernement affirme, selon Le Nouvelliste, que l'avocat de Jean Gardy Forges ne souhaitait pas que son client soit entendu, ce qui l'aurait conduit à ordonner son incarcération. Le FCN soutient au contraire que son dirigeant a été placé en détention sans avoir été préalablement entendu ni avoir pu s'expliquer.\n\nDans un communiqué, le bureau politique du FCN estime que cette arrestation soulève de sérieuses interrogations sur le respect des droits de la défense et invoque les articles 24, 25 et 28 de la Constitution. Il soutient que les propos contestés relevaient de la mobilisation citoyenne pacifique, appelle ses membres et la population au calme, et exige la libération immédiate de Jean Gardy Forges, rapporte Gazette Haiti. L'intéressé bénéficie de la présomption d'innocence. La liste préliminaire des candidats du CEP est attendue le 26 décembre."
     },
     "sources": [
       "Juno7",
@@ -2358,6 +2811,10 @@ export const STORIES: Story[] = [
       {
         "name": "Juno7 (21 décembre)",
         "url": "https://www.juno7.ht/jean-gardy-forges-interpelle-parquet-cayes/"
+      },
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275227/dossier-jean-gardy-forge-le-chef-du-parquet-va-envisager-lopportunite-des-poursuites"
       }
     ]
   },
