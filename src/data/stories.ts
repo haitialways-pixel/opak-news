@@ -203,6 +203,210 @@ export const STORIES: Story[] = [
   },
 
   {
+    "id": "qh-mjsp-parquets-alerte-liste-preliminaire-candidats-2026-12-25",
+    "tier": "quick-hit",
+    "topic": "justice",
+    "publishedAt": "2026-12-25",
+    "publishedTime": "2026-12-25T08:16:00-05:00",
+    "headline": {
+      "fr": "Liste préliminaire des candidats : le MJSP demande aux parquets de rester en alerte pour prévenir tout trouble"
+    },
+    "teaser": {
+      "fr": "Le ministre Patrick Pélissier demande aux commissaires du gouvernement de demeurer dans leurs juridictions et d'engager des poursuites contre les contrevenants au décret électoral."
+    },
+    "brief": {
+      "fr": "À deux jours de la publication de la liste préliminaire des candidats agréés par le Conseil électoral provisoire (CEP), prévue le samedi 26 décembre 2026, le ministère de la Justice et de la Sécurité publique (MJSP) a pris des dispositions pour prévenir d'éventuels troubles à l'ordre public, rapporte Gazette Haiti. Dans une correspondance datée du jeudi 24 décembre, le ministre Patrick Pélissier a demandé aux commissaires du gouvernement près les tribunaux de première instance de renforcer leur vigilance."
+    },
+    "body": {
+      "fr": "Le ministre enjoint notamment aux chefs de parquet de demeurer dans leurs juridictions respectives, d'y assurer la permanence et de coordonner leurs actions avec les forces de l'ordre, précise Gazette Haiti. Il leur demande également d'engager des poursuites contre tout contrevenant aux dispositions de la loi et du décret électoral et de le traduire devant les juridictions compétentes. Selon Le Nouvelliste, ces instructions visent à disposer sur place de responsables judiciaires en mesure d'intervenir en cas d'incident.\n\nLa liste préliminaire concerne les candidatures à la présidence, au Sénat et à la Chambre des députés. Plusieurs prétendants pourraient être écartés pour non-respect des conditions d'éligibilité, notamment la double nationalité, les délais de démission, l'absence de décharge pour d'anciens gestionnaires de fonds publics ou la condition de résidence, rappelle Gazette Haiti. La publication de la liste définitive, après la phase de contestation, est prévue pour le 18 janvier 2027."
+    },
+    "sources": [
+      "Gazette Haiti",
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Gazette Haiti (24 décembre)",
+        "url": "https://gazettehaiti.com/node/14756"
+      },
+      {
+        "name": "Le Nouvelliste (24 décembre)",
+        "url": "https://lenouvelliste.com/article/275257/la-justice-renforce-son-dispositif-avant-la-publication-de-la-liste-preliminaire-des-candidats"
+      }
+    ]
+  },
+
+{
+    "id": "qh-gregory-meeks-exclusion-candidats-sanctionnes-gangs-elections-2026-12-25",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-25",
+    "publishedTime": "2026-12-25T08:15:00-05:00",
+    "headline": {
+      "fr": "Élections : le congressman Gregory Meeks demande d'exclure les personnes sanctionnées, les membres de gangs et leurs associés"
+    },
+    "teaser": {
+      "fr": "L'élu démocrate dit partager la position de l'OEA, à deux jours de la publication de la liste préliminaire des candidats agréés. Il n'a cité aucun candidat."
+    },
+    "brief": {
+      "fr": "Le congressman américain Gregory Meeks s'est prononcé jeudi 24 décembre 2026 contre la participation des personnes sanctionnées, des membres de gangs et de leurs associés aux prochaines élections en Haïti, rapporte Juno7. Sa déclaration intervient alors que le Conseil électoral provisoire (CEP) doit publier, le samedi 26 décembre, la liste préliminaire des candidats agréés."
+    },
+    "body": {
+      "fr": "Dans un message publié sur le compte X de la commission des Affaires étrangères de la Chambre des représentants, dont il est le président élu, l'élu démocrate de New York a dit partager la position de l'Organisation des États américains (OEA). « En aucun cas les personnes sanctionnées, les membres de gangs ou leurs associés ne devraient être autorisés à se présenter aux élections », a-t-il déclaré, cité par Juno7. Il a ajouté que le peuple haïtien « a déjà trop souffert » et mérite mieux.\n\nLe parlementaire n'a cité aucun candidat dans son message, précise Juno7, alors que l'éligibilité de plusieurs personnalités visées par des sanctions internationales fait débat. Dans un avis publié le 15 décembre, la Commission de Venise avait examiné la possibilité d'élargir les motifs d'inéligibilité aux sanctions imposées par des États ou des organisations autres que le Conseil de sécurité de l'ONU, tout en laissant aux autorités haïtiennes le soin de déterminer les mesures appropriées. La liste définitive des candidats est attendue le 18 janvier 2027."
+    },
+    "sources": [
+      "Juno7",
+      "Le Quotidien 509",
+      "Gazette Haiti"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (24 décembre)",
+        "url": "https://www.juno7.ht/elections-haiti-gregory-meeks-candidats-sanctionnes/"
+      },
+      {
+        "name": "Le Quotidien 509 (24 décembre)",
+        "url": "https://lequotidien509.com/haiti-elections-gregory-meeks-appelle-a-exclure-les-personnes-sanctionnees-et-les-membres-de-gangs-des-prochaines-elections/"
+      },
+      {
+        "name": "Gazette Haiti",
+        "url": "https://gazettehaiti.com/node/14751"
+      }
+    ]
+  },
+
+{
+    "id": "qh-petit-goave-incendie-camion-citerne-centre-ville-2026-12-25",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-25",
+    "publishedTime": "2026-12-25T08:14:00-05:00",
+    "headline": {
+      "fr": "Petit-Goâve : un incendie lié à un camion-citerne touche plusieurs quartiers du centre-ville"
+    },
+    "teaser": {
+      "fr": "Le sinistre s'est déclaré dans la soirée du mercredi 23 décembre. Faute de sapeurs-pompiers dans la commune, des appels à l'aide ont été lancés aux communes voisines, et aucun bilan officiel n'était disponible."
+    },
+    "brief": {
+      "fr": "Un violent incendie a touché plusieurs quartiers du centre-ville de Petit-Goâve, dans le département de l'Ouest, dans la soirée du mercredi 23 décembre 2026, rapporte Juno7. Selon les premières informations, le sinistre serait lié à une fuite de combustible provenant d'un camion-citerne qui circulait dans le centre-ville. Vant Bèf Info fait état de l'explosion d'un camion-citerne transportant du propane."
+    },
+    "body": {
+      "fr": "Le combustible se serait répandu à proximité d'un amas d'ordures avant de prendre feu, puis les flammes se seraient propagées rapidement, selon Juno7. Parmi les zones touchées figurent notamment Nan Sinistre, Mache Dimanch et la rue La Justice. Des habitants ont tenté de mettre leurs biens à l'abri.\n\nLa situation a été particulièrement difficile pour les riverains en raison de l'absence d'un service de sapeurs-pompiers dans la commune, souligne Juno7. Des appels à l'aide ont été lancés aux autorités et aux communes voisines disposant de moyens d'intervention. Le chroniqueur sportif Kesnol Lamour, originaire de Petit-Goâve, a lui aussi déploré l'absence d'un corps de sapeurs-pompiers opérationnel, selon Vant Bèf Info.\n\nDans les premières heures du jeudi 24 décembre, un retour au calme était signalé. Les circonstances exactes du déclenchement restent à déterminer, et aucun bilan officiel concernant d'éventuelles victimes ou le nombre de maisons et de commerces endommagés n'était disponible, indique Juno7."
+    },
+    "sources": [
+      "Juno7",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (24 décembre)",
+        "url": "https://www.juno7.ht/incendie-petit-goave-fuite-combustible/"
+      },
+      {
+        "name": "Vant Bèf Info (24 décembre)",
+        "url": "https://vantbefinfo.com/petit-goave-lexplosion-dun-camion-citerne-de-propane-provoque-dimportants-degats-dans-le-centre-ville/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-delmas-wilson-jeudy-tirs-palais-municipal-fantom-2026-12-25",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-25",
+    "publishedTime": "2026-12-25T08:13:00-05:00",
+    "headline": {
+      "fr": "Delmas : le maire Wilson Jeudy condamne les tirs survenus au Palais municipal pendant un concert de Fantom"
+    },
+    "teaser": {
+      "fr": "Le maire estime que la responsabilité de l'incident du 22 décembre incombe aux organisateurs, l'espace ayant été loué. Il annonce de nouvelles dispositions pour encadrer les événements municipaux."
+    },
+    "brief": {
+      "fr": "Le maire de Delmas, Wilson Jeudy, a condamné les tirs d'armes à feu survenus le mardi 22 décembre 2026 dans l'espace culturel du Palais municipal de Delmas, lors d'un programme culturel, rapportent Vant Bèf Info et NAGO. Dans une déclaration datée du 24 décembre, il affirme que la municipalité n'est pas responsable de l'incident, l'espace ayant été loué aux organisateurs de l'événement."
+    },
+    "body": {
+      "fr": "Le maire a présenté ses regrets à la population et annoncé l'adoption de nouvelles dispositions pour renforcer l'encadrement des événements organisés dans les espaces municipaux, afin d'éviter que de tels faits ne se reproduisent. Sa déclaration ne précise pas, à ce stade, le contenu de ces mesures, note NAGO.\n\nLe rappeur Fantom se produisait sur la scène du Palais municipal pour marquer son retour musical après plusieurs années d'absence. Alors qu'il interprétait l'un de ses morceaux, des individus armés ont sorti leurs armes à feu, provoquant un mouvement de panique parmi les personnes présentes et dans le voisinage. Aucun bilan n'a été mentionné."
+    },
+    "sources": [
+      "Vant Bèf Info",
+      "NAGO"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (24 décembre)",
+        "url": "https://vantbefinfo.com/delmas-wilson-jeudy-condamne-les-tirs-survenus-dans-lenceinte-du-palais-municipal/"
+      },
+      {
+        "name": "NAGO (24 décembre)",
+        "url": "https://news.nago.tv/tirs-au-palais-municipal-de-delmas-le-maire-met-en-cause-les-organisat"
+      }
+    ]
+  },
+
+{
+    "id": "qh-kedlaire-augustin-condition-residence-titre-sejour-etranger-2026-12-25",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-25",
+    "publishedTime": "2026-12-25T08:12:00-05:00",
+    "headline": {
+      "fr": "Présidentielle : l'ex-sénateur Kedlaire Augustin estime qu'un titre de séjour étranger ne suffit pas à rendre un candidat inéligible"
+    },
+    "teaser": {
+      "fr": "Il plaide pour une lecture souple de la condition de résidence de cinq ans prévue par la Constitution, à deux jours de la liste du CEP, et met en garde contre une application sélective des critères."
+    },
+    "brief": {
+      "fr": "À deux jours de la publication de la liste des candidats agréés à la présidentielle, l'ex-sénateur Kedlaire Augustin estime que la détention d'un titre de séjour étranger ne suffit pas à rendre un candidat inéligible, dès lors que celui-ci conserve ses attaches en Haïti et fournit les documents exigés par le décret électoral de 2026, rapporte Vant Bèf Info. Il a défendu cette position dans une analyse publiée le 24 décembre 2026."
+    },
+    "body": {
+      "fr": "L'ancien parlementaire s'appuie sur l'article 135 de la Constitution, qui prévoit une résidence de cinq années consécutives dans le pays pour être éligible à la présidence. Selon lui, cette disposition ne fixe ni seuil précis de présence physique ni durée maximale d'absence autorisée, et les déplacements à l'étranger ne devraient pas être automatiquement assimilés à une rupture de résidence, rapporte Vant Bèf Info.\n\nIl estime aussi qu'une interprétation restrictive pourrait entrer en contradiction avec la liberté de quitter le territoire et d'y revenir, garantie par l'article 41. Il évoque les scrutins de 2010 et de 2015, au cours desquels des candidatures de personnalités ayant séjourné à l'étranger auraient été validées, et met en garde contre une application sélective des critères, susceptible selon lui d'affecter la crédibilité du CEP.\n\nKedlaire Augustin distingue la résidence physique du domicile juridique et cite notamment le paiement de l'impôt locatif, les déclarations d'impôt sur le revenu, les attestations des juges de paix et les quitus fiscaux parmi les éléments permettant d'établir les attaches d'un candidat avec le pays. Il s'agit d'une prise de position dans le débat sur l'éligibilité, et non d'une décision du CEP."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (25 décembre)",
+        "url": "https://vantbefinfo.com/presidentielle-de-2027-lex-senateur-kedlaire-augustin-defend-une-interpretation-souple-de-la-condition-de-residence/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-brh-taux-reference-130-87-2026-12-25",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-25",
+    "publishedTime": "2026-12-25T08:11:00-05:00",
+    "headline": {
+      "fr": "La BRH fixe son taux de référence à 130,87 gourdes pour un dollar ce vendredi 25 décembre"
+    },
+    "teaser": {
+      "fr": "Le taux remonte légèrement par rapport aux 130,81 gourdes de jeudi, soit une hausse de 0,04 % sur un jour, selon la banque centrale."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé son taux de référence à 130,8687 gourde pour un dollar américain ce vendredi 25 décembre 2026, soit 130,87 gourdes, contre 130,81 gourdes la veille, selon les données publiées sur son site. La banque centrale indique une hausse de 0,04 % par rapport à la veille."
+    },
+    "body": {
+      "fr": "Ce taux, calculé à partir des transactions de change de la veille, sert de référence officielle aux institutions financières et aux acteurs économiques. Sur le marché bancaire, la BRH affiche 130,68 gourdes à l'achat et 131,78 gourdes à la vente."
+    },
+    "sources": [
+      "BRH",
+      "Juno7"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      },
+      {
+        "name": "Juno7 (25 décembre)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-vendredi-25-decembre-2026/"
+      }
+    ]
+  },
+
+  {
     "id": "ntk-martissant-village-de-dieu-offensive-forces-ordre-blindes-drones-2026-12-24",
     "tier": "need-to-know",
     "topic": "security",
@@ -2457,29 +2661,32 @@ export const STORIES: Story[] = [
     "topic": "politics",
     "isFollowUp": true,
     "publishedAt": "2026-12-18",
-    "publishedTime": "2026-12-20T08:12:00-05:00",
+    "publishedTime": "2026-12-25T08:18:00-05:00",
     "headline": {
       "ht": "SWIVI : Élysé Colagène pran fonksyon ofisyèlman nan CEP, ANF di li kite pati a depi septanm 2025",
-      "fr": "SUIVI : Élysé Colagène installé à la direction générale du CEP, Ansanm Nou Fò assure qu'il a quitté le parti en 2025"
+      "fr": "SUIVI : le PNUD confirme le virement de plus de 36 millions de gourdes sur le compte personnel de l'ex-directeur général du CEP et ouvre un examen indépendant"
     },
     "teaser": {
       "ht": "Nouvo direktè jeneral CEP la enstale vandredi 18 desanm, pandan enstitisyon an nan retrèt nan Petyonvil. Pati Ansanm Nou Fò presize li pa manm li ankò.",
-      "fr": "Le nouveau directeur général du CEP a pris ses fonctions vendredi 18 décembre alors que l'institution tient sa retraite à Pétion-Ville. Ansanm Nou Fò précise qu'il a démissionné du parti en septembre 2025."
+      "fr": "L'agence onusienne reconnaît que l'opération ne respectait pas ses procédures habituelles et assure que les fonds ont été intégralement restitués. Le RNDDH et le RHAJAC réclament le départ de son représentant en Haïti, Xavier Michon."
     },
     "brief": {
       "ht": "Konsèy elektoral pwovizwa (CEP) enstale ofisyèlman Élysé Colagène kòm nouvo direktè jeneral li vandredi 18 desanm 2026 nan plas Uder Antoine, dapre Le Nouvelliste. Menm jou a, pati Ansanm Nou Fò pibliye yon kominike pou di Colagène te demisyone nan pati a an septanm 2025, Vant Bèf Info rapòte.",
-      "fr": "Le Conseil électoral provisoire (CEP) a installé officiellement Élysé Colagène à sa direction générale le vendredi 18 décembre 2026 en remplacement d'Uder Antoine, rapporte Le Nouvelliste. Le même jour, le parti Ansanm Nou Fò a affirmé qu'il avait quitté ses rangs en septembre 2025, selon Vant Bèf Info."
+      "fr": "SUIVI, 25 décembre : le Programme des Nations unies pour le développement (PNUD) a confirmé jeudi 24 décembre 2026 que des fonds destinés à l'assistance électorale avaient été versés sur le compte bancaire personnel d'un responsable du Conseil électoral provisoire (CEP), une opération qui ne respectait pas ses procédures habituelles de décaissement, rapportent Gazette Haiti et RHINEWS. L'agence assure que les fonds ont été intégralement restitués et annonce un examen indépendant confié à son Bureau de l'audit et des investigations. Le Conseil électoral provisoire (CEP) a installé officiellement Élysé Colagène à sa direction générale le vendredi 18 décembre 2026 en remplacement d'Uder Antoine, rapporte Le Nouvelliste. Le même jour, le parti Ansanm Nou Fò a affirmé qu'il avait quitté ses rangs en septembre 2025, selon Vant Bèf Info."
     },
     "body": {
       "ht": "Seremoni enstalasyon an fèt devan minis Jistis ak Sekirite piblik la, Mèt Patrick Pélissier, konseye elektoral yo ak patnè nasyonal ak entènasyonal. Patrick Pélissier ensiste sou sekirite kòm kondisyon esansyèl pou eleksyon kredib ak transparan. Chanjman sa a vini pandan CEP la ap mennen yon retrèt enstitisyonèl nan otèl Palm Résidence, nan Petyonvil, pou prepare eleksyon jeneral ki fikse pou 18 jiyè 2027, dapre HaitiLibre.\n\nNan yon kominike vandredi 18 desanm, pati Ansanm Nou Fò (ANF) fè konnen Élysé Colagène te voye lèt demisyon li an septanm 2025, touswit apre nominasyon li nan tèt Fon nasyonal edikasyon (FNE), pou reponn ak kesyon sou endepandans li.\n\nRanplasman Uder Antoine te fèt 17 desanm apre polemik sou transfè plis pase 36 milyon goud PNUD sou kont bankè pèsonèl ansyen direktè jeneral la, ki te di li remèt tout lajan an 16 novanm 2026. Rezo Nòdwès, ki site Alternance Média, raple tou CONEHQ ak Nou Konsyan te voye yon demann ankèt bay ULCC 28 septanm 2026 sou jesyon Sterline Civil ak Élysé Colagène nan FNE.",
-      "fr": "La cérémonie d'installation s'est tenue en présence du ministre de la Justice et de la Sécurité publique, Me Patrick Pélissier, des conseillers électoraux et de partenaires nationaux et internationaux. Patrick Pélissier a rappelé que la sécurité reste une condition indispensable à des élections crédibles et transparentes. Cette prise de fonction intervient alors que le CEP tient une retraite institutionnelle à l'hôtel Palm Résidence, à Pétion-Ville, pour préparer les élections générales prévues le 18 juillet 2027, rapporte HaitiLibre.\n\nDans un communiqué publié le même jour et relayé par Vant Bèf Info, le parti politique Ansanm Nou Fò (ANF) a affirmé qu'Élysé Colagène avait remis sa démission en septembre 2025, peu après sa nomination à la direction du Fonds national de l'éducation (FNE), et qu'il n'est plus membre de la formation.\n\nNommé le 17 décembre pour remplacer Uder Antoine, mis en cause par le RNDDH après le transfert de plus de 36 millions de gourdes du PNUD sur son compte personnel (somme qu'il dit avoir restituée le 16 novembre 2026), Élysé Colagène a dirigé le FNE de septembre 2025 à août 2026. Rezo Nòdwès, citant Alternance Média, rappelle que le CONEHQ et l'organisation Nou Konsyan ont adressé le 28 septembre 2026 une demande d'enquête à l'ULCC sur les gestions successives de Sterline Civil et d'Élysé Colagène au FNE."
+      "fr": "L'affaire concerne Uder Antoine, ancien directeur général du CEP, qui avait reconnu avoir reçu le 6 octobre 2026 un virement de 36 141 666,67 gourdes sur son compte personnel, rappelle Gazette Haiti. Il avait soutenu que ce mécanisme avait été proposé par le PNUD puis approuvé par le Conseil électoral. Le PNUD indique que la restitution était achevée au 17 novembre et affirme qu'« aucun fonds du projet n'a été perdu ni ne reste non justifié ». Sa déclaration ne précise pas qui a autorisé ce mécanisme, note NAGO.\n\nLe même jour, le directeur exécutif du RNDDH, Pierre Espérance, a qualifié ce transfert de scandale de corruption et appelé le Premier ministre ainsi que les pays qui appuient le processus électoral à exiger le rappel du représentant résident du PNUD en Haïti, Xavier Michon, rapporte Rezo Nòdwès. Dans une note datée du 24 décembre, le Réseau haïtien des journalistes anti-corruption (RHAJAC) a lui aussi demandé au PNUD de mettre fin à la mission de Xavier Michon, selon NAGO. Le réseau lui attribue un rôle dans un arrangement qui aurait prévu de verser 216,85 millions de gourdes, en six tranches, sur le compte personnel d'Uder Antoine. Il s'agit d'accusations qui n'ont pas été établies par une enquête, précise NAGO, qui n'a trouvé aucune réponse publique de Xavier Michon.\n\nLa cérémonie d'installation s'est tenue en présence du ministre de la Justice et de la Sécurité publique, Me Patrick Pélissier, des conseillers électoraux et de partenaires nationaux et internationaux. Patrick Pélissier a rappelé que la sécurité reste une condition indispensable à des élections crédibles et transparentes. Cette prise de fonction intervient alors que le CEP tient une retraite institutionnelle à l'hôtel Palm Résidence, à Pétion-Ville, pour préparer les élections générales prévues le 18 juillet 2027, rapporte HaitiLibre.\n\nDans un communiqué publié le même jour et relayé par Vant Bèf Info, le parti politique Ansanm Nou Fò (ANF) a affirmé qu'Élysé Colagène avait remis sa démission en septembre 2025, peu après sa nomination à la direction du Fonds national de l'éducation (FNE), et qu'il n'est plus membre de la formation.\n\nNommé le 17 décembre pour remplacer Uder Antoine, mis en cause par le RNDDH après le transfert de plus de 36 millions de gourdes du PNUD sur son compte personnel (somme qu'il dit avoir restituée le 16 novembre 2026), Élysé Colagène a dirigé le FNE de septembre 2025 à août 2026. Rezo Nòdwès, citant Alternance Média, rappelle que le CONEHQ et l'organisation Nou Konsyan ont adressé le 28 septembre 2026 une demande d'enquête à l'ULCC sur les gestions successives de Sterline Civil et d'Élysé Colagène au FNE."
     },
     "sources": [
       "Le Nouvelliste",
       "Vant Bèf Info",
       "HaitiLibre",
       "Juno7",
-      "Rezo Nòdwès"
+      "Rezo Nòdwès",
+      "Gazette Haiti",
+      "RHINEWS",
+      "NAGO"
     ],
     "sourceLinks": [
       {
@@ -2497,6 +2704,22 @@ export const STORIES: Story[] = [
       {
         "name": "Juno7 (17 décembre)",
         "url": "https://www.juno7.ht/elyse-colagene-directeur-general-cep/"
+      },
+      {
+        "name": "Gazette Haiti (24 décembre)",
+        "url": "https://gazettehaiti.com/node/14755"
+      },
+      {
+        "name": "RHINEWS (24 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-le-pnud-confirme-le-virement-de-plus-de-36-millions-de-gourdes-sur-le-compte-personnel-de-lex-directeur-general-du-cep-et-saisit-son-bureau-de-laudit-et-des-investigations/"
+      },
+      {
+        "name": "Rezo Nòdwès (24 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-fonds-electoraux-et-soupcons-de-corruption-pierre-esperance-reclame-le-depart-de-xavier-michon-representant-resident-du-pnud-en-haiti/"
+      },
+      {
+        "name": "NAGO (24 décembre)",
+        "url": "https://news.nago.tv/fonds-electoraux-le-rhajac-exige-le-depart-de-xavier-michon-representant-du-pnud-en-haiti"
       }
     ]
   },
@@ -2807,29 +3030,30 @@ export const STORIES: Story[] = [
     "topic": "politics",
     "isFollowUp": true,
     "publishedAt": "2026-12-17",
-    "publishedTime": "2026-12-24T08:17:00-05:00",
+    "publishedTime": "2026-12-25T08:20:00-05:00",
     "headline": {
       "ht": "SWIVI : pakè Okay konvoke Jean Gardy Forges (FCN) apre deklarasyon sou pran zam yo",
-      "fr": "SUIVI : dossier Jean Gardy Forges (FCN), le parquet des Cayes transmet le dossier au cabinet d'instruction"
+      "fr": "SUIVI : Jean Gardy Forges (FCN) remis en liberté trois jours après son arrestation aux Cayes"
     },
     "teaser": {
       "ht": "Komisè gouvènman Pierre Wilner Dormevil tann sekretè jeneral adjwen FCN nan lendi 21 desanm a 11 è.",
-      "fr": "Le commissaire du gouvernement Pierre Wilner Dormevil défend la légalité de l'arrestation et cite plusieurs infractions possibles, dont l'incitation à la violence et le complot contre la sûreté de l'État."
+      "fr": "Sa remise en liberté a été ordonnée par le juge Jean Salomon Coudo, selon Vant Bèf Info et RHINEWS. Les motifs de la décision et les suites du dossier n'ont pas été précisés."
     },
     "brief": {
       "ht": "Pakè Okay voye yon lèt jedi 17 desanm 2026 pou konvoke Jean Gardy Forges, sekretè jeneral adjwen pati Fòs Chanjman Nasyonal (FCN), lendi 21 desanm a 11 è, dapre Juno7 ak Vant Bèf Info. Konvokasyon sa a swiv konferans pou laprès kote dirijan FCN yo te pale de pran zam si CEP rejte kandidati Jean Ernest Muscadin.",
-      "fr": "SUIVI, 24 décembre : le commissaire du gouvernement près le tribunal de première instance des Cayes, Me Pierre Wilner Dormevil, a défendu la légalité de l'arrestation du candidat au Sénat Jean Gardy Forges, également secrétaire général adjoint du Fòs Chanjman Nasyonal (FCN), rapporte Le Nouvelliste. Le dossier a été transféré par le parquet au cabinet d'instruction. Le commissaire du gouvernement près le tribunal de première instance des Cayes, Me Pierre Wilner Dormevil, a fait placer en détention lundi 21 décembre 2026 Jean Gardy Forges, secrétaire général adjoint du Fòs Chanjman Nasyonal (FCN) et candidat au Sénat pour le Sud, rapportent Le Nouvelliste, Le Quotidien 509 et Gazette Haiti. Le responsable politique s'était rendu au parquet pour répondre à la convocation liée à ses déclarations du 16 décembre, dans lesquelles il avait évoqué un recours aux armes si le CEP écartait la candidature présidentielle de Jean Ernest Muscadin."
+      "fr": "SUIVI, 25 décembre : Jean Gardy Forges, candidat au Sénat pour le Sud sous la bannière du Fòs Chanjman Nasyonal (FCN), a été remis en liberté jeudi 24 décembre 2026, trois jours après son arrestation aux Cayes, rapportent Vant Bèf Info et RHINEWS. Selon les deux médias, cette décision a été prise par le juge Jean Salomon Coudo. le commissaire du gouvernement près le tribunal de première instance des Cayes, Me Pierre Wilner Dormevil, a défendu la légalité de l'arrestation du candidat au Sénat Jean Gardy Forges, également secrétaire général adjoint du Fòs Chanjman Nasyonal (FCN), rapporte Le Nouvelliste. Le dossier a été transféré par le parquet au cabinet d'instruction. Le commissaire du gouvernement près le tribunal de première instance des Cayes, Me Pierre Wilner Dormevil, a fait placer en détention lundi 21 décembre 2026 Jean Gardy Forges, secrétaire général adjoint du Fòs Chanjman Nasyonal (FCN) et candidat au Sénat pour le Sud, rapportent Le Nouvelliste, Le Quotidien 509 et Gazette Haiti. Le responsable politique s'était rendu au parquet pour répondre à la convocation liée à ses déclarations du 16 décembre, dans lesquelles il avait évoqué un recours aux armes si le CEP écartait la candidature présidentielle de Jean Ernest Muscadin."
     },
     "body": {
       "ht": "Nan lèt li a, komisè gouvènman Okay la, Mèt Pierre Wilner Dormevil, mande Jean Gardy Forges vin bay eksplikasyon sou deklarasyon ki sikile sou rezo sosyal yo. Li estime pawòl sa yo menase lapè, lòd piblik ak sekirite enteryè Leta a, san l pa site okenn fraz presi.\n\nLèt la soti yon jou apre konferans pou laprès FCN te bay Petyonvil mèkredi 16 desanm nan, kote Jean Junior Rémy, Reynold Georges ak Gardy Forges te denonse rimè sou eliminasyon posib Muscadin. CEP ap pibliye lis pwovizwa kandida yo 26 desanm, peryòd kontestasyon an ap dire soti 26 rive 28 desanm, epi lis definitif la prevwa pou 18 janvye 2027.",
-      "fr": "Selon le chef du parquet des Cayes, les déclarations de Jean Gardy Forges ont révélé plusieurs infractions susceptibles de faire l'objet de poursuites judiciaires, notamment l'incitation à la violence, les menaces graves, le complot contre la sûreté intérieure de l'État ainsi que des troubles à la paix et à l'ordre publics. Invité de l'émission Panel Magik sur Magik 9, il est revenu sur les circonstances de l'interpellation et a estimé que ces propos ne pouvaient être ignorés par les autorités judiciaires, rapporte Le Nouvelliste.\n\nSelon Le Quotidien 509, le chef du parquet reproche notamment à Jean Gardy Forges un complot contre la sûreté intérieure de l'État, un trouble à la paix publique, une incitation à la violence et une violation du décret électoral. Me Dormevil a rappelé que ce décret prévoit les voies de contestation des candidatures et jugé inadmissible qu'un citoyen appelle la population à prendre les armes. Il a précisé avoir entendu l'intéressé en tant que citoyen et non comme candidat, le CEP n'ayant pas encore publié la liste des candidatures retenues, rapporte le même quotidien.\n\nLes versions divergent sur le déroulement de l'audition. Le commissaire du gouvernement affirme, selon Le Nouvelliste, que l'avocat de Jean Gardy Forges ne souhaitait pas que son client soit entendu, ce qui l'aurait conduit à ordonner son incarcération. Le FCN soutient au contraire que son dirigeant a été placé en détention sans avoir été préalablement entendu ni avoir pu s'expliquer.\n\nDans un communiqué, le bureau politique du FCN estime que cette arrestation soulève de sérieuses interrogations sur le respect des droits de la défense et invoque les articles 24, 25 et 28 de la Constitution. Il soutient que les propos contestés relevaient de la mobilisation citoyenne pacifique, appelle ses membres et la population au calme, et exige la libération immédiate de Jean Gardy Forges, rapporte Gazette Haiti. L'intéressé bénéficie de la présomption d'innocence. La liste préliminaire des candidats du CEP est attendue le 26 décembre."
+      "fr": "Les motifs juridiques de la décision du juge Jean Salomon Coudo ainsi que les suites réservées au dossier n'ont pas été précisés dans les informations disponibles, soulignent Vant Bèf Info et RHINEWS. La remise en liberté intervient à deux jours de la publication, prévue le samedi 26 décembre, de la liste préliminaire des candidats agréés aux élections présidentielle et législatives.\n\nLe bureau politique du FCN avait dénoncé les conditions de l'interpellation de son secrétaire général adjoint et réclamé sa libération. De son côté, le directeur exécutif du RNDDH, Pierre Espérance, avait soutenu l'intervention du parquet des Cayes en soulignant la gravité des déclarations attribuées au responsable du FCN, rappelle RHINEWS.\n\nSelon le chef du parquet des Cayes, les déclarations de Jean Gardy Forges ont révélé plusieurs infractions susceptibles de faire l'objet de poursuites judiciaires, notamment l'incitation à la violence, les menaces graves, le complot contre la sûreté intérieure de l'État ainsi que des troubles à la paix et à l'ordre publics. Invité de l'émission Panel Magik sur Magik 9, il est revenu sur les circonstances de l'interpellation et a estimé que ces propos ne pouvaient être ignorés par les autorités judiciaires, rapporte Le Nouvelliste.\n\nSelon Le Quotidien 509, le chef du parquet reproche notamment à Jean Gardy Forges un complot contre la sûreté intérieure de l'État, un trouble à la paix publique, une incitation à la violence et une violation du décret électoral. Me Dormevil a rappelé que ce décret prévoit les voies de contestation des candidatures et jugé inadmissible qu'un citoyen appelle la population à prendre les armes. Il a précisé avoir entendu l'intéressé en tant que citoyen et non comme candidat, le CEP n'ayant pas encore publié la liste des candidatures retenues, rapporte le même quotidien.\n\nLes versions divergent sur le déroulement de l'audition. Le commissaire du gouvernement affirme, selon Le Nouvelliste, que l'avocat de Jean Gardy Forges ne souhaitait pas que son client soit entendu, ce qui l'aurait conduit à ordonner son incarcération. Le FCN soutient au contraire que son dirigeant a été placé en détention sans avoir été préalablement entendu ni avoir pu s'expliquer.\n\nDans un communiqué, le bureau politique du FCN estime que cette arrestation soulève de sérieuses interrogations sur le respect des droits de la défense et invoque les articles 24, 25 et 28 de la Constitution. Il soutient que les propos contestés relevaient de la mobilisation citoyenne pacifique, appelle ses membres et la population au calme, et exige la libération immédiate de Jean Gardy Forges, rapporte Gazette Haiti. L'intéressé bénéficie de la présomption d'innocence. La liste préliminaire des candidats du CEP est attendue le 26 décembre."
     },
     "sources": [
       "Juno7",
       "Vant Bèf Info",
       "Le Nouvelliste",
       "Le Quotidien 509",
-      "Gazette Haiti"
+      "Gazette Haiti",
+      "RHINEWS"
     ],
     "sourceLinks": [
       {
@@ -2863,6 +3087,14 @@ export const STORIES: Story[] = [
       {
         "name": "Le Nouvelliste (23 décembre)",
         "url": "https://lenouvelliste.com/article/275227/dossier-jean-gardy-forge-le-chef-du-parquet-va-envisager-lopportunite-des-poursuites"
+      },
+      {
+        "name": "Vant Bèf Info (24 décembre)",
+        "url": "https://vantbefinfo.com/haiti-justice-le-candidat-au-senat-jean-gardy-forges-remis-en-liberte/"
+      },
+      {
+        "name": "RHINEWS (24 décembre)",
+        "url": "https://www.rhinews.com/culture-education/haiti-jean-gardy-forges-libere-trois-jours-apres-son-arrestation-pour-des-menaces-liees-a-la-candidature-de-muscadin/"
       }
     ]
   },
