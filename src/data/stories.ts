@@ -16,6 +16,189 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "ntk-cote-ivoire-750-militaires-depart-29-decembre-frg-2026-12-26",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2026-12-26",
+    "publishedTime": "2026-12-26T08:20:00-05:00",
+    "headline": {
+      "fr": "Force de répression des gangs : la Côte d'Ivoire prévoit le départ de 750 militaires à partir du 29 décembre"
+    },
+    "teaser": {
+      "fr": "Le chef d'état-major ivoirien a remis le drapeau national au colonel Koupé Silué, chargé de conduire le contingent. Il s'agira du premier déploiement des forces armées ivoiriennes hors d'Afrique."
+    },
+    "brief": {
+      "fr": "La Côte d'Ivoire prévoit d'entamer le mardi 29 décembre 2026 le déploiement de 750 militaires en Haïti au sein de la Force de répression des gangs (FRG), autorisée par le Conseil de sécurité des Nations unies, rapporte RHINEWS. Le chef d'état-major général des armées ivoiriennes, le général Lassina Doumbia, a remis jeudi 24 décembre à Abidjan le drapeau national au colonel Koupé Silué, commandant du 2e bataillon d'infanterie mécanisée projetable, chargé de conduire cette mission."
+    },
+    "body": {
+      "fr": "« Les accords requis quant aux conditions juridiques de votre déploiement ont été conclus », a déclaré le général Doumbia, sans en préciser la teneur, selon RHINEWS. Le contingent, composé notamment de militaires de l'armée de terre et des forces spéciales, devra participer aux opérations contre les groupes armés, contribuer à la protection des civils et appuyer la Police nationale d'Haïti (PNH). Selon HaitiLibre, les premiers éléments précurseurs doivent partir à partir du 29 décembre, et les soldats ont suivi neuf mois de préparation, incluant l'apprentissage du créole et de la culture haïtienne.\n\nIl s'agira du premier déploiement d'un contingent des forces armées ivoiriennes en dehors du continent africain, soulignent les deux médias. Le Conseil de sécurité a prolongé le 30 septembre 2026, par sa résolution 2829, le mandat de la FRG jusqu'au 31 mars 2027. Le calendrier d'arrivée de l'ensemble des 750 militaires en Haïti n'a pas encore été communiqué."
+    },
+    "sources": [
+      "RHINEWS",
+      "HaitiLibre"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (25 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-prevoit-le-depart-de-750-militaires-a-partir-du-29-decembre-pour-renforcer-la-force-de-repression-des-gangs/"
+      },
+      {
+        "name": "HaitiLibre",
+        "url": "https://www.haitilibre.com/article-49195-haiti-flash-750-militaires-de-la-cote-d-ivoire-en-partance-pour-haiti.html"
+      }
+    ]
+  },
+
+{
+    "id": "qh-milot-pnh-chef-gang-g5-trois-lieutenants-abattus-2026-12-26",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-26",
+    "publishedTime": "2026-12-26T08:18:00-05:00",
+    "headline": {
+      "fr": "Milot : le chef du gang « G-5 » et trois de ses lieutenants abattus lors d'une opération policière"
+    },
+    "teaser": {
+      "fr": "Selon le porte-parole de la PNH dans le Nord, les quatre hommes, retranchés dans une maison à Trois-Ravines, ont été tués lors d'un échange de tirs avec les policiers."
+    },
+    "brief": {
+      "fr": "Le chef du gang « G-5 », Amadou Charles, et trois de ses lieutenants ont été abattus jeudi 24 décembre 2026 lors d'une opération policière menée à Trois-Ravines, dans la commune de Milot, dans le département du Nord, rapporte Vant Bèf Info. Des policiers du commissariat de Milot, appuyés par des agents du Service départemental de la police judiciaire du Nord (SDPJ-Nord), ont investi le bastion du gang dans la matinée."
+    },
+    "body": {
+      "fr": "Selon le porte-parole de la PNH dans le Nord, Arold Jean, cité par Vant Bèf Info, les quatre individus s'étaient retranchés dans une maison d'où ils ont engagé un échange de tirs avec les policiers, et tous ont été mortellement atteints. Parmi les hommes d'Amadou Charles figuraient Haralson, alias « Dejwe », et un individu surnommé « Djòl Doudou »; l'identité du quatrième homme n'a pas été divulguée.\n\nLe gang « G-5 » est mis en cause dans plusieurs affaires d'assassinat, de tentative d'assassinat et d'association de malfaiteurs, et la police lui impute notamment le meurtre de plusieurs habitants de Milot, selon la même source. Avant l'assaut, les forces de l'ordre avaient interpellé au moins six personnes soupçonnées d'appartenir au gang ou de lui prêter main-forte."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (25 décembre)",
+        "url": "https://vantbefinfo.com/securite-la-pnh-decapite-le-gang-g-5-a-milot/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-reginald-cange-zafem-interpelle-libere-cayes-marijuana-2026-12-26",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-26",
+    "publishedTime": "2026-12-26T08:16:00-05:00",
+    "headline": {
+      "fr": "Le chanteur Réginald Cangé, de Zafèm, remis en liberté après son interpellation aux Cayes"
+    },
+    "teaser": {
+      "fr": "L'artiste a été interpellé vendredi par des agents du BLTS pour une affaire présumée de possession de marijuana. La police n'a publié aucune communication officielle."
+    },
+    "brief": {
+      "fr": "Le chanteur haïtien Réginald Cangé, membre du groupe Zafèm, a été remis en liberté vendredi 25 décembre 2026 après avoir été interpellé plus tôt dans la journée aux Cayes, dans le département du Sud, selon Juno7 et Vant Bèf Info. D'après Juno7, l'arrestation a été effectuée par des agents du Bureau de lutte contre le trafic de stupéfiants (BLTS). Vant Bèf Info précise que l'interpellation a eu lieu à l'aéroport Antoine-Simon des Cayes, pour une affaire présumée de possession de marijuana."
+    },
+    "body": {
+      "fr": "Selon les informations recueillies par Juno7, la marijuana trouvée en sa possession était destinée à sa consommation personnelle, sans que la quantité ait été précisée. Vant Bèf Info rapporte la même version, attribuée à une source proche de la famille de l'artiste qui a souhaité garder l'anonymat. Ses avocats avaient entrepris des démarches pour obtenir sa libération, indique Juno7.\n\nLes circonstances précises de l'interpellation, la quantité saisie et les conditions de sa remise en liberté n'ont pas été officiellement communiquées. Au moment de ces publications, la Police nationale d'Haïti n'avait rendu publique aucune communication sur l'affaire ni sur d'éventuelles suites judiciaires. Ancien membre de Zenglen et de Fasil, Réginald Cangé partage depuis plusieurs années l'affiche de Zafèm avec le guitariste Dener Céide."
+    },
+    "sources": [
+      "Juno7",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (25 décembre)",
+        "url": "https://www.juno7.ht/reginald-cange-zafem-arrete-blts-cayes"
+      },
+      {
+        "name": "Vant Bèf Info (25 décembre)",
+        "url": "https://vantbefinfo.com/haiti-le-chanteur-reginald-cange-interpelle-puis-remis-en-liberte-aux-cayes/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-lhddh-1-5-million-deplaces-annee-des-deplaces-2026-12-26",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-26",
+    "publishedTime": "2026-12-26T08:14:00-05:00",
+    "headline": {
+      "fr": "Déplacés : la LHDDH qualifie 2026 d'« année des déplacés » et évoque environ 1,5 million de personnes forcées de fuir"
+    },
+    "teaser": {
+      "fr": "Dans son message de Noël, l'organisation de défense des droits humains appelle au rétablissement de la sécurité et souligne que Carrefour a été particulièrement touchée en décembre."
+    },
+    "brief": {
+      "fr": "La Ligue haïtienne de défense des droits humains (LHDDH) a alerté, dans son message de Noël et de fin d'année, sur l'ampleur des déplacements de population provoqués par les violences des groupes armés, rapporte Vant Bèf Info. L'organisation qualifie 2026 d'« année des déplacés » et estime qu'environ 1,5 million de personnes ont été contraintes de fuir leur domicile à travers le pays."
+    },
+    "body": {
+      "fr": "Selon la LHDDH, la commune de Carrefour a été particulièrement touchée en décembre, et près de 30 000 habitants auraient abandonné leurs quartiers pour échapper aux violences, précise Vant Bèf Info. Une partie des familles déplacées vit désormais dans des espaces publics ou des camps de fortune, souvent dans des conditions précaires.\n\nDans son bilan, la Ligue reconnaît les efforts de la Police nationale d'Haïti (PNH) pour reprendre le contrôle des zones touchées et salue la participation des militaires salvadoriens aux côtés des policiers et de la Task Force. Elle estime toutefois que le rétablissement de la libre circulation reste un enjeu majeur et aurait souhaité que les départements du pays soient désenclavés avant la fin de 2026. Elle appelle les forces de l'ordre à maintenir la pression sur les groupes armés."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (25 décembre)",
+        "url": "https://vantbefinfo.com/haiti-la-lhddh-alerte-sur-les-deplacements-de-15-million-de-personnes/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-cep-24072-inscriptions-elections-locales-2026-12-26",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-26",
+    "publishedTime": "2026-12-26T08:12:00-05:00",
+    "headline": {
+      "fr": "Élections locales : le CEP recense 24 072 inscriptions en ligne à cinq jours de la clôture"
+    },
+    "teaser": {
+      "fr": "Les inscriptions pour les municipalités, les CASEC et les ASEC doivent se clore le 30 décembre. Le CEP rappelle que ces chiffres ne correspondent pas au nombre de candidatures agréées."
+    },
+    "brief": {
+      "fr": "Le Conseil électoral provisoire (CEP) a enregistré 24 072 inscriptions en ligne pour les élections des collectivités territoriales, selon les statistiques actualisées vendredi 25 décembre 2026 à 9 h 19, rapporte RHINEWS. Ces inscriptions se répartissent entre 4857 pour les municipalités, 9691 pour les conseils d'administration des sections communales (CASEC) et 9524 pour les assemblées des sections communales (ASEC)."
+    },
+    "body": {
+      "fr": "La date limite des inscriptions et de la soumission des dossiers pour ces trois catégories de postes reste fixée au 30 décembre 2026. Tous scrutins confondus, le CEP comptabilise 26 488 inscriptions, dont 33 à la présidence, 535 au Sénat et 1848 à la députation, précise RHINEWS. Sur l'ensemble, 17 209 inscriptions concernent des hommes, soit 65 %, et 9279 des femmes, soit 35 %.\n\nLe CEP précise que « les données affichées sont dynamiques et strictement préliminaires ». Ces chiffres ne correspondent pas au nombre de candidatures agréées, la publication de la liste définitive restant subordonnée à la vérification et à la validation des dossiers."
+    },
+    "sources": [
+      "RHINEWS"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (25 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-le-cep-recense-24-072-inscriptions-aux-elections-locales-a-cinq-jours-de-la-cloture/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-brh-taux-reference-130-87-2026-12-26",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-26",
+    "publishedTime": "2026-12-26T08:10:00-05:00",
+    "headline": {
+      "fr": "La BRH affiche un taux de référence de 130,87 gourdes pour un dollar ce samedi 26 décembre"
+    },
+    "teaser": {
+      "fr": "Le taux est identique à celui de vendredi. Sur le marché bancaire, la banque centrale affiche 130,68 gourdes à l'achat et 131,78 gourdes à la vente."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) affiche un taux de référence de 130,8687 gourde pour un dollar américain sur sa page « Taux du jour » datée du samedi 26 décembre 2026, soit 130,87 gourdes, un niveau identique à celui de vendredi 25 décembre."
+    },
+    "body": {
+      "fr": "Ce taux, calculé à partir des transactions de change de la veille, sert de référence officielle aux institutions financières et aux acteurs économiques. Sur le marché bancaire, la BRH affiche 130,68 gourdes à l'achat et 131,78 gourdes à la vente, tandis que le marché informel est indiqué à 131,15 gourdes à l'achat et 136 gourdes à la vente."
+    },
+    "sources": [
+      "BRH"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      }
+    ]
+  },
+  {
     "id": "opinion-hans-joseph-juges-instruction-ulcc-2026-12-24",
     "tier": "need-to-know",
     "topic": "justice",
