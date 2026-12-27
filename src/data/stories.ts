@@ -16,6 +16,228 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "qh-soldat-fadh-tue-policier-commission-enquete-pnh-2026-12-27",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-27",
+    "publishedTime": "2026-12-27T08:18:00-05:00",
+    "headline": {
+      "fr": "Soldat tué par un policier à Port-au-Prince : le gouvernement confirme les faits et crée une commission d'enquête PNH-FAd'H"
+    },
+    "teaser": {
+      "fr": "Le soldat Dieudonné John Wesly, 28 ans, a été tué et un autre militaire grièvement blessé. Le secrétaire d'État à la Communication, Lucien Jura, a appelé policiers et militaires au calme."
+    },
+    "brief": {
+      "fr": "Le gouvernement a confirmé samedi 26 décembre 2026 qu'un soldat des Forces armées d'Haïti (FAd'H) avait été tué par un policier à Port-au-Prince et qu'un autre militaire avait été grièvement blessé dans le même incident, rapportent NAGO et Vant Bèf Info. Le secrétaire d'État à la Communication, Me Lucien Jura, a annoncé lors d'un point de presse la création d'une commission d'enquête interinstitutionnelle."
+    },
+    "body": {
+      "fr": "Le soldat tué, Dieudonné John Wesly, avait 28 ans, précise NAGO. La date des faits varie selon les sources : Tele Pam les situe rue Lamarre, le vendredi 25 décembre, tandis que HPN et d'autres médias évoquent la soirée du jeudi 24 décembre. Vant Bèf Info retient également le vendredi 25 décembre, au centre-ville de Port-au-Prince.\n\nSelon les déclarations de Lucien Jura diffusées par Tele Pam et citées par NAGO, le policier a tué le militaire puis est reparti avec son arme. Ni le nom du policier ni son unité n'ont été rendus publics.\n\nLa commission, mise en place à l'initiative des ministères de la Justice et de la Défense, regroupe des représentants de la Police nationale d'Haïti (PNH) et des FAd'H, avec l'appui de la Direction centrale de la police judiciaire (DCPJ), indique Vant Bèf Info. « Il faut laisser les autorités compétentes placées à cette fin déterminer les responsabilités afin que les sanctions nécessaires soient prises », a déclaré le secrétaire d'État, selon NAGO. Il a demandé aux policiers et aux militaires, tous grades confondus, de garder leur calme et d'éviter toute escalade, en rappelant que les deux institutions sont, selon ses termes, « les deux ailes d'un même oiseau »."
+    },
+    "sources": [
+      "NAGO",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (26 décembre)",
+        "url": "https://news.nago.tv/soldat-tue-par-un-policier-le-gouvernement-confirme-et-cree-une-commission-denquete-pnh-fadh"
+      },
+      {
+        "name": "Vant Bèf Info (26 décembre)",
+        "url": "https://vantbefinfo.com/port-au-prince-une-commission-denquete-mise-sur-pied-apres-la-mort-dun-militaire-dans-un-incident-impliquant-des-policiers/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-delmas-44-incendie-bonjean-market-alliance-informatique-2026-12-27",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-27",
+    "publishedTime": "2026-12-27T08:16:00-05:00",
+    "headline": {
+      "fr": "Delmas 44 : un incendie ravage l'immeuble abritant Bonjean Market et Alliance Informatique"
+    },
+    "teaser": {
+      "fr": "Le feu s'est déclaré tôt samedi, vers 3 heures du matin selon Juno7. L'origine du sinistre reste inconnue et aucune victime n'a été signalée."
+    },
+    "brief": {
+      "fr": "Le complexe abritant Bonjean Market, Alliance Informatique et plusieurs autres commerces, sur la route de Delmas, au niveau de Delmas 44, a été ravagé par un incendie tôt samedi 26 décembre 2026, rapporte Le Nouvelliste. Le rez-de-chaussée et les quatre étages supérieurs ont été touchés par les flammes, ainsi qu'un bâtiment adjacent du complexe."
+    },
+    "body": {
+      "fr": "Selon Juno7, le feu s'est déclaré aux environs de 3 heures du matin et s'est rapidement propagé à l'intérieur du bâtiment, causant d'importants dégâts matériels. Arrivés sur place, les pompiers ont pu contenir l'incendie, précise Le Nouvelliste.\n\nL'origine du sinistre reste inconnue. Aucune perte en vie humaine n'a été signalée, indique Le Nouvelliste."
+    },
+    "sources": [
+      "Le Nouvelliste",
+      "Juno7"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (26 décembre)",
+        "url": "https://lenouvelliste.com/article/275260/delmas-limmeuble-abritant-bonjean-market-et-alliance-informatique-ravage-par-un-incendie"
+      },
+      {
+        "name": "Juno7 (26 décembre)",
+        "url": "https://www.juno7.ht/incendie-delmas-bonjean-market"
+      }
+    ]
+  },
+
+{
+    "id": "qh-menaces-mort-president-cep-peterson-pierre-louis-2026-12-27",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-27",
+    "publishedTime": "2026-12-27T08:15:00-05:00",
+    "headline": {
+      "fr": "Le président du CEP, Peterson Pierre Louis, serait visé par des menaces de mort, selon Vant Bèf Info"
+    },
+    "teaser": {
+      "fr": "Des sources proches de l'institution lient ces menaces présumées à l'application du décret électoral, à la veille de la publication attendue de la liste des candidats agréés. Le CEP n'a pas réagi officiellement."
+    },
+    "brief": {
+      "fr": "Le président du Conseil électoral provisoire (CEP), Peterson Pierre Louis, serait la cible de menaces de mort, rapporte Vant Bèf Info, citant des sources proches de l'institution. Selon ce média, ces intimidations présumées sont intervenues samedi 26 décembre 2026, quelques heures avant la publication prévue de la liste préliminaire des candidats agréés aux élections dont le premier tour est fixé au 18 juillet 2027."
+    },
+    "body": {
+      "fr": "Selon une source présentée comme généralement bien informée, ces menaces seraient liées à la volonté du président du CEP de faire respecter les dispositions du décret électoral. « Tous ceux qui violent ce document seront exclus de la course », aurait déclaré un conseiller électoral sous couvert d'anonymat, rapporte Vant Bèf Info. Une autre source évoque aussi la révocation récente du directeur général de l'institution, mêlé à un scandale présumé de détournement de fonds.\n\nCette source affirme que des individus issus du milieu politique surveilleraient les abords de la résidence de Peterson Pierre Louis, dans le cadre d'un projet présumé visant à attenter à sa vie. Le président du CEP aurait déjà renforcé sa sécurité personnelle et n'entendrait pas céder aux pressions, selon ces sources.\n\nVant Bèf Info précise ne pas avoir obtenu de réaction officielle du président du CEP sur ces menaces présumées. Aucun autre média n'avait confirmé ces informations dimanche matin."
+    },
+    "sources": [
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (26 décembre)",
+        "url": "https://vantbefinfo.com/menaces-de-mort-contre-le-president-du-cep-a-la-veille-de-la-publication-de-la-liste-des-candidats/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-wilson-jeudy-maintient-candidature-presidentielle-dossier-differe-2026-12-27",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-27",
+    "publishedTime": "2026-12-27T08:14:00-05:00",
+    "headline": {
+      "fr": "Présidentielle : Wilson Jeudy dément tout retrait de la course et dit attendre des conditions favorables pour déposer son dossier"
+    },
+    "teaser": {
+      "fr": "Le dirigeant du parti VAR et agent exécutif intérimaire de Delmas invoque la situation sécuritaire et des interrogations sur le cadre institutionnel et électoral."
+    },
+    "brief": {
+      "fr": "L'agent exécutif intérimaire de la commune de Delmas, Wilson Jeudy, affirme n'avoir aucune intention d'abandonner la course à la présidence de 2027, rapporte Vant Bèf Info. Le dirigeant du parti VAR dément ainsi les informations selon lesquelles il aurait décidé de se retirer de la compétition électorale."
+    },
+    "body": {
+      "fr": "Il indique vouloir attendre des conditions plus favorables avant de soumettre les documents requis au Bureau électoral départemental de l'Ouest 1. Selon lui, la situation sécuritaire actuelle ne permet pas encore d'envisager sereinement une campagne électorale sur l'ensemble du territoire.\n\nWilson Jeudy soulève aussi des préoccupations sur le cadre institutionnel du processus, notamment les décisions gouvernementales demandant aux élus locaux de quitter leurs fonctions. Il dit vouloir attendre les prochaines évolutions autour de la révision constitutionnelle et la publication de nouvelles dispositions réglementaires avant de finaliser sa démarche. Son inscription officielle reste donc en attente."
+    },
+    "sources": [
+      "Vant Bèf Info",
+      "NAGO"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (26 décembre)",
+        "url": "https://vantbefinfo.com/presidentielle-de-2027-wilson-jeudy-maintient-sa-candidature-et-attend-des-conditions-favorables/"
+      },
+      {
+        "name": "NAGO",
+        "url": "https://news.nago.tv/wilson-jeudy-ecarte-tout-retrait-de-la-presidentielle-de-2027-mais-dif"
+      }
+    ]
+  },
+
+{
+    "id": "qh-codes-penaux-sonet-saint-louis-cour-cassation-7-janvier-2026-12-27",
+    "tier": "quick-hit",
+    "topic": "justice",
+    "publishedAt": "2026-12-27",
+    "publishedTime": "2026-12-27T08:13:00-05:00",
+    "headline": {
+      "fr": "Nouveaux codes pénaux : le constitutionnaliste Sonet Saint-Louis demande à la Cour de cassation de ne pas cautionner leur entrée en vigueur"
+    },
+    "teaser": {
+      "fr": "Le professeur de droit estime que l'adoption de ces codes par décret constitue une « usurpation manifeste du pouvoir législatif » et expose les futures condamnations à des contestations."
+    },
+    "brief": {
+      "fr": "Le constitutionnaliste haïtien Me Sonet Saint-Louis a appelé la Cour de cassation à ne pas cautionner l'entrée en vigueur du nouveau Code pénal et du nouveau Code de procédure pénale, annoncée pour le 7 janvier 2027, rapporte RHINEWS. L'avocat et professeur de droit constitutionnel à l'Université d'État d'Haïti estime que leur adoption par décret constitue une « usurpation manifeste du pouvoir législatif »."
+    },
+    "body": {
+      "fr": "Cette prise de position fait suite à une correspondance adressée au président de la Cour de cassation, qui préside aussi le Conseil supérieur du pouvoir judiciaire, dans laquelle le juriste lui demandait de ne pas cautionner l'entrée en vigueur des deux codes. « Si un gouvernement provisoire est fondé à expédier les affaires courantes, il ne dispose d'aucune habilitation pour refonder l'ordre juridique national en l'absence du Parlement », soutient Me Saint-Louis.\n\nIl rappelle que la Constitution de 1987 a consacré la séparation des pouvoirs et interdit à chacun d'eux de déléguer ses attributions à un autre, conformément à son article 60-1. Il invoque également l'article 111, selon lequel « le Pouvoir législatif fait les lois sur tous les objets d'intérêt public ». Selon lui, l'application des deux codes sans ratification parlementaire exposerait les futures condamnations pénales à des contestations juridiques."
+    },
+    "sources": [
+      "RHINEWS"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (26 décembre)",
+        "url": "https://www.rhinews.com/actualites/haiti-sonet-saint-louis-appelle-la-cour-de-cassation-a-ne-pas-cautionner-lentree-en-vigueur-des-nouveaux-codes-penaux-prevue-le-7-janvier-2027/"
+      }
+    ]
+  },
+
+{
+    "id": "qh-brana-prestige-aucune-production-depuis-2-novembre-2026-12-27",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-27",
+    "publishedTime": "2026-12-27T08:12:00-05:00",
+    "headline": {
+      "fr": "Prestige : la Brana n'a rien brassé depuis le 2 novembre et reste absente des fêtes de fin d'année"
+    },
+    "teaser": {
+      "fr": "La filiale de Heineken avait suspendu ses activités le 4 novembre en raison de l'insécurité. Des bières importées, plus chères, ont pris la place de la Prestige."
+    },
+    "brief": {
+      "fr": "La Brasserie Nationale d'Haïti (Brana), filiale de Heineken et productrice de la bière Prestige, n'a rien produit depuis le 2 novembre 2026, rapporte NAGO, qui s'appuie sur une analyse de la situation publiée par Rezo Nòdwès. Aucune bouteille de Prestige ni des autres boissons de la société n'a été brassée pour les fêtes de fin d'année."
+    },
+    "body": {
+      "fr": "La Brana avait annoncé à ses employés, le mercredi 4 novembre 2026, une suspension temporaire de ses activités en raison de l'aggravation de l'insécurité. Selon l'analyse citée par NAGO, plus d'un millier d'emplois directs et des dizaines de milliers d'emplois indirects sont suspendus, de même que d'importantes recettes fiscales. Des bières importées, plus chères et payées en dollars, ont pris la place de la Prestige, constate aussi HaitiLibre.\n\nL'auteur de l'analyse estime que Heineken refuserait d'être associé, même indirectement, à un environnement marqué par le racket et le contrôle de territoires par des groupes armés. Il s'agit de son seul point de vue, souligne NAGO, qui relève qu'aucune déclaration de Heineken sur ses raisons n'est disponible. Le 23 novembre, le ministre de l'Économie et des Finances, Serge Gabriel Colin, avait évoqué avec les responsables du groupe néerlandais les difficultés sécuritaires, administratives, douanières et logistiques de l'entreprise, et Heineken avait alors promis de relancer la brasserie avant les fêtes."
+    },
+    "sources": [
+      "NAGO",
+      "HaitiLibre"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (26 décembre)",
+        "url": "https://news.nago.tv/la-brana-n-a-rien-brasse-depuis-le-2-novembre-sans-prestige-pour-les-f"
+      },
+      {
+        "name": "HaitiLibre, zapping",
+        "url": "https://www.haitilibre.com/article-49201-haiti-actualite-zapping.html"
+      }
+    ]
+  },
+
+{
+    "id": "qh-brh-taux-reference-130-87-2026-12-27",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-27",
+    "publishedTime": "2026-12-27T08:10:00-05:00",
+    "headline": {
+      "fr": "La BRH affiche un taux de référence de 130,87 gourdes pour un dollar ce dimanche 27 décembre"
+    },
+    "teaser": {
+      "fr": "Le taux est identique à celui de samedi. Sur le marché bancaire, la banque centrale affiche 130,68 gourdes à l'achat et 131,78 gourdes à la vente."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) affiche un taux de référence de 130,8687 gourde pour un dollar américain sur sa page « Taux du jour » datée du dimanche 27 décembre 2026, soit 130,87 gourdes, un niveau identique à celui de samedi 26 décembre."
+    },
+    "body": {
+      "fr": "Ce taux, calculé à partir des transactions de change de la veille, sert de référence officielle aux institutions financières et aux acteurs économiques. Sur le marché bancaire, la BRH affiche 130,68 gourdes à l'achat et 131,78 gourdes à la vente, tandis que le marché informel est indiqué à 131,15 gourdes à l'achat et 136 gourdes à la vente."
+    },
+    "sources": [
+      "BRH"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      }
+    ]
+  },
+  {
     "id": "ntk-cote-ivoire-750-militaires-depart-29-decembre-frg-2026-12-26",
     "tier": "need-to-know",
     "topic": "security",
@@ -706,33 +928,49 @@ export const STORIES: Story[] = [
     ]
   },
 
-{
+  {
     "id": "qh-cep-liste-preliminaire-candidats-agrees-26-decembre-2026-12-24",
-    "tier": "quick-hit",
+    "tier": "need-to-know",
     "topic": "politics",
     "publishedAt": "2026-12-24",
-    "publishedTime": "2026-12-24T08:15:00-05:00",
+    "publishedTime": "2026-12-27T08:20:00-05:00",
     "headline": {
-      "fr": "Élections : le CEP promet de publier le 26 décembre la liste préliminaire des candidats agréés"
+      "fr": "SUIVI : une liste de 19 candidats à la présidence circule sans Martelly, Martine Moïse, Claude Joseph ni Muscadin, alors que le CEP n'a pas publié la liste officielle"
     },
     "teaser": {
-      "fr": "À deux jours de l'échéance, un conseiller électoral assure que les dossiers sont examinés au regard de l'article 153 du décret électoral."
+      "fr": "Le document mis en circulation dimanche n'a pas été confirmé par le Conseil électoral, qui devait publier samedi 26 décembre la liste préliminaire des candidats agréés."
     },
     "brief": {
-      "fr": "À quelques jours de l'échéance du 26 décembre, le Conseil électoral provisoire (CEP) accélère l'examen des dossiers de candidature afin de publier à la date prévue la liste préliminaire des candidats agréés à la présidence et aux législatives de 2027, rapporte Le Nouvelliste."
+      "fr": "SUIVI, 27 décembre : une liste de 19 candidatures à la présidence présentées comme agréées a été mise en circulation dimanche 27 décembre 2026, au lendemain de la date à laquelle le Conseil électoral provisoire (CEP) devait publier la liste préliminaire des candidats agréés, rapportent Juno7 et Le Quotidien 509. Dimanche matin, le site du CEP n'affichait toujours pas de liste officielle, et le document qui circule n'a pas été confirmé par l'institution."
     },
     "body": {
-      "fr": "« Nous allons nous assurer que les candidats respectent les prescrits de l'article 153 du décret électoral », a assuré mercredi 23 décembre 2026 au soir un conseiller électoral au quotidien. « Après le rapport du conseil juridique du CEP, nous travaillons maintenant sur chacun des dossiers de candidature afin de rendre public le 26 décembre la liste préliminaire des candidats agréés », a-t-il ajouté.\n\nLa publication de cette liste ouvre la période de contestation des candidatures, alors que plusieurs partis, dont le FCN de Jean Ernest Muscadin, redoutent l'exclusion de leurs candidats."
+      "fr": "L'absence de plusieurs figures politiques retient l'attention. L'ancien président Michel Joseph Martelly, l'ancienne première dame Martine Moïse, l'ancien Premier ministre par intérim Claude Joseph et l'ancien commissaire du gouvernement Jean Ernest Muscadin ne figurent pas sur cette liste, selon Juno7. L'ancien président provisoire Jocelerme Privert, l'ancienne ministre des Affaires étrangères Dominique Dupuy, l'ancien président de la Chambre des députés Gary Bodeau, l'ancien recteur de l'Université Quisqueya Jacky Lumarque et l'agent exécutif intérimaire de Delmas, Wilson Jeudy, en sont également absents. Le Quotidien 509 cite aussi Hans Joseph parmi les absents.\n\nParmi les 19 noms cités figurent notamment Jude Célestin, Kely Bastien, Joanas Gué, Jerry Tardieu, Jean Clarens Renois, l'économiste Etzer Émile et Wilner Joseph, candidat du regroupement VIKTWA. Une seule femme, Marie Anne Savannah Hadid Savary, apparaît dans le document, indique Juno7. Le CEP avait enregistré 33 inscriptions en ligne pour la présidence, et 31 postulants avaient déposé leurs pièces dans les délais, selon Le Quotidien 509. Le document ne précise ni les motifs de l'absence des autres postulants ni les décisions individuelles sur leurs dossiers. Seule la publication officielle dira s'il s'agit d'exclusions, d'erreurs ou d'un document incomplet, souligne ce quotidien.\n\nSamedi soir, le site du CEP n'affichait toujours pas la liste promise pour le 26 décembre, ont constaté NAGO et Rezo Nòdwès. Le Quotidien 509 rapporte que la firme Benchmark Haïti voit dans ce retard un nouveau manquement du Conseil à ses propres échéances. Selon le calendrier électoral révisé, la période de contestation des candidatures est prévue du 26 au 28 décembre, et la publication de la liste définitive des candidats à la présidence, au Sénat et à la députation est fixée au 18 janvier 2027."
     },
     "sources": [
-      "Le Nouvelliste"
+      "Juno7",
+      "Le Quotidien 509",
+      "NAGO",
+      "Rezo Nòdwès"
     ],
     "sourceLinks": [
       {
-        "name": "Le Nouvelliste (23 décembre)",
-        "url": "https://lenouvelliste.com/article/275238/liste-preliminaire-des-candidats-agrees-le-cep-promet-de-respecter-la-date-du-26-decembre"
+        "name": "Juno7 (27 décembre)",
+        "url": "https://www.juno7.ht/haiti-presidentielle-19-candidats"
+      },
+      {
+        "name": "Le Quotidien 509 (27 décembre)",
+        "url": "https://lequotidien509.com/liste-des-candidats-agrees-le-cep-rate-encore-le-rendez-vous-selon-benchmark-haiti/"
+      },
+      {
+        "name": "NAGO (26 décembre)",
+        "url": "https://news.nago.tv/le-cep-n-avait-pas-publie-sa-liste-de-candidats-agrees-samedi-soir"
+      },
+      {
+        "name": "Rezo Nòdwès (26 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-a-moins-de-deux-heures-de-minuit-toujours-pas-de-liste-au-cep-que-se-manigance-t-il/"
       }
-    ]
+    ],
+    "isFollowUp": true
   },
 
 {
@@ -1033,38 +1271,38 @@ export const STORIES: Story[] = [
     "tier": "need-to-know",
     "topic": "security",
     "publishedAt": "2026-12-23",
-    "publishedTime": "2026-12-23T08:20:00-05:00",
+    "publishedTime": "2026-12-27T08:19:00-05:00",
     "headline": {
-      "fr": "Ti-Bwadòm : 28 passagers d'un autobus Sans-Souci Tours kidnappés, le gang « Kokorat San Ras » mis en cause"
+      "fr": "SUIVI : 27 personnes enlevées à bord du bus Sans-Souci Tours toujours retenues, les négociations au point mort"
     },
     "teaser": {
-      "fr": "Le bus, parti de Port-au-Prince lundi après-midi, a été intercepté dans l'Artibonite. Les ravisseurs ont contacté les familles pour réclamer des rançons, selon la compagnie."
+      "fr": "Cinq jours après le détournement sur la route reliant Port-de-Paix à Gonaïves, les ravisseurs ne donnent plus de nouvelles aux familles, selon le directeur régional de la compagnie."
     },
     "brief": {
-      "fr": "Des hommes armés ont détourné lundi 21 décembre 2026, dans l'après-midi, un autobus de la compagnie Sans-Souci Tours dans la localité de Ti-Bwadòm et kidnappé ses 28 passagers, rapportent Le Quotidien 509, Rezo Nòdwès et Vant Bèf Info. Le responsable de la communication de la compagnie, Jeanty Técieux, attribue l'enlèvement collectif au gang « Kokorat San Ras », actif entre l'Artibonite et le Nord-Ouest."
+      "fr": "SUIVI, 27 décembre : 27 personnes restent captives cinq jours après l'enlèvement des occupants d'un autobus Sans-Souci Tours, le 21 décembre 2026, sur la route reliant Port-de-Paix à Gonaïves, rapportent The Haitian Times et NAGO. Les ravisseurs ont cessé de communiquer avec les familles, et les négociations en vue de leur libération sont au point mort, selon Hermann Georges Joseph, directeur régional de la compagnie."
     },
     "body": {
-      "fr": "Selon Le Quotidien 509, le chauffeur et son aide ont également été enlevés. Les ravisseurs ont obligé les occupants à descendre du véhicule avant de les emmener dans un lieu où ils sont retenus. La destination du bus varie selon les sources : Port-de-Paix pour Le Quotidien 509, le Cap-Haïtien pour Rezo Nòdwès, tandis que Vant Bèf Info situe le détournement à Carrefour Telle, dans la commune de Gros-Morne.\n\nLes ravisseurs ont déjà pris contact avec les proches des otages pour exiger de fortes rançons, selon Jeanty Técieux, cité par Rezo Nòdwès. Interrogé mercredi matin sur les ondes de Radio Kiskeya, il a indiqué que des négociations étaient engagées avec le gang pour récupérer l'autobus et libérer les personnes enlevées. Il a déploré que la situation des routes nationales occupées par les gangs décourage les transporteurs, tout en rappelant que le trafic vers le Nord-Ouest avait repris récemment en raison de la forte demande.\n\nLe même lundi, près du pont de l'Acul à Gros-Morne, le propriétaire d'une camionnette a été tué de trois balles, rapporte Vant Bèf Info. Le maire de Gros-Morne, Hubert Cénéac, a confirmé ce décès sur Radio Galaxie mardi, sans pouvoir confirmer les informations sur des passagers pris en otage, et a appelé chauffeurs et passagers à éviter ce tronçon toujours contrôlé par les gangs."
+      "fr": "« Les hommes armés ont déclaré qu'ils contacteraient eux-mêmes les familles des victimes et la compagnie de bus », a rapporté M. Joseph. Selon lui, les ravisseurs ont fait savoir qu'ils reprendraient les discussions quand ils seraient prêts.\n\nMetayer Jean Péroth, dont le frère fait partie des captifs, affirme que les ravisseurs réclament 2 millions de gourdes, soit environ 15 300 dollars, pour le libérer. Une passagère de 61 ans, atteinte de diabète et d'hypertension, a été libérée en raison de son état de santé. Elle a raconté avoir été menacée et frappée pendant des heures de marche forcée avant d'être abandonnée dans la forêt, où un habitant l'a secourue.\n\nSelon les informations disponibles, les hommes armés ont emmené le véhicule et ses occupants vers une zone boisée de Pendu, une section communale de Gros-Morne, dans l'Artibonite, où opère le gang « Kokorat San Ras ». Le directeur régional de Sans-Souci Tours a critiqué l'absence de patrouilles régulières de véhicules blindés sur l'axe Port-de-Paix-Gonaïves, alors que, selon lui, 18 blindés ont été déployés sur la route nationale 1. Le délégué départemental du Nord-Ouest, Arnel Auguste, avait appelé les usagers à suspendre leurs déplacements sur la route nationale 5 jusqu'à nouvel ordre."
     },
     "sources": [
-      "Le Quotidien 509",
-      "Rezo Nòdwès",
-      "Vant Bèf Info"
+      "The Haitian Times",
+      "NAGO"
     ],
     "sourceLinks": [
       {
+        "name": "The Haitian Times (26 décembre)",
+        "url": "https://haitiantimes.com/2026/12/26/27-passengers-remain-captive-days-after-bus-kidnapping-on-haiti-highway/"
+      },
+      {
+        "name": "NAGO (27 décembre)",
+        "url": "https://news.nago.tv/fr/haiti-27-passagers-d-un-autobus-toujours-aux-mains-de-ravisseurs"
+      },
+      {
         "name": "Le Quotidien 509 (22 décembre)",
         "url": "https://lequotidien509.com/haiti-insecurite-28-personnes-enlevees-a-bord-dun-bus-de-la-compagnie-sans-souci-tours/"
-      },
-      {
-        "name": "Rezo Nòdwès (22 décembre)",
-        "url": "https://rezonodwes.com/2026/12/ti-bwadom-operations-de-bluff-de-la-frg-un-autobus-detourne-vingt-huit-passagers-kidnappes/"
-      },
-      {
-        "name": "Vant Bèf Info (22 décembre)",
-        "url": "https://vantbefinfo.com/gros-morne-une-double-attaque-armee-fait-un-mort-et-une-vingtaine-de-passagers-pris-en-otage/"
       }
-    ]
+    ],
+    "isFollowUp": true
   },
 
 {
