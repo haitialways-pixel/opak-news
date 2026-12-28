@@ -16,6 +16,61 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "security",
+    "isBreaking": true,
+    "breakingHours": 12,
+    "publishedAt": "2026-12-28",
+    "publishedTime": "2026-12-28T06:10:54-05:00",
+    "headline": {
+      "fr": "Cuba : les États-Unis frappent une installation militaire et un chantier naval dans le port de La Havane"
+    },
+    "teaser": {
+      "fr": "Donald Trump a annoncé lundi 28 décembre 2026 une frappe « de précision » contre le programme cubain de drones et de missiles. Le gouvernement cubain dénonce une violation du droit international, et aucun bilan humain officiel n'a encore été publié."
+    },
+    "brief": {
+      "fr": "Le président américain Donald Trump a annoncé lundi 28 décembre 2026 que les États-Unis avaient mené une frappe « de précision » contre Cuba, visant selon lui une installation militaire et un chantier naval dans le port de La Havane, rapportent la BBC et Les Echos. Il a affirmé que l'opération avait pour but d'éliminer le programme cubain de drones et de missiles offensifs."
+    },
+    "body": {
+      "fr": "Selon des responsables américains cités par CBS News et repris par la BBC, l'opération a commencé vers 2 heures du matin, heure de l'Est (7 heures GMT), et a été lancée depuis l'extérieur de l'espace aérien cubain. Le secrétaire à la Défense, Pete Hegseth, a indiqué que la frappe avait été menée par le Commandement Sud des forces américaines avec des chasseurs F-35, et il a averti que toute riposte se heurterait à une « force écrasante », selon la BBC et franceinfo.\n\nDonald Trump a déclaré à Fox News que 32 bombes avaient été larguées sur des cibles cubaines par des avions de chasse américains, et que l'armée cubaine n'avait pas riposté, rapportent la BBC et France 24. Un journaliste de l'AFP présent à La Havane a entendu six explosions tôt dans la journée, selon franceinfo. Des responsables américains cités par CBS News ont indiqué que les frappes avaient visé quatre entrepôts de La Havane qui abritaient des drones sous-marins et aériens, rapporte Les Echos.\n\nWashington justifie l'opération par l'existence d'un programme de drones d'attaque, aériens et amphibies, que Cuba aurait développé. Les Echos notent qu'aucun rapport officiel américain public n'est venu étayer ces accusations. Le secrétaire d'État Marco Rubio a qualifié ce programme de menace pour la sécurité nationale des États-Unis, selon franceinfo.\n\nLe gouvernement cubain a condamné l'attaque. « Nous exigeons le respect de la souveraineté cubaine. Cette agression viole le droit international », a écrit le ministère cubain de la Communication sur X, rapportent la BBC et l'agence Belga, citée par L'Avenir. Le ministère cubain des Affaires étrangères a qualifié l'attaque d'acte d'agression injustifié et de violation flagrante du droit international et de la Charte des Nations unies, et a affirmé que Cuba ne représente aucune menace pour les États-Unis, selon France 24. Le vice-ministre des Affaires étrangères, Carlos Fernández de Cossío, a publié le slogan « La patrie ou la mort, nous vaincrons », d'après la BBC et Les Echos.\n\nLe quotidien officiel Granma a confirmé que des installations du port de La Havane avaient été attaquées par les États-Unis tôt le matin, selon France 24. L'ambassadrice de Cuba en France, Yurielkys Sarduy Martinez, a déclaré à BFMTV que le Conseil de défense nationale s'était réuni après les frappes, rapporte France 24.\n\nDonald Trump a dit au Wall Street Journal qu'il ne cherchait pas à lancer d'autres frappes contre Cuba, selon France 24 et Les Echos. Deux responsables américains cités par CBS News ont également indiqué qu'aucune autre frappe n'était prévue, rapporte la BBC. La Federal Aviation Administration (FAA) a interdit aux pilotes et aux compagnies américaines de survoler l'espace aérien cubain en raison des risques liés à l'activité militaire en cours, selon la BBC.\n\nAucun bilan officiel des victimes n'avait été publié lundi matin. La BBC indiquait ne pas encore savoir si des personnes avaient été tuées ou blessées, ni quelle était l'étendue des dégâts. L'Iran, la Russie, le Brésil et l'Espagne figurent parmi les pays qui ont condamné les frappes, selon franceinfo et France 24."
+    },
+    "sources": [
+      "BBC",
+      "Les Echos",
+      "franceinfo (avec AFP)",
+      "France 24",
+      "Belga / L'Avenir"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BBC (28 décembre)",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+      },
+      {
+        "name": "BBC, direct (28 décembre)",
+        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
+      },
+      {
+        "name": "Les Echos (28 décembre)",
+        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
+      },
+      {
+        "name": "franceinfo avec AFP (28 décembre)",
+        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
+      },
+      {
+        "name": "France 24, direct (28 décembre)",
+        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+      },
+      {
+        "name": "L'Avenir / Belga (28 décembre)",
+        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
+      }
+    ]
+  },
+
+  {
     "id": "qh-soldat-fadh-tue-policier-commission-enquete-pnh-2026-12-27",
     "tier": "quick-hit",
     "topic": "security",
