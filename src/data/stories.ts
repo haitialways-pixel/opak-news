@@ -16,6 +16,285 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "opinion-cep-liste-preliminaire-motifs-pieces-candidats-ecartes-2026-12-28",
+    "tier": "need-to-know",
+    "topic": "politics",
+    "isOpinion": true,
+    "publishedAt": "2026-12-28",
+    "publishedTime": "2026-12-28T09:25:31-05:00",
+    "headline": {
+      "fr": "Liste préliminaire du CEP : où sont les décisions signées et les pièces des candidats écartés ?"
+    },
+    "author": {
+      "fr": "Par Blaise Antoine Joseph (BAJ)"
+    },
+    "teaser": {
+      "fr": "Le CEP a publié dimanche 27 décembre une liste préliminaire de 19 candidats à la présidence sur 33 inscrits. Un tableau de motifs a circulé dans la presse, mais des candidats écartés disent n'avoir reçu ni notification officielle ni pièces. Comment préparer un recours sans ces documents ?"
+    },
+    "brief": {
+      "fr": "Le CEP a publié dimanche 27 décembre une liste préliminaire de 19 candidats à la présidence sur 33 inscrits. Un tableau de motifs a circulé dans la presse, mais des candidats écartés disent n'avoir reçu ni notification officielle ni pièces. Comment préparer un recours sans ces documents ?"
+    },
+    "body": {
+      "fr": "Dimanche 27 décembre, le Conseil électoral provisoire (CEP) a publié la liste préliminaire des candidats agréés à la présidence, avec un jour de retard sur son calendrier. Sur les 33 personnes inscrites en ligne, 19 ont été retenues pour le premier tour du 18 juillet 2027, rapportent The Haitian Times et Le Quotidien 509. Le Nouvelliste compte 19 candidatures agréées sur les 31 dossiers déposés. Cette liste n'est pas définitive, puisque celle du 18 janvier 2027 pourra encore changer.\n\nJe ne dis pas que le CEP a eu tort d'écarter tel ou tel dossier. Un conseil électoral doit vérifier les conditions fixées par la Constitution et par le décret électoral, et certains dossiers peuvent être incomplets. Ce qui me gêne, c'est la façon dont les intéressés apprennent pourquoi ils sont écartés.\n\nLe même jour, un document intitulé « Président : motifs de rejet de candidature » a circulé, et Le Quotidien 509 indique l'avoir consulté. Ce tableau attribue un motif à douze des quatorze absents : la résidence de cinq années consécutives en Haïti, une autre nationalité, l'absence de certificat de décharge ou de déclaration de patrimoine, ou une lettre de démission remise hors délai. Trois candidats y portent la mention d'un certificat de police « positif ». Or, comme le relève Le Quotidien 509, le tableau ne dit pas ce que recouvre ce mot, qu'il s'agisse d'un antécédent judiciaire, d'une procédure en cours ou d'autre chose.\n\nUn motif qui circule dans la presse ne remplace pourtant pas une décision remise à la personne concernée. Lundi 28 décembre, RHINEWS a rapporté que Dominique Dupuy, absente de la liste, affirme n'avoir encore reçu « aucune notification officielle concernant les motifs de cette décision ». Elle a annoncé un recours et évoqué une possible « sélection déguisée », sans nommer personne. Mais quand une candidate dit ne pas avoir été notifiée, la question mérite une réponse publique.\n\nLe regroupement DEBLOKE a écrit dès dimanche au président du CEP pour protester contre l'élimination de 38 de ses candidats, rapporte Juno7. Il y écrit que le Conseil a agi « par une simple liste, sans communiquer une seule pièce ». Il réclame donc les décisions dûment signées, les pièces retenues contre chacun de ses candidats et les procès-verbaux des délibérations. Il ajoute que le Bureau du contentieux électoral national exige une copie de la décision contestée pour recevoir un recours, et il demande que le délai de 72 heures ne commence à courir qu'à partir de la remise complète de ces documents. Le parti EDE a lui aussi annoncé des recours, selon Juno7.\n\nLe calendrier compte autant que les motifs. Selon le calendrier remanié annoncé par le CEP le 1er décembre et rapporté par Gazette Haiti, les contestations peuvent être déposées du 26 au 28 décembre, et les moyens de défense doivent être communiqués du 28 au 31 décembre. Les recours devant le Bureau du contentieux électoral national sont ensuite prévus du 4 au 7 janvier 2027. HaitiLibre note toutefois que, la liste ayant été publiée avec un jour de retard, la fin du délai de contestation de 72 heures pourrait être ajustée par une note officielle du CEP. Si un candidat doit préparer sa défense à partir d'un tableau qui circule, sans décision signée ni pièces, son recours devient difficile à exercer. À ma connaissance, le CEP n'a pas répondu publiquement à ces demandes.\n\nReste la question de la preuve pour le public. D'après Le Quotidien 509, un seul dossier, celui de Michelet Nestor, cite une base légale dans le tableau, l'article 135, alinéa 5, de la Constitution amendée. Pour les autres, le motif est indiqué, mais pas la pièce qui l'établit. Un certificat de police « positif » devrait dire ce qui a été constaté, et une décharge manquante devrait préciser quelle pièce fait défaut. Sans ces précisions, chacun lira la liste selon ses intérêts.\n\nJe ne défends aucun candidat écarté et je n'accuse personne au CEP. Haïti n'a pas organisé d'élection nationale depuis 2016, et un processus qui commence par une liste contestée a besoin de décisions lisibles, datées et remises à ceux qu'elles visent.\n\nQu'en pensez-vous ?\n\n• Le CEP a-t-il notifié officiellement à chaque candidat écarté de la présidentielle les motifs de sa décision, et à quelle date ?\n\n• Les décisions signées, les pièces retenues contre chaque candidat et les procès-verbaux des délibérations seront-ils remis aux intéressés et publiés avant la fin des délais de recours ?\n\n• Que signifie exactement un certificat de police « positif », et quelle pièce permet de le vérifier ?\n\n• Si un délai de recours court avant la remise des documents, comment un candidat peut-il préparer sa défense ?\n\nVous avez un sujet sur lequel vous aimeriez que je donne mon avis ? Écrivez-moi via la chaîne WhatsApp d'Opak News."
+    },
+    "sources": [
+      "Le Nouvelliste (27 décembre)",
+      "The Haitian Times (27 décembre)",
+      "CEP (note du 27 décembre)",
+      "Le Quotidien 509 (27 décembre)",
+      "Juno7 (28 décembre)",
+      "RHINEWS (28 décembre)",
+      "Gazette Haiti (2 décembre)",
+      "HaitiLibre (27 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (27 décembre)",
+        "url": "https://lenouvelliste.com/article/275261/19-candidats-a-la-presidence-agrees-par-le-cep-sur-31"
+      },
+      {
+        "name": "The Haitian Times (27 décembre)",
+        "url": "https://haitiantimes.com/2026/12/27/haiti-14-presidential-candidates-excluded-presidential-race/"
+      },
+      {
+        "name": "CEP, note de presse (27 décembre)",
+        "url": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/"
+      },
+      {
+        "name": "Le Quotidien 509 (27 décembre)",
+        "url": "https://lequotidien509.com/presidentielle-en-haiti-les-trois-candidats-sous-sanctions-ecartes-avec-un-certificat-de-police-positif-de-la-dcpj/"
+      },
+      {
+        "name": "Juno7, DEBLOKE (28 décembre)",
+        "url": "https://www.juno7.ht/debloke-38-candidats-recours-cep"
+      },
+      {
+        "name": "Juno7, EDE (28 décembre)",
+        "url": "https://www.juno7.ht/ede-claude-joseph-recours-cep"
+      },
+      {
+        "name": "RHINEWS, Dominique Dupuy (28 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-presidentielle-ecartee-de-la-liste-preliminaire-du-cep-dominique-dupuy-annonce-un-recours-et-redoute-une-selection-deguisee/"
+      },
+      {
+        "name": "Gazette Haiti, calendrier électoral (2 décembre)",
+        "url": "https://gazettehaiti.com/node/14620"
+      },
+      {
+        "name": "HaitiLibre, listes officielles et calendrier du contentieux",
+        "url": "https://www.haitilibre.com/article-49209-haiti-flash-listes-preliminaires-des-candidats-agrees-presidence-senat-depute-officielles.html"
+      }
+    ]
+  },
+  {
+    "id": "qh-cep-recours-candidats-ecartes-debloke-ede-dupuy-privert-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-28",
+    "publishedTime": "2026-12-28T08:28:00-05:00",
+    "headline": {
+      "fr": "Liste préliminaire du CEP : DEBLOKE, EDE, Dominique Dupuy et Ayiti Transfòme annoncent des recours pour leurs candidats écartés"
+    },
+    "teaser": {
+      "fr": "DEBLOKE conteste l'élimination de 38 de ses candidats, dont Michel Martelly, et réclame au CEP les décisions signées et les pièces retenues contre chacun d'eux."
+    },
+    "brief": {
+      "fr": "Au lendemain de la publication de la liste préliminaire des candidats agréés, plusieurs formations politiques annoncent des recours contre les décisions du Conseil électoral provisoire (CEP). Le regroupement DEBLOKE a écrit dimanche 27 décembre 2026 au président du CEP, Peterson Pierre-Louis, pour protester contre l'élimination de 38 de ses candidats, dont l'ancien président Michel Martelly, rapporte Juno7."
+    },
+    "body": {
+      "fr": "Selon cette lettre, signée par Marie Yanick Mézile Lhérisson, 13 candidats de DEBLOKE au Sénat et 24 à la députation ont aussi été écartés. « Le Conseil a retiré au peuple haïtien une partie de son choix. Il l'a fait un dimanche, par une simple liste, sans communiquer une seule pièce », écrit le regroupement. Il réclame les décisions dûment signées, les pièces retenues contre chacun de ses candidats et les procès-verbaux des délibérations. Il demande aussi que le délai de recours de 72 heures ne commence à courir qu'à partir de la remise complète de ces documents, puisque le Bureau du contentieux électoral national exige une copie de la décision contestée.\n\nLe parti Les Engagés pour le Développement (EDE) a annoncé dans un communiqué publié le même jour qu'il mobilisera son conseil d'avocats pour contester l'exclusion de plusieurs de ses candidats, dont son candidat à la présidence, Claude Joseph, indique Juno7. La plateforme Ayiti Transfòme a fait savoir qu'elle épuisera toutes les voies de recours légales pour défendre la candidature de Jocelerme Privert, en affirmant que l'ancien président conserve ses droits civils et politiques, selon Vant Bèf Info.\n\nLundi 28 décembre, l'ancienne ministre des Affaires étrangères Dominique Dupuy a annoncé son intention de contester la décision par les voies légales, rapporte RHINEWS. Elle a dit n'avoir reçu « aucune notification officielle concernant les motifs de cette décision » et a évoqué le risque d'une « sélection déguisée », sans nommer personne. Elle a aussi appelé ses sympathisants au calme et exclu tout recours à la violence.\n\nDe son côté, Jean Junior Remy, secrétaire général de la Fòs Chanjman Nasyonal (FCN), a accusé le CEP de privilégier des intérêts particuliers et a annoncé un recours devant le Bureau du contentieux électoral national, rapporte Gazette Haiti. Le candidat indépendant à la députation de Pétion-Ville, Stéphane Vincent, a quant à lui annoncé dimanche le retrait de sa candidature, que le CEP n'a pas agréée, en invoquant le retard de la liste et un manque de confiance envers l'institution, selon Juno7. La liste définitive des candidats est attendue le 18 janvier 2027."
+    },
+    "sources": [
+      "Juno7 (27 et 28 décembre)",
+      "Vant Bèf Info (27 décembre)",
+      "RHINEWS (28 décembre)",
+      "Gazette Haiti (27 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7, DEBLOKE (28 décembre)",
+        "url": "https://www.juno7.ht/debloke-38-candidats-recours-cep"
+      },
+      {
+        "name": "Juno7, EDE (27 décembre)",
+        "url": "https://www.juno7.ht/ede-claude-joseph-recours-cep"
+      },
+      {
+        "name": "Vant Bèf Info, Ayiti Transfòme (27 décembre)",
+        "url": "https://vantbefinfo.com/haiti-politique-ayiti-transfome-annonce-des-recours-legaux-pour-defendre-la-candidature-de-jocelerme-privert/"
+      },
+      {
+        "name": "RHINEWS, Dominique Dupuy (28 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-presidentielle-ecartee-de-la-liste-preliminaire-du-cep-dominique-dupuy-annonce-un-recours-et-redoute-une-selection-deguisee/"
+      },
+      {
+        "name": "Gazette Haiti, FCN (27 décembre)",
+        "url": "https://gazettehaiti.com/node/14757"
+      },
+      {
+        "name": "Juno7, Stéphane Vincent (27 décembre)",
+        "url": "https://www.juno7.ht/stephane-vincent-retrait-deputation-petion-ville"
+      }
+    ]
+  },
+  {
+    "id": "qh-cep-prolonge-inscriptions-collectivites-territoriales-30-janvier-2027-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-28",
+    "publishedTime": "2026-12-28T08:24:00-05:00",
+    "headline": {
+      "fr": "Élections locales : le CEP prolonge les inscriptions en ligne des candidats jusqu'au 30 janvier 2027"
+    },
+    "teaser": {
+      "fr": "La fin des inscriptions en ligne passe du 30 décembre 2026 au 30 janvier 2027, et le dépôt des pièces est prolongé jusqu'au 1er mars 2027."
+    },
+    "brief": {
+      "fr": "Le Conseil électoral provisoire (CEP) a prolongé dimanche 27 décembre 2026 la fin des inscriptions en ligne des candidats aux collectivités territoriales, du 30 décembre 2026 au 30 janvier 2027, rapportent Le Quotidien 509 et Vant Bèf Info. Le dépôt des pièces des dossiers de candidature, qui devait s'achever le même 30 décembre, est prolongé jusqu'au 1er mars 2027."
+    },
+    "body": {
+      "fr": "La décision figure dans une note de presse du CEP portant la référence CEP/DC/131/26-27. L'institution dit vouloir accorder « un délai supplémentaire pour effectuer les formalités d'inscription en ligne et compléter leurs dossiers de candidature », et elle appelle les candidats et les structures politiques à respecter ces nouvelles échéances, selon Le Quotidien 509.\n\nCe n'est pas la première prolongation, puisque les inscriptions en ligne devaient d'abord se terminer le 30 novembre, rappelle ce quotidien. Le nouveau délai bouscule aussi le calendrier : selon les modifications publiées début décembre, la liste préliminaire des candidats locaux devait être affichée le 15 janvier 2027, soit avant la fin des inscriptions, et la note ne fixe pas de nouvelle date pour cette étape. Le CEP n'annonce aucun changement pour le scrutin local, prévu le 4 octobre 2027."
+    },
+    "sources": [
+      "Le Quotidien 509 (27 décembre)",
+      "Vant Bèf Info (27 décembre)",
+      "HaitiLibre"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Quotidien 509 (27 décembre)",
+        "url": "https://lequotidien509.com/haiti-le-cep-prolonge-les-inscriptions-aux-collectivites-territoriales-jusquau-30-janvier-2027/"
+      },
+      {
+        "name": "Vant Bèf Info (27 décembre)",
+        "url": "https://vantbefinfo.com/haiti-le-cep-prolonge-les-delais-dinscription-des-candidats-aux-collectivites-territoriales/"
+      },
+      {
+        "name": "HaitiLibre, zapping",
+        "url": "https://www.haitilibre.com/article-49215-haiti-actualite-zapping.html"
+      }
+    ]
+  },
+  {
+    "id": "qh-camp-perrin-accident-camion-morne-rampe-blesses-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-28",
+    "publishedTime": "2026-12-28T08:22:00-05:00",
+    "headline": {
+      "fr": "Camp-Perrin : plus d'une dizaine de passagers blessés dans la sortie de route d'un camion de transport à Morne Rampe"
+    },
+    "teaser": {
+      "fr": "Le camion, qui assurait le trajet Beaumont-Port-au-Prince, a quitté la route et a fini sa course en contrebas, selon Vant Bèf Info."
+    },
+    "brief": {
+      "fr": "Un accident de la circulation impliquant un camion de transport en commun a fait plus d'une dizaine de blessés dimanche 27 décembre 2026 à Morne Rampe, dans la commune de Camp-Perrin, dans le Sud, rapporte Vant Bèf Info. Le véhicule, qui assurait le trajet Beaumont-Port-au-Prince, a fait une sortie de route avant de terminer sa course en contrebas."
+    },
+    "body": {
+      "fr": "Selon les premières informations recueillies par Vant Bèf Info, plusieurs passagers ont été transportés à l'hôpital. Le média indique que des informations font aussi état de morts, mais aucun bilan officiel n'est disponible pour l'instant. Les circonstances de l'accident restent à déterminer. Des témoins et des habitants évoquent le mauvais état de la route et un éventuel excès de vitesse, des pistes qui devront être confirmées par les autorités compétentes."
+    },
+    "sources": [
+      "Vant Bèf Info (27 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (27 décembre)",
+        "url": "https://vantbefinfo.com/camp-perrin-plus-dune-dizaine-de-passagers-blesses-dans-un-accident-de-la-route-a-morne-rampe/"
+      }
+    ]
+  },
+  {
+    "id": "qh-frg-ekramul-habib-bangladais-chef-adjoint-composante-policiere-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-28",
+    "publishedTime": "2026-12-28T08:20:00-05:00",
+    "headline": {
+      "fr": "Force de répression des gangs : le policier bangladais Ekramul Habib nommé chef adjoint"
+    },
+    "teaser": {
+      "fr": "L'inspecteur général adjoint doit quitter Dhaka lundi 28 décembre au soir pour rejoindre la mission en Haïti, selon l'agence United News of Bangladesh."
+    },
+    "brief": {
+      "fr": "L'inspecteur général adjoint de la police du Bangladesh, Ekramul Habib, a été nommé commandant de la composante policière, ou chef adjoint, de la Force de répression des gangs (FRG) en Haïti, a annoncé dimanche 27 décembre 2026 au soir l'agence United News of Bangladesh (UNB), rapporte HaitiLibre."
+    },
+    "body": {
+      "fr": "Il doit quitter Dhaka, la capitale du Bangladesh, lundi 28 décembre au soir pour rejoindre la mission en Haïti, selon HaitiLibre. Cette nomination intervient après l'arrivée en Haïti des premiers contingents de l'armée et de la police bangladaises.\n\nEkramul Habib a déjà servi dans plusieurs missions des Nations unies, notamment au Kosovo en 2001-2002 et en 2004-2005, puis au Darfour en 2008-2009. Entré dans la police bangladaise en 1995, il a dirigé la police des districts de Kushtia, Rangamati et Madaripur, et il a occupé au quartier général des fonctions liées aux affaires des Nations unies et à la formation, indique HaitiLibre."
+    },
+    "sources": [
+      "HaitiLibre",
+      "NAGO",
+      "United News of Bangladesh"
+    ],
+    "sourceLinks": [
+      {
+        "name": "HaitiLibre (28 décembre)",
+        "url": "https://www.haitilibre.com/article-49213-haiti-securite-le-bengalais-ekramul-habib-nomme-chef-adjoint-de-la-frg-en-haiti.html"
+      }
+    ]
+  },
+  {
+    "id": "qh-foot-d1-racing-ch-cavaly-qualifies-playoffs-10e-journee-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-28",
+    "publishedTime": "2026-12-28T08:18:00-05:00",
+    "headline": {
+      "fr": "D1 : le Racing Club Haïtien et le Cavaly AS décrochent les derniers billets pour les playoffs"
+    },
+    "teaser": {
+      "fr": "Le Racing a renversé la Juventus des Cayes (2-1) et le Cavaly a battu le Don Bosco (4-0) lors de la dernière journée de la phase régulière."
+    },
+    "brief": {
+      "fr": "Le Racing Club Haïtien et le Cavaly AS ont décroché dimanche 27 décembre 2026 les deux derniers billets du groupe Sud pour les playoffs, lors de la 10e et dernière journée de la phase régulière du championnat national de D1, rapportent NAGO et iciHaïti."
+    },
+    "body": {
+      "fr": "Au parc Sainte-Thérèse, le Racing devait gagner. Mené à la pause après un penalty de Maczy Bonbon pour la Juventus des Cayes, il a renversé la situation en seconde période grâce à un penalty transformé par Mackenson Rosier à la 65e minute, puis à un but de Woodzer Donis à la 73e (2-1). Avec huit buts, Rosier est désormais seul en tête du classement des buteurs, selon NAGO.\n\nÀ Léogâne, le Cavaly AS et le Don Bosco FC étaient à égalité de points avant le coup d'envoi. Le Cavaly l'a emporté 4-0 grâce à Schneilorens Lebrun, Stanley Guirand, Johnwesky Olivier et Yves Adlin Dorimain. Les deux qualifiés terminent la phase régulière avec 12 points, tandis que la Juventus et le Don Bosco sont éliminés. Au Land des Gabions, l'America FC et le Violette AC ont fait match nul (0-0).\n\nDans le Nord, où les qualifiés étaient déjà connus, le Racing FC des Gonaïves, invaincu jusque-là, a perdu 1-0 contre l'AS Capoise sur un but de Fritz Bertrand. L'Ouanaminthe FC a battu le FICA (2-0), et le Tempête FC a dominé le Real Hope FA (1-0)."
+    },
+    "sources": [
+      "NAGO (27 décembre)",
+      "iciHaïti (27 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "NAGO (27 décembre)",
+        "url": "https://news.nago.tv/d1-10e-journee-racing-ch-et-cavaly-qualifies-capoise-fait-tomber-le-racing-fc"
+      },
+      {
+        "name": "iciHaïti (27 décembre)",
+        "url": "https://www.icihaiti.com/article-49210-icihaiti-serie-d-ouverture-d1-2026-2027-resultats-10eme-journee-classement-et-qualifies-pour-les-playoffs.html"
+      }
+    ]
+  },
+  {
+    "id": "qh-brh-taux-reference-130-87-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-28",
+    "publishedTime": "2026-12-28T08:16:00-05:00",
+    "headline": {
+      "fr": "La BRH affiche un taux de référence de 130,87 gourdes pour un dollar ce lundi 28 décembre"
+    },
+    "teaser": {
+      "fr": "Le taux est identique à celui de dimanche. Sur le marché bancaire, la banque centrale affiche 130,68 gourdes à l'achat et 131,78 gourdes à la vente."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) affiche un taux de référence de 130,8687 gourde pour un dollar américain sur sa page « Taux du jour » datée du lundi 28 décembre 2026, soit 130,87 gourdes, un niveau identique à celui de dimanche 27 décembre."
+    },
+    "body": {
+      "fr": "Ce taux, calculé à partir des transactions de change de la veille, sert de référence officielle aux institutions financières et aux acteurs économiques. Sur le marché bancaire, la BRH affiche 130,68 gourdes à l'achat et 131,78 gourdes à la vente, tandis que le marché informel est indiqué à 131,15 gourdes à l'achat et 136 gourdes à la vente."
+    },
+    "sources": [
+      "BRH"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      }
+    ]
+  },
+  {
     "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
     "tier": "quick-hit",
     "topic": "security",
@@ -983,46 +1262,65 @@ export const STORIES: Story[] = [
     ]
   },
 
-  {
+    {
     "id": "qh-cep-liste-preliminaire-candidats-agrees-26-decembre-2026-12-24",
     "tier": "need-to-know",
     "topic": "politics",
     "publishedAt": "2026-12-24",
-    "publishedTime": "2026-12-27T08:20:00-05:00",
+    "publishedTime": "2026-12-28T08:30:00-05:00",
     "headline": {
-      "fr": "SUIVI : une liste de 19 candidats à la présidence circule sans Martelly, Martine Moïse, Claude Joseph ni Muscadin, alors que le CEP n'a pas publié la liste officielle"
+      "fr": "SUIVI : le CEP publie officiellement la liste préliminaire, avec 19 candidats agréés à la présidence et sans Martelly, Privert, Martine Moïse ni Muscadin"
     },
     "teaser": {
-      "fr": "Le document mis en circulation dimanche n'a pas été confirmé par le Conseil électoral, qui devait publier samedi 26 décembre la liste préliminaire des candidats agréés."
+      "fr": "Publiée dimanche 27 décembre avec un jour de retard, la liste retient 19 candidatures à la présidence. Le document des députés ne couvre que 100 des 119 circonscriptions."
     },
     "brief": {
-      "fr": "SUIVI, 27 décembre : une liste de 19 candidatures à la présidence présentées comme agréées a été mise en circulation dimanche 27 décembre 2026, au lendemain de la date à laquelle le Conseil électoral provisoire (CEP) devait publier la liste préliminaire des candidats agréés, rapportent Juno7 et Le Quotidien 509. Dimanche matin, le site du CEP n'affichait toujours pas de liste officielle, et le document qui circule n'a pas été confirmé par l'institution."
+      "fr": "SUIVI, 28 décembre : le Conseil électoral provisoire (CEP) a publié dimanche 27 décembre 2026, dans la matinée, la liste préliminaire officielle des candidats agréés à la présidence, au Sénat et à la députation, avec un jour de retard sur la date prévue. Dix-neuf candidatures à la présidence ont été retenues sur les 31 dossiers déposés, rapportent Le Nouvelliste et Juno7."
     },
     "body": {
-      "fr": "L'absence de plusieurs figures politiques retient l'attention. L'ancien président Michel Joseph Martelly, l'ancienne première dame Martine Moïse, l'ancien Premier ministre par intérim Claude Joseph et l'ancien commissaire du gouvernement Jean Ernest Muscadin ne figurent pas sur cette liste, selon Juno7. L'ancien président provisoire Jocelerme Privert, l'ancienne ministre des Affaires étrangères Dominique Dupuy, l'ancien président de la Chambre des députés Gary Bodeau, l'ancien recteur de l'Université Quisqueya Jacky Lumarque et l'agent exécutif intérimaire de Delmas, Wilson Jeudy, en sont également absents. Le Quotidien 509 cite aussi Hans Joseph parmi les absents.\n\nParmi les 19 noms cités figurent notamment Jude Célestin, Kely Bastien, Joanas Gué, Jerry Tardieu, Jean Clarens Renois, l'économiste Etzer Émile et Wilner Joseph, candidat du regroupement VIKTWA. Une seule femme, Marie Anne Savannah Hadid Savary, apparaît dans le document, indique Juno7. Le CEP avait enregistré 33 inscriptions en ligne pour la présidence, et 31 postulants avaient déposé leurs pièces dans les délais, selon Le Quotidien 509. Le document ne précise ni les motifs de l'absence des autres postulants ni les décisions individuelles sur leurs dossiers. Seule la publication officielle dira s'il s'agit d'exclusions, d'erreurs ou d'un document incomplet, souligne ce quotidien.\n\nSamedi soir, le site du CEP n'affichait toujours pas la liste promise pour le 26 décembre, ont constaté NAGO et Rezo Nòdwès. Le Quotidien 509 rapporte que la firme Benchmark Haïti voit dans ce retard un nouveau manquement du Conseil à ses propres échéances. Selon le calendrier électoral révisé, la période de contestation des candidatures est prévue du 26 au 28 décembre, et la publication de la liste définitive des candidats à la présidence, au Sénat et à la députation est fixée au 18 janvier 2027."
+      "fr": "La liste confirme les noms qui circulaient dimanche matin. Parmi les 19 candidats agréés figurent notamment Jude Célestin, Kely Bastien, Joanas Gué, Jerry Tardieu, Jean Clarens Renois, l'économiste Etzer Émile et Wilner Joseph, du regroupement VIKTWA. Une seule femme, Marie Anne Savannah Hadid Savary, y figure.\n\nDouze postulants ayant déposé leur dossier ne sont pas agréés, selon HaitiLibre : Gary Bodeau, Lucmanne Delille, Jude Élie, Claude Joseph, Hans Jacques Ludwig Joseph, Jacky Lumarque, Michel Joseph Martelly, Jean Ernest Muscadin, Michelet Nestor, Jocelerme Privert, Dominique Dupuy et Martine Moïse. Ricardo Jean-Pierre et Wilson Jeudy se sont inscrits en ligne sans déposer leur dossier. Dans sa note de presse, le CEP ne donne pas les motifs de ces décisions.\n\nUn document intitulé « Président : motifs de rejet de candidature », que Le Quotidien 509 indique avoir consulté, attribue toutefois un motif à douze des absents. Selon ce tableau, Michel Martelly et Gary Bodeau n'auraient pas résidé dans le pays pendant les cinq années précédant le scrutin et auraient un certificat de police « positif ». Le même certificat « positif » serait le seul motif retenu contre Jocelerme Privert, tandis que Martine Moïse serait écartée pour défaut de résidence. Claude Joseph et Lucmanne Delille n'auraient pas remis leurs certificats de décharge et de déclaration de patrimoine, et Dominique Dupuy aurait la nationalité canadienne. Ce document n'a pas été publié par le CEP, et plusieurs candidats écartés disent ne pas avoir reçu de notification officielle.\n\nPour les législatives, le CEP a agréé 257 candidats au Sénat sur 535 dossiers, selon Vant Bèf Info, et 992 à la députation, selon le décompte de RHINEWS. RHINEWS relève que les femmes ne représentent que 116 des 1 249 candidatures agréées aux législatives, soit 9,29 %. Le Quotidien 509 note de son côté que le document consacré aux députés contient 100 listes de circonscription, alors que la Chambre compte 119 sièges, et que des circonscriptions comme l'Arcahaie, Cabaret, Belladère, Aquin ou Bainet n'y apparaissent pas. Le regroupement DEBLOKE fait le même constat.\n\nLa liste reste préliminaire. HaitiLibre note que, la publication ayant eu lieu avec un jour de retard, la fin du délai de contestation de 72 heures pourrait être ajustée par une note officielle du CEP. Les audiences et décisions de première instance sont prévues autour des 2 et 3 janvier 2027, et la liste définitive des candidats est attendue le 18 janvier 2027."
     },
     "sources": [
-      "Juno7",
-      "Le Quotidien 509",
-      "NAGO",
-      "Rezo Nòdwès"
+      "CEP (note du 27 décembre)",
+      "Le Nouvelliste (27 décembre)",
+      "Juno7 (27 décembre)",
+      "HaitiLibre",
+      "Le Quotidien 509 (27 décembre)",
+      "Vant Bèf Info (27 décembre)",
+      "RHINEWS (28 décembre)"
     ],
     "sourceLinks": [
       {
-        "name": "Juno7 (27 décembre)",
-        "url": "https://www.juno7.ht/haiti-presidentielle-19-candidats"
+        "name": "CEP, note de presse (27 décembre)",
+        "url": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/"
       },
       {
-        "name": "Le Quotidien 509 (27 décembre)",
-        "url": "https://lequotidien509.com/liste-des-candidats-agrees-le-cep-rate-encore-le-rendez-vous-selon-benchmark-haiti/"
+        "name": "HaitiLibre, listes officielles",
+        "url": "https://www.haitilibre.com/article-49209-haiti-flash-listes-preliminaires-des-candidats-agrees-presidence-senat-depute-officielles.html"
       },
       {
-        "name": "NAGO (26 décembre)",
-        "url": "https://news.nago.tv/le-cep-n-avait-pas-publie-sa-liste-de-candidats-agrees-samedi-soir"
+        "name": "Le Nouvelliste (27 décembre)",
+        "url": "https://lenouvelliste.com/article/275261/19-candidats-a-la-presidence-agrees-par-le-cep-sur-31"
       },
       {
-        "name": "Rezo Nòdwès (26 décembre)",
-        "url": "https://rezonodwes.com/2026/12/haiti-a-moins-de-deux-heures-de-minuit-toujours-pas-de-liste-au-cep-que-se-manigance-t-il/"
+        "name": "Juno7, les 14 absents (27 décembre)",
+        "url": "https://www.juno7.ht/haiti-14-candidats-absents-cep"
+      },
+      {
+        "name": "Le Quotidien 509, motifs (27 décembre)",
+        "url": "https://lequotidien509.com/presidentielle-en-haiti-les-trois-candidats-sous-sanctions-ecartes-avec-un-certificat-de-police-positif-de-la-dcpj/"
+      },
+      {
+        "name": "Le Quotidien 509, 1 268 agréés (27 décembre)",
+        "url": "https://lequotidien509.com/haiti-elections-une-liste-preliminaire-deja-mise-en-cause-1-268-candidats-agrees-sur-2-416-inscrits-19-presidents-agrees/"
+      },
+      {
+        "name": "Vant Bèf Info, Sénat (27 décembre)",
+        "url": "https://vantbefinfo.com/elections-2027-le-cep-agree-257-candidats-aux-senatoriales-dans-les-dix-departements/"
+      },
+      {
+        "name": "RHINEWS, législatives (28 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-legislatives-de-2027-le-cep-agree-1-249-candidats-dont-seulement-116-femmes-soit-929/"
       }
     ],
     "isFollowUp": true
@@ -1559,33 +1857,39 @@ export const STORIES: Story[] = [
     ]
   },
 
-{
+  {
     "id": "qh-syndicats-appel-mobilisation-27-decembre-routes-deplaces-2026-12-23",
     "tier": "quick-hit",
     "topic": "society",
     "publishedAt": "2026-12-23",
-    "publishedTime": "2026-12-23T08:10:00-05:00",
+    "publishedTime": "2026-12-28T08:26:00-05:00",
     "headline": {
-      "fr": "Des syndicats appellent à une mobilisation le 27 décembre pour la réouverture des routes et le retour des déplacés"
+      "fr": "SUIVI : la police disperse à coups de gaz lacrymogènes la manifestation des syndicats qui exigent la réouverture des routes au 1er janvier"
     },
     "teaser": {
-      "fr": "Les organisations syndicales et populaires réclament aussi le respect de l'accord salarial du 20 janvier 2025 et un « nouveau gouvernement de rupture »."
+      "fr": "Les manifestants demandent la réouverture des grands axes contrôlés par les gangs dès le 1er janvier 2027, faute de quoi ils réclament le départ du gouvernement."
     },
     "brief": {
-      "fr": "Des organisations syndicales, populaires et progressistes ont appelé à renforcer la mobilisation le 27 décembre 2026 pour exiger la réouverture des grands axes routiers, le retour des déplacés et un changement de gouvernement, rapporte Rezo Nòdwès, qui a publié leur déclaration datée du 22 décembre."
+      "fr": "SUIVI, 28 décembre : plusieurs organisations syndicales ont manifesté dimanche 27 décembre 2026 à Port-au-Prince pour exiger la réouverture, dès le 1er janvier 2027, des grands axes routiers contrôlés par des gangs armés, faute de quoi elles réclament le départ du gouvernement d'Alix Didier Fils-Aimé, rapporte RHINEWS."
     },
     "body": {
-      "fr": "Dans ce texte, les signataires saluent la mobilisation du 20 décembre dans l'Ouest, le Nord et la Grand'Anse. Ils exigent la réouverture « immédiate et sans condition » de tous les grands axes bloqués depuis plusieurs années par les groupes armés, ainsi que le retour sécurisé des personnes déplacées dans leurs quartiers avant le 1er janvier 2027.\n\nIls demandent aussi le respect intégral de l'accord du 20 janvier 2025 conclu avec les syndicats, notamment l'alignement salarial et les avantages sociaux des enseignants, ainsi que des mesures contre la vie chère. Enfin, ils réclament « un nouveau gouvernement de rupture » composé de responsables qu'ils jugent intègres et sans liens avec les gangs."
+      "fr": "La mobilisation, à laquelle se sont joints des militants politiques, a été dispersée par des agents de la Police nationale d'Haïti (PNH), qui ont fait un usage intensif de gaz lacrymogènes à hauteur de Delmas 48 et de Delmas 60, selon RHINEWS. L'Union nationale des normaliens et normaliennes haïtiens (UNNOH), la centrale syndicale CUTRASEPH et le Syndicat des employés de l'Office d'assurance véhicules contre tiers (SDE-OAVCT) comptaient parmi les organisations à l'origine de la manifestation.\n\nJosué Mérilien, dirigeant de l'UNNOH, a affirmé que le Premier ministre n'a démontré jusqu'ici « ni la capacité ni la volonté » de résoudre la crise sécuritaire. Il l'a aussi accusé de connivence avec des gangs armés, une accusation qu'il n'a pas étayée dans les propos rapportés. Les protestataires ont également dénoncé le sort des personnes déplacées qui vivent dans des camps insalubres.\n\nCette journée faisait suite aux mobilisations du 20 décembre dans l'Ouest, le Nord et la Grand'Anse. Le 22 décembre, des syndicats ont appelé à manifester le 27 décembre pour la réouverture des routes et le retour des déplacés avant le 1er janvier 2027, comme Opak News l'a rapporté le 23 décembre."
     },
     "sources": [
-      "Rezo Nòdwès"
+      "RHINEWS (27 décembre)",
+      "Rezo Nòdwès (23 décembre)"
     ],
     "sourceLinks": [
+      {
+        "name": "RHINEWS (27 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-protestation-des-syndicats-exigent-la-reouverture-des-grands-axes-routiers-au-1er-janvier-2027-ou-le-depart-du-gouvernement-fils-aime/"
+      },
       {
         "name": "Rezo Nòdwès (23 décembre)",
         "url": "https://rezonodwes.com/2026/12/mobilisation-des-syndicats-de-la-fonction-publique-du-secteur-prive-et-allies/"
       }
-    ]
+    ],
+    "isFollowUp": true
   },
 
 {
