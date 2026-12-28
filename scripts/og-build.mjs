@@ -3,10 +3,103 @@
 import { build } from "esbuild";
 import fs from "node:fs";
 import path from "node:path";
-import { execFileSync } from "node:child_process";
+import { execFileSync as execFileSyncRaw } from "node:child_process";
 import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SITE = "https://opaknews.com";
+// CACHE-BEGIN
+// OG share-image cache: rendered PNGs are kept in og-cache/ (outside dist/, which vite build wipes)
+// under a SHA-256 key built from the ImageMagick command, the content of every input file it reads,
+// and the rendering environment (this script's rendering code, the logo, fonts, fontconfig and
+// ImageMagick version). Any change to a headline, brief, palette, template, logo or font changes the
+// key, so a stale image is never reused. Text measurements (convert ... info:) are cached the same way.
+import crypto from "node:crypto";
+const ogCacheDir = path.join(root, "og-cache");
+fs.mkdirSync(ogCacheDir, { recursive: true });
+const sha256 = (d) => crypto.createHash("sha256").update(d).digest("hex");
+const fileSha = (f) => { try { return sha256(fs.readFileSync(f)); } catch { return "missing"; } };
+const isPng = (f) => { try { const b = fs.readFileSync(f); return b.length > 8 && b.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) && b.subarray(-8, -4).toString("latin1") === "IEND"; } catch { return false; } };
+const renderEnv = (() => {
+  const parts = ["og-cache-v1"];
+  // Hash the rendering code only, ignoring this cache block, so cache-only edits keep the cache valid.
+  const src = fs.readFileSync(fileURLToPath(import.meta.url), "utf8").replace(/\/\/ CACHE-BEGIN[\s\S]*?\/\/ CACHE-END\n/, "")
+    .replace('import { execFileSync as execFileSyncRaw } from "node:child_process";', 'import { execFileSync } from "node:child_process";');
+  parts.push(sha256(src), fileSha(path.join(root, "scripts/og-logo-lg.png")));
+  const tryRun = (cmd, args) => { try { return execFileSyncRaw(cmd, args).toString(); } catch { return "unavailable"; } };
+  parts.push(tryRun("convert", ["-version"]));
+  for (const font of ["Gelasio", "Gelasio Bold", "DejaVu Sans", "DejaVu Sans Bold", "DejaVu Sans Oblique", "Noto Color Emoji"]) {
+    const m = tryRun("fc-match", ["-f", "%{file}", font]).trim();
+    parts.push(font, m, m ? fileSha(m) : "missing");
+  }
+  for (const d of ["/etc/fonts", "/usr/share/fonts", "/usr/local/share/fonts", path.join(process.env.HOME || "", ".fonts"), path.join(process.env.HOME || "", ".config/fontconfig")]) {
+    const walk = (dir) => { let ents = []; try { ents = fs.readdirSync(dir, { withFileTypes: true }); } catch { return; }
+      for (const e of ents.sort((a, b) => a.name.localeCompare(b.name))) { const f = path.join(dir, e.name);
+        if (e.isDirectory()) walk(f); else { let st; try { st = fs.statSync(f); } catch { continue; } parts.push(f, String(st.size), String(st.mtimeMs)); } } };
+    walk(d);
+  }
+  return sha256(parts.join("\0"));
+})();
+// One-time seed: PNGs left in dist/og by an earlier build (saved to og-cache/seed before vite wiped dist)
+// may be reused, but only when the story data, topics, config, logo and rendering code are exactly the
+// ones recorded when the seed was saved, and only for the final file of each image (never the
+// intermediate landscape base, which is later overwritten by the teaser pass).
+const seedDir = path.join(ogCacheDir, "seed");
+const seedOk = (() => {
+  try {
+    const man = JSON.parse(fs.readFileSync(path.join(seedDir, "manifest.json"), "utf8"));
+    if (man.renderEnv !== renderEnv) return false;
+    for (const [f, h] of Object.entries(man.inputs)) if (fileSha(path.join(root, f)) !== h) return false;
+    return true;
+  } catch { return false; }
+})();
+const producedKey = new Map(); // absolute output path -> cache key of the image written there
+const ogStats = { hit: 0, seeded: 0, rendered: 0, measureHit: 0, measureMiss: 0 };
+const seedFile = (name) => { const f = path.join(seedDir, name); return seedOk && isPng(f) ? f : null; };
+function execFileSync(cmd, args, opts) {
+  if (cmd !== "convert" && cmd !== "montage") return execFileSyncRaw(cmd, args, opts);
+  if (args.includes("info:")) {
+    const key = sha256(["measure", renderEnv, cmd, JSON.stringify(args)].join("\0"));
+    const f = path.join(ogCacheDir, "m-" + key);
+    if (fs.existsSync(f)) { ogStats.measureHit++; return fs.readFileSync(f); }
+    const out = execFileSyncRaw(cmd, args, opts);
+    fs.writeFileSync(f, out); ogStats.measureMiss++;
+    return out;
+  }
+  const outPath = path.resolve(String(args[args.length - 1]));
+  const base = path.basename(outPath);
+  const intermediate = cmd === "convert" && args.includes("mpr:base");
+  // Input files: the logo, and images read back (previous pass output, montage tiles). Use the cache key
+  // of an image produced earlier in this run, since PNG bytes can carry a timestamp.
+  const inputs = [];
+  args.slice(0, -1).forEach((a, i) => {
+    if (typeof a !== "string" || a.startsWith("-") || a.startsWith("pango:") || a.startsWith("mpr:") || a.startsWith("xc:") || a.startsWith("gradient:")) return;
+    const abs = path.resolve(a);
+    if (!fs.existsSync(abs) || !fs.statSync(abs).isFile()) return;
+    inputs.push(i, producedKey.get(abs) ?? fileSha(abs));
+  });
+  const key = sha256(["render", renderEnv, cmd, JSON.stringify(args.slice(0, -1)), JSON.stringify(inputs)].join("\0"));
+  const cached = path.join(ogCacheDir, key + ".png");
+  const inDistOg = path.dirname(outPath) === path.join(root, "dist", "og");
+  if (isPng(cached)) { fs.copyFileSync(cached, outPath); producedKey.set(outPath, key); ogStats.hit++; return Buffer.alloc(0); }
+  if (seedOk && inDistOg && !intermediate) {
+    const sf = seedFile(base);
+    if (sf) { fs.copyFileSync(sf, outPath); fs.copyFileSync(sf, cached); producedKey.set(outPath, key); ogStats.seeded++; return Buffer.alloc(0); }
+  }
+  if (seedOk && inDistOg && intermediate && seedFile(base)) {
+    // Final landscape image is in the seed; the teaser pass below will copy it, so skip the base render.
+    producedKey.set(outPath, "seed-base:" + base); ogStats.seeded++; return Buffer.alloc(0);
+  }
+  if (seedOk && cmd === "convert" && path.basename(path.dirname(outPath)).startsWith("ogpal-") && seedFile("_palette.png")) {
+    // Palette contact sheet comes from the seed, so its tiles are not needed.
+    producedKey.set(outPath, "seed-tile:" + base); ogStats.seeded++; return Buffer.alloc(0);
+  }
+  const res = execFileSyncRaw(cmd, args, opts);
+  if (isPng(outPath)) { fs.copyFileSync(outPath, cached); producedKey.set(outPath, key); }
+  ogStats.rendered++;
+  return res;
+}
+process.on("exit", () => { console.log("OG cache: " + ogStats.hit + " reused, " + ogStats.seeded + " seeded, " + ogStats.rendered + " rendered; measurements " + ogStats.measureHit + " cached, " + ogStats.measureMiss + " computed" + (seedOk ? " (seed active)" : "")); });
+// CACHE-END
 const load = async (f, n) => { const o = await build({ entryPoints: [path.join(root, f)], bundle: true, write: false, format: "esm", platform: "node" });
   return (await import("data:text/javascript;base64," + Buffer.from(o.outputFiles[0].text).toString("base64")))[n]; };
 // Mirrors CREOLE_HIDDEN in src/config.ts: while true, no Creole pages are generated and
