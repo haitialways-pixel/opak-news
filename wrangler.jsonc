@@ -1,6 +1,7 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "opak-news",
+  "main": "./worker/index.ts",
   // Compatibility date for Workers runtime
   "compatibility_date": "2026-10-26",
   "workers_dev": true,
@@ -13,6 +14,19 @@
     // Vite build output
     "directory": "./dist",
     // SPA client routing ( /story/:id )
-    "not_found_handling": "single-page-application"
-  }
+    "not_found_handling": "single-page-application",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api",
+      "/api/*",
+      "/tiktok-slides",
+      "/tiktok-slides/*"
+    ]
+  },
+  "kv_namespaces": [
+    {
+      "binding": "TIKTOK_SLIDES",
+      "id": "2edfc3a94acc409cbf6a7e7bae661e70"
+    }
+  ]
 }

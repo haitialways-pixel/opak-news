@@ -13,6 +13,11 @@ export function SiteFooter() {
       <p className="footer-archives">
         <Link to={archivesPath(lang)}>{ui.archives}</Link>
       </p>
+      <p className="footer-legal">
+        <a href="/terms">Conditions d'utilisation</a>
+        {" · "}
+        <a href="/privacy">Politique de confidentialité</a>
+      </p>
       <p className="footer-redaction">
         <a href={`mailto:${SITE.contactEmail}`}>{ui.sendNote}</a>
       </p>

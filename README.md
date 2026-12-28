@@ -79,3 +79,33 @@ Topics: `src/data/topics.ts`.
 ## License
 
 Private / unpublished unless you choose otherwise on GitHub.
+
+## Public legal pages and temporary TikTok slides
+
+- `/terms` and `/privacy` are static French and English pages in `public/terms.html` and `public/privacy.html`.
+- `worker/index.ts` handles `/api/*` and `/tiktok-slides/*`. Other requests keep using the static assets in `dist/`.
+- Slides are stored in the `TIKTOK_SLIDES` KV namespace for 24 hours. The first `wrangler deploy` creates the namespace and writes its id to `wrangler.jsonc`; commit that change afterwards.
+- Set the upload secret with `env -u CLOUDFLARE_API_TOKEN npx wrangler secret put OPAK_SLIDES_UPLOAD_SECRET`. For local testing, put it in the ignored `.dev.vars` file.
+
+Upload from the Carousel Studio server:
+
+```bash
+curl -X POST https://opaknews.com/api/tiktok-slides/upload \
+  -H "Authorization: Bearer $OPAK_SLIDES_UPLOAD_SECRET" \
+  -F "images=@1.jpg;type=image/jpeg" \
+  -F "images=@2.jpg;type=image/jpeg"
+```
+
+The order of the `images` fields is preserved, and the returned files are numbered from `1.jpg`. A single JPEG can also be sent as the raw body with `Content-Type: image/jpeg`. Each request accepts 1 to 35 JPEGs, up to 5 MiB per image and 20 MiB for the whole request. For larger carousels, split the upload into several requests.
+
+A successful upload returns HTTP 201:
+
+```json
+{
+  "token": "<64 hexadecimal characters>",
+  "urls": ["https://opaknews.com/tiktok-slides/<token>/1.jpg"],
+  "expiresAt": "<ISO 8601 date>"
+}
+```
+
+TikTok verification files go directly in `public/`, keeping the filename TikTok provides.
