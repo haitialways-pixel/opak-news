@@ -16,6 +16,291 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "ntk-magistrats-contentieux-electoral-decret-organisation-judiciaire-2026-12-29",
+    "tier": "need-to-know",
+    "topic": "justice",
+    "publishedAt": "2026-12-29",
+    "publishedTime": "2026-12-29T15:53:02-05:00",
+    "headline": {
+      "fr": "Contentieux électoral : des associations de magistrats appellent les juges à ne pas siéger, le gouvernement adopte son décret"
+    },
+    "teaser": {
+      "fr": "Trois associations demandent aux juges de boycotter les audiences tant que l'Exécutif n'a pas répondu à leurs revendications. Le Conseil des ministres a adopté mardi le décret contesté."
+    },
+    "brief": {
+      "fr": "Trois associations de magistrats ont appelé lundi 28 décembre 2026 les juges désignés dans les instances du contentieux électoral à ne pas siéger, tant que l'Exécutif n'aura pas répondu favorablement à leurs revendications. Le lendemain, le Conseil des ministres a adopté le décret relatif à l'organisation judiciaire que ces associations contestent, rapportent Juno7 et Vant Bèf Info."
+    },
+    "body": {
+      "fr": "L'Association des juges de paix haïtiens (AJUPHA), l'Association professionnelle des magistrats (APM) et le Réseau national des magistrats haïtiens (RENAMAH) ont signé un communiqué conjoint contre plusieurs décisions du gouvernement. Elles s'opposent notamment à l'organisation, le 7 janvier 2027, d'une cérémonie pour l'entrée en vigueur des nouveaux Code pénal et Code de procédure pénale, en affirmant que les conditions nécessaires à leur application ne sont toujours pas réunies, selon Juno7. Les trois associations reprochent aussi au ministre de la Justice d'avoir annoncé une modification du décret du 22 août 1995 sur l'organisation judiciaire sans consulter le Conseil supérieur du pouvoir judiciaire (CSPJ), les magistrats, la Fédération des barreaux d'Haïti ni l'Association nationale des greffiers. Elles estiment que certaines dispositions portent atteinte à l'indépendance de la justice, tout en se disant prêtes à discuter.\n\nMardi 29 décembre, lors d'une réunion présidée par le Premier ministre Alix Didier Fils-Aimé, le gouvernement a adopté ce décret. D'après le communiqué de la Primature cité par Vant Bèf Info, le texte renforce au contraire les pouvoirs du CSPJ et protège les magistrats contre des sanctions disciplinaires liées au contenu de leurs décisions. Il fixe l'âge de la retraite des magistrats à 67 ans, instaure une procédure de certification avec possibilité de recours en cassation pour les magistrats non certifiés et crée une École nationale des greffiers.\n\nLe décret relève également les compétences des tribunaux de paix, qui pourront juger en dernier ressort les affaires allant jusqu'à 350000 gourdes. Les décisions portant sur des litiges compris entre 350000 et 700000 gourdes pourront faire l'objet d'un appel. Le gouvernement prévoit aussi d'augmenter les effectifs des cours d'appel et crée un recours d'urgence contre l'occupation illicite de biens immobiliers.\n\nL'appel des associations intervient alors que plusieurs candidats et partis contestent les listes préliminaires publiées le 27 décembre par le Conseil électoral provisoire (CEP). Les premières audiences du contentieux électoral sont prévues autour des 2 et 3 janvier 2027."
+    },
+    "sources": [
+      "Juno7 (28 décembre)",
+      "Vant Bèf Info (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (28 décembre)",
+        "url": "https://www.juno7.ht/contentieux-electoral-magistrats-haiti"
+      },
+      {
+        "name": "Vant Bèf Info (29 décembre)",
+        "url": "https://vantbefinfo.com/haiti-le-conseil-des-ministres-adopte-le-decret-relatif-a-lorganisation-judiciaire/"
+      }
+    ]
+  },
+  {
+    "id": "ntk-cote-ivoire-750-militaires-depart-29-decembre-frg-2026-12-26",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2026-12-29",
+    "publishedTime": "2026-12-29T15:52:02-05:00",
+    "headline": {
+      "fr": "SUIVI : la Côte d'Ivoire commence le déploiement de 750 militaires en Haïti"
+    },
+    "teaser": {
+      "fr": "Les premiers soldats ont pris mardi la direction de Port-au-Prince. Plusieurs semaines de préparation sont encore prévues avant leur engagement sur le terrain."
+    },
+    "brief": {
+      "fr": "SUIVI, 29 décembre : la Côte d'Ivoire a commencé mardi 29 décembre 2026 à déployer son contingent de 750 militaires au sein de la Force de répression des gangs (FRG) en Haïti, rapporte RHINEWS en citant les médias publics ivoiriens."
+    },
+    "body": {
+      "fr": "Les premiers éléments du contingent ont pris la direction de Port-au-Prince, d'après le quotidien gouvernemental ivoirien Fraternité Matin, cité par RHINEWS. Le nombre de militaires de cette première rotation n'a pas été précisé. Après neuf mois de formation en Côte d'Ivoire, les soldats doivent encore se préparer pendant plusieurs semaines en Haïti avant d'entrer en opération, selon Le Monde, également cité par RHINEWS.\n\nIgor Rugweza, porte-parole de la FRG, a indiqué au journal français que le contingent participera notamment à « la lutte contre les gangs armés, la sécurisation des zones et infrastructures stratégiques ». Il doit aussi contribuer à la protection des civils et appuyer la Police nationale d'Haïti.\n\nLe 24 décembre, à Abidjan, le chef d'état-major général des armées ivoiriennes, le général Lassina Doumbia, a remis le drapeau national au colonel Koupé Silué, commandant du 2e bataillon d'infanterie mécanisée projetable, chargé de conduire la mission. Le général a alors déclaré que les accords sur les conditions juridiques du déploiement ont été conclus, sans en donner le détail. C'est le premier envoi d'un contingent militaire ivoirien hors du continent africain.\n\nLa FRG doit atteindre un effectif de 5500 militaires et policiers. Le Conseil de sécurité des Nations unies a prolongé son mandat jusqu'au 31 mars 2027, et le calendrier d'arrivée de l'ensemble des 750 militaires ivoiriens n'a pas encore été communiqué."
+    },
+    "sources": [
+      "RHINEWS (29 décembre)",
+      "RHINEWS",
+      "HaitiLibre"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-entame-le-deploiement-de-son-contingent-de-750-militaires-pour-combattre-les-gangs/"
+      },
+      {
+        "name": "RHINEWS (25 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-prevoit-le-depart-de-750-militaires-a-partir-du-29-decembre-pour-renforcer-la-force-de-repression-des-gangs/"
+      },
+      {
+        "name": "HaitiLibre",
+        "url": "https://www.haitilibre.com/article-49195-haiti-flash-750-militaires-de-la-cote-d-ivoire-en-partance-pour-haiti.html"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2026-12-29",
+    "publishedTime": "2026-12-29T15:51:02-05:00",
+    "headline": {
+      "fr": "SUIVI : Cuba, les États-Unis défendent leurs frappes à l'ONU et Haïti appelle ses ressortissants à la prudence"
+    },
+    "teaser": {
+      "fr": "Le Conseil de sécurité a débattu mardi de l'attaque contre La Havane. La chancellerie haïtienne dit coordonner l'aide aux Haïtiens présents à Cuba, surtout les étudiants."
+    },
+    "brief": {
+      "fr": "SUIVI, 29 décembre : les États-Unis ont défendu mardi 29 décembre 2026 devant le Conseil de sécurité des Nations unies leurs frappes de la veille contre Cuba, tandis que le gouvernement haïtien recommande à ses ressortissants présents sur l'île de limiter leurs déplacements, rapportent Vant Bèf Info et The Haitian Times."
+    },
+    "body": {
+      "fr": "Devant le Conseil de sécurité, l'ambassadeur américain Mike Waltz a affirmé que l'opération visait à détruire des capacités offensives qui menacent la sécurité des États-Unis, rapporte Vant Bèf Info. La Russie et la Chine ont condamné l'attaque et exigé l'arrêt des opérations. L'ambassadeur chinois Fu Cong a averti que le recours à la force pouvait ouvrir une « boîte de Pandore » et a demandé à Washington de reprendre le dialogue avec La Havane. Le secrétaire général de l'ONU, António Guterres, a appelé les deux pays à éviter une nouvelle escalade. Le Conseil a discuté de l'affaire sans annoncer de décision contraignante.\n\nEn Haïti, le ministère des Affaires étrangères a conseillé lundi aux Haïtiens vivant à Cuba de suivre les consignes des autorités locales et de rester en contact avec l'ambassade d'Haïti. Selon The Haitian Times, le ministère affirme prendre des mesures pour assurer l'assistance et la protection consulaires des ressortissants haïtiens, en particulier des étudiants. La chancellerie n'a pas publié de position officielle sur les frappes elles-mêmes.\n\nMardi, l'ambassade de Cuba à Port-au-Prince a toutefois déclaré dans un communiqué que la ministre haïtienne des Affaires étrangères, Raina Forbin, a reçu l'ambassadeur cubain Ricardo García Nápoles et lui a exprimé sa solidarité. Plusieurs organisations haïtiennes, dont la PAPDA et l'UNNOH, se sont aussi rendues à l'ambassade pour exprimer leur soutien au peuple cubain, rapporte The Haitian Times.\n\nLe 28 décembre, le président américain Donald Trump a annoncé une frappe « de précision » contre une installation militaire et un chantier naval dans le port de La Havane. Washington affirme avoir visé le programme cubain de drones et de missiles, tandis que Cuba dénonce une agression. L'administration fédérale américaine de l'aviation (FAA) a interdit aux compagnies et pilotes américains de survoler l'espace aérien cubain en raison des risques liés à l'activité militaire, selon la BBC."
+    },
+    "sources": [
+      "The Haitian Times (29 décembre)",
+      "Vant Bèf Info (29 décembre)",
+      "BBC",
+      "Les Echos",
+      "franceinfo (avec AFP)",
+      "France 24",
+      "Belga / L'Avenir"
+    ],
+    "sourceLinks": [
+      {
+        "name": "The Haitian Times (29 décembre)",
+        "url": "https://haitiantimes.com/2026/12/29/haiti-urges-nationals-caution-us-attacks-cuba/"
+      },
+      {
+        "name": "Vant Bèf Info (29 décembre)",
+        "url": "https://vantbefinfo.com/cuba-les-etats-unis-defendent-leurs-frappes-devant-lonu-moscou-et-pekin-condamnent/"
+      },
+      {
+        "name": "BBC (28 décembre)",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+      },
+      {
+        "name": "BBC, direct (28 décembre)",
+        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
+      },
+      {
+        "name": "Les Echos (28 décembre)",
+        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
+      },
+      {
+        "name": "franceinfo avec AFP (28 décembre)",
+        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
+      },
+      {
+        "name": "France 24, direct (28 décembre)",
+        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+      },
+      {
+        "name": "L'Avenir / Belga (28 décembre)",
+        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-onu-7-5-millions-dollars-aide-carrefour-deplaces-grand-sud-2026-12-29",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-29",
+    "publishedTime": "2026-12-29T15:50:02-05:00",
+    "headline": {
+      "fr": "Carrefour : l'ONU débloque 7,5 millions de dollars pour les victimes des violences et les familles d'accueil"
+    },
+    "teaser": {
+      "fr": "Cette aide vise les personnes restées à Carrefour, celles qui ont fui vers le Sud et les communautés qui les accueillent."
+    },
+    "brief": {
+      "fr": "Les Nations unies ont annoncé lundi 28 décembre 2026 le déblocage de 7,5 millions de dollars pour venir en aide aux populations touchées par les violences à Carrefour, rapportent RHINEWS et Antigua News."
+    },
+    "body": {
+      "fr": "L'argent provient du Fonds humanitaire pour Haïti. Le Bureau de coordination des affaires humanitaires de l'ONU (OCHA) le destine aux familles qui ont fui vers le sud du pays, aux personnes restées à Carrefour et aux communautés d'accueil. Dans un communiqué cité par RHINEWS, l'OCHA précise que ce financement donne la priorité aux organisations les mieux placées pour intervenir, « en particulier les organisations nationales et locales haïtiennes ».\n\nLes affrontements armés commencés le 30 novembre à Carrefour et à Port-au-Prince ont déplacé environ 39000 personnes, soit 10855 ménages, selon un bulletin de l'UNICEF du 22 décembre cité par RHINEWS. La plupart vivent chez des familles d'accueil, ce qui augmente la pression sur des services déjà limités dans le Grand Sud, une région touchée par les inondations et la sécheresse. À Carrefour même, de nombreuses familles manquent de biens essentiels et l'accès des équipes humanitaires reste difficile.\n\nCette allocation arrive quelques jours après le lancement d'un appel humanitaire de 60,1 millions de dollars pour Carrefour et les zones d'accueil. Antigua News souligne que les 7,5 millions de dollars sont bien des fonds alloués, alors que cet appel plus large n'est pas entièrement financé."
+    },
+    "sources": [
+      "RHINEWS (28 décembre)",
+      "Antigua News (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (28 décembre)",
+        "url": "https://www.rhinews.com/actualites/lonu-debloque-75-millions-de-dollars-pour-les-victimes-des-violences-a-carrefour-et-les-communautes-daccueil-du-grand-sud/"
+      },
+      {
+        "name": "Antigua News (29 décembre)",
+        "url": "https://antigua.news/2026/12/29/haiti-un-7-5-million-carrefour-displacement-aid"
+      }
+    ]
+  },
+  {
+    "id": "qh-cscca-audit-opc-renan-hedouville-191-millions-irregularites-2026-12-29",
+    "tier": "quick-hit",
+    "topic": "justice",
+    "publishedAt": "2026-12-29",
+    "publishedTime": "2026-12-29T15:49:02-05:00",
+    "headline": {
+      "fr": "OPC : la Cour des comptes relève plus de 191 millions de gourdes d'irrégularités sous Renan Hédouville"
+    },
+    "teaser": {
+      "fr": "L'audit porte sur les années 2017 à 2024. Les vérificateurs précisent que leur rapport n'établit pas de détournement de fonds."
+    },
+    "brief": {
+      "fr": "La Cour supérieure des comptes et du contentieux administratif (CSCCA) a relevé 191130644,74 gourdes d'irrégularités financières à l'Office de la protection du citoyen (OPC) pendant la direction de Renan Hédouville, d'octobre 2017 à septembre 2024, rapporte mardi 29 décembre 2026 RHINEWS, qui dit avoir obtenu une copie de l'audit."
+    },
+    "body": {
+      "fr": "Le rapport de 72 pages, daté de novembre 2025, vise notamment l'achat de véhicules, le carburant, les voyages, les contrats de services et les justificatifs de dépenses. Les montants contestés représentent près du tiers des quelque 580 millions de gourdes de dépenses recensées, d'après RHINEWS. Les données de l'exercice 2019-2020 manquent dans les tableaux récapitulatifs.\n\nLes auditeurs ont aussi émis des réserves sur des aides versées à des employés au moyen de cartes de débit, certaines ayant atteint 418 % du salaire de base de leurs bénéficiaires. Ils mentionnent des contrats signés sans le visa de la Cour des comptes, des dossiers de voyage incomplets et des listes de bénéficiaires de carburant non signées. L'absence de nombreux documents ne leur a pas permis de vérifier plusieurs opérations.\n\nSelon le rapport, la commission n'a pas pu rencontrer les responsables de l'OPC au début de son travail. RHINEWS précise que ce document a été rédigé pendant la phase non contentieuse du contrôle et qu'il ne constitue ni une obligation de rembourser ni une décision de justice établissant un détournement de fonds ou la responsabilité personnelle des personnes concernées."
+    },
+    "sources": [
+      "RHINEWS (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/actualites/haiti-gestion-de-renan-hedouville-a-lopc-la-cscca-releve-plus-de-191-millions-de-gourdes-dirregularites-financieres/"
+      }
+    ]
+  },
+  {
+    "id": "qh-port-de-paix-avion-percute-camion-aerodrome-2026-12-29",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-29",
+    "publishedTime": "2026-12-29T15:48:02-05:00",
+    "headline": {
+      "fr": "Port-de-Paix : un petit avion heurte un camion sur la piste de l'aérodrome, aucun blessé signalé"
+    },
+    "teaser": {
+      "fr": "L'aile droite de l'appareil a été endommagée lundi vers midi. Les circonstances exactes de la collision restent à établir."
+    },
+    "brief": {
+      "fr": "Un petit avion en provenance de Port-au-Prince est entré en collision avec un camion lundi 28 décembre 2026, vers midi, sur la piste en terre battue de l'aérodrome de Port-de-Paix, dans le Nord-Ouest, rapportent Rezo Nòdwès et Vant Bèf Info. L'aile droite de l'appareil a été endommagée, et aucun blessé n'a été signalé."
+    },
+    "body": {
+      "fr": "Vant Bèf Info situe l'incident pendant l'atterrissage, alors que Rezo Nòdwès indique que les premières versions divergent sur la phase de vol au cours de laquelle la collision s'est produite. Toujours selon Rezo Nòdwès, le pilote aurait auparavant évité plusieurs motocyclettes qui circulaient sur la piste. Après la collision, le pilote a failli être pris à partie par des riverains, et une patrouille de police est intervenue pour le protéger, rapporte Le Facteur Haïti, cité par Rezo Nòdwès.\n\nEn avril 2019, Rezo Nòdwès a publié une analyse demandant la fermeture immédiate de l'aéroport et dénonçant la présence sur la même piste d'avions, de camions, de motocyclettes, de piétons et d'animaux. Vant Bèf Info souligne de son côté que cet aérodrome, qui accueille de petits appareils, n'a jamais été modernisé."
+    },
+    "sources": [
+      "Rezo Nòdwès (28 décembre)",
+      "Vant Bèf Info (28 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (28 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-un-avion-heurte-un-camion-a-port-de-paix-sept-ans-apres-lavertissement-de-rezo-nodwes-on-joue-avec-le-feu/"
+      },
+      {
+        "name": "Vant Bèf Info (28 décembre)",
+        "url": "https://vantbefinfo.com/port-de-paix-un-petit-avion-percute-un-camion-lors-de-son-atterrissage-son-aile-droite-endommagee/"
+      }
+    ]
+  },
+  {
+    "id": "qh-yves-martial-prix-litteraire-joseph-d-charles-2026-2026-12-29",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-29",
+    "publishedTime": "2026-12-29T15:47:02-05:00",
+    "headline": {
+      "fr": "Le poète et magistrat Yves Martial reçoit le Prix littéraire Joseph D. Charles 2026"
+    },
+    "teaser": {
+      "fr": "La Bibliothèque Georges Castera de Limbé récompense l'ensemble de l'œuvre de cet écrivain originaire de Port-de-Paix."
+    },
+    "brief": {
+      "fr": "Le poète, magistrat et professeur Yves Martial, originaire de Port-de-Paix, est le lauréat du Prix littéraire Joseph D. Charles 2026, décerné par la Bibliothèque Georges Castera de Limbé, a rapporté lundi 28 décembre 2026 Rezo Nòdwès."
+    },
+    "body": {
+      "fr": "Le jury, présidé par l'écrivain D'Jimy Malval, lui a attribué le prix pour l'ensemble de son travail et sa contribution à la littérature, selon Rezo Nòdwès. Né le 5 mars 1963, Yves Martial a commencé très jeune à participer aux activités littéraires de Port-de-Paix, avant d'étudier le droit et d'obtenir un doctorat en droit international. Il a publié plusieurs recueils de poésie et a enseigné la littérature haïtienne, le droit et la philosophie juridique.\n\nCréé en novembre 2002, le Prix Joseph D. Charles rend hommage à un intellectuel, écrivain et diplomate originaire de Limbé."
+    },
+    "sources": [
+      "Rezo Nòdwès (28 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (28 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-le-poete-et-magistrat-yves-martial-laureat-du-prix-litteraire-joseph-d-charles-2026-pour-lensemble-de-son-oeuvre/"
+      }
+    ]
+  },
+  {
+    "id": "qh-brh-taux-reference-130-83-2026-12-29",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-29",
+    "publishedTime": "2026-12-29T15:46:02-05:00",
+    "headline": {
+      "fr": "La BRH affiche un taux de référence de 130,83 gourdes pour un dollar ce mardi 29 décembre"
+    },
+    "teaser": {
+      "fr": "Le dollar recule légèrement par rapport aux 130,87 gourdes de lundi. Le marché informel reste inchangé."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) affiche un taux de référence de 130,8335 gourde pour un dollar américain sur sa page « Taux du jour » datée du mardi 29 décembre 2026, soit environ 130,83 gourdes. Lundi 28 décembre, ce taux était de 130,87 gourdes."
+    },
+    "body": {
+      "fr": "La BRH mesure une baisse de 0,03 % par rapport à la veille. Sur le marché bancaire, la banque centrale indique 130,62 gourdes à l'achat et 131,71 gourdes à la vente, contre respectivement 130,68 et 131,78 gourdes lundi. Sur le marché informel, les taux ne changent pas : 131,15 gourdes à l'achat et 136 gourdes à la vente."
+    },
+    "sources": [
+      "BRH"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      }
+    ]
+  },
+  {
     "id": "opinion-cep-liste-preliminaire-motifs-pieces-candidats-ecartes-2026-12-28",
     "tier": "need-to-know",
     "topic": "politics",
@@ -294,60 +579,6 @@ export const STORIES: Story[] = [
       }
     ]
   },
-  {
-    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
-    "tier": "quick-hit",
-    "topic": "security",
-    "isBreaking": true,
-    "breakingHours": 12,
-    "publishedAt": "2026-12-28",
-    "publishedTime": "2026-12-28T06:10:54-05:00",
-    "headline": {
-      "fr": "Cuba : les États-Unis frappent une installation militaire et un chantier naval dans le port de La Havane"
-    },
-    "teaser": {
-      "fr": "Donald Trump a annoncé lundi 28 décembre 2026 une frappe « de précision » contre le programme cubain de drones et de missiles. Le gouvernement cubain dénonce une violation du droit international, et aucun bilan humain officiel n'a encore été publié."
-    },
-    "brief": {
-      "fr": "Le président américain Donald Trump a annoncé lundi 28 décembre 2026 que les États-Unis ont mené une frappe « de précision » contre Cuba, visant selon lui une installation militaire et un chantier naval dans le port de La Havane, rapportent la BBC et Les Echos. Il a affirmé que l'opération visait à éliminer le programme cubain de drones et de missiles offensifs."
-    },
-    "body": {
-      "fr": "Selon des responsables américains cités par CBS News et repris par la BBC, l'opération a commencé vers 2 heures du matin, heure de l'Est (7 heures GMT), et a été lancée depuis l'extérieur de l'espace aérien cubain. Le secrétaire à la Défense, Pete Hegseth, a indiqué que la frappe a été menée par le Commandement Sud des forces américaines avec des chasseurs F-35, et il a averti que toute riposte se heurtera à une « force écrasante », selon la BBC et franceinfo.\n\nDonald Trump a déclaré à Fox News que 32 bombes ont été larguées sur des cibles cubaines par des avions de chasse américains, et que l'armée cubaine n'a pas riposté, rapportent la BBC et France 24. Un journaliste de l'AFP présent à La Havane a entendu six explosions tôt dans la journée, selon franceinfo. Des responsables américains cités par CBS News ont indiqué que les frappes ont visé quatre entrepôts de La Havane qui abritaient des drones sous-marins et aériens, rapporte Les Echos.\n\nWashington justifie l'opération par l'existence d'un programme de drones d'attaque, aériens et amphibies, que Cuba aurait développé. Les Echos notent qu'aucun rapport officiel américain public n'est venu étayer ces accusations. Le secrétaire d'État Marco Rubio a qualifié ce programme de menace pour la sécurité nationale des États-Unis, selon franceinfo.\n\nLe gouvernement cubain a condamné l'attaque. « Nous exigeons le respect de la souveraineté cubaine. Cette agression viole le droit international », a écrit le ministère cubain de la Communication sur X, rapportent la BBC et l'agence Belga, citée par L'Avenir. Le ministère cubain des Affaires étrangères a qualifié l'attaque d'acte d'agression injustifié et de violation flagrante du droit international et de la Charte des Nations unies, et a affirmé que Cuba ne représente aucune menace pour les États-Unis, selon France 24. Le vice-ministre des Affaires étrangères, Carlos Fernández de Cossío, a publié le slogan « La patrie ou la mort, nous vaincrons », d'après la BBC et Les Echos.\n\nLe quotidien officiel Granma a confirmé que des installations du port de La Havane ont été attaquées par les États-Unis tôt le matin, selon France 24. L'ambassadrice de Cuba en France, Yurielkys Sarduy Martinez, a déclaré à BFMTV que le Conseil de défense nationale s'est réuni après les frappes, rapporte France 24.\n\nDonald Trump a dit au Wall Street Journal qu'il ne cherche pas à lancer d'autres frappes contre Cuba, selon France 24 et Les Echos. Deux responsables américains cités par CBS News ont également indiqué qu'aucune autre frappe n'est prévue, rapporte la BBC. La Federal Aviation Administration (FAA) a interdit aux pilotes et aux compagnies américaines de survoler l'espace aérien cubain en raison des risques liés à l'activité militaire en cours, selon la BBC.\n\nAucun bilan officiel des victimes n'a encore été publié lundi matin. La BBC a indiqué ne pas encore savoir si des personnes ont été tuées ou blessées, ni quelle est l'étendue des dégâts. L'Iran, la Russie, le Brésil et l'Espagne figurent parmi les pays qui ont condamné les frappes, selon franceinfo et France 24."
-    },
-    "sources": [
-      "BBC",
-      "Les Echos",
-      "franceinfo (avec AFP)",
-      "France 24",
-      "Belga / L'Avenir"
-    ],
-    "sourceLinks": [
-      {
-        "name": "BBC (28 décembre)",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
-      },
-      {
-        "name": "BBC, direct (28 décembre)",
-        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
-      },
-      {
-        "name": "Les Echos (28 décembre)",
-        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
-      },
-      {
-        "name": "franceinfo avec AFP (28 décembre)",
-        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
-      },
-      {
-        "name": "France 24, direct (28 décembre)",
-        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
-      },
-      {
-        "name": "L'Avenir / Belga (28 décembre)",
-        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
-      }
-    ]
-  },
 
   {
     "id": "qh-soldat-fadh-tue-policier-commission-enquete-pnh-2026-12-27",
@@ -568,39 +799,6 @@ export const STORIES: Story[] = [
       {
         "name": "BRH, taux du jour",
         "url": "https://www.brh.ht/taux-du-jour/"
-      }
-    ]
-  },
-  {
-    "id": "ntk-cote-ivoire-750-militaires-depart-29-decembre-frg-2026-12-26",
-    "tier": "need-to-know",
-    "topic": "security",
-    "publishedAt": "2026-12-26",
-    "publishedTime": "2026-12-26T08:20:00-05:00",
-    "headline": {
-      "fr": "Force de répression des gangs : la Côte d'Ivoire prévoit le départ de 750 militaires à partir du 29 décembre"
-    },
-    "teaser": {
-      "fr": "Le chef d'état-major ivoirien a remis le drapeau national au colonel Koupé Silué, chargé de conduire le contingent. Il s'agira du premier déploiement des forces armées ivoiriennes hors d'Afrique."
-    },
-    "brief": {
-      "fr": "La Côte d'Ivoire prévoit d'entamer le mardi 29 décembre 2026 le déploiement de 750 militaires en Haïti au sein de la Force de répression des gangs (FRG), autorisée par le Conseil de sécurité des Nations unies, rapporte RHINEWS. Le chef d'état-major général des armées ivoiriennes, le général Lassina Doumbia, a remis jeudi 24 décembre à Abidjan le drapeau national au colonel Koupé Silué, commandant du 2e bataillon d'infanterie mécanisée projetable, chargé de conduire cette mission."
-    },
-    "body": {
-      "fr": "« Les accords requis quant aux conditions juridiques de votre déploiement ont été conclus », a déclaré le général Doumbia, sans en préciser la teneur, selon RHINEWS. Le contingent, composé notamment de militaires de l'armée de terre et des forces spéciales, devra participer aux opérations contre les groupes armés, contribuer à la protection des civils et appuyer la Police nationale d'Haïti (PNH). Selon HaitiLibre, les premiers éléments précurseurs doivent partir à partir du 29 décembre, et les soldats ont suivi neuf mois de préparation, incluant l'apprentissage du créole et de la culture haïtienne.\n\nIl s'agira du premier déploiement d'un contingent des forces armées ivoiriennes en dehors du continent africain, soulignent les deux médias. Le Conseil de sécurité a prolongé le 30 septembre 2026, par sa résolution 2829, le mandat de la FRG jusqu'au 31 mars 2027. Le calendrier d'arrivée de l'ensemble des 750 militaires en Haïti n'a pas encore été communiqué."
-    },
-    "sources": [
-      "RHINEWS",
-      "HaitiLibre"
-    ],
-    "sourceLinks": [
-      {
-        "name": "RHINEWS (25 décembre)",
-        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-prevoit-le-depart-de-750-militaires-a-partir-du-29-decembre-pour-renforcer-la-force-de-repression-des-gangs/"
-      },
-      {
-        "name": "HaitiLibre",
-        "url": "https://www.haitilibre.com/article-49195-haiti-flash-750-militaires-de-la-cote-d-ivoire-en-partance-pour-haiti.html"
       }
     ]
   },
