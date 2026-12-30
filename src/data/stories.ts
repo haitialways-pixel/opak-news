@@ -16,6 +16,654 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "ntk-cep-olguilla-st-hillaire-accuse-jacceus-joseph-harcelement-2026-12-30",
+    "tier": "need-to-know",
+    "topic": "politics",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:41:18-05:00",
+    "headline": {
+      "fr": "CEP : une ancienne responsable électorale accuse le conseiller Jaccéus Joseph de harcèlement sexuel"
+    },
+    "teaser": {
+      "fr": "Olguilla St-Hillaire affirme avoir été révoquée après avoir refusé des avances sexuelles qu'elle attribue au conseiller électoral."
+    },
+    "brief": {
+      "fr": "Olguilla St-Hillaire, ancienne vice-présidente du Bureau électoral communal de Port-Margot, a accusé mardi 29 décembre 2026 le conseiller du Conseil électoral provisoire (CEP) Jaccéus Joseph de harcèlement sexuel présumé, rapporte Vant Bèf Info ce mercredi 30 décembre."
+    },
+    "body": {
+      "fr": "Dans ses déclarations à la presse, Olguilla St-Hillaire affirme que sa révocation est la conséquence de son refus de céder aux sollicitations sexuelles qu'elle attribue au conseiller électoral. Elle conteste cette décision, qu'elle juge injustifiée, ainsi que les conditions de son départ, selon Vant Bèf Info.\n\nElle précise avoir rejoint le Bureau électoral communal après un concours organisé par le CEP, au cours duquel elle dit avoir terminé à la deuxième place. Pour elle, ce parcours soulève des questions sur les motifs de son éviction.\n\nVant Bèf Info a demandé au CEP et à Jaccéus Joseph de répondre à ces accusations. Au moment de la publication de son article, mercredi matin, ni l'institution ni le conseiller n'avaient répondu."
+    },
+    "sources": [
+      "Vant Bèf Info (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (30 décembre)",
+        "url": "https://vantbefinfo.com/cep-olguilla-st-hillaire-accuse-le-conseiller-electoral-jacceus-joseph-de-harcelement-sexuel/"
+      }
+    ]
+  },
+  {
+    "id": "ntk-pierre-payen-offensive-pnh-frg-gang-taliban-jeff-larose-2026-12-30",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:40:18-05:00",
+    "headline": {
+      "fr": "Pierre Payen : la PNH et la FRG lancent une offensive contre le gang Taliban, la route nationale 1 perturbée"
+    },
+    "teaser": {
+      "fr": "Des blindés et des drones ont été engagés mardi contre les hommes de Jeff Larose. Aucun bilan n'a été communiqué dans l'après-midi."
+    },
+    "brief": {
+      "fr": "La Police nationale d'Haïti (PNH), appuyée par la Force de répression des gangs (FRG) et la Task Force, a lancé mardi 29 décembre 2026 une offensive contre le gang « Taliban » à Pierre Payen, dans la commune de Saint-Marc, rapporte Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Selon Le Facteur Haïti, cité par Vant Bèf Info, plusieurs membres du groupe de Jeff Larose, alias « Jeff Gwo Lwa », se seraient réfugiés à Pierre Payen après les opérations des soldats salvadoriens à Canaan. Ces opérations ont notamment détruit la résidence du chef de gang.\n\nÀ Pierre Payen, des policiers haïtiens ont combattu aux côtés de militaires tchadiens et sri-lankais. Radio Graphie fait état d'une colonne de véhicules blindés et de l'utilisation de drones kamikazes pour soutenir les unités au sol, tandis que Fierté FM rapporte des échanges de tirs entre les soldats de la FRG et les hommes armés.\n\nLes affrontements ont fortement perturbé la circulation sur la route nationale numéro 1, qui relie Port-au-Prince à l'Artibonite et au nord du pays. À 14 heures mardi, ni le commissariat de Saint-Marc ni le commandement de la FRG n'avaient donné de bilan humain ou matériel, indique Vant Bèf Info."
+    },
+    "sources": [
+      "Vant Bèf Info (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (29 décembre)",
+        "url": "https://vantbefinfo.com/les-hommes-de-jeff-canaan-dans-le-viseur-de-la-pnh-et-de-la-frg-a-pierre-payen/"
+      }
+    ]
+  },
+  {
+    "id": "qh-carrefour-centre-sportif-repris-fadh-salvadoriens-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:39:18-05:00",
+    "headline": {
+      "fr": "Carrefour : les forces de sécurité reprennent le Centre sportif avec l'appui de soldats salvadoriens"
+    },
+    "teaser": {
+      "fr": "Les Forces armées d'Haïti occupent le site depuis l'opération de mardi. Les combats continuent dans d'autres secteurs de la commune."
+    },
+    "brief": {
+      "fr": "Les forces de sécurité haïtiennes, avec l'appui de militaires salvadoriens, ont repris mardi 29 décembre 2026 le contrôle du Centre sportif de Carrefour, rapportent Vant Bèf Info et Diario Libre."
+    },
+    "body": {
+      "fr": "Après cette intervention, les Forces armées d'Haïti (FAd'H) ont pris position dans le Centre sportif pour garder le contrôle du site, selon Vant Bèf Info, dont Diario Libre a repris les informations. Le même jour, Radio Télé Signal a rapporté que des militaires salvadoriens menaient une autre opération à Mahotière 87.\n\nSelon Diario Libre, le Centre sportif est au moins le troisième site important de Carrefour repris par les autorités. Début décembre, le président salvadorien Nayib Bukele a annoncé la reprise de la principale centrale électrique et du quartier général des garde-côtes, lors d'une opération associant des soldats salvadoriens, la Police nationale, la Task Force et les garde-côtes haïtiens.\n\nLes combats entre les forces de sécurité et les gangs à Carrefour ont fait près de 300 morts, selon l'agence EFE citée par Diario Libre, et plus de 39000 personnes ont été déplacées. Le rapport de Diario Libre sur le Centre sportif ne donne pas de bilan propre à l'opération de mardi."
+    },
+    "sources": [
+      "Diario Libre (29 décembre)",
+      "Vant Bèf Info (29 décembre)",
+      "Radio Télé Signal (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Diario Libre (29 décembre)",
+        "url": "https://www.diariolibre.com/mundo/haiti/2026/12/29/fuerzas-haitianas-recuperan-el-centro-deportivo-de-carrefour/3761610"
+      },
+      {
+        "name": "Vant Bèf Info (29 décembre)",
+        "url": "https://x.com/vantbefinfo/status/2138013248649568435"
+      },
+      {
+        "name": "Radio Télé Signal (29 décembre)",
+        "url": "https://x.com/RadioTeleSIGNAL/status/2138007044741337281"
+      }
+    ]
+  },
+  {
+    "id": "qh-cep-recours-candidats-ecartes-debloke-ede-dupuy-privert-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:38:18-05:00",
+    "headline": {
+      "fr": "SUIVI : élections, le CEP prêt à réexaminer les dossiers des candidats présidentiels écartés"
+    },
+    "teaser": {
+      "fr": "Un conseiller électoral évoque un recours administratif devant les conseillers eux-mêmes. Jocelerme Privert a déjà contesté son exclusion."
+    },
+    "brief": {
+      "fr": "SUIVI, 30 décembre : le Conseil électoral provisoire (CEP) compte permettre aux candidats présidentiels non agréés de demander un recours administratif ou gracieux, a indiqué mardi 29 décembre 2026 un conseiller électoral au Nouvelliste."
+    },
+    "body": {
+      "fr": "La plupart des douze candidats présidentiels écartés au titre de l'article 153 du décret électoral ont annoncé leur intention de contester cette décision. D'après le conseiller cité par Le Nouvelliste, le décret et le calendrier électoraux ne prévoient pas explicitement de recours pour eux, mais le CEP leur reconnaît le droit de demander un réexamen. Les conseillers eux-mêmes examineraient ces demandes, et non les organes chargés du contentieux électoral.\n\nLe même jour, sur Radio Magik 9, l'avocat Samuel Madistin a estimé que le recours gracieux est la seule voie ouverte à ces candidats, toujours selon Le Nouvelliste. Il a cité les erreurs matérielles ou les motifs erronés parmi les raisons qui permettraient de demander au CEP de revoir sa décision. La veille, l'avocat Patrick Laurent a défendu au contraire l'existence de deux voies de recours.\n\nEntre-temps, le cabinet d'avocats de l'ancien président provisoire Jocelerme Privert a déposé lundi 28 décembre une requête au Bureau électoral départemental de l'Ouest 1, rapporte RHINEWS. Privert conteste la légalité de la mention des sanctions canadiennes sur son certificat de police et affirme qu'aucun tribunal haïtien ne l'a condamné au pénal."
+    },
+    "sources": [
+      "Le Nouvelliste (29 décembre)",
+      "RHINEWS (29 décembre)",
+      "Juno7 (27 et 28 décembre)",
+      "Vant Bèf Info (27 décembre)",
+      "RHINEWS (28 décembre)",
+      "Gazette Haiti (27 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275375/le-cep-ouvre-la-voie-a-un-recours-administratif-pour-les-candidats-non-agrees"
+      },
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275361/il-ny-a-pas-de-recours-en-contentieux-pour-les-aspirants-candidats-non-agrees-selon-me-samuel-madistin"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/ecarte-de-la-course-a-la-presidence-jocelerme-privert-conteste-la-legalite-de-la-mention-des-sanctions-canadiennes-sur-son-certificat-de-police/"
+      },
+      {
+        "name": "Juno7, DEBLOKE (28 décembre)",
+        "url": "https://www.juno7.ht/debloke-38-candidats-recours-cep"
+      },
+      {
+        "name": "Juno7, EDE (27 décembre)",
+        "url": "https://www.juno7.ht/ede-claude-joseph-recours-cep"
+      },
+      {
+        "name": "Vant Bèf Info, Ayiti Transfòme (27 décembre)",
+        "url": "https://vantbefinfo.com/haiti-politique-ayiti-transfome-annonce-des-recours-legaux-pour-defendre-la-candidature-de-jocelerme-privert/"
+      },
+      {
+        "name": "RHINEWS, Dominique Dupuy (28 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-presidentielle-ecartee-de-la-liste-preliminaire-du-cep-dominique-dupuy-annonce-un-recours-et-redoute-une-selection-deguisee/"
+      },
+      {
+        "name": "Gazette Haiti, FCN (27 décembre)",
+        "url": "https://gazettehaiti.com/node/14757"
+      },
+      {
+        "name": "Juno7, Stéphane Vincent (27 décembre)",
+        "url": "https://www.juno7.ht/stephane-vincent-retrait-deputation-petion-ville"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-cep-liste-preliminaire-candidats-agrees-26-decembre-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:37:18-05:00",
+    "headline": {
+      "fr": "SUIVI : le CEP complète la liste préliminaire des candidats à la députation, 1181 retenus"
+    },
+    "teaser": {
+      "fr": "Le Conseil électoral a ajouté 19 circonscriptions et 189 candidatures. La liste couvre désormais les 119 circonscriptions du pays."
+    },
+    "brief": {
+      "fr": "SUIVI, 30 décembre : le Conseil électoral provisoire (CEP) a ajouté mardi 29 décembre 2026 19 circonscriptions à la liste préliminaire des candidats agréés à la députation, portant le total à 1181 candidats pour les 119 circonscriptions du pays, rapportent HaitiLibre et RHINEWS."
+    },
+    "body": {
+      "fr": "Dans les 19 circonscriptions ajoutées, le CEP a retenu 189 personnes, dont 173 hommes et 16 femmes, soit 8,5 % de femmes, selon le communiqué publié par HaitiLibre. Ces circonscriptions se trouvent dans l'Ouest, la Grand'Anse, le Nord, le Nord-Ouest, le Sud et le Sud-Est.\n\nAu niveau national, les 1181 candidats agréés représentent 63,8 % des 1851 personnes inscrites à la députation. Le CEP indique avoir pris cette décision conformément à l'article 165 du décret électoral du 6 octobre 2026.\n\nLa première publication de la liste, dimanche 27 décembre, a retenu 19 candidats à la présidence. Les anciens présidents Michel Martelly et Jocelerme Privert, ainsi que Martine Moïse, n'y figurent pas, et plusieurs candidats écartés ont annoncé ou déposé des recours."
+    },
+    "sources": [
+      "HaitiLibre (29 décembre)",
+      "RHINEWS (29 décembre)",
+      "CEP (note du 27 décembre)",
+      "Le Nouvelliste (27 décembre)",
+      "Juno7 (27 décembre)",
+      "HaitiLibre",
+      "Le Quotidien 509 (27 décembre)",
+      "Vant Bèf Info (27 décembre)",
+      "RHINEWS (28 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "HaitiLibre (29 décembre)",
+        "url": "https://www.haitilibre.com/article-49223-haiti-flash-liste-preliminaire-des-candidats-agrees-a-la-deputation-des-19-circonscriptions-ajoutees-officiel.html"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/le-cep-complete-la-liste-preliminaire-des-candidats-a-la-deputation-dans-les-119-circonscriptions-electorales/"
+      },
+      {
+        "name": "CEP, note de presse (27 décembre)",
+        "url": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/"
+      },
+      {
+        "name": "HaitiLibre, listes officielles",
+        "url": "https://www.haitilibre.com/article-49209-haiti-flash-listes-preliminaires-des-candidats-agrees-presidence-senat-depute-officielles.html"
+      },
+      {
+        "name": "Le Nouvelliste (27 décembre)",
+        "url": "https://lenouvelliste.com/article/275261/19-candidats-a-la-presidence-agrees-par-le-cep-sur-31"
+      },
+      {
+        "name": "Juno7, les 14 absents (27 décembre)",
+        "url": "https://www.juno7.ht/haiti-14-candidats-absents-cep"
+      },
+      {
+        "name": "Le Quotidien 509, motifs (27 décembre)",
+        "url": "https://lequotidien509.com/presidentielle-en-haiti-les-trois-candidats-sous-sanctions-ecartes-avec-un-certificat-de-police-positif-de-la-dcpj/"
+      },
+      {
+        "name": "Le Quotidien 509, 1 268 agréés (27 décembre)",
+        "url": "https://lequotidien509.com/haiti-elections-une-liste-preliminaire-deja-mise-en-cause-1-268-candidats-agrees-sur-2-416-inscrits-19-presidents-agrees/"
+      },
+      {
+        "name": "Vant Bèf Info, Sénat (27 décembre)",
+        "url": "https://vantbefinfo.com/elections-2027-le-cep-agree-257-candidats-aux-senatoriales-dans-les-dix-departements/"
+      },
+      {
+        "name": "RHINEWS, législatives (28 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-legislatives-de-2027-le-cep-agree-1-249-candidats-dont-seulement-116-femmes-soit-929/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:36:18-05:00",
+    "headline": {
+      "fr": "SUIVI : Cuba, Haïti organise le retour volontaire de ses étudiants après les frappes américaines"
+    },
+    "teaser": {
+      "fr": "Un premier vol était prévu mardi, mais son départ n'a pas été confirmé. Aux États-Unis, les démocrates préparent un vote sur de nouvelles frappes."
+    },
+    "brief": {
+      "fr": "SUIVI, 30 décembre : le ministère haïtien des Affaires étrangères et des Cultes (MAEC) a annoncé mardi 29 décembre 2026 l'organisation du retour volontaire des étudiants haïtiens qui se trouvent à Cuba, au lendemain des frappes américaines dans le port de La Havane, rapporte RHINEWS."
+    },
+    "body": {
+      "fr": "Le ministère a prévu un premier vol pour mardi même, mais à 23 h 21 le départ de ce vol et l'arrivée des étudiants en Haïti n'étaient pas confirmés, selon RHINEWS. Le MAEC, qui travaille avec l'ambassade d'Haïti à La Havane, n'a précisé ni le nombre d'étudiants concernés ni l'aéroport de destination.\n\nLa chancellerie a d'abord appelé, le 28 décembre, les Haïtiens présents à Cuba à limiter leurs déplacements au strict nécessaire. Elle a aussi mis en place une page spéciale d'assistance consulaire.\n\nAux États-Unis, les démocrates prévoient de soumettre au vote de la Chambre des représentants, dès le 5 janvier 2027, une résolution visant à empêcher de nouvelles opérations militaires contre Cuba sans l'autorisation du Congrès, rapporte également RHINEWS. Le représentant Gregory Meeks et le sénateur Chris Coons préparent ce texte. Meeks a dit s'attendre à un veto de Donald Trump.\n\nLe 28 décembre, le président américain a annoncé une frappe contre une installation militaire et un chantier naval du port de La Havane. Washington affirme avoir visé le programme cubain de drones et de missiles, tandis que Cuba dénonce une agression."
+    },
+    "sources": [
+      "RHINEWS (29 décembre)",
+      "The Haitian Times (29 décembre)",
+      "Vant Bèf Info (29 décembre)",
+      "BBC",
+      "Les Echos",
+      "franceinfo (avec AFP)",
+      "France 24",
+      "Belga / L'Avenir"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/apres-les-frappes-americaines-contre-cuba-haiti-organise-le-retour-volontaire-de-ses-etudiants/"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/actualites/cuba-les-democrates-americains-prevoient-un-vote-le-5-janvier-pour-empecher-trump-de-lancer-de-nouvelles-frappes-sans-lautorisation-du-congres/"
+      },
+      {
+        "name": "The Haitian Times (29 décembre)",
+        "url": "https://haitiantimes.com/2026/12/29/haiti-urges-nationals-caution-us-attacks-cuba/"
+      },
+      {
+        "name": "Vant Bèf Info (29 décembre)",
+        "url": "https://vantbefinfo.com/cuba-les-etats-unis-defendent-leurs-frappes-devant-lonu-moscou-et-pekin-condamnent/"
+      },
+      {
+        "name": "BBC (28 décembre)",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+      },
+      {
+        "name": "BBC, direct (28 décembre)",
+        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
+      },
+      {
+        "name": "Les Echos (28 décembre)",
+        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
+      },
+      {
+        "name": "franceinfo avec AFP (28 décembre)",
+        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
+      },
+      {
+        "name": "France 24, direct (28 décembre)",
+        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+      },
+      {
+        "name": "L'Avenir / Belga (28 décembre)",
+        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-mar-a-lago-29-decembre-haiti-absente-invites-trump-abinader-2026-12-23",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:35:18-05:00",
+    "headline": {
+      "fr": "SUIVI : Mar-a-Lago, Trump ne répond pas précisément à une question sur l'avenir d'Haïti"
+    },
+    "teaser": {
+      "fr": "Aucun Haïtien ne figurait parmi les participants annoncés à la réunion régionale. Cuba a dominé les échanges publics."
+    },
+    "brief": {
+      "fr": "SUIVI, 30 décembre : Donald Trump n'a pas donné de réponse précise à un journaliste qui lui a demandé quels résultats il attend en Haïti d'ici décembre 2027, lors de la réunion régionale organisée mardi soir 29 décembre 2026 à Mar-a-Lago, rapporte Rezo Nòdwès."
+    },
+    "body": {
+      "fr": "Le président américain a répondu en parlant des avantages de la coopération régionale, avant d'évoquer le Venezuela et l'Iran. Selon Rezo Nòdwès, qui s'appuie sur la transcription de Roll Call, Haïti n'a été nommée qu'une seule fois pendant les quelque 87 minutes d'échanges, dans la question de ce journaliste.\n\nTrump a reçu les représentants de quatorze pays du « Bouclier des Amériques », parmi lesquels les présidents salvadorien Nayib Bukele et dominicain Luis Abinader. La liste officielle des participants ne comprenait aucune délégation haïtienne.\n\nIntervenant pendant la réunion, Nayib Bukele a attribué la persistance de la criminalité au manque de volonté politique des dirigeants. Rezo Nòdwès précise que, mercredi matin, aucun communiqué officiel consulté par le média ne confirmait la tenue de la rencontre annoncée entre Trump, Bukele et Abinader au sujet d'Haïti."
+    },
+    "sources": [
+      "Rezo Nòdwès (30 décembre)",
+      "NAGO"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (30 décembre)",
+        "url": "https://rezonodwes.com/2026/12/mar-a-lago-interroge-sur-haiti-devant-bukele-et-abinader-trump-elude-la-question-fils-aime-et-sa-chanceliere-absents/"
+      },
+      {
+        "name": "NAGO (22 décembre)",
+        "url": "https://news.nago.tv/fr/trump-invite-14-dirigeants-a-mar-a-lago-le-29-decembre-mais-haiti-ne-figure-pas"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-gossip-cep-grand-anse-magalie-georges-jean-jean-roosevelt-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "gossip",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:34:18-05:00",
+    "headline": {
+      "fr": "Grand'Anse : des proches de Jean Jean Roosevelt soupçonnent un conflit d'intérêts au CEP"
+    },
+    "teaser": {
+      "fr": "Ils visent la conseillère Magalie Georges après le rejet de la candidature du chanteur. L'équipe du candidat dont elle serait l'épouse dément toute intervention."
+    },
+    "brief": {
+      "fr": "Des proches du chanteur Jean Jean Roosevelt soupçonnent la conseillère électorale Magalie Georges d'avoir favorisé la candidature au Sénat de l'homme qu'ils présentent comme son époux, dans la Grand'Anse, rapporte Rezo Nòdwès mardi 29 décembre 2026."
+    },
+    "body": {
+      "fr": "Ces accusations viennent de membres de l'équipe de campagne du chanteur, selon le média. Celui-ci précise que ni le favoritisme allégué ni le lien matrimonial invoqué n'ont été établis de manière indépendante.\n\nJean Jean Roosevelt, originaire de Bonbon et candidat sous la bannière de SOLÈY, ne figure pas sur la liste préliminaire des 23 candidats agréés au Sénat dans la Grand'Anse, publiée dimanche 27 décembre. Rezo Nòdwès a relevé que la signature de Magalie Georges apparaît au bas des deux pages de cette liste. L'artiste a annoncé lundi son intention de contester son exclusion.\n\nRadio Metronome a également rapporté ces accusations et identifié l'autre candidat comme le syndicaliste Jean Lavaud Frédérick, qui se présente pour Ayiti Transfòme et qu'elle désigne comme l'époux de la conseillère. Dans une note signée par son directeur de campagne, Eveny Montina, l'équipe de ce candidat a qualifié les accusations d'infondées, a nié toute tentative d'influencer le CEP et s'est réservé le droit d'engager des actions pour défendre sa réputation."
+    },
+    "sources": [
+      "Rezo Nòdwès (29 décembre)",
+      "Radio Metronome (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (29 décembre)",
+        "url": "https://rezonodwes.com/2026/12/haiti-affaire-de-famille-au-cep-magalie-georges-accusee-de-favoriser-son-epoux-au-detriment-du-chanteur-jean-jean-roosevelt/"
+      },
+      {
+        "name": "Radio Metronome (29 décembre)",
+        "url": "https://x.com/Radio_Metronome/status/2137935714180338108"
+      },
+      {
+        "name": "Radio Metronome (29 décembre)",
+        "url": "https://x.com/Radio_Metronome/status/2138025504061927813"
+      }
+    ]
+  },
+  {
+    "id": "qh-cscca-audit-opc-renan-hedouville-191-millions-irregularites-2026-12-29",
+    "tier": "quick-hit",
+    "topic": "justice",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:33:18-05:00",
+    "headline": {
+      "fr": "SUIVI : OPC, Renan Hédouville conteste les 191 millions de gourdes d'irrégularités relevés par la Cour des comptes"
+    },
+    "teaser": {
+      "fr": "L'ancien Protecteur du citoyen parle de chiffres inventés. RHINEWS n'a pas pu vérifier ses accusations de manipulation."
+    },
+    "brief": {
+      "fr": "SUIVI, 30 décembre : l'ancien Protecteur du citoyen Renan Hédouville a rejeté les conclusions de l'audit de la Cour supérieure des comptes et du contentieux administratif (CSCCA), qui relève plus de 191 millions de gourdes d'irrégularités pendant sa direction de l'Office de la protection du citoyen (OPC), rapporte RHINEWS mercredi 30 décembre 2026."
+    },
+    "body": {
+      "fr": "Dans une note datée du 25 décembre, Renan Hédouville affirme que le rapport contient des « chiffres inventés de toutes pièces ». Selon lui, son ancien collaborateur Pierre Richard Étienne aurait préparé le document sur les consignes de Pierre Espérance, directeur exécutif du Réseau national de défense des droits humains (RNDDH). Il dénonce ce qu'il décrit comme une campagne de dénigrement contre lui.\n\nL'ancien responsable relève aussi l'absence de données financières pour l'exercice 2019-2020. RHINEWS a constaté que cette année manque effectivement dans les tableaux récapitulatifs du rapport. Le média ajoute qu'il n'a pas pu vérifier de manière indépendante les accusations de manipulation et d'intervention de Pierre Espérance.\n\nL'audit porte sur la période d'octobre 2017 à septembre 2024 et recense 191130644,74 gourdes d'irrégularités, notamment dans les achats de véhicules, le carburant, les voyages et les contrats de services. Selon RHINEWS, ce document a été rédigé pendant la phase non contentieuse du contrôle. Il n'impose pas de remboursement et ne constitue pas une décision de justice établissant un détournement de fonds."
+    },
+    "sources": [
+      "RHINEWS (30 décembre)",
+      "RHINEWS (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (30 décembre)",
+        "url": "https://www.rhinews.com/actualites/haiti-renan-hedouville-conteste-le-rapport-de-la-cscca-sur-les-191-millions-de-gourdes-dirregularites-relevees-dans-sa-gestion-de-lopc/"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/actualites/haiti-gestion-de-renan-hedouville-a-lopc-la-cscca-releve-plus-de-191-millions-de-gourdes-dirregularites-financieres/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-diaspora-vote-pilote-projet-decret-maec-cep-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:32:18-05:00",
+    "headline": {
+      "fr": "Diaspora : les Affaires étrangères et le CEP préparent un décret pour tester le vote des Haïtiens de l'étranger"
+    },
+    "teaser": {
+      "fr": "Les pays concernés, le mode de vote et le financement de cette expérience ne sont pas encore connus."
+    },
+    "brief": {
+      "fr": "Le ministère des Affaires étrangères et des Cultes (MAEC) et le Conseil électoral provisoire (CEP) préparent un projet de décret pour organiser un vote pilote des Haïtiens vivant à l'étranger, a annoncé la chancellerie mardi 29 décembre 2026, rapporte RHINEWS."
+    },
+    "body": {
+      "fr": "La ministre Raina Forbin en a discuté lundi 28 décembre avec le conseiller électoral Patrick Saint-Hilaire, en présence du directeur général du ministère, Christian Toussaint. Cet essai doit permettre de tester les modalités de participation de la diaspora avant une éventuelle extension.\n\nLe décret électoral révisé, publié le 6 octobre 2026, autorise déjà les Haïtiens de l'étranger ayant la qualité d'électeur à participer à la présidentielle et à la ratification populaire d'un nombre limité de modifications constitutionnelles, dans les communautés désignées par le CEP.\n\nLe projet de décret n'a fait l'objet d'aucune annonce d'adoption. Les autorités n'ont pas indiqué les pays qui participeront à l'essai, la manière d'identifier et d'inscrire les électeurs, le mode de vote envisagé ou le financement de l'opération."
+    },
+    "sources": [
+      "RHINEWS (29 décembre)",
+      "Le Nouvelliste (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-le-gouvernement-et-le-cep-preparent-un-projet-de-decret-pour-experimenter-le-vote-de-la-diaspora/"
+      },
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275362/le-maec-et-le-cep-discutent-dun-projet-de-vote-pilote-pour-les-haitiens-vivant-a-letranger"
+      }
+    ]
+  },
+  {
+    "id": "qh-fankandida-femmes-candidates-elections-2027-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:31:18-05:00",
+    "headline": {
+      "fr": "Élections 2027 : une plateforme en ligne montre la faible présence des femmes aux postes nationaux"
+    },
+    "teaser": {
+      "fr": "Selon FanmKandida, les femmes représentent plus de la moitié des électeurs inscrits, mais une seule est agréée pour la présidentielle."
+    },
+    "brief": {
+      "fr": "Une seule femme, Marie Anne Savannah Hadid Savary, figure parmi les 19 candidats agréés à la présidentielle sur la liste préliminaire du 27 décembre 2026, relève la plateforme FanmKandida.fokyola.ht, citée par Le Nouvelliste mardi 29 décembre."
+    },
+    "body": {
+      "fr": "Cette plateforme rassemble des données sur les candidatures féminines, les électrices et la place des femmes dans les organisations politiques. Selon ses chiffres, seules trois femmes se sont inscrites à la présidentielle sur 33 candidatures. Elles sont 78 sur 535 inscrits au Sénat et 139 sur 1848 inscrits à la députation. La plateforme souligne que ces proportions restent loin du quota de 30 % prévu par la loi.\n\nLes femmes sont plus nombreuses dans les courses locales. Elles représentent 36,8 % des candidatures à la mairie, 34,9 % aux CASEC et 41 % aux ASEC. Cependant, seulement 205 des 1646 cartels municipaux recensés par Fòk Yo La le 26 décembre sont dirigés par des femmes, soit 12,5 %.\n\nLes femmes constituent pourtant 51,2 % des électeurs inscrits, soit 559326 personnes sur 1092983, et 55,7 % des membres des structures politiques, d'après les mêmes données."
+    },
+    "sources": [
+      "Le Nouvelliste (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275354/que-deviennent-les-femmes-dans-la-course-electorale-2027"
+      }
+    ]
+  },
+  {
+    "id": "qh-champ-de-mars-deplaces-carrefour-pluie-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:30:18-05:00",
+    "headline": {
+      "fr": "Champ de Mars : la pluie aggrave les conditions de vie des déplacés de Carrefour"
+    },
+    "teaser": {
+      "fr": "Des centaines de personnes ont passé la nuit sous des bâches. Certaines dénoncent le manque d'aide des autorités."
+    },
+    "brief": {
+      "fr": "Des centaines de personnes ayant fui les violences à Carrefour ont subi de fortes pluies lundi soir 28 décembre 2026 sous les bâches où elles se sont installées au Champ de Mars, à Port-au-Prince, rapporte Vant Bèf Info mardi 29 décembre."
+    },
+    "body": {
+      "fr": "Plusieurs de ces déplacés ont eu du mal à se protéger de la pluie, et la situation a été particulièrement difficile pour les familles avec de jeunes enfants, exposés à l'humidité. Ces familles ont quitté Carrefour depuis une vingtaine de jours en raison des affrontements entre groupes armés et forces de l'ordre.\n\nCertains déplacés reprochent au gouvernement, et en particulier au Premier ministre Alix Didier Fils-Aimé, de ne pas prendre de mesures concrètes pour améliorer leurs conditions d'accueil. Ils disent avoir du mal à trouver de la nourriture, de l'eau potable et un abri sûr.\n\nD'après Vant Bèf Info, beaucoup d'autres habitants ont fui vers Léogâne, Petit-Goâve ou d'autres communes. Ceux qui restent au Champ de Mars espèrent une amélioration de la sécurité à l'entrée sud de la capitale pour pouvoir rentrer chez eux. L'aide annoncée par l'Union européenne et le Bureau des Nations unies pour la coordination des affaires humanitaires est attendue par ces familles, dont les besoins restent considérables."
+    },
+    "sources": [
+      "Vant Bèf Info (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (29 décembre)",
+        "url": "https://vantbefinfo.com/champ-de-mars-sous-la-pluie-des-deplaces-de-carrefour-passent-une-nouvelle-nuit-difficile/"
+      }
+    ]
+  },
+  {
+    "id": "qh-kenscoff-mairie-absence-maire-titulaire-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "governance",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:29:18-05:00",
+    "headline": {
+      "fr": "Kenscoff : Jean Max Duvivier demande la désignation d'un maire pour débloquer la mairie"
+    },
+    "teaser": {
+      "fr": "L'absence de titulaire empêche la municipalité de gérer normalement ses finances, affirme-t-il sur Radio Magik 9."
+    },
+    "brief": {
+      "fr": "Jean Max Duvivier a appelé mardi 29 décembre 2026 le gouvernement à désigner un maire titulaire à Kenscoff, où la mairie rencontre des difficultés administratives et financières, rapporte Le Nouvelliste."
+    },
+    "body": {
+      "fr": "Invité de l'émission Panel Magik sur Radio Magik 9, Jean Max Duvivier a expliqué que l'absence de maire titulaire empêche plusieurs administrations communales d'assurer toutes leurs responsabilités, notamment la gestion de leurs finances.\n\n« Tant que cette situation ne sera pas résolue, toutes ces mairies resteront paralysées », a-t-il déclaré. Il demande une intervention du gouvernement pour Kenscoff ainsi que pour les autres communes placées dans la même situation."
+    },
+    "sources": [
+      "Le Nouvelliste (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275365/la-mairie-de-kenscoff-en-attente-de-la-nomination-dun-cartel-pour-adresser-les-problemes-administratifs"
+      }
+    ]
+  },
+  {
+    "id": "qh-sunrise-airways-brunhi-salvant-punta-cana-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:28:18-05:00",
+    "headline": {
+      "fr": "Sunrise Airways : un passager dit être resté bloqué en République dominicaine, la compagnie conteste sa version"
+    },
+    "teaser": {
+      "fr": "Brunhi Salvant affirme que plusieurs problèmes de vol lui ont fait manquer des engagements en Haïti."
+    },
+    "brief": {
+      "fr": "Brunhi Salvant, un créateur de contenu haïtiano-américain, affirme être resté bloqué plusieurs jours en République dominicaine après des problèmes avec des vols de Sunrise Airways, rapporte The Haitian Times mardi 29 décembre 2026. La compagnie conteste sa version."
+    },
+    "body": {
+      "fr": "Cet habitant de Fitchburg, dans le Massachusetts, devait prendre le 17 décembre un vol de 15 heures entre Punta Cana et le Cap-Haïtien. Il dit être arrivé à l'aéroport à 14 h 06, après avoir reçu un courriel indiquant que l'embarquement commencerait à 14 h 20, et avoir ensuite appris que l'enregistrement était terminé. Il a manqué des événements culturels et des rendez-vous professionnels en Haïti.\n\nStéphanie Armand, conseillère en communication de Sunrise Airways, a répondu le 21 décembre au média que le passager s'est présenté au comptoir à 14 heures, trop tard pour un vol international. La compagnie indique toutefois avoir fait une exception pour lui permettre de prendre un autre vol.\n\nLes conditions générales de transport de Sunrise Airways, consultées par The Haitian Times, prévoient la fermeture de l'enregistrement international 40 minutes avant le départ, soit 14 h 20 dans le cas de ce vol. Le site de la compagnie recommande par ailleurs aux passagers internationaux d'arriver trois heures avant le départ. Brunhi Salvant affirme que, le lendemain, Sunrise lui a demandé de payer de nouveau le plein tarif de son billet."
+    },
+    "sources": [
+      "The Haitian Times (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "The Haitian Times (29 décembre)",
+        "url": "https://haitiantimes.com/2026/12/29/haitian-passenger-sunrise-airways-travel-difficulties/"
+      }
+    ]
+  },
+  {
+    "id": "qh-cinemha-nouveau-media-cinema-haiti-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:27:18-05:00",
+    "headline": {
+      "fr": "CINEMHA, un nouveau média consacré au cinéma haïtien et à la culture populaire"
+    },
+    "teaser": {
+      "fr": "L'équipe a présenté cette plateforme le 23 décembre à Delmas 60, devant des journalistes et des invités."
+    },
+    "brief": {
+      "fr": "Un nouveau média consacré au cinéma et à la culture populaire, CINEMHA, a été lancé officiellement le 23 décembre 2026 dans les locaux de Haiti Brand, à Delmas 60, rapporte Le Nouvelliste mardi 29 décembre."
+    },
+    "body": {
+      "fr": "Devant des journalistes et des invités, les responsables ont présenté la plateforme et son slogan, « Le cinéma vu d'Haïti ». Ils veulent aussi ouvrir un débat sur l'industrie cinématographique nationale et sa place dans l'économie du pays.\n\nLe Nouvelliste rapporte que l'équipe a résumé sa démarche par une question adressée au public : « Quand raconterons-nous Haïti avec notre propre voix ? »"
+    },
+    "sources": [
+      "Le Nouvelliste (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275363/cinemha-un-nouveau-media-specialise-dans-le-cinema-en-haiti"
+      }
+    ]
+  },
+  {
+    "id": "qh-deces-jean-charles-moliere-louis-journaliste-sportif-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:26:18-05:00",
+    "headline": {
+      "fr": "La presse sportive haïtienne perd Jean Charles Molière Louis, ancien animateur de « La Ronde des stades »"
+    },
+    "teaser": {
+      "fr": "Originaire de Ganthier, ce journaliste a consacré plus de trente ans au sport, à la radio comme dans la presse écrite."
+    },
+    "brief": {
+      "fr": "Le journaliste sportif Jean Charles Molière Louis, surnommé « Nan tout kwen », est décédé à Port-au-Prince pendant le week-end, a annoncé Le Nouvelliste mardi 29 décembre 2026."
+    },
+    "body": {
+      "fr": "Originaire de Ganthier, Jean Charles Molière Louis a passé plus de trente ans dans le journalisme. Il s'est fait connaître en animant « La Ronde des stades » sur la Radio nationale d'Haïti à la fin des années 1980 et pendant les années 1990, avant de travailler aussi pour la presse écrite, notamment au Nouvelliste.\n\nLe quotidien lui a consacré deux articles mardi soir. Le premier situe son décès au lundi 28 décembre, tandis que le second indique le dimanche 27 décembre. Le Nouvelliste ne donne pas la cause de sa mort."
+    },
+    "sources": [
+      "Le Nouvelliste (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275381/jean-charles-moliere-louis-la-presse-sportive-perd-une-voix-et-une-plume"
+      },
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275369/jean-charles-moliere-louis-fait-le-grand-voyage"
+      }
+    ]
+  },
+  {
+    "id": "qh-brh-taux-reference-130-90-2026-12-30",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:25:18-05:00",
+    "headline": {
+      "fr": "La BRH affiche un taux de référence de 130,90 gourdes pour un dollar ce mercredi 30 décembre"
+    },
+    "teaser": {
+      "fr": "Le dollar augmente légèrement par rapport à mardi. Sur le marché informel, il se vend toujours à 136 gourdes."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) affiche un taux de référence de 130,8961 gourdes pour un dollar américain ce mercredi 30 décembre 2026, soit environ 130,90 gourdes. Mardi 29 décembre, ce taux était d'environ 130,83 gourdes."
+    },
+    "body": {
+      "fr": "La banque centrale mesure une hausse de 0,05 % par rapport à la veille. Sur le marché bancaire, elle indique 130,73 gourdes à l'achat et 131,55 gourdes à la vente. Sur le marché informel, les taux restent inchangés, à 131,15 gourdes à l'achat et 136 gourdes à la vente."
+    },
+    "sources": [
+      "BRH",
+      "Juno7 (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH, taux du jour",
+        "url": "https://www.brh.ht/taux-du-jour/"
+      },
+      {
+        "name": "Juno7 (30 décembre)",
+        "url": "https://www.juno7.ht/taux-brh-30-decembre-2026"
+      }
+    ]
+  },
+  {
     "id": "opinion-decret-organisation-judiciaire-consultation-magistrats-2026-12-30",
     "tier": "need-to-know",
     "topic": "justice",
@@ -130,69 +778,6 @@ export const STORIES: Story[] = [
     "isFollowUp": true
   },
   {
-    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
-    "tier": "need-to-know",
-    "topic": "security",
-    "publishedAt": "2026-12-29",
-    "publishedTime": "2026-12-29T15:51:02-05:00",
-    "headline": {
-      "fr": "SUIVI : Cuba, les États-Unis défendent leurs frappes à l'ONU et Haïti appelle ses ressortissants à la prudence"
-    },
-    "teaser": {
-      "fr": "Le Conseil de sécurité a débattu mardi de l'attaque contre La Havane. La chancellerie haïtienne dit coordonner l'aide aux Haïtiens présents à Cuba, surtout les étudiants."
-    },
-    "brief": {
-      "fr": "SUIVI, 29 décembre : les États-Unis ont défendu mardi 29 décembre 2026 devant le Conseil de sécurité des Nations unies leurs frappes de la veille contre Cuba, tandis que le gouvernement haïtien recommande à ses ressortissants présents sur l'île de limiter leurs déplacements, rapportent Vant Bèf Info et The Haitian Times."
-    },
-    "body": {
-      "fr": "Devant le Conseil de sécurité, l'ambassadeur américain Mike Waltz a affirmé que l'opération visait à détruire des capacités offensives qui menacent la sécurité des États-Unis, rapporte Vant Bèf Info. La Russie et la Chine ont condamné l'attaque et exigé l'arrêt des opérations. L'ambassadeur chinois Fu Cong a averti que le recours à la force pouvait ouvrir une « boîte de Pandore » et a demandé à Washington de reprendre le dialogue avec La Havane. Le secrétaire général de l'ONU, António Guterres, a appelé les deux pays à éviter une nouvelle escalade. Le Conseil a discuté de l'affaire sans annoncer de décision contraignante.\n\nEn Haïti, le ministère des Affaires étrangères a conseillé lundi aux Haïtiens vivant à Cuba de suivre les consignes des autorités locales et de rester en contact avec l'ambassade d'Haïti. Selon The Haitian Times, le ministère affirme prendre des mesures pour assurer l'assistance et la protection consulaires des ressortissants haïtiens, en particulier des étudiants. La chancellerie n'a pas publié de position officielle sur les frappes elles-mêmes.\n\nMardi, l'ambassade de Cuba à Port-au-Prince a toutefois déclaré dans un communiqué que la ministre haïtienne des Affaires étrangères, Raina Forbin, a reçu l'ambassadeur cubain Ricardo García Nápoles et lui a exprimé sa solidarité. Plusieurs organisations haïtiennes, dont la PAPDA et l'UNNOH, se sont aussi rendues à l'ambassade pour exprimer leur soutien au peuple cubain, rapporte The Haitian Times.\n\nLe 28 décembre, le président américain Donald Trump a annoncé une frappe « de précision » contre une installation militaire et un chantier naval dans le port de La Havane. Washington affirme avoir visé le programme cubain de drones et de missiles, tandis que Cuba dénonce une agression. L'administration fédérale américaine de l'aviation (FAA) a interdit aux compagnies et pilotes américains de survoler l'espace aérien cubain en raison des risques liés à l'activité militaire, selon la BBC."
-    },
-    "sources": [
-      "The Haitian Times (29 décembre)",
-      "Vant Bèf Info (29 décembre)",
-      "BBC",
-      "Les Echos",
-      "franceinfo (avec AFP)",
-      "France 24",
-      "Belga / L'Avenir"
-    ],
-    "sourceLinks": [
-      {
-        "name": "The Haitian Times (29 décembre)",
-        "url": "https://haitiantimes.com/2026/12/29/haiti-urges-nationals-caution-us-attacks-cuba/"
-      },
-      {
-        "name": "Vant Bèf Info (29 décembre)",
-        "url": "https://vantbefinfo.com/cuba-les-etats-unis-defendent-leurs-frappes-devant-lonu-moscou-et-pekin-condamnent/"
-      },
-      {
-        "name": "BBC (28 décembre)",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
-      },
-      {
-        "name": "BBC, direct (28 décembre)",
-        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
-      },
-      {
-        "name": "Les Echos (28 décembre)",
-        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
-      },
-      {
-        "name": "franceinfo avec AFP (28 décembre)",
-        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
-      },
-      {
-        "name": "France 24, direct (28 décembre)",
-        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
-      },
-      {
-        "name": "L'Avenir / Belga (28 décembre)",
-        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
-      }
-    ],
-    "isFollowUp": true
-  },
-  {
     "id": "qh-onu-7-5-millions-dollars-aide-carrefour-deplaces-grand-sud-2026-12-29",
     "tier": "quick-hit",
     "topic": "society",
@@ -222,34 +807,6 @@ export const STORIES: Story[] = [
       {
         "name": "Antigua News (29 décembre)",
         "url": "https://antigua.news/2026/12/29/haiti-un-7-5-million-carrefour-displacement-aid"
-      }
-    ]
-  },
-  {
-    "id": "qh-cscca-audit-opc-renan-hedouville-191-millions-irregularites-2026-12-29",
-    "tier": "quick-hit",
-    "topic": "justice",
-    "publishedAt": "2026-12-29",
-    "publishedTime": "2026-12-29T15:49:02-05:00",
-    "headline": {
-      "fr": "OPC : la Cour des comptes relève plus de 191 millions de gourdes d'irrégularités sous Renan Hédouville"
-    },
-    "teaser": {
-      "fr": "L'audit porte sur les années 2017 à 2024. Les vérificateurs précisent que leur rapport n'établit pas de détournement de fonds."
-    },
-    "brief": {
-      "fr": "La Cour supérieure des comptes et du contentieux administratif (CSCCA) a relevé 191130644,74 gourdes d'irrégularités financières à l'Office de la protection du citoyen (OPC) pendant la direction de Renan Hédouville, d'octobre 2017 à septembre 2024, rapporte mardi 29 décembre 2026 RHINEWS, qui dit avoir obtenu une copie de l'audit."
-    },
-    "body": {
-      "fr": "Le rapport de 72 pages, daté de novembre 2025, vise notamment l'achat de véhicules, le carburant, les voyages, les contrats de services et les justificatifs de dépenses. Les montants contestés représentent près du tiers des quelque 580 millions de gourdes de dépenses recensées, d'après RHINEWS. Les données de l'exercice 2019-2020 manquent dans les tableaux récapitulatifs.\n\nLes auditeurs ont aussi émis des réserves sur des aides versées à des employés au moyen de cartes de débit, certaines ayant atteint 418 % du salaire de base de leurs bénéficiaires. Ils mentionnent des contrats signés sans le visa de la Cour des comptes, des dossiers de voyage incomplets et des listes de bénéficiaires de carburant non signées. L'absence de nombreux documents ne leur a pas permis de vérifier plusieurs opérations.\n\nSelon le rapport, la commission n'a pas pu rencontrer les responsables de l'OPC au début de son travail. RHINEWS précise que ce document a été rédigé pendant la phase non contentieuse du contrôle et qu'il ne constitue ni une obligation de rembourser ni une décision de justice établissant un détournement de fonds ou la responsabilité personnelle des personnes concernées."
-    },
-    "sources": [
-      "RHINEWS (29 décembre)"
-    ],
-    "sourceLinks": [
-      {
-        "name": "RHINEWS (29 décembre)",
-        "url": "https://www.rhinews.com/actualites/haiti-gestion-de-renan-hedouville-a-lopc-la-cscca-releve-plus-de-191-millions-de-gourdes-dirregularites-financieres/"
       }
     ]
   },
@@ -410,57 +967,6 @@ export const STORIES: Story[] = [
       {
         "name": "HaitiLibre, listes officielles et calendrier du contentieux",
         "url": "https://www.haitilibre.com/article-49209-haiti-flash-listes-preliminaires-des-candidats-agrees-presidence-senat-depute-officielles.html"
-      }
-    ]
-  },
-  {
-    "id": "qh-cep-recours-candidats-ecartes-debloke-ede-dupuy-privert-2026-12-28",
-    "tier": "quick-hit",
-    "topic": "politics",
-    "publishedAt": "2026-12-28",
-    "publishedTime": "2026-12-28T08:28:00-05:00",
-    "headline": {
-      "fr": "Liste préliminaire du CEP : DEBLOKE, EDE, Dominique Dupuy et Ayiti Transfòme annoncent des recours pour leurs candidats écartés"
-    },
-    "teaser": {
-      "fr": "DEBLOKE conteste l'élimination de 38 de ses candidats, dont Michel Martelly, et réclame au CEP les décisions signées et les pièces retenues contre chacun d'eux."
-    },
-    "brief": {
-      "fr": "Au lendemain de la publication de la liste préliminaire des candidats agréés, plusieurs formations politiques annoncent des recours contre les décisions du Conseil électoral provisoire (CEP). Le regroupement DEBLOKE a écrit dimanche 27 décembre 2026 au président du CEP, Peterson Pierre-Louis, pour protester contre l'élimination de 38 de ses candidats, dont l'ancien président Michel Martelly, rapporte Juno7."
-    },
-    "body": {
-      "fr": "Selon cette lettre, signée par Marie Yanick Mézile Lhérisson, 13 candidats de DEBLOKE au Sénat et 24 à la députation ont aussi été écartés. « Le Conseil a retiré au peuple haïtien une partie de son choix. Il l'a fait un dimanche, par une simple liste, sans communiquer une seule pièce », écrit le regroupement. Il réclame les décisions dûment signées, les pièces retenues contre chacun de ses candidats et les procès-verbaux des délibérations. Il demande aussi que le délai de recours de 72 heures ne commence à courir qu'à partir de la remise complète de ces documents, puisque le Bureau du contentieux électoral national exige une copie de la décision contestée.\n\nLe parti Les Engagés pour le Développement (EDE) a annoncé dans un communiqué publié le même jour qu'il mobilisera son conseil d'avocats pour contester l'exclusion de plusieurs de ses candidats, dont son candidat à la présidence, Claude Joseph, indique Juno7. La plateforme Ayiti Transfòme a fait savoir qu'elle épuisera toutes les voies de recours légales pour défendre la candidature de Jocelerme Privert, en affirmant que l'ancien président conserve ses droits civils et politiques, selon Vant Bèf Info.\n\nLundi 28 décembre, l'ancienne ministre des Affaires étrangères Dominique Dupuy a annoncé son intention de contester la décision par les voies légales, rapporte RHINEWS. Elle a dit n'avoir reçu « aucune notification officielle concernant les motifs de cette décision » et a évoqué le risque d'une « sélection déguisée », sans nommer personne. Elle a aussi appelé ses sympathisants au calme et exclu tout recours à la violence.\n\nDe son côté, Jean Junior Remy, secrétaire général de la Fòs Chanjman Nasyonal (FCN), a accusé le CEP de privilégier des intérêts particuliers et a annoncé un recours devant le Bureau du contentieux électoral national, rapporte Gazette Haiti. Le candidat indépendant à la députation de Pétion-Ville, Stéphane Vincent, a quant à lui annoncé dimanche le retrait de sa candidature, que le CEP n'a pas agréée, en invoquant le retard de la liste et un manque de confiance envers l'institution, selon Juno7. La liste définitive des candidats est attendue le 18 janvier 2027."
-    },
-    "sources": [
-      "Juno7 (27 et 28 décembre)",
-      "Vant Bèf Info (27 décembre)",
-      "RHINEWS (28 décembre)",
-      "Gazette Haiti (27 décembre)"
-    ],
-    "sourceLinks": [
-      {
-        "name": "Juno7, DEBLOKE (28 décembre)",
-        "url": "https://www.juno7.ht/debloke-38-candidats-recours-cep"
-      },
-      {
-        "name": "Juno7, EDE (27 décembre)",
-        "url": "https://www.juno7.ht/ede-claude-joseph-recours-cep"
-      },
-      {
-        "name": "Vant Bèf Info, Ayiti Transfòme (27 décembre)",
-        "url": "https://vantbefinfo.com/haiti-politique-ayiti-transfome-annonce-des-recours-legaux-pour-defendre-la-candidature-de-jocelerme-privert/"
-      },
-      {
-        "name": "RHINEWS, Dominique Dupuy (28 décembre)",
-        "url": "https://www.rhinews.com/politique/haiti-presidentielle-ecartee-de-la-liste-preliminaire-du-cep-dominique-dupuy-annonce-un-recours-et-redoute-une-selection-deguisee/"
-      },
-      {
-        "name": "Gazette Haiti, FCN (27 décembre)",
-        "url": "https://gazettehaiti.com/node/14757"
-      },
-      {
-        "name": "Juno7, Stéphane Vincent (27 décembre)",
-        "url": "https://www.juno7.ht/stephane-vincent-retrait-deputation-petion-ville"
       }
     ]
   },
@@ -1502,69 +2008,6 @@ export const STORIES: Story[] = [
     ]
   },
 
-    {
-    "id": "qh-cep-liste-preliminaire-candidats-agrees-26-decembre-2026-12-24",
-    "tier": "need-to-know",
-    "topic": "politics",
-    "publishedAt": "2026-12-24",
-    "publishedTime": "2026-12-28T08:30:00-05:00",
-    "headline": {
-      "fr": "SUIVI : le CEP publie officiellement la liste préliminaire, avec 19 candidats agréés à la présidence et sans Martelly, Privert, Martine Moïse ni Muscadin"
-    },
-    "teaser": {
-      "fr": "Publiée dimanche 27 décembre avec un jour de retard, la liste retient 19 candidatures à la présidence. Le document des députés ne couvre que 100 des 119 circonscriptions."
-    },
-    "brief": {
-      "fr": "SUIVI, 28 décembre : le Conseil électoral provisoire (CEP) a publié dimanche 27 décembre 2026, dans la matinée, la liste préliminaire officielle des candidats agréés à la présidence, au Sénat et à la députation, avec un jour de retard sur la date prévue. Dix-neuf candidatures à la présidence ont été retenues sur les 31 dossiers déposés, rapportent Le Nouvelliste et Juno7."
-    },
-    "body": {
-      "fr": "La liste confirme les noms qui circulaient dimanche matin. Parmi les 19 candidats agréés figurent notamment Jude Célestin, Kely Bastien, Joanas Gué, Jerry Tardieu, Jean Clarens Renois, l'économiste Etzer Émile et Wilner Joseph, du regroupement VIKTWA. Une seule femme, Marie Anne Savannah Hadid Savary, y figure.\n\nDouze postulants ayant déposé leur dossier ne sont pas agréés, selon HaitiLibre : Gary Bodeau, Lucmanne Delille, Jude Élie, Claude Joseph, Hans Jacques Ludwig Joseph, Jacky Lumarque, Michel Joseph Martelly, Jean Ernest Muscadin, Michelet Nestor, Jocelerme Privert, Dominique Dupuy et Martine Moïse. Ricardo Jean-Pierre et Wilson Jeudy se sont inscrits en ligne sans déposer leur dossier. Dans sa note de presse, le CEP ne donne pas les motifs de ces décisions.\n\nUn document intitulé « Président : motifs de rejet de candidature », que Le Quotidien 509 indique avoir consulté, attribue toutefois un motif à douze des absents. Selon ce tableau, Michel Martelly et Gary Bodeau n'auraient pas résidé dans le pays pendant les cinq années précédant le scrutin et auraient un certificat de police « positif ». Le même certificat « positif » serait le seul motif retenu contre Jocelerme Privert, tandis que Martine Moïse serait écartée pour défaut de résidence. Claude Joseph et Lucmanne Delille n'auraient pas remis leurs certificats de décharge et de déclaration de patrimoine, et Dominique Dupuy aurait la nationalité canadienne. Ce document n'a pas été publié par le CEP, et plusieurs candidats écartés disent ne pas avoir reçu de notification officielle.\n\nPour les législatives, le CEP a agréé 257 candidats au Sénat sur 535 dossiers, selon Vant Bèf Info, et 992 à la députation, selon le décompte de RHINEWS. RHINEWS relève que les femmes ne représentent que 116 des 1 249 candidatures agréées aux législatives, soit 9,29 %. Le Quotidien 509 note de son côté que le document consacré aux députés contient 100 listes de circonscription, alors que la Chambre compte 119 sièges, et que des circonscriptions comme l'Arcahaie, Cabaret, Belladère, Aquin ou Bainet n'y apparaissent pas. Le regroupement DEBLOKE fait le même constat.\n\nLa liste reste préliminaire. HaitiLibre note que, la publication ayant eu lieu avec un jour de retard, la fin du délai de contestation de 72 heures pourrait être ajustée par une note officielle du CEP. Les audiences et décisions de première instance sont prévues autour des 2 et 3 janvier 2027, et la liste définitive des candidats est attendue le 18 janvier 2027."
-    },
-    "sources": [
-      "CEP (note du 27 décembre)",
-      "Le Nouvelliste (27 décembre)",
-      "Juno7 (27 décembre)",
-      "HaitiLibre",
-      "Le Quotidien 509 (27 décembre)",
-      "Vant Bèf Info (27 décembre)",
-      "RHINEWS (28 décembre)"
-    ],
-    "sourceLinks": [
-      {
-        "name": "CEP, note de presse (27 décembre)",
-        "url": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/"
-      },
-      {
-        "name": "HaitiLibre, listes officielles",
-        "url": "https://www.haitilibre.com/article-49209-haiti-flash-listes-preliminaires-des-candidats-agrees-presidence-senat-depute-officielles.html"
-      },
-      {
-        "name": "Le Nouvelliste (27 décembre)",
-        "url": "https://lenouvelliste.com/article/275261/19-candidats-a-la-presidence-agrees-par-le-cep-sur-31"
-      },
-      {
-        "name": "Juno7, les 14 absents (27 décembre)",
-        "url": "https://www.juno7.ht/haiti-14-candidats-absents-cep"
-      },
-      {
-        "name": "Le Quotidien 509, motifs (27 décembre)",
-        "url": "https://lequotidien509.com/presidentielle-en-haiti-les-trois-candidats-sous-sanctions-ecartes-avec-un-certificat-de-police-positif-de-la-dcpj/"
-      },
-      {
-        "name": "Le Quotidien 509, 1 268 agréés (27 décembre)",
-        "url": "https://lequotidien509.com/haiti-elections-une-liste-preliminaire-deja-mise-en-cause-1-268-candidats-agrees-sur-2-416-inscrits-19-presidents-agrees/"
-      },
-      {
-        "name": "Vant Bèf Info, Sénat (27 décembre)",
-        "url": "https://vantbefinfo.com/elections-2027-le-cep-agree-257-candidats-aux-senatoriales-dans-les-dix-departements/"
-      },
-      {
-        "name": "RHINEWS, législatives (28 décembre)",
-        "url": "https://www.rhinews.com/politique/haiti-legislatives-de-2027-le-cep-agree-1-249-candidats-dont-seulement-116-femmes-soit-929/"
-      }
-    ],
-    "isFollowUp": true
-  },
 
 {
     "id": "qh-alliance-derniere-transition-40-partis-organisations-depart-gouvernement-2026-12-24",
@@ -2068,34 +2511,6 @@ export const STORIES: Story[] = [
     ]
   },
 
-{
-    "id": "qh-mar-a-lago-29-decembre-haiti-absente-invites-trump-abinader-2026-12-23",
-    "tier": "quick-hit",
-    "topic": "politics",
-    "publishedAt": "2026-12-23",
-    "publishedTime": "2026-12-23T08:11:00-05:00",
-    "headline": {
-      "fr": "Mar-a-Lago : Haïti ne figure pas parmi les invités de Donald Trump à la réunion régionale du 29 décembre"
-    },
-    "teaser": {
-      "fr": "Le président dominicain Luis Abinader a confirmé sa participation à cette rencontre consacrée à la sécurité régionale. Rien n'indique si la crise haïtienne sera abordée."
-    },
-    "brief": {
-      "fr": "Haïti ne figure pas sur la liste des invités à la réunion de dirigeants de la région que Donald Trump doit tenir le 29 décembre à Mar-a-Lago, sa résidence de Palm Beach, en Floride, rapporte NAGO. Le président dominicain Luis Abinader a confirmé qu'il y participerait."
-    },
-    "body": {
-      "fr": "La rencontre s'inscrit dans l'initiative de sécurité régionale de l'administration Trump baptisée « Shield of the Americas » (Bouclier des Amériques). Selon des informations publiées mardi, quatorze dirigeants étrangers ont été invités, dont le président salvadorien Nayib Bukele, dont la venue n'a pas été confirmée officiellement. Le programme détaillé n'a pas été rendu public, mais la réunion devrait porter surtout sur la sécurité régionale, le crime organisé, le trafic de drogue et la coopération internationale.\n\nAucune source officielle n'a indiqué si la crise sécuritaire haïtienne serait abordée. La République dominicaine, qui partage une frontière terrestre avec Haïti, est directement concernée par l'instabilité de son voisin, notamment pour la sécurité frontalière et la migration."
-    },
-    "sources": [
-      "NAGO"
-    ],
-    "sourceLinks": [
-      {
-        "name": "NAGO (22 décembre)",
-        "url": "https://news.nago.tv/fr/trump-invite-14-dirigeants-a-mar-a-lago-le-29-decembre-mais-haiti-ne-figure-pas"
-      }
-    ]
-  },
 
   {
     "id": "qh-syndicats-appel-mobilisation-27-decembre-routes-deplaces-2026-12-23",
