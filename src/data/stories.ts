@@ -16,6 +16,48 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "opinion-decret-organisation-judiciaire-consultation-magistrats-2026-12-30",
+    "tier": "need-to-know",
+    "topic": "justice",
+    "isOpinion": true,
+    "publishedAt": "2026-12-30",
+    "publishedTime": "2026-12-30T08:19:49-05:00",
+    "headline": {
+      "fr": "Organisation judiciaire : que le gouvernement publie son décret et réponde aux magistrats"
+    },
+    "author": {
+      "fr": "Par Blaise Antoine Joseph (BAJ)"
+    },
+    "teaser": {
+      "fr": "Le gouvernement a adopté le 29 décembre un décret sur l'organisation judiciaire, un jour après les critiques de trois associations de magistrats. Je demande la publication du texte intégral et des avis recueillis avant son adoption."
+    },
+    "brief": {
+      "fr": "Le gouvernement a adopté le 29 décembre un décret sur l'organisation judiciaire, un jour après les critiques de trois associations de magistrats. Je demande la publication du texte intégral et des avis recueillis avant son adoption."
+    },
+    "body": {
+      "fr": "Mardi 29 décembre 2026, le gouvernement a adopté un décret sur l'organisation judiciaire, un jour après les critiques publiques de trois associations de magistrats. Je veux lire ce texte en entier, car il touche à l'indépendance des juges et aux droits de tous les citoyens qui se présentent devant un tribunal.\n\nL'Association des juges de paix haïtiens (AJUPHA), l'Association professionnelle des magistrats (APM) et le Réseau national des magistrats haïtiens (RENAMAH) ont publié le 28 décembre un communiqué conjoint, dont Juno7 a rendu compte. Elles reprochent au ministre de la Justice d'avoir annoncé la modification du décret du 22 août 1995 sur l'organisation judiciaire sans consulter au préalable le Conseil supérieur du pouvoir judiciaire (CSPJ), les associations de magistrats, la Fédération des barreaux d'Haïti et l'Association nationale des greffiers. Elles estiment que certaines dispositions porteraient atteinte à l'indépendance de la justice, aux garanties de carrière des magistrats et aux prérogatives du CSPJ, tout en se disant prêtes à discuter.\n\nLe 29 décembre, le gouvernement réuni sous la présidence du Premier ministre Alix Didier Fils-Aimé a adopté le décret, rapporte Haïti24. La Primature affirme, dans un communiqué repris par Juno7 et Haïti24, que le texte renforce au contraire les pouvoirs du CSPJ. Elle indique aussi que les magistrats ne pourront pas être sanctionnés disciplinairement en raison du contenu d'une décision rendue conformément à leur intime conviction. Le gouvernement annonce aussi la retraite des magistrats à 67 ans.\n\nJ'aimerais que ces protections existent réellement et qu'elles soient appliquées, mais un communiqué ne remplace pas le décret lui-même. Un résumé ne donne qu'une partie du texte, et je demande donc la publication de chaque article dans Le Moniteur. Les avocats et les citoyens pourront alors comparer les annonces de la Primature avec les dispositions contestées par les associations.\n\nComme le rapporte également Juno7, le décret prévoit une immunité fonctionnelle pour les magistrats ainsi qu'un privilège de juridiction préalable à la saisine des tribunaux ordinaires. Je comprends qu'on veuille protéger un juge contre des poursuites destinées à l'intimider, mais il faut savoir où s'arrête cette protection et quelle autorité décide de l'appliquer. Une personne qui accuse un magistrat d'une infraction présumée doit savoir à quelle porte frapper.\n\nJuno7 indique aussi que le décret prévoit de renforcer l'habeas corpus, qui permet de contester une détention illégale. Pour une personne présumée innocente qui attend en prison de voir un juge, cette promesse compte bien plus qu'une cérémonie officielle. Le 23 décembre, j'ai écrit ici que le gouvernement devait dire si les nouveaux codes pénaux entreraient en vigueur le 1er janvier 2027. Or les trois associations affirment toujours que les conditions nécessaires à leur application ne sont pas réunies, alors que la cérémonie officielle est annoncée pour le 7 janvier 2027.\n\nLes magistrats doivent eux aussi expliquer au public les conséquences de leur démarche. Toujours d'après Juno7, les trois associations appellent les juges désignés dans les instances du contentieux électoral à ne pas siéger tant que l'Exécutif n'aura pas répondu favorablement à leurs revendications. Cet appel arrive alors que plusieurs partis contestent les listes préliminaires publiées le 27 décembre par le Conseil électoral provisoire (CEP). Si les audiences ne se tiennent pas, ceux qui ont engagé un recours attendront leur décision, et je trouve inacceptable que ce désaccord retarde leurs dossiers.\n\nJe ne vise personne en particulier, que ce soit au gouvernement ou parmi les magistrats. Je vise le fonctionnement d'un système où chacun publie son communiqué et laisse le public deviner qui dit vrai. Les juges bénéficient aussi de la présomption d'innocence, et je n'accuse aucun d'eux. Quant à la consultation, le gouvernement peut publier les lettres d'invitation et les avis reçus, avec leurs dates. Le CSPJ peut de son côté indiquer publiquement s'il a reçu le projet avant son adoption et quelles observations il a transmises.\n\nAu gouvernement, au CSPJ et aux associations de magistrats, je pose ces questions :\n\n• Le gouvernement peut-il donner le lien vers le texte intégral du décret dans Le Moniteur et préciser la date de son entrée en vigueur ?\n\n• Le CSPJ, la Fédération des barreaux et les associations de magistrats ont-ils reçu le projet de décret avant le 29 décembre, et peut-on publier les avis qu'ils ont éventuellement remis ?\n\n• Qui exercera le contrôle préalable prévu par le privilège de juridiction des magistrats, et que pourra faire une victime si ce contrôle empêche sa plainte d'arriver devant un tribunal ordinaire ?\n\n• Quand le gouvernement rencontrera-t-il les trois associations, et qui examinera les recours électoraux dans les délais si les juges désignés refusent de siéger ?\n\nVous avez un sujet sur lequel vous aimeriez que je donne mon avis ? Écrivez-moi via la chaîne WhatsApp d'Opak News."
+    },
+    "sources": [
+      "Juno7 (28 décembre)",
+      "Juno7 (29 décembre)",
+      "Haïti24 (29 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7, communiqué des associations de magistrats (28 décembre)",
+        "url": "https://www.juno7.ht/contentieux-electoral-magistrats-haiti"
+      },
+      {
+        "name": "Juno7, décret sur l'organisation judiciaire (29 décembre)",
+        "url": "https://www.juno7.ht/haiti-decret-organisation-judiciaire"
+      },
+      {
+        "name": "Haïti24, mesures du nouveau décret (29 décembre)",
+        "url": "https://haiti24.net/reforme-judiciaire-les-dix-principales-mesures-du-nouveau-decret/"
+      }
+    ]
+  },
+  {
     "id": "ntk-magistrats-contentieux-electoral-decret-organisation-judiciaire-2026-12-29",
     "tier": "need-to-know",
     "topic": "justice",
