@@ -16,6 +16,524 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "ntk-port-au-prince-soldat-fadh-martial-john-tue-rue-enterrement-2026-12-31",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:59:35-05:00",
+    "headline": {
+      "fr": "Port-au-Prince : le soldat Martial John tué par balles sur le chemin de sa base"
+    },
+    "teaser": {
+      "fr": "Des hommes armés ont abattu le militaire mercredi matin à la rue de l'Enterrement. C'est le deuxième soldat tué dans la capitale en six jours."
+    },
+    "brief": {
+      "fr": "Martial John, un militaire des Forces armées d'Haïti (FAD'H), a été tué par balles mercredi 30 décembre 2026 au matin à la rue de l'Enterrement, au centre-ville de Port-au-Prince, rapportent Le Nouvelliste et Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Selon Vant Bèf Info, le soldat se rendait à moto à sa base du Bicentenaire lorsqu'il a été visé. Le Nouvelliste indique de son côté que des individus armés l'ont abattu alors qu'il aurait été en route vers son lieu de travail.\n\nLe 24 décembre, un autre militaire a été tué par balles dans la capitale. Les deux médias précisent que Martial John est donc le deuxième soldat tué à Port-au-Prince en six jours. Aucun des deux articles ne donne de détails sur les auteurs des tirs ni sur d'éventuelles arrestations."
+    },
+    "sources": [
+      "Le Nouvelliste (30 décembre)",
+      "Vant Bèf Info (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (30 décembre)",
+        "url": "https://lenouvelliste.com/article/275401/un-soldat-des-fadh-assassine-par-balles-au-centre-ville-de-port-au-prince"
+      },
+      {
+        "name": "Vant Bèf Info (30 décembre)",
+        "url": "https://vantbefinfo.com/haiti-un-soldat-des-fadh-tue-par-balles-a-port-au-prince-le-deuxieme-en-six-jours/"
+      }
+    ]
+  },
+  {
+    "id": "qh-cep-recours-candidats-ecartes-debloke-ede-dupuy-privert-2026-12-28",
+    "tier": "need-to-know",
+    "topic": "politics",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:58:35-05:00",
+    "headline": {
+      "fr": "SUIVI : élections, le CEP fixe à 72 heures le délai pour contester les listes de candidats"
+    },
+    "teaser": {
+      "fr": "Le délai commence à la publication de chaque liste. Gary Bodeau et En Avant pour Haïti réclament des corrections."
+    },
+    "brief": {
+      "fr": "SUIVI, 31 décembre : le Conseil électoral provisoire (CEP) a précisé mercredi 30 décembre 2026 que les candidats à la présidence, au Sénat et à la députation disposent de 72 heures pour contester les décisions sur leurs candidatures, à compter de la publication de chaque liste."
+    },
+    "body": {
+      "fr": "Le président du CEP, Peterson Pierre-Louis, a donné cette précision lors d'une conférence de presse, rapportent RHINEWS et Vant Bèf Info. Il a assuré que le traitement des recours ne devrait pas changer le calendrier électoral, qui prévoit toujours le premier tour le 18 juillet 2027, selon Vant Bèf Info. Il n'a toutefois pas dit quand toutes les listes seront publiées, et RHINEWS souligne que ces explications ne signifient pas qu'un nouveau délai général a commencé mercredi pour l'ensemble des candidatures.\n\nLe même jour, l'ancien président de la Chambre des députés Gary Bodeau, candidat de la plateforme REKONSILYE, a présenté deux passeports et un certificat de la Direction centrale de la police judiciaire pour contester son exclusion, rapporte RHINEWS. Le CEP a notamment mis en cause le respect de la condition de cinq années consécutives de résidence en Haïti et a jugé son certificat de police défavorable. Gary Bodeau affirme que ses passeports prouvent qu'il remplit cette condition, et il a laissé entendre que certains candidats auraient bénéficié d'un traitement préférentiel, une accusation que RHINEWS n'a pas pu vérifier de manière indépendante.\n\nDe son côté, le groupement En Avant pour Haïti réclame des corrections, indique Le Nouvelliste. Dans une note, il affirme que plusieurs de ses candidats au Sénat et à la députation ont déposé leur dossier dans les délais, mais ne figurent ni parmi les candidats agréés ni parmi ceux qui ont été écartés. Le groupement signale aussi l'absence de seize circonscriptions dans les listes."
+    },
+    "sources": [
+      "RHINEWS (30 décembre)",
+      "Vant Bèf Info (30 décembre)",
+      "Le Nouvelliste (30 décembre)",
+      "Le Nouvelliste (29 décembre)",
+      "RHINEWS (29 décembre)",
+      "Juno7 (27 et 28 décembre)",
+      "Vant Bèf Info (27 décembre)",
+      "RHINEWS (28 décembre)",
+      "Gazette Haiti (27 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (30 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-election-le-cep-precise-que-le-delai-de-recours-de-72-heures-court-a-compter-de-la-publication-de-chaque-liste-de-candidats/"
+      },
+      {
+        "name": "Vant Bèf Info (30 décembre)",
+        "url": "https://vantbefinfo.com/elections-2027-le-cep-accorde-72-heures-aux-candidats-pour-exercer-leurs-recours/"
+      },
+      {
+        "name": "RHINEWS (30 décembre)",
+        "url": "https://www.rhinews.com/politique/presidentielle-de-2027-gary-bodeau-conteste-son-exclusion-presente-deux-passeports-et-un-certificat-de-police-et-accuse-le-cep-de-partialite/"
+      },
+      {
+        "name": "Le Nouvelliste (30 décembre)",
+        "url": "https://lenouvelliste.com/article/275406/elections-en-avant-pour-haiti-reclame-des-mesures-correctives-face-aux-anomalies-relevees-dans-les-listes-preliminaires-des-candidats"
+      },
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275375/le-cep-ouvre-la-voie-a-un-recours-administratif-pour-les-candidats-non-agrees"
+      },
+      {
+        "name": "Le Nouvelliste (29 décembre)",
+        "url": "https://lenouvelliste.com/article/275361/il-ny-a-pas-de-recours-en-contentieux-pour-les-aspirants-candidats-non-agrees-selon-me-samuel-madistin"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/ecarte-de-la-course-a-la-presidence-jocelerme-privert-conteste-la-legalite-de-la-mention-des-sanctions-canadiennes-sur-son-certificat-de-police/"
+      },
+      {
+        "name": "Juno7, DEBLOKE (28 décembre)",
+        "url": "https://www.juno7.ht/debloke-38-candidats-recours-cep"
+      },
+      {
+        "name": "Juno7, EDE (27 décembre)",
+        "url": "https://www.juno7.ht/ede-claude-joseph-recours-cep"
+      },
+      {
+        "name": "Vant Bèf Info, Ayiti Transfòme (27 décembre)",
+        "url": "https://vantbefinfo.com/haiti-politique-ayiti-transfome-annonce-des-recours-legaux-pour-defendre-la-candidature-de-jocelerme-privert/"
+      },
+      {
+        "name": "RHINEWS, Dominique Dupuy (28 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-presidentielle-ecartee-de-la-liste-preliminaire-du-cep-dominique-dupuy-annonce-un-recours-et-redoute-une-selection-deguisee/"
+      },
+      {
+        "name": "Gazette Haiti, FCN (27 décembre)",
+        "url": "https://gazettehaiti.com/node/14757"
+      },
+      {
+        "name": "Juno7, Stéphane Vincent (27 décembre)",
+        "url": "https://www.juno7.ht/stephane-vincent-retrait-deputation-petion-ville"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "ntk-ihsi-economie-haitienne-recul-1-7-huitieme-annee-2026-12-31",
+    "tier": "need-to-know",
+    "topic": "economy",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:57:35-05:00",
+    "headline": {
+      "fr": "L'économie haïtienne a reculé de 1,7 % en 2026, pour la huitième année consécutive"
+    },
+    "teaser": {
+      "fr": "D'après les chiffres préliminaires de l'IHSI, le produit intérieur brut en volume est passé de 552,7 à 542,8 milliards de gourdes."
+    },
+    "brief": {
+      "fr": "Le produit intérieur brut (PIB) d'Haïti a diminué de 1,7 % en 2026, ce qui constitue la huitième baisse annuelle consécutive, selon les résultats préliminaires de l'Institut haïtien de statistique et d'informatique (IHSI) rapportés mercredi 30 décembre par Le Nouvelliste."
+    },
+    "body": {
+      "fr": "Dans ses Comptes économiques 2026, l'IHSI chiffre le PIB en volume à 542,8 milliards de gourdes, contre 552,7 milliards en 2025. Le Nouvelliste précise que l'institut a publié ces données récemment sur ses propres canaux de communication.\n\nPour expliquer la persistance de la crise, la Direction des statistiques économiques de l'IHSI cite notamment les troubles de 2018 liés au carburant, la pandémie de Covid-19, les grèves générales, l'insécurité et l'assassinat du président de la République. Elle mentionne également l'instabilité politique et le vide institutionnel, toujours selon le quotidien."
+    },
+    "sources": [
+      "Le Nouvelliste (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (30 décembre)",
+        "url": "https://lenouvelliste.com/article/275405/leconomie-haitienne-continue-sa-chute-en-2026"
+      }
+    ]
+  },
+  {
+    "id": "qh-diaspora-republique-dominicaine-deportations-1028-retours-cap-haitien-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:56:35-05:00",
+    "headline": {
+      "fr": "République dominicaine : 1028 personnes expulsées vers Haïti en une journée"
+    },
+    "teaser": {
+      "fr": "Les autorités dominicaines ont aussi arrêté 1210 étrangers en situation irrégulière mardi. Quarante-trois autres Haïtiens sont rentrés des États-Unis mercredi."
+    },
+    "brief": {
+      "fr": "La Direction générale des migrations de la République dominicaine (DGM) a expulsé 1028 personnes vers Haïti mardi 29 décembre 2026, lors d'opérations au cours desquelles elle a aussi arrêté 1210 étrangers en situation irrégulière, rapporte Noticias SIN mercredi."
+    },
+    "body": {
+      "fr": "D'après le bilan publié par la DGM et repris par Noticias SIN, l'armée dominicaine a remis 265 personnes arrêtées aux services des migrations, tandis que la police nationale a procédé à 128 arrestations. La province de Dajabón compte le plus grand nombre de personnes arrêtées, avec 254, devant Saint-Domingue avec 188. Toutes les expulsions se sont faites par les postes-frontières officiels, selon la DGM.\n\nÀ Dajabón, les agents chargés de la sécurité des frontières terrestres ont par ailleurs arrêté deux Dominicains soupçonnés de transporter irrégulièrement cinq Haïtiens dans un camion sur la route entre Judea et Montecristi.\n\nLe lendemain, mercredi 30 décembre, 43 Haïtiens renvoyés des États-Unis, dont 38 hommes et cinq femmes, sont arrivés au Cap-Haïtien, où l'Office national de la migration (ONM) les a accueillis, rapporte Radio Télé Métronome sur X. La radio indique qu'il s'agit du vingtième groupe de rapatriés et que ces personnes ont reçu une aide financière, une assistance médicale et un soutien pour leur hébergement, leurs repas et leur transport."
+    },
+    "sources": [
+      "Noticias SIN (30 décembre)",
+      "Radio Télé Métronome (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Noticias SIN (30 décembre)",
+        "url": "https://noticiassin.com/pais/nacional/2026/12/30/dgm-detiene-a-1210-indocumentados-y-deporta-a-1028-en-un-dia-2198130/"
+      },
+      {
+        "name": "Radio Télé Métronome (30 décembre)",
+        "url": "https://x.com/Radio_Metronome/status/2138476272359440462"
+      }
+    ]
+  },
+  {
+    "id": "qh-nord-est-ouanaminthe-cap-haitien-hausse-tarif-transport-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:55:35-05:00",
+    "headline": {
+      "fr": "Nord-Est : le trajet entre Ouanaminthe et Cap-Haïtien passe de 600 à 1000 gourdes pour les fêtes"
+    },
+    "teaser": {
+      "fr": "Des passagers contestent cette hausse décidée par des propriétaires de véhicules, alors que le carburant reste disponible dans les stations."
+    },
+    "brief": {
+      "fr": "Le prix du transport en commun entre Ouanaminthe et Cap-Haïtien est passé de 600 à 1000 gourdes à l'approche du Nouvel An, a constaté Le Nouvelliste lundi 28 décembre 2026, dans un article publié mercredi 30 décembre."
+    },
+    "body": {
+      "fr": "Le quotidien attribue cette augmentation aux propriétaires de véhicules de transport en commun. Elle provoque des échanges parfois tendus entre chauffeurs et passagers, et plusieurs usagers la contestent d'autant plus que les stations-service ont du carburant.\n\nLe Nouvelliste relève également une hausse des prix des produits de première nécessité et des restrictions sur les opérations bancaires dans le Nord-Est. Les ménages du département préparent donc les fêtes avec un pouvoir d'achat déjà limité."
+    },
+    "sources": [
+      "Le Nouvelliste (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (30 décembre)",
+        "url": "https://lenouvelliste.com/article/275415/nord-est-flambee-des-prix-hausse-des-tarifs-du-transport-et-rarete-des-liquidites-les-fetes-de-fin-dannee-sous-pression"
+      }
+    ]
+  },
+  {
+    "id": "qh-pam-aide-alimentaire-2-7-millions-personnes-carrefour-acces-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:54:35-05:00",
+    "headline": {
+      "fr": "Le PAM a aidé plus de 2,7 millions de personnes en Haïti en onze mois, mais peine à atteindre Carrefour"
+    },
+    "teaser": {
+      "fr": "L'agence de l'ONU a aidé plus de 711000 personnes en novembre. L'accès humanitaire à Carrefour reste très limité."
+    },
+    "brief": {
+      "fr": "Le Programme alimentaire mondial (PAM) a annoncé mercredi 30 décembre 2026 avoir aidé plus de 2,7 millions de personnes en Haïti au cours des onze premiers mois de l'année, soit davantage que pendant toute l'année 2025, rapporte RHINEWS."
+    },
+    "body": {
+      "fr": "Selon le bulletin mensuel du PAM, l'agence a apporté son assistance à 711194 personnes pour le seul mois de novembre. Elle compte aussi soutenir les cuisines communautaires mises en place par le gouvernement haïtien, qui distribuent des repas chauds aux familles dans les zones accueillant des personnes ayant fui les violences.\n\nLe PAM indique cependant que l'accès humanitaire à Carrefour reste « sévèrement restreint », ce qui complique l'acheminement de l'aide. Dans son article, RHINEWS cite des données de l'Organisation internationale pour les migrations, reprises par le Bureau de la coordination des affaires humanitaires de l'ONU, selon lesquelles les violences à Carrefour et à Port-au-Prince depuis le 30 novembre ont poussé environ 30421 personnes à quitter leur domicile."
+    },
+    "sources": [
+      "RHINEWS (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (30 décembre)",
+        "url": "https://www.rhinews.com/actualites/haiti-le-pam-a-assiste-plus-de-27-millions-de-personnes-en-onze-mois-depassant-son-bilan-de-2025/"
+      }
+    ]
+  },
+  {
+    "id": "qh-tchad-renforts-militaires-frg-formation-fadh-andresol-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:53:35-05:00",
+    "headline": {
+      "fr": "Le Tchad et Haïti discutent de l'envoi prochain de nouveaux militaires"
+    },
+    "teaser": {
+      "fr": "Les ministres des deux pays ont évoqué une augmentation du contingent tchadien et davantage de formation pour l'armée haïtienne."
+    },
+    "brief": {
+      "fr": "Le ministre haïtien de la Défense, Mario Andrésol, et son homologue tchadien, Issaka Malloua Djamouss, ont discuté mercredi 30 décembre 2026 d'une augmentation du nombre de militaires tchadiens déployés en Haïti, rapporte Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Le commandant en chef des Forces armées d'Haïti (FAd'H), le lieutenant-général Derby Guerrier, a assisté à cet entretien, organisé pendant la visite officielle du responsable tchadien. Les militaires tchadiens présents en Haïti font partie de la Force de répression des gangs (FRG).\n\nD'après Vant Bèf Info, les deux ministres ont évoqué l'arrivée prochaine de nouveaux militaires et la coopération pour former les FAd'H. Mario Andrésol a insisté sur la formation de formateurs au sein de l'armée haïtienne. L'article ne précise ni le nombre de soldats attendus ni la date de leur arrivée."
+    },
+    "sources": [
+      "Vant Bèf Info (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (30 décembre)",
+        "url": "https://vantbefinfo.com/haiti-tchad-vers-un-renforcement-du-contingent-tchadien-et-de-la-formation-des-fadh/"
+      }
+    ]
+  },
+  {
+    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:52:35-05:00",
+    "headline": {
+      "fr": "SUIVI : Cuba, les États-Unis prolongent jusqu'au 1er janvier les restrictions de survol"
+    },
+    "teaser": {
+      "fr": "La FAA invoque la poursuite d'activités militaires à l'est de l'île, tandis que Miguel Díaz-Canel rejette les accusations américaines."
+    },
+    "brief": {
+      "fr": "SUIVI, 31 décembre : l'Administration fédérale américaine de l'aviation (FAA) a prolongé jusqu'au vendredi 1er janvier 2027 à 14 heures, heure de Port-au-Prince, les restrictions imposées à l'aviation civile américaine dans une partie de l'est de Cuba, rapporte RHINEWS."
+    },
+    "body": {
+      "fr": "Ces restrictions devaient prendre fin mercredi 30 décembre à 14 heures. La FAA, dont RHINEWS cite le nouvel avis aux pilotes, justifie leur prolongation par les risques liés aux activités militaires en cours. La zone couvre notamment Santiago de Cuba et la baie de Guantánamo, où les États-Unis ont une base militaire, et les restrictions s'y appliquent à toutes les altitudes, sauf dérogations et urgences.\n\nL'avis de la FAA ne précise pas la nature des activités militaires et n'indique pas si de nouvelles frappes sont prévues. D'autres secteurs de l'espace aérien cubain connaissent une reprise partielle du trafic depuis mardi, selon RHINEWS.\n\nDans son podcast radio, le président cubain Miguel Díaz-Canel a refusé mercredi toute capitulation face aux États-Unis, rapporte Vant Bèf Info. Il a rejeté les motifs avancés par Washington pour les attaques contre La Havane et affirmé que les drones visibles sur les photos américaines ne représentaient aucune menace. Il a remercié le Mexique, la Russie, la Chine et le Brésil pour leur soutien, tout en critiquant l'Argentine et la Colombie, qui ont voté avec les États-Unis au Conseil de sécurité de l'ONU."
+    },
+    "sources": [
+      "RHINEWS (30 décembre)",
+      "Vant Bèf Info (30 décembre)",
+      "RHINEWS (29 décembre)",
+      "The Haitian Times (29 décembre)",
+      "Vant Bèf Info (29 décembre)",
+      "BBC",
+      "Les Echos",
+      "franceinfo (avec AFP)",
+      "France 24",
+      "Belga / L'Avenir"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (30 décembre)",
+        "url": "https://www.rhinews.com/politique/les-etats-unis-prolongent-jusquau-1er-janvier-linterdiction-de-survol-de-lest-de-cuba-en-raison-des-activites-militaires/"
+      },
+      {
+        "name": "Vant Bèf Info (30 décembre)",
+        "url": "https://vantbefinfo.com/cuba-diaz-canel-refuse-de-capituler-face-aux-etats-unis-apres-les-attaques-contre-la-havane/"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/apres-les-frappes-americaines-contre-cuba-haiti-organise-le-retour-volontaire-de-ses-etudiants/"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/actualites/cuba-les-democrates-americains-prevoient-un-vote-le-5-janvier-pour-empecher-trump-de-lancer-de-nouvelles-frappes-sans-lautorisation-du-congres/"
+      },
+      {
+        "name": "The Haitian Times (29 décembre)",
+        "url": "https://haitiantimes.com/2026/12/29/haiti-urges-nationals-caution-us-attacks-cuba/"
+      },
+      {
+        "name": "Vant Bèf Info (29 décembre)",
+        "url": "https://vantbefinfo.com/cuba-les-etats-unis-defendent-leurs-frappes-devant-lonu-moscou-et-pekin-condamnent/"
+      },
+      {
+        "name": "BBC (28 décembre)",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+      },
+      {
+        "name": "BBC, direct (28 décembre)",
+        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
+      },
+      {
+        "name": "Les Echos (28 décembre)",
+        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
+      },
+      {
+        "name": "franceinfo avec AFP (28 décembre)",
+        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
+      },
+      {
+        "name": "France 24, direct (28 décembre)",
+        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+      },
+      {
+        "name": "L'Avenir / Belga (28 décembre)",
+        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-mci-eau-contaminee-carburant-absence-bilan-controles-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "governance",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:51:35-05:00",
+    "headline": {
+      "fr": "Eau contaminée et carburant suspect : toujours pas de bilan détaillé du ministère du Commerce"
+    },
+    "teaser": {
+      "fr": "Après des alertes et des contrôles annoncés cette année, les résultats des inspections et les sanctions éventuelles restent inconnus du public."
+    },
+    "brief": {
+      "fr": "Le ministère du Commerce et de l'Industrie (MCI), dirigé par James Monazard, n'a pas encore publié de bilan détaillé sur l'eau traitée et le carburant en 2026, d'après les informations disponibles relevées mercredi 30 décembre par Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Le 30 janvier, le MCI a publié les résultats d'une étude portant sur 109 échantillons d'eau traitée vendue dans le commerce, prélevés entre août 2025 et janvier 2026. Selon Vant Bèf Info, 83,5 % des prélèvements présentaient des indicateurs de contamination fécale. Le 2 mars, le ministre a signé une circulaire donnant 22 jours aux entreprises concernées pour se mettre en conformité, mais le média n'a trouvé aucun détail sur les inspections ou les sanctions qui ont suivi.\n\nEn septembre, des automobilistes se sont plaints de la qualité du carburant, et des inspecteurs ont prélevé des échantillons dans plusieurs stations-service de Port-au-Prince le 18 septembre. Le MCI et le ministère de l'Économie et des Finances ont ensuite annoncé, le 6 novembre, un renforcement des contrôles contre les carburants contaminés ou non conformes. Vant Bèf Info constate que les résultats des analyses et les éventuelles sanctions n'ont pas été détaillés."
+    },
+    "sources": [
+      "Vant Bèf Info (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (30 décembre)",
+        "url": "https://vantbefinfo.com/haiti-eau-contaminee-et-carburant-suspect-le-mci-attendu-sur-le-bilan-de-ses-controles-en-2026/"
+      }
+    ]
+  },
+  {
+    "id": "qh-meteo-31-decembre-1er-janvier-pluies-port-au-prince-cap-haitien-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:50:35-05:00",
+    "headline": {
+      "fr": "Météo : des pluies prévues pour le réveillon et le jour de l'An dans plusieurs villes"
+    },
+    "teaser": {
+      "fr": "Port-au-Prince, Cap-Haïtien et les Gonaïves doivent recevoir de la pluie, tandis que Les Cayes devraient rester au sec."
+    },
+    "brief": {
+      "fr": "Des pluies sont prévues jeudi 31 décembre 2026 et vendredi 1er janvier 2027 à Port-au-Prince, au Cap-Haïtien et aux Gonaïves, selon les prévisions publiées mercredi par Weathernews."
+    },
+    "body": {
+      "fr": "À Port-au-Prince, une dépression qui traverse la région vers le nord-est apporte des pluies passagères jeudi, et un front stationnaire doit en apporter de nouveau vendredi. Weathernews prévoit ensuite un temps ensoleillé du samedi 2 au mercredi 6 janvier, avec des températures comprises entre 22 et 30 °C sur la semaine. Aux Gonaïves, le temps devrait également s'assécher à partir de samedi.\n\nLe nord reste plus arrosé : au Cap-Haïtien, un front froid doit provoquer vendredi les pluies les plus marquées de la semaine, et de nouvelles averses sont attendues jusqu'au lundi 4 janvier. Aux Cayes, en revanche, le ciel devrait être nuageux avec quelques éclaircies jeudi, puis ensoleillé jusqu'au 6 janvier, indique le même site."
+    },
+    "sources": [
+      "Weathernews (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Weathernews (30 décembre)",
+        "url": "https://weathernews.com/news/fr/haiti/2026/12/30/weather-9474/"
+      }
+    ]
+  },
+  {
+    "id": "qh-frantz-duval-prix-liliane-pierre-paul-liberte-presse-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:49:35-05:00",
+    "headline": {
+      "fr": "Frantz Duval reçoit le prix national Liliane Pierre-Paul de la liberté de la presse"
+    },
+    "teaser": {
+      "fr": "Le rédacteur en chef du Nouvelliste, qui dirige aussi Magik9, fait partie des lauréats des Prix nationaux 2026."
+    },
+    "brief": {
+      "fr": "Frantz Duval, rédacteur en chef du Nouvelliste, est le lauréat du prix Liliane Pierre-Paul de la liberté de la presse, selon la liste des Prix nationaux 2026 dévoilée mercredi 30 décembre par le ministère de la Culture et de la Communication."
+    },
+    "body": {
+      "fr": "Frantz Duval dirige également Magik9 et assure la direction de la publication de Ticket Magazine, précise Le Nouvelliste. Le ministère a créé cinq Prix nationaux de la culture et des médias.\n\nInterrogé par Le Nouvelliste sur ces distinctions, le ministre de la Culture et de la Communication, Emmanuel Ménard, a indiqué qu'elles visent à reconnaître le travail accompli dans les domaines de la culture et des médias."
+    },
+    "sources": [
+      "Le Nouvelliste (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (30 décembre)",
+        "url": "https://lenouvelliste.com/article/275419/frantz-duval-laureat-du-prix-national-liliane-pierre-paul-de-la-liberte-de-la-presse"
+      }
+    ]
+  },
+  {
+    "id": "qh-digicel-ruby-assistant-ia-service-client-haiti-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "tech",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:48:35-05:00",
+    "headline": {
+      "fr": "Digicel veut étendre son assistant d'intelligence artificielle Ruby, dont l'arrivée en Haïti reste incertaine"
+    },
+    "teaser": {
+      "fr": "Déployé en Jamaïque, Ruby traite des demandes courantes sur WhatsApp, sur le web et par téléphone."
+    },
+    "brief": {
+      "fr": "Digicel prévoit d'étendre son assistant fondé sur l'intelligence artificielle, Ruby, à d'autres pays d'ici la fin de son exercice 2027, selon le rapport de durabilité 2026 du groupe présenté mercredi 30 décembre par Rezo Nòdwès."
+    },
+    "body": {
+      "fr": "Développé avec la société canadienne Ada, Ruby permet aux abonnés de consulter leur solde, d'activer des forfaits, de payer leurs factures et de résoudre des problèmes techniques simples, notamment sur WhatsApp, dans l'application MyDigicel et par téléphone. D'après les chiffres rapportés par Rezo Nòdwès, l'assistant a traité plus de 535000 conversations et en a résolu 55 % sans intervention humaine depuis le renforcement de son déploiement en Jamaïque.\n\nRezo Nòdwès s'interroge sur une éventuelle arrivée de Ruby en Haïti, où Digicel conserve des centres d'appels, mais ne donne aucune date pour le pays. Le média relève que l'assistant recueille des données personnelles et peut les partager avec une trentaine de prestataires. Digicel affirme que chaque client peut demander à tout moment à parler à un agent humain."
+    },
+    "sources": [
+      "Rezo Nòdwès (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (30 décembre)",
+        "url": "https://rezonodwes.com/2026/12/technologie-y-a-t-il-de-la-place-en-haiti-pour-ruby-lassistant-ia-de-digicel/"
+      }
+    ]
+  },
+  {
+    "id": "qh-sports-violette-ac-7-0-fc-juventus-cayes-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:47:35-05:00",
+    "headline": {
+      "fr": "Le Violette AC écrase le FC Juventus des Cayes 7-0 et termine en tête de son groupe"
+    },
+    "teaser": {
+      "fr": "Le club de Port-au-Prince a conclu mercredi la série d'ouverture du championnat national avec 25 points."
+    },
+    "brief": {
+      "fr": "Le Violette AC a battu le FC Juventus des Cayes 7-0 mercredi 30 décembre 2026, lors d'un match en retard de la sixième journée du championnat national, rapportent Le Nouvelliste et Juno7."
+    },
+    "body": {
+      "fr": "La rencontre s'est jouée au parc Sainte-Thérèse de Pétion-Ville, précise Juno7. Nelson Leriche a ouvert le score dès la troisième minute, avant les buts de Bastacov Simeon et Bolensky Saintilus en première mi-temps. Lorvensky Lebrun a ensuite marqué deux fois, et Roberto Jean et Stay Plaisimond ont complété le score en fin de match, selon Le Nouvelliste.\n\nAvec cette huitième victoire, le Violette AC termine premier du groupe Sud, d'après Juno7. Le FC Juventus des Cayes finit la phase de groupes avec seulement six points, soit le plus faible total."
+    },
+    "sources": [
+      "Le Nouvelliste (30 décembre)",
+      "Juno7 (30 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Le Nouvelliste (30 décembre)",
+        "url": "https://lenouvelliste.com/article/275409/championnat-national-7-0-festival-offensif-du-violette-ac-face-au-fc-juventus-des-cayes"
+      },
+      {
+        "name": "Juno7 (30 décembre)",
+        "url": "https://www.juno7.ht/bulletin-sportif-30-decembre-2026"
+      }
+    ]
+  },
+  {
+    "id": "qh-brh-taux-reference-130-95-2026-12-31",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2026-12-31",
+    "publishedTime": "2026-12-31T06:46:35-05:00",
+    "headline": {
+      "fr": "La BRH fixe le taux de référence à 130,95 gourdes pour un dollar ce jeudi 31 décembre"
+    },
+    "teaser": {
+      "fr": "Le dollar augmente encore légèrement, après un taux de 130,90 gourdes mercredi."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé son taux de référence à 130,9510 gourdes pour un dollar américain ce jeudi 31 décembre 2026, comme elle l'a annoncé sur son compte officiel X."
+    },
+    "body": {
+      "fr": "Mercredi 30 décembre, le taux de référence publié par la BRH était de 130,8961 gourdes. Le nouveau taux est donc en hausse d'environ 0,05 gourde."
+    },
+    "sources": [
+      "BRH"
+    ],
+    "sourceLinks": [
+      {
+        "name": "BRH sur X (31 décembre)",
+        "url": "https://x.com/BRHHaiti_/status/2138591412354502999"
+      }
+    ]
+  },
+  {
     "id": "ntk-cep-olguilla-st-hillaire-accuse-jacceus-joseph-harcelement-2026-12-30",
     "tier": "need-to-know",
     "topic": "politics",
@@ -110,72 +628,6 @@ export const STORIES: Story[] = [
     ]
   },
   {
-    "id": "qh-cep-recours-candidats-ecartes-debloke-ede-dupuy-privert-2026-12-28",
-    "tier": "quick-hit",
-    "topic": "politics",
-    "publishedAt": "2026-12-30",
-    "publishedTime": "2026-12-30T08:38:18-05:00",
-    "headline": {
-      "fr": "SUIVI : élections, le CEP prêt à réexaminer les dossiers des candidats présidentiels écartés"
-    },
-    "teaser": {
-      "fr": "Un conseiller électoral évoque un recours administratif devant les conseillers eux-mêmes. Jocelerme Privert a déjà contesté son exclusion."
-    },
-    "brief": {
-      "fr": "SUIVI, 30 décembre : le Conseil électoral provisoire (CEP) compte permettre aux candidats présidentiels non agréés de demander un recours administratif ou gracieux, a indiqué mardi 29 décembre 2026 un conseiller électoral au Nouvelliste."
-    },
-    "body": {
-      "fr": "La plupart des douze candidats présidentiels écartés au titre de l'article 153 du décret électoral ont annoncé leur intention de contester cette décision. D'après le conseiller cité par Le Nouvelliste, le décret et le calendrier électoraux ne prévoient pas explicitement de recours pour eux, mais le CEP leur reconnaît le droit de demander un réexamen. Les conseillers eux-mêmes examineraient ces demandes, et non les organes chargés du contentieux électoral.\n\nLe même jour, sur Radio Magik 9, l'avocat Samuel Madistin a estimé que le recours gracieux est la seule voie ouverte à ces candidats, toujours selon Le Nouvelliste. Il a cité les erreurs matérielles ou les motifs erronés parmi les raisons qui permettraient de demander au CEP de revoir sa décision. La veille, l'avocat Patrick Laurent a défendu au contraire l'existence de deux voies de recours.\n\nEntre-temps, le cabinet d'avocats de l'ancien président provisoire Jocelerme Privert a déposé lundi 28 décembre une requête au Bureau électoral départemental de l'Ouest 1, rapporte RHINEWS. Privert conteste la légalité de la mention des sanctions canadiennes sur son certificat de police et affirme qu'aucun tribunal haïtien ne l'a condamné au pénal."
-    },
-    "sources": [
-      "Le Nouvelliste (29 décembre)",
-      "RHINEWS (29 décembre)",
-      "Juno7 (27 et 28 décembre)",
-      "Vant Bèf Info (27 décembre)",
-      "RHINEWS (28 décembre)",
-      "Gazette Haiti (27 décembre)"
-    ],
-    "sourceLinks": [
-      {
-        "name": "Le Nouvelliste (29 décembre)",
-        "url": "https://lenouvelliste.com/article/275375/le-cep-ouvre-la-voie-a-un-recours-administratif-pour-les-candidats-non-agrees"
-      },
-      {
-        "name": "Le Nouvelliste (29 décembre)",
-        "url": "https://lenouvelliste.com/article/275361/il-ny-a-pas-de-recours-en-contentieux-pour-les-aspirants-candidats-non-agrees-selon-me-samuel-madistin"
-      },
-      {
-        "name": "RHINEWS (29 décembre)",
-        "url": "https://www.rhinews.com/politique/ecarte-de-la-course-a-la-presidence-jocelerme-privert-conteste-la-legalite-de-la-mention-des-sanctions-canadiennes-sur-son-certificat-de-police/"
-      },
-      {
-        "name": "Juno7, DEBLOKE (28 décembre)",
-        "url": "https://www.juno7.ht/debloke-38-candidats-recours-cep"
-      },
-      {
-        "name": "Juno7, EDE (27 décembre)",
-        "url": "https://www.juno7.ht/ede-claude-joseph-recours-cep"
-      },
-      {
-        "name": "Vant Bèf Info, Ayiti Transfòme (27 décembre)",
-        "url": "https://vantbefinfo.com/haiti-politique-ayiti-transfome-annonce-des-recours-legaux-pour-defendre-la-candidature-de-jocelerme-privert/"
-      },
-      {
-        "name": "RHINEWS, Dominique Dupuy (28 décembre)",
-        "url": "https://www.rhinews.com/politique/haiti-presidentielle-ecartee-de-la-liste-preliminaire-du-cep-dominique-dupuy-annonce-un-recours-et-redoute-une-selection-deguisee/"
-      },
-      {
-        "name": "Gazette Haiti, FCN (27 décembre)",
-        "url": "https://gazettehaiti.com/node/14757"
-      },
-      {
-        "name": "Juno7, Stéphane Vincent (27 décembre)",
-        "url": "https://www.juno7.ht/stephane-vincent-retrait-deputation-petion-ville"
-      }
-    ],
-    "isFollowUp": true
-  },
-  {
     "id": "qh-cep-liste-preliminaire-candidats-agrees-26-decembre-2026-12-24",
     "tier": "quick-hit",
     "topic": "politics",
@@ -244,78 +696,6 @@ export const STORIES: Story[] = [
       {
         "name": "RHINEWS, législatives (28 décembre)",
         "url": "https://www.rhinews.com/politique/haiti-legislatives-de-2027-le-cep-agree-1-249-candidats-dont-seulement-116-femmes-soit-929/"
-      }
-    ],
-    "isFollowUp": true
-  },
-  {
-    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
-    "tier": "quick-hit",
-    "topic": "security",
-    "publishedAt": "2026-12-30",
-    "publishedTime": "2026-12-30T08:36:18-05:00",
-    "headline": {
-      "fr": "SUIVI : Cuba, Haïti organise le retour volontaire de ses étudiants après les frappes américaines"
-    },
-    "teaser": {
-      "fr": "Un premier vol était prévu mardi, mais son départ n'a pas été confirmé. Aux États-Unis, les démocrates préparent un vote sur de nouvelles frappes."
-    },
-    "brief": {
-      "fr": "SUIVI, 30 décembre : le ministère haïtien des Affaires étrangères et des Cultes (MAEC) a annoncé mardi 29 décembre 2026 l'organisation du retour volontaire des étudiants haïtiens qui se trouvent à Cuba, au lendemain des frappes américaines dans le port de La Havane, rapporte RHINEWS."
-    },
-    "body": {
-      "fr": "Le ministère a prévu un premier vol pour mardi même, mais à 23 h 21 le départ de ce vol et l'arrivée des étudiants en Haïti n'étaient pas confirmés, selon RHINEWS. Le MAEC, qui travaille avec l'ambassade d'Haïti à La Havane, n'a précisé ni le nombre d'étudiants concernés ni l'aéroport de destination.\n\nLa chancellerie a d'abord appelé, le 28 décembre, les Haïtiens présents à Cuba à limiter leurs déplacements au strict nécessaire. Elle a aussi mis en place une page spéciale d'assistance consulaire.\n\nAux États-Unis, les démocrates prévoient de soumettre au vote de la Chambre des représentants, dès le 5 janvier 2027, une résolution visant à empêcher de nouvelles opérations militaires contre Cuba sans l'autorisation du Congrès, rapporte également RHINEWS. Le représentant Gregory Meeks et le sénateur Chris Coons préparent ce texte. Meeks a dit s'attendre à un veto de Donald Trump.\n\nLe 28 décembre, le président américain a annoncé une frappe contre une installation militaire et un chantier naval du port de La Havane. Washington affirme avoir visé le programme cubain de drones et de missiles, tandis que Cuba dénonce une agression."
-    },
-    "sources": [
-      "RHINEWS (29 décembre)",
-      "The Haitian Times (29 décembre)",
-      "Vant Bèf Info (29 décembre)",
-      "BBC",
-      "Les Echos",
-      "franceinfo (avec AFP)",
-      "France 24",
-      "Belga / L'Avenir"
-    ],
-    "sourceLinks": [
-      {
-        "name": "RHINEWS (29 décembre)",
-        "url": "https://www.rhinews.com/politique/apres-les-frappes-americaines-contre-cuba-haiti-organise-le-retour-volontaire-de-ses-etudiants/"
-      },
-      {
-        "name": "RHINEWS (29 décembre)",
-        "url": "https://www.rhinews.com/actualites/cuba-les-democrates-americains-prevoient-un-vote-le-5-janvier-pour-empecher-trump-de-lancer-de-nouvelles-frappes-sans-lautorisation-du-congres/"
-      },
-      {
-        "name": "The Haitian Times (29 décembre)",
-        "url": "https://haitiantimes.com/2026/12/29/haiti-urges-nationals-caution-us-attacks-cuba/"
-      },
-      {
-        "name": "Vant Bèf Info (29 décembre)",
-        "url": "https://vantbefinfo.com/cuba-les-etats-unis-defendent-leurs-frappes-devant-lonu-moscou-et-pekin-condamnent/"
-      },
-      {
-        "name": "BBC (28 décembre)",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
-      },
-      {
-        "name": "BBC, direct (28 décembre)",
-        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
-      },
-      {
-        "name": "Les Echos (28 décembre)",
-        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
-      },
-      {
-        "name": "franceinfo avec AFP (28 décembre)",
-        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
-      },
-      {
-        "name": "France 24, direct (28 décembre)",
-        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
-      },
-      {
-        "name": "L'Avenir / Belga (28 décembre)",
-        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
       }
     ],
     "isFollowUp": true
