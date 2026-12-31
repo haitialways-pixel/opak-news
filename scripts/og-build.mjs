@@ -19,7 +19,109 @@ fs.mkdirSync(ogCacheDir, { recursive: true });
 const sha256 = (d) => crypto.createHash("sha256").update(d).digest("hex");
 const fileSha = (f) => { try { return sha256(fs.readFileSync(f)); } catch { return "missing"; } };
 const isPng = (f) => { try { const b = fs.readFileSync(f); return b.length > 8 && b.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a])) && b.subarray(-8, -4).toString("latin1") === "IEND"; } catch { return false; } };
+// Only the fonts used by the cards affect their cache keys. Installing unrelated fonts
+// or changing file timestamps must not redraw every image.
+const fontRun = (cmd, args) => { try { return execFileSyncRaw(cmd, args, { maxBuffer: 4 * 1024 * 1024 }).toString(); } catch { return ""; } };
+const fontHashes = new Map();
+const fontHash = (f) => { if (!fontHashes.has(f)) fontHashes.set(f, f ? fileSha(f) : "missing"); return fontHashes.get(f); };
+const resolvedFonts = new Map();
+function resolveFont(pattern) {
+  if (resolvedFonts.has(pattern)) return resolvedFonts.get(pattern);
+  const fields = ["file", "index", "family", "style", "weight", "slant", "width", "size", "pixelsize", "antialias", "hinting", "hintstyle", "autohint", "rgba", "lcdfilter", "embolden", "dpi", "scale", "fontvariations", "matrix"];
+  const settings = fontRun("fc-match", ["-f", fields.map((k) => "%{" + k + "}").join("|"), "--", pattern]);
+  const [file = "", index = "0"] = settings.split("|");
+  const value = { file, index, fingerprint: sha256([settings, fontHash(file)].join("\0")) };
+  resolvedFonts.set(pattern, value);
+  return value;
+}
+const fontPatterns = new Map([
+  ["Gelasio", "Gelasio"],
+  ["Gelasio Bold", "Gelasio:weight=bold"],
+  ["DejaVu Sans", "DejaVu Sans"],
+  ["DejaVu Sans Bold", "DejaVu Sans:weight=bold"],
+  ["DejaVu Sans Oblique", "DejaVu Sans:slant=italic"],
+  ["Noto Color Emoji", "Noto Color Emoji"],
+  ["sans-serif", "sans-serif"],
+]);
+const normalizeFont = (name) => name.replace(/\s+\d+(?:\.\d+)?$/, "").trim();
+function fontPattern(name) {
+  if (!fontPatterns.has(name)) fontPatterns.set(name, name.replace(/[:\\,-]/g, (c) => "\\" + c));
+  return fontPatterns.get(name);
+}
+const coverages = new Map();
+const fallbackCache = new Map();
+function fallbackFor(name, ch) {
+  const id = name + "\0" + ch;
+  if (fallbackCache.has(id)) return fallbackCache.get(id);
+  let result = "";
+  if (!/[\s\p{Cc}]/u.test(ch)) {
+    const pattern = fontPattern(name);
+    const f = resolveFont(pattern);
+    const fid = f.file + "|" + f.index;
+    if (!coverages.has(fid)) {
+      const raw = f.file ? fontRun("fc-query", ["-i", String((Number(f.index) || 0) & 0xffff), "-f", "%{charset}", f.file]).trim() : "";
+      coverages.set(fid, raw ? raw.split(/\s+/).map((part) => { const [a, b = a] = part.split("-"); return [parseInt(a, 16), parseInt(b, 16)]; }) : []);
+    }
+    const ranges = coverages.get(fid), cp = ch.codePointAt(0);
+    let lo = 0, hi = ranges.length - 1, covered = false;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      if (cp < ranges[mid][0]) hi = mid - 1;
+      else if (cp > ranges[mid][1]) lo = mid + 1;
+      else { covered = true; break; }
+    }
+    if (!covered) result = name + ":" + cp.toString(16) + ":" + resolveFont(pattern + ":charset=" + cp.toString(16)).fingerprint;
+  }
+  fallbackCache.set(id, result);
+  return result;
+}
+function fallbackFonts(cmd, args) {
+  const result = new Set();
+  const scan = (name, text) => { for (const ch of text) { const f = fallbackFor(name, ch); if (f) result.add(f); } };
+  for (let i = 0; i < args.length; i++) {
+    const a = args[i];
+    if (cmd === "montage" && a === "-label" && typeof args[i + 1] === "string") {
+      scan("sans-serif", args[i + 1]);
+      scan("DejaVu Sans", args[i + 1]);
+    }
+    if (typeof a !== "string" || !a.startsWith("pango:")) continue;
+    const stack = ["sans-serif"];
+    for (const token of a.slice(6).match(/<[^>]*>|[^<]+/g) || []) {
+      if (token.startsWith("<")) {
+        if (token.startsWith("</")) { if (stack.length > 1) stack.pop(); }
+        else { const font = token.match(/\bfont="([^"]+)"/); stack.push(font ? normalizeFont(font[1]) : stack[stack.length - 1]); }
+      } else {
+        scan(stack[stack.length - 1], token.replace(/&(amp|lt|gt|quot);/g, (_, e) => ({ amp: "&", lt: "<", gt: ">", quot: '"' })[e]));
+      }
+    }
+  }
+  return [...result].sort();
+}
+const renderingSource = fs.readFileSync(fileURLToPath(import.meta.url), "utf8").replace(/\/\/ CACHE-BEGIN[\s\S]*?\/\/ CACHE-END\n/, "")
+  .replace('import { execFileSync as execFileSyncRaw } from "node:child_process";', 'import { execFileSync } from "node:child_process";');
 const renderEnv = (() => {
+  // Exclude HTML-only page generation from the image template fingerprint.
+  let template = renderingSource;
+  const htmlStart = template.indexOf('  for (const L of CREOLE_HIDDEN ? ["fr"] : ["fr", "ht"]) {');
+  const contact = template.indexOf("// Contact sheet: one labeled portrait card per section");
+  if (htmlStart >= 0 && contact > htmlStart) template = template.slice(0, htmlStart) + template.slice(contact);
+  const shells = template.indexOf("// Static shells for the home, archives, and section pages");
+  if (shells >= 0) template = template.slice(0, shells);
+  for (const m of template.matchAll(/font="([^"]+)"/g)) {
+    if (!m[1].includes("$")) fontPattern(normalizeFont(m[1]));
+  }
+  const parts = ["og-cache-v2", sha256(template), fileSha(path.join(root, "scripts/og-logo-lg.png")), fontRun("convert", ["-version"])];
+  for (const [name, pattern] of fontPatterns) parts.push(name, resolveFont(pattern).fingerprint);
+  return sha256(parts.join("\0"));
+})();
+// Reuse entries from the previous cache format when that exact rendering environment still exists.
+let legacyRenderEnv;
+const migrationDone = path.join(ogCacheDir, "migrated-v2");
+const migrationComplete = fs.existsSync(migrationDone);
+function getLegacyRenderEnv() {
+  if (migrationComplete) return "migration-complete";
+if (legacyRenderEnv) return legacyRenderEnv;
+legacyRenderEnv = (() => {
   const parts = ["og-cache-v1"];
   // Hash the rendering code only, ignoring this cache block, so cache-only edits keep the cache valid.
   const src = fs.readFileSync(fileURLToPath(import.meta.url), "utf8").replace(/\/\/ CACHE-BEGIN[\s\S]*?\/\/ CACHE-END\n/, "")
@@ -39,6 +141,10 @@ const renderEnv = (() => {
   }
   return sha256(parts.join("\0"));
 })();
+return legacyRenderEnv;
+}
+const legacyProducedKey = new Map();
+function migrateCache(from, to) { try { fs.rmSync(to, { force: true }); fs.linkSync(from, to); } catch { fs.copyFileSync(from, to); } }
 // One-time seed: PNGs left in dist/og by an earlier build (saved to og-cache/seed before vite wiped dist)
 // may be reused, but only when the story data, topics, config, logo and rendering code are exactly the
 // ones recorded when the seed was saved, and only for the final file of each image (never the
@@ -47,7 +153,7 @@ const seedDir = path.join(ogCacheDir, "seed");
 const seedOk = (() => {
   try {
     const man = JSON.parse(fs.readFileSync(path.join(seedDir, "manifest.json"), "utf8"));
-    if (man.renderEnv !== renderEnv) return false;
+    if (man.renderEnv !== renderEnv && man.renderEnv !== getLegacyRenderEnv()) return false;
     for (const [f, h] of Object.entries(man.inputs)) if (fileSha(path.join(root, f)) !== h) return false;
     return true;
   } catch { return false; }
@@ -58,9 +164,11 @@ const seedFile = (name) => { const f = path.join(seedDir, name); return seedOk &
 function execFileSync(cmd, args, opts) {
   if (cmd !== "convert" && cmd !== "montage") return execFileSyncRaw(cmd, args, opts);
   if (args.includes("info:")) {
-    const key = sha256(["measure", renderEnv, cmd, JSON.stringify(args)].join("\0"));
+    const key = sha256(["measure", renderEnv, cmd, JSON.stringify(args), JSON.stringify(fallbackFonts(cmd, args))].join("\0"));
     const f = path.join(ogCacheDir, "m-" + key);
     if (fs.existsSync(f)) { ogStats.measureHit++; return fs.readFileSync(f); }
+    const legacyFile = migrationComplete ? "" : path.join(ogCacheDir, "m-" + sha256(["measure", getLegacyRenderEnv(), cmd, JSON.stringify(args)].join("\0")));
+    if (fs.existsSync(legacyFile)) { migrateCache(legacyFile, f); ogStats.measureHit++; return fs.readFileSync(f); }
     const out = execFileSyncRaw(cmd, args, opts);
     fs.writeFileSync(f, out); ogStats.measureMiss++;
     return out;
@@ -71,15 +179,27 @@ function execFileSync(cmd, args, opts) {
   // Input files: the logo, and images read back (previous pass output, montage tiles). Use the cache key
   // of an image produced earlier in this run, since PNG bytes can carry a timestamp.
   const inputs = [];
+  const legacyInputs = [];
   args.slice(0, -1).forEach((a, i) => {
     if (typeof a !== "string" || a.startsWith("-") || a.startsWith("pango:") || a.startsWith("mpr:") || a.startsWith("xc:") || a.startsWith("gradient:")) return;
     const abs = path.resolve(a);
     if (!fs.existsSync(abs) || !fs.statSync(abs).isFile()) return;
-    inputs.push(i, producedKey.get(abs) ?? fileSha(abs));
+    const value = producedKey.get(abs) ?? fileSha(abs);
+    inputs.push(i, value);
+    legacyInputs.push(i, producedKey.has(abs) ? (legacyProducedKey.get(abs) ?? ((v) => () => v)(producedKey.get(abs))) : value);
   });
-  const key = sha256(["render", renderEnv, cmd, JSON.stringify(args.slice(0, -1)), JSON.stringify(inputs)].join("\0"));
+  // The contact sheet uses a different temporary directory on every build; its tile contents are hashed above.
+  const keyArgs = args.slice(0, -1).map((a) => cmd === "montage" && typeof a === "string" && /^\/tmp\/ogpal-[^/]+\/[^/]+\.png$/.test(a) ? "ogpal:" + path.basename(a) : a);
+  const key = sha256(["render", renderEnv, cmd, JSON.stringify(keyArgs), JSON.stringify(inputs), JSON.stringify(fallbackFonts(cmd, args))].join("\0"));
   const cached = path.join(ogCacheDir, key + ".png");
+  let legacyKey;
+  const getLegacyKey = () => legacyKey ?? (legacyKey = sha256(["render", getLegacyRenderEnv(), cmd, JSON.stringify(args.slice(0, -1)), JSON.stringify(legacyInputs.map((v) => typeof v === "function" ? v() : v))].join("\0")));
   const inDistOg = path.dirname(outPath) === path.join(root, "dist", "og");
+  if (!migrationComplete && !isPng(cached)) {
+    const legacyFile = path.join(ogCacheDir, getLegacyKey() + ".png");
+    if (isPng(legacyFile)) migrateCache(legacyFile, cached);
+  }
+  if (!migrationComplete) legacyProducedKey.set(outPath, getLegacyKey);
   if (isPng(cached)) { fs.copyFileSync(cached, outPath); producedKey.set(outPath, key); ogStats.hit++; return Buffer.alloc(0); }
   if (seedOk && inDistOg && !intermediate) {
     const sf = seedFile(base);
@@ -87,18 +207,22 @@ function execFileSync(cmd, args, opts) {
   }
   if (seedOk && inDistOg && intermediate && seedFile(base)) {
     // Final landscape image is in the seed; the teaser pass below will copy it, so skip the base render.
-    producedKey.set(outPath, "seed-base:" + base); ogStats.seeded++; return Buffer.alloc(0);
+    producedKey.set(outPath, "seed-base:" + base); legacyProducedKey.delete(outPath); ogStats.seeded++; return Buffer.alloc(0);
   }
   if (seedOk && cmd === "convert" && path.basename(path.dirname(outPath)).startsWith("ogpal-") && seedFile("_palette.png")) {
     // Palette contact sheet comes from the seed, so its tiles are not needed.
-    producedKey.set(outPath, "seed-tile:" + base); ogStats.seeded++; return Buffer.alloc(0);
+    producedKey.set(outPath, "seed-tile:" + base); legacyProducedKey.delete(outPath); ogStats.seeded++; return Buffer.alloc(0);
   }
   const res = execFileSyncRaw(cmd, args, opts);
   if (isPng(outPath)) { fs.copyFileSync(outPath, cached); producedKey.set(outPath, key); }
   ogStats.rendered++;
   return res;
 }
-process.on("exit", () => { console.log("OG cache: " + ogStats.hit + " reused, " + ogStats.seeded + " seeded, " + ogStats.rendered + " rendered; measurements " + ogStats.measureHit + " cached, " + ogStats.measureMiss + " computed" + (seedOk ? " (seed active)" : "")); });
+let buildCompleted = false;
+process.on("beforeExit", () => { buildCompleted = true; });
+process.on("exit", (code) => {
+  if (code === 0 && buildCompleted && !migrationComplete) fs.writeFileSync(migrationDone, "OG cache v2\n");
+  console.log("OG cache: " + ogStats.hit + " reused, " + ogStats.seeded + " seeded, " + ogStats.rendered + " rendered; measurements " + ogStats.measureHit + " cached, " + ogStats.measureMiss + " computed" + (seedOk ? " (seed active)" : "")); });
 // CACHE-END
 const load = async (f, n) => { const o = await build({ entryPoints: [path.join(root, f)], bundle: true, write: false, format: "esm", platform: "node" });
   return (await import("data:text/javascript;base64," + Buffer.from(o.outputFiles[0].text).toString("base64")))[n]; };
