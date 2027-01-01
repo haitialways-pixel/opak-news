@@ -16,6 +16,427 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "ntk-cote-ivoire-750-militaires-depart-29-decembre-frg-2026-12-26",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:27:21-05:00",
+    "headline": {
+      "fr": "SUIVI : plus de 300 militaires ivoiriens sont arrivés en Haïti pour rejoindre la force antigang"
+    },
+    "teaser": {
+      "fr": "L'ONU a confirmé jeudi l'arrivée de ce premier groupe. D'autres soldats ivoiriens doivent encore être déployés."
+    },
+    "brief": {
+      "fr": "SUIVI, 1er janvier : le Bureau d'appui des Nations unies en Haïti (UNSOH) a confirmé jeudi 31 décembre 2026 l'arrivée d'un premier groupe de plus de 300 militaires ivoiriens, chargés de renforcer la Force de répression des gangs (FRG), rapportent RHINEWS et Le Nouvelliste."
+    },
+    "body": {
+      "fr": "L'UNSOH a annoncé cette arrivée sur son compte X, dans un message relayé par l'Agence France-Presse (AFP). Le bureau onusien a assuré le transport aérien des soldats ainsi que leur accueil et leur hébergement, précise RHINEWS.\n\nL'UNSOH prévoit au total le déploiement de plus de 700 militaires ivoiriens, tandis que les autorités de Côte d'Ivoire ont annoncé la mobilisation d'environ 750 hommes. C'est le premier envoi d'un contingent militaire ivoirien hors du continent africain. Comme l'a expliqué le chef d'état-major ivoirien, le général Lassina Doumbia, ces soldats doivent appuyer la Police nationale d'Haïti (PNH) pour rétablir la sécurité et protéger les civils.\n\nSelon les informations publiées par Le Monde le 29 décembre et reprises par RHINEWS, les militaires doivent encore se préparer plusieurs semaines en Haïti avant d'entrer en opération. Le Conseil de sécurité des Nations unies a prolongé le mandat de la FRG jusqu'au 31 mars 2027."
+    },
+    "sources": [
+      "RHINEWS (31 décembre)",
+      "Le Nouvelliste (31 décembre)",
+      "RHINEWS (29 décembre)",
+      "RHINEWS",
+      "HaitiLibre"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (31 décembre)",
+        "url": "https://www.rhinews.com/actualites/lonu-confirme-larrivee-de-plus-de-300-militaires-ivoiriens-en-haiti-pour-renforcer-la-force-de-repression-des-gangs/"
+      },
+      {
+        "name": "Le Nouvelliste (31 décembre)",
+        "url": "https://lenouvelliste.com/en/article/275422/haiti-arrival-of-a-first-ivorian-contingent-to-join-the-force-against-gangs"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-entame-le-deploiement-de-son-contingent-de-750-militaires-pour-combattre-les-gangs/"
+      },
+      {
+        "name": "RHINEWS (25 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-prevoit-le-depart-de-750-militaires-a-partir-du-29-decembre-pour-renforcer-la-force-de-repression-des-gangs/"
+      },
+      {
+        "name": "HaitiLibre",
+        "url": "https://www.haitilibre.com/article-49195-haiti-flash-750-militaires-de-la-cote-d-ivoire-en-partance-pour-haiti.html"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "ntk-digicel-droit-accise-2-5-telecommunications-2027-01-01",
+    "tier": "need-to-know",
+    "topic": "economy",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:26:21-05:00",
+    "headline": {
+      "fr": "Digicel applique depuis le 1er janvier une nouvelle taxe de 2,5 % sur ses services"
+    },
+    "teaser": {
+      "fr": "Le nouveau prélèvement s'ajoute à la taxe de 10 % sur les cartes de recharge téléphonique."
+    },
+    "brief": {
+      "fr": "Digicel a annoncé jeudi 31 décembre 2026 l'application, à partir du 1er janvier 2027, d'un droit d'accise de 2,5 % sur les produits et services de télécommunication fournis à ses abonnés en Haïti, rapporte Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Selon l'avis de l'opérateur cité par Vant Bèf Info, ce prélèvement découle de l'article 202, alinéa 3, du nouveau Code fiscal haïtien, publié au journal officiel Le Moniteur le 30 septembre 2026, dans son numéro spécial 48-A.\n\nPour les cartes de recharge téléphonique, les 2,5 % s'ajoutent à la taxe sur le chiffre d'affaires (TCA) de 10 % déjà en vigueur. Le total des deux taxes sur ces cartes passe ainsi à 12,5 %.\n\nVant Bèf Info indique qu'il reste à savoir si cette charge sera répercutée sur les abonnés et si l'entreprise modifiera ses propres tarifs."
+    },
+    "sources": [
+      "Vant Bèf Info (31 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (31 décembre)",
+        "url": "https://vantbefinfo.com/telecommunications-digicel-annonce-une-nouvelle-taxe-de-25-sur-les-services-a-partir-du-1er-janvier-2027/"
+      }
+    ]
+  },
+  {
+    "id": "qh-cep-liste-preliminaire-candidats-agrees-26-decembre-2026-12-24",
+    "tier": "need-to-know",
+    "topic": "politics",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:25:21-05:00",
+    "headline": {
+      "fr": "SUIVI : le CEP retient 145 candidatures supplémentaires aux élections législatives"
+    },
+    "teaser": {
+      "fr": "La liste complémentaire compte 138 candidats à la députation et sept au Sénat."
+    },
+    "brief": {
+      "fr": "SUIVI, 1er janvier : le Conseil électoral provisoire (CEP) a publié jeudi 31 décembre 2026 une liste complémentaire de 145 candidatures agréées aux élections législatives, dont 138 à la Chambre des députés et sept au Sénat, rapportent RHINEWS et Juno7."
+    },
+    "body": {
+      "fr": "D'après le document de 19 pages accompagnant la note de presse n° 134 du CEP, analysé par RHINEWS, les 138 candidatures à la députation se répartissent entre l'Ouest (67), l'Artibonite (40), le Sud-Est (17), le Nord-Est (six), le Sud (six) et les Nippes (deux). Au Sénat, deux des sept candidats ajoutés sont des femmes.\n\nParmi les noms ajoutés figure celui de Lucnas Étienne, candidat à Delmas, qui a contesté son absence de la première liste. Le CEP fonde cette publication sur l'article 165 du décret électoral, mais il n'a pas précisé si les ajouts font suite à des recours, à la correction d'omissions ou à la fin de l'examen des dossiers. Les tableaux n'indiquent pas non plus l'affiliation politique des candidats.\n\nCette liste intervient après plusieurs contestations des listes préliminaires du 27 décembre. Le 29 décembre, le CEP a déjà ajouté 189 candidatures à la députation, portant alors leur nombre à 1181. Le document complémentaire doit également être affiché dans les bureaux électoraux départementaux et communaux."
+    },
+    "sources": [
+      "RHINEWS (31 décembre)",
+      "Juno7 (31 décembre)",
+      "HaitiLibre (29 décembre)",
+      "RHINEWS (29 décembre)",
+      "CEP (note du 27 décembre)",
+      "Le Nouvelliste (27 décembre)",
+      "Juno7 (27 décembre)",
+      "HaitiLibre",
+      "Le Quotidien 509 (27 décembre)",
+      "Vant Bèf Info (27 décembre)",
+      "RHINEWS (28 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (31 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-elections-2027-le-cep-publie-une-liste-complementaire-de-145-candidatures-agreees-aux-legislatives-et-accorde-72-heures-de-recours/"
+      },
+      {
+        "name": "Juno7 (31 décembre)",
+        "url": "https://www.juno7.ht/cep-liste-complementaire-legislatives-2027"
+      },
+      {
+        "name": "HaitiLibre (29 décembre)",
+        "url": "https://www.haitilibre.com/article-49223-haiti-flash-liste-preliminaire-des-candidats-agrees-a-la-deputation-des-19-circonscriptions-ajoutees-officiel.html"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/le-cep-complete-la-liste-preliminaire-des-candidats-a-la-deputation-dans-les-119-circonscriptions-electorales/"
+      },
+      {
+        "name": "CEP, note de presse (27 décembre)",
+        "url": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/"
+      },
+      {
+        "name": "HaitiLibre, listes officielles",
+        "url": "https://www.haitilibre.com/article-49209-haiti-flash-listes-preliminaires-des-candidats-agrees-presidence-senat-depute-officielles.html"
+      },
+      {
+        "name": "Le Nouvelliste (27 décembre)",
+        "url": "https://lenouvelliste.com/article/275261/19-candidats-a-la-presidence-agrees-par-le-cep-sur-31"
+      },
+      {
+        "name": "Juno7, les 14 absents (27 décembre)",
+        "url": "https://www.juno7.ht/haiti-14-candidats-absents-cep"
+      },
+      {
+        "name": "Le Quotidien 509, motifs (27 décembre)",
+        "url": "https://lequotidien509.com/presidentielle-en-haiti-les-trois-candidats-sous-sanctions-ecartes-avec-un-certificat-de-police-positif-de-la-dcpj/"
+      },
+      {
+        "name": "Le Quotidien 509, 1 268 agréés (27 décembre)",
+        "url": "https://lequotidien509.com/haiti-elections-une-liste-preliminaire-deja-mise-en-cause-1-268-candidats-agrees-sur-2-416-inscrits-19-presidents-agrees/"
+      },
+      {
+        "name": "Vant Bèf Info, Sénat (27 décembre)",
+        "url": "https://vantbefinfo.com/elections-2027-le-cep-agree-257-candidats-aux-senatoriales-dans-les-dix-departements/"
+      },
+      {
+        "name": "RHINEWS, législatives (28 décembre)",
+        "url": "https://www.rhinews.com/politique/haiti-legislatives-de-2027-le-cep-agree-1-249-candidats-dont-seulement-116-femmes-soit-929/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "ntk-martissant-village-de-dieu-offensive-forces-ordre-blindes-drones-2026-12-24",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:24:21-05:00",
+    "headline": {
+      "fr": "SUIVI : la PNH lance une nouvelle offensive à Village-de-Dieu, fief d'Izo"
+    },
+    "teaser": {
+      "fr": "Plus d'une dizaine de véhicules blindés ont été mobilisés jeudi après-midi."
+    },
+    "brief": {
+      "fr": "SUIVI, 1er janvier : la Police nationale d'Haïti (PNH) a mené jeudi 31 décembre 2026 après-midi une nouvelle offensive à Village-de-Dieu, principal bastion du gang « 5 Second » dirigé par Johnson André, alias Izo, rapporte Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Selon Vant Bèf Info, la police a mobilisé plus d'une dizaine de véhicules blindés, des engins lourds et de nombreux agents pour cette opération dans la troisième circonscription de Port-au-Prince. Les forces de l'ordre multiplient les incursions dans ce quartier depuis le début du mois de décembre. Le 23 décembre, la PNH et la Task Force ont déjà visé plusieurs positions du groupe à Village-de-Dieu et à Martissant.\n\nVant Bèf Info indique, d'après les premières informations, que ces offensives auraient fortement réduit les capacités du gang et que certains de ses membres se seraient repliés vers d'autres quartiers. Ces éléments n'ont pas été confirmés officiellement. Les principaux chefs du groupe sont toujours en liberté, et aucun bilan officiel de l'opération de jeudi n'était disponible lorsque le média a publié son article."
+    },
+    "sources": [
+      "Vant Bèf Info (31 décembre)",
+      "Le Nouvelliste",
+      "Juno7",
+      "Le Quotidien 509",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (31 décembre)",
+        "url": "https://vantbefinfo.com/la-pnh-resserre-letau-autour-dizo-a-village-de-dieu/"
+      },
+      {
+        "name": "Le Nouvelliste (23 décembre)",
+        "url": "https://lenouvelliste.com/article/275217/martissant-nouvelle-offensive-des-forces-de-lordre-dans-le-fief-du-gang-de-village-de-dieu"
+      },
+      {
+        "name": "Juno7 (23 décembre)",
+        "url": "https://www.juno7.ht/operation-antigang-martissant-village-de-dieu/"
+      },
+      {
+        "name": "Le Quotidien 509 (23 décembre)",
+        "url": "https://lequotidien509.com/haiti-securite-293-militaires-salvadoriens-rentrent-au-pays-et-sont-vite-remplaces-par-autant-de-soldats/"
+      },
+      {
+        "name": "Vant Bèf Info (23 décembre)",
+        "url": "https://vantbefinfo.com/drones-blindes-et-unites-au-sol-mobilises-contre-les-gangs-a-martissant-et-a-village-de-dieu/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-guyana-autorisation-supplementaire-voyageurs-haitiens-2027-01-01",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:23:21-05:00",
+    "headline": {
+      "fr": "La Guyana impose une autorisation supplémentaire aux Haïtiens, même munis d'un visa"
+    },
+    "teaser": {
+      "fr": "Les compagnies aériennes doivent refuser l'embarquement sans l'accord du chef adjoint de l'immigration."
+    },
+    "brief": {
+      "fr": "La Guyana exige désormais des Haïtiens une autorisation supplémentaire pour prendre un vol vers son territoire, même lorsqu'ils ont obtenu un visa, révèle News Source Guyana dans un article publié jeudi 31 décembre 2026."
+    },
+    "body": {
+      "fr": "Dans une note adressée aux compagnies aériennes internationales, le chef adjoint de l'immigration, Steven Telford, a interdit l'embarquement de tout ressortissant haïtien sans son approbation. D'après ce document, les voyageurs qui prendraient quand même l'avion ne seraient pas admis en Guyana et devraient repartir par le premier vol vers leur dernier point de départ.\n\nUn haut responsable guyanais a expliqué à News Source Guyana que cette mesure vise à lutter contre la traite des personnes, après des renseignements faisant état du possible voyage d'un groupe d'Haïtiens. Ce responsable n'a pas su dire si l'obligation est temporaire ou permanente. Interrogé lors d'une conférence de presse le même jour, le président Irfaan Ali a lié la décision à un communiqué qui aurait été publié par le Système régional de sécurité (RSS), mettant en garde contre les gangs haïtiens."
+    },
+    "sources": [
+      "News Source Guyana (31 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "News Source Guyana (31 décembre)",
+        "url": "https://newssourcegy.com/news/haitian-nationals-seeking-to-travel-to-guyana-must-now-seek-additional-permission-outside-visa-approval/"
+      }
+    ]
+  },
+  {
+    "id": "qh-martelly-sanctions-internationales-exclusion-presidentielle-2027-01-01",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:22:21-05:00",
+    "headline": {
+      "fr": "Michel Martelly dénonce l'utilisation des sanctions contre lui pour écarter sa candidature"
+    },
+    "teaser": {
+      "fr": "Absent de la liste des candidats à la présidence, l'ancien chef de l'État annonce des recours."
+    },
+    "brief": {
+      "fr": "L'ancien président Michel Martelly a accusé jeudi 31 décembre 2026 des groupes d'intérêts de se servir des sanctions internationales qui le visent pour l'empêcher de participer à la prochaine élection présidentielle, rapporte RHINEWS."
+    },
+    "body": {
+      "fr": "Dans une vidéo de près de six minutes, diffusée sur Instagram avec sa formation politique Debloke, Michel Martelly affirme que ses adversaires auraient cherché à le faire inscrire sur des listes de sanctions afin de nuire à sa réputation, avant d'utiliser ces mesures pour bloquer un nouveau mandat. Il n'a nommé personne. RHINEWS précise qu'aucun élément rendu public par le Conseil électoral provisoire (CEP) ne permet d'établir un lien direct entre ces sanctions et son absence de la liste préliminaire des candidats agréés.\n\nL'ancien chef de l'État a également accusé les autorités actuelles de vouloir rester au pouvoir en profitant de l'instabilité politique et de l'absence d'élections. Il a indiqué qu'il engagera avec ses avocats tous les recours prévus par la législation électorale pour obtenir le réexamen de son dossier."
+    },
+    "sources": [
+      "RHINEWS (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (1er janvier)",
+        "url": "https://www.rhinews.com/politique/presidentielle-en-haiti-michel-martelly-denonce-une-instrumentalisation-des-sanctions-internationales-pour-ecarter-sa-candidature/"
+      }
+    ]
+  },
+  {
+    "id": "qh-new-york-ice-liberation-ralph-jules-couple-haitien-2027-01-01",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:21:21-05:00",
+    "headline": {
+      "fr": "États-Unis : libération d'un soignant haïtien arrêté par l'ICE, son épouse toujours détenue"
+    },
+    "teaser": {
+      "fr": "Ralph et Isenada Jules ont été arrêtés le 17 décembre lors d'un entretien pour obtenir leur carte verte."
+    },
+    "brief": {
+      "fr": "Ralph Jules, un soignant haïtien vivant à New York, a été libéré jeudi 31 décembre 2026 après deux semaines de détention par les services américains de l'immigration (ICE), tandis que son épouse, Isenada Jules, reste détenue, rapporte Newsweek."
+    },
+    "body": {
+      "fr": "Les deux époux, qui travaillent comme techniciens de soins aux patients et habitent Centereach, sur Long Island, ont été arrêtés le 17 décembre lors d'un entretien lié à leur demande de résidence permanente, d'après leur syndicat, 1199SEIU. Ce dossier a été déposé en 2024 par leur fils, citoyen américain, a précisé le syndicat à Caribbean Life. Le département américain de la Sécurité intérieure a confirmé à Newsweek les arrestations et affirme que le couple est entré illégalement aux États-Unis, à une date et dans un lieu inconnus.\n\nRalph Jules, qui a survécu à deux cancers, a quitté le centre de Delaney Hall, à Newark, dans le New Jersey. Son syndicat a indiqué que, pendant sa détention, il recevait ses médicaments de façon irrégulière. Il a besoin d'une perfusion mensuelle. Isenada Jules se trouvait, selon les dernières informations du syndicat, au centre de Dilley, au Texas. Yvonne Armstrong, la présidente de 1199SEIU, a salué la libération de son mari et annoncé que le syndicat poursuivra ses efforts pour obtenir celle de son épouse."
+    },
+    "sources": [
+      "Newsweek (31 décembre)",
+      "Caribbean Life (31 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Newsweek (31 décembre)",
+        "url": "https://www.newsweek.com/ice-detains-married-hospital-workers-green-card-interview-12894015"
+      },
+      {
+        "name": "Caribbean Life (31 décembre)",
+        "url": "https://www.caribbeanlife.com/healthcare-union-new-york-haitian-couple-ice/"
+      }
+    ]
+  },
+  {
+    "id": "qh-deces-frere-francklin-armand-petits-freres-incarnation-2027-01-01",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:20:21-05:00",
+    "headline": {
+      "fr": "Le frère Francklin Armand, figure du développement rural, est mort à 79 ans"
+    },
+    "teaser": {
+      "fr": "Le fondateur des Petits Frères de l'Incarnation est décédé mercredi dans le département du Centre."
+    },
+    "brief": {
+      "fr": "Le frère Francklin Armand, fondateur des Petits Frères de l'Incarnation, est mort mercredi 30 décembre 2026 à Pandiassou, dans le département du Centre, à l'âge de 79 ans, rapportent RHINEWS et Vant Bèf Info."
+    },
+    "body": {
+      "fr": "Surnommé « le paysan de Dieu », ce religieux catholique né à Port-au-Prince le 16 septembre 1947 a consacré plus de cinquante ans aux communautés rurales, selon RHINEWS. Il travaillait notamment sur la lutte contre la pauvreté, la protection de l'environnement, la gestion de l'eau et l'éducation.\n\nIl a fondé les Petits Frères de l'Incarnation le 26 décembre 1976 à Dospalais, dans le diocèse de Hinche. Sa mort intervient donc quatre jours après le cinquantième anniversaire de la congrégation. Dans un communiqué, la Fondation Lorquet pour une Nouvelle Haïti (FOLONHA) a rendu hommage à un défenseur de la dignité humaine et estimé que sa disparition est une perte considérable pour l'Église catholique et le monde rural haïtien."
+    },
+    "sources": [
+      "RHINEWS (31 décembre)",
+      "Vant Bèf Info (31 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (31 décembre)",
+        "url": "https://www.rhinews.com/actualites/haiti-frere-francklin-armand-fondateur-des-petits-freres-de-lincarnation-et-pionnier-du-developpement-rural-est-mort-a-79-ans/"
+      },
+      {
+        "name": "Vant Bèf Info (31 décembre)",
+        "url": "https://vantbefinfo.com/necrologie-haiti-perd-frere-francklin-armand-a-79-ans/"
+      }
+    ]
+  },
+  {
+    "id": "qh-wilner-joseph-viktwa-reintegration-50-candidats-cep-2027-01-01",
+    "tier": "quick-hit",
+    "topic": "politics",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:19:21-05:00",
+    "headline": {
+      "fr": "Élections : Wilner Joseph demande la réintégration de plus de 50 candidats de VIKTWA"
+    },
+    "teaser": {
+      "fr": "Le dirigeant du groupement, lui-même retenu pour la présidentielle, réclame une nouvelle vérification des dossiers."
+    },
+    "brief": {
+      "fr": "Wilner Joseph, candidat agréé à la présidence et dirigeant du groupement VIKTWA, demande au Conseil électoral provisoire (CEP) de réintégrer plus de 50 candidats de sa formation absents de la liste préliminaire, rapporte Juno7."
+    },
+    "body": {
+      "fr": "Mercredi 30 décembre 2026, l'ancien secrétaire d'État à la Population s'est rendu au Bureau électoral de l'Ouest avec plusieurs avocats pour connaître les raisons de ces exclusions, précise Juno7. Il a demandé aux responsables électoraux de vérifier de nouveau les dossiers afin de corriger d'éventuelles irrégularités.\n\nWilner Joseph figure lui-même parmi les 19 candidats à la présidence retenus dans la liste préliminaire publiée le 27 décembre. Cette liste a suscité des contestations de plusieurs autres formations politiques. Depuis cette démarche, le CEP a publié jeudi 31 décembre une liste complémentaire de 145 candidatures aux élections législatives."
+    },
+    "sources": [
+      "Juno7 (31 décembre)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (31 décembre)",
+        "url": "https://www.juno7.ht/wilner-joseph-viktwa-recours-cep"
+      }
+    ]
+  },
+  {
+    "id": "qh-copa-duodecima-etoile-brillante-2026-12-01",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:18:21-05:00",
+    "headline": {
+      "fr": "SUIVI : Copa Duodécima, Condor EF remporte trois titres sur cinq à Juvenat"
+    },
+    "teaser": {
+      "fr": "Le FC Étoile Brillante et Flamingo FC ont gagné les deux autres catégories du tournoi."
+    },
+    "brief": {
+      "fr": "SUIVI, 1er janvier : Condor École de Football a remporté trois des cinq titres de la douzième édition de la Copa Duodécima, un tournoi organisé par le FC Étoile Brillante du 19 au 22 décembre 2026 à Juvenat, rapporte Juno7 dans un article du 31 décembre."
+    },
+    "body": {
+      "fr": "Dix équipes ont participé à cette compétition de jeunes, qui s'est déroulée sur le terrain de l'Union School. Condor EF a gagné chez les moins de 11 ans, les moins de 13 ans et les moins de 15 ans, selon le bilan des organisateurs cité par Juno7. Le FC Étoile Brillante A a remporté la catégorie des moins de 9 ans face à son équipe réserve.\n\nEn finale des moins de 17 ans, Flamingo FC et Condor EF se sont séparés sur un score nul et vierge après le temps réglementaire. Flamingo FC l'a ensuite emporté 8-7 aux tirs au but."
+    },
+    "sources": [
+      "Juno7 (31 décembre)",
+      "Vant Bèf Info"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (31 décembre)",
+        "url": "https://www.juno7.ht/copa-duodecima-2026-resultats"
+      },
+      {
+        "name": "Vant Bèf Info",
+        "url": "https://vantbefinfo.com/football-dix-equipes-attendues-a-la-12e-edition-de-la-copa-duodecima-en-decembre/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-brh-taux-reference-130-88-2027-01-01",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2027-01-01",
+    "publishedTime": "2027-01-01T06:17:21-05:00",
+    "headline": {
+      "fr": "La BRH fixe le taux de référence à 130,88 gourdes pour un dollar ce vendredi 1er janvier"
+    },
+    "teaser": {
+      "fr": "Le dollar recule légèrement par rapport à jeudi."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé son taux de référence à 130,88 gourdes pour un dollar américain ce vendredi 1er janvier 2027, rapporte Juno7 en citant le tableau officiel de la banque centrale."
+    },
+    "body": {
+      "fr": "Le taux de référence publié par la BRH jeudi 31 décembre 2026 était de 130,95 gourdes pour un dollar. Le taux de ce vendredi est donc inférieur d'environ 0,07 gourde."
+    },
+    "sources": [
+      "Juno7 (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (1er janvier)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-vendredi-1er-janvier-2027"
+      }
+    ]
+  },
+  {
     "id": "ntk-port-au-prince-soldat-fadh-martial-john-tue-rue-enterrement-2026-12-31",
     "tier": "need-to-know",
     "topic": "security",
@@ -628,79 +1049,6 @@ export const STORIES: Story[] = [
     ]
   },
   {
-    "id": "qh-cep-liste-preliminaire-candidats-agrees-26-decembre-2026-12-24",
-    "tier": "quick-hit",
-    "topic": "politics",
-    "publishedAt": "2026-12-30",
-    "publishedTime": "2026-12-30T08:37:18-05:00",
-    "headline": {
-      "fr": "SUIVI : le CEP complète la liste préliminaire des candidats à la députation, 1181 retenus"
-    },
-    "teaser": {
-      "fr": "Le Conseil électoral a ajouté 19 circonscriptions et 189 candidatures. La liste couvre désormais les 119 circonscriptions du pays."
-    },
-    "brief": {
-      "fr": "SUIVI, 30 décembre : le Conseil électoral provisoire (CEP) a ajouté mardi 29 décembre 2026 19 circonscriptions à la liste préliminaire des candidats agréés à la députation, portant le total à 1181 candidats pour les 119 circonscriptions du pays, rapportent HaitiLibre et RHINEWS."
-    },
-    "body": {
-      "fr": "Dans les 19 circonscriptions ajoutées, le CEP a retenu 189 personnes, dont 173 hommes et 16 femmes, soit 8,5 % de femmes, selon le communiqué publié par HaitiLibre. Ces circonscriptions se trouvent dans l'Ouest, la Grand'Anse, le Nord, le Nord-Ouest, le Sud et le Sud-Est.\n\nAu niveau national, les 1181 candidats agréés représentent 63,8 % des 1851 personnes inscrites à la députation. Le CEP indique avoir pris cette décision conformément à l'article 165 du décret électoral du 6 octobre 2026.\n\nLa première publication de la liste, dimanche 27 décembre, a retenu 19 candidats à la présidence. Les anciens présidents Michel Martelly et Jocelerme Privert, ainsi que Martine Moïse, n'y figurent pas, et plusieurs candidats écartés ont annoncé ou déposé des recours."
-    },
-    "sources": [
-      "HaitiLibre (29 décembre)",
-      "RHINEWS (29 décembre)",
-      "CEP (note du 27 décembre)",
-      "Le Nouvelliste (27 décembre)",
-      "Juno7 (27 décembre)",
-      "HaitiLibre",
-      "Le Quotidien 509 (27 décembre)",
-      "Vant Bèf Info (27 décembre)",
-      "RHINEWS (28 décembre)"
-    ],
-    "sourceLinks": [
-      {
-        "name": "HaitiLibre (29 décembre)",
-        "url": "https://www.haitilibre.com/article-49223-haiti-flash-liste-preliminaire-des-candidats-agrees-a-la-deputation-des-19-circonscriptions-ajoutees-officiel.html"
-      },
-      {
-        "name": "RHINEWS (29 décembre)",
-        "url": "https://www.rhinews.com/politique/le-cep-complete-la-liste-preliminaire-des-candidats-a-la-deputation-dans-les-119-circonscriptions-electorales/"
-      },
-      {
-        "name": "CEP, note de presse (27 décembre)",
-        "url": "https://cephaiti.ht/publication-de-la-liste-preliminaire-des-candidats-agrees-a-la-presidence-au-senat-et-a-la-deputation/"
-      },
-      {
-        "name": "HaitiLibre, listes officielles",
-        "url": "https://www.haitilibre.com/article-49209-haiti-flash-listes-preliminaires-des-candidats-agrees-presidence-senat-depute-officielles.html"
-      },
-      {
-        "name": "Le Nouvelliste (27 décembre)",
-        "url": "https://lenouvelliste.com/article/275261/19-candidats-a-la-presidence-agrees-par-le-cep-sur-31"
-      },
-      {
-        "name": "Juno7, les 14 absents (27 décembre)",
-        "url": "https://www.juno7.ht/haiti-14-candidats-absents-cep"
-      },
-      {
-        "name": "Le Quotidien 509, motifs (27 décembre)",
-        "url": "https://lequotidien509.com/presidentielle-en-haiti-les-trois-candidats-sous-sanctions-ecartes-avec-un-certificat-de-police-positif-de-la-dcpj/"
-      },
-      {
-        "name": "Le Quotidien 509, 1 268 agréés (27 décembre)",
-        "url": "https://lequotidien509.com/haiti-elections-une-liste-preliminaire-deja-mise-en-cause-1-268-candidats-agrees-sur-2-416-inscrits-19-presidents-agrees/"
-      },
-      {
-        "name": "Vant Bèf Info, Sénat (27 décembre)",
-        "url": "https://vantbefinfo.com/elections-2027-le-cep-agree-257-candidats-aux-senatoriales-dans-les-dix-departements/"
-      },
-      {
-        "name": "RHINEWS, législatives (28 décembre)",
-        "url": "https://www.rhinews.com/politique/haiti-legislatives-de-2027-le-cep-agree-1-249-candidats-dont-seulement-116-femmes-soit-929/"
-      }
-    ],
-    "isFollowUp": true
-  },
-  {
     "id": "qh-mar-a-lago-29-decembre-haiti-absente-invites-trump-abinader-2026-12-23",
     "tier": "quick-hit",
     "topic": "politics",
@@ -1117,45 +1465,6 @@ export const STORIES: Story[] = [
         "url": "https://vantbefinfo.com/haiti-le-conseil-des-ministres-adopte-le-decret-relatif-a-lorganisation-judiciaire/"
       }
     ]
-  },
-  {
-    "id": "ntk-cote-ivoire-750-militaires-depart-29-decembre-frg-2026-12-26",
-    "tier": "need-to-know",
-    "topic": "security",
-    "publishedAt": "2026-12-29",
-    "publishedTime": "2026-12-29T15:52:02-05:00",
-    "headline": {
-      "fr": "SUIVI : la Côte d'Ivoire commence le déploiement de 750 militaires en Haïti"
-    },
-    "teaser": {
-      "fr": "Les premiers soldats ont pris mardi la direction de Port-au-Prince. Plusieurs semaines de préparation sont encore prévues avant leur engagement sur le terrain."
-    },
-    "brief": {
-      "fr": "SUIVI, 29 décembre : la Côte d'Ivoire a commencé mardi 29 décembre 2026 à déployer son contingent de 750 militaires au sein de la Force de répression des gangs (FRG) en Haïti, rapporte RHINEWS en citant les médias publics ivoiriens."
-    },
-    "body": {
-      "fr": "Les premiers éléments du contingent ont pris la direction de Port-au-Prince, d'après le quotidien gouvernemental ivoirien Fraternité Matin, cité par RHINEWS. Le nombre de militaires de cette première rotation n'a pas été précisé. Après neuf mois de formation en Côte d'Ivoire, les soldats doivent encore se préparer pendant plusieurs semaines en Haïti avant d'entrer en opération, selon Le Monde, également cité par RHINEWS.\n\nIgor Rugweza, porte-parole de la FRG, a indiqué au journal français que le contingent participera notamment à « la lutte contre les gangs armés, la sécurisation des zones et infrastructures stratégiques ». Il doit aussi contribuer à la protection des civils et appuyer la Police nationale d'Haïti.\n\nLe 24 décembre, à Abidjan, le chef d'état-major général des armées ivoiriennes, le général Lassina Doumbia, a remis le drapeau national au colonel Koupé Silué, commandant du 2e bataillon d'infanterie mécanisée projetable, chargé de conduire la mission. Le général a alors déclaré que les accords sur les conditions juridiques du déploiement ont été conclus, sans en donner le détail. C'est le premier envoi d'un contingent militaire ivoirien hors du continent africain.\n\nLa FRG doit atteindre un effectif de 5500 militaires et policiers. Le Conseil de sécurité des Nations unies a prolongé son mandat jusqu'au 31 mars 2027, et le calendrier d'arrivée de l'ensemble des 750 militaires ivoiriens n'a pas encore été communiqué."
-    },
-    "sources": [
-      "RHINEWS (29 décembre)",
-      "RHINEWS",
-      "HaitiLibre"
-    ],
-    "sourceLinks": [
-      {
-        "name": "RHINEWS (29 décembre)",
-        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-entame-le-deploiement-de-son-contingent-de-750-militaires-pour-combattre-les-gangs/"
-      },
-      {
-        "name": "RHINEWS (25 décembre)",
-        "url": "https://www.rhinews.com/politique/haiti-la-cote-divoire-prevoit-le-depart-de-750-militaires-a-partir-du-29-decembre-pour-renforcer-la-force-de-repression-des-gangs/"
-      },
-      {
-        "name": "HaitiLibre",
-        "url": "https://www.haitilibre.com/article-49195-haiti-flash-750-militaires-de-la-cote-d-ivoire-en-partance-pour-haiti.html"
-      }
-    ],
-    "isFollowUp": true
   },
   {
     "id": "qh-onu-7-5-millions-dollars-aide-carrefour-deplaces-grand-sud-2026-12-29",
@@ -2271,49 +2580,6 @@ export const STORIES: Story[] = [
     ]
   },
 
-  {
-    "id": "ntk-martissant-village-de-dieu-offensive-forces-ordre-blindes-drones-2026-12-24",
-    "tier": "need-to-know",
-    "topic": "security",
-    "publishedAt": "2026-12-24",
-    "publishedTime": "2026-12-24T08:20:00-05:00",
-    "headline": {
-      "fr": "Martissant : la PNH, la Task Force et les forces salvadoriennes lancent une nouvelle offensive dans le fief de Village-de-Dieu"
-    },
-    "teaser": {
-      "fr": "Le dispositif comprend 16 véhicules blindés, plusieurs drones et des unités au sol, selon la PNH. Aucun bilan officiel n'était disponible."
-    },
-    "brief": {
-      "fr": "La Police nationale d'Haïti (PNH), la Task Force et les forces salvadoriennes ont lancé tôt mercredi 23 décembre 2026 une importante opération dans le fief du gang de Village-de-Dieu, dans le secteur de Martissant, rapporte Le Nouvelliste. Selon les informations communiquées par la PNH, le dispositif déployé comprend notamment 16 véhicules blindés, plusieurs drones et des équipements tactiques."
-    },
-    "body": {
-      "fr": "L'intervention vise à mettre en échec les groupes armés et à permettre à la population de passer les fêtes de fin d'année dans des conditions de sécurité améliorées, indique la PNH. Juno7 rapporte que, vers 10 h 15, des détonations attribuées à des drones explosifs ont été entendues à Martissant et à Village-de-Dieu, dans la troisième circonscription de Port-au-Prince. La Task Force utilise ces drones pour cibler à distance des membres de gangs armés, précise le média.\n\nLe Quotidien 509 fait état de près d'une vingtaine de véhicules blindés déployés sur ce front. Selon James Méralus, responsable de la Ligue haïtienne des droits humains (LHDDH), cité par ce quotidien, plusieurs bandits armés auraient été tués au cours des interventions. Aucun bilan officiel n'avait toutefois été publié mercredi.\n\nCette offensive s'inscrit dans une série d'opérations menées depuis plusieurs semaines à Village-de-Dieu, à Martissant et à Carrefour. Entre les 18 et 19 décembre, au moins 11 drones explosifs avaient été lancés contre des positions présumées de gangs à Martissant, Fontamara et Bizoton, rappelle Vant Bèf Info. La reconquête de ces territoires reste un enjeu majeur pour le rétablissement de la circulation à l'entrée sud de la capitale et pour la sécurisation des déplacements vers le Grand Sud."
-    },
-    "sources": [
-      "Le Nouvelliste",
-      "Juno7",
-      "Le Quotidien 509",
-      "Vant Bèf Info"
-    ],
-    "sourceLinks": [
-      {
-        "name": "Le Nouvelliste (23 décembre)",
-        "url": "https://lenouvelliste.com/article/275217/martissant-nouvelle-offensive-des-forces-de-lordre-dans-le-fief-du-gang-de-village-de-dieu"
-      },
-      {
-        "name": "Juno7 (23 décembre)",
-        "url": "https://www.juno7.ht/operation-antigang-martissant-village-de-dieu/"
-      },
-      {
-        "name": "Le Quotidien 509 (23 décembre)",
-        "url": "https://lequotidien509.com/haiti-securite-293-militaires-salvadoriens-rentrent-au-pays-et-sont-vite-remplaces-par-autant-de-soldats/"
-      },
-      {
-        "name": "Vant Bèf Info (23 décembre)",
-        "url": "https://vantbefinfo.com/drones-blindes-et-unites-au-sol-mobilises-contre-les-gangs-a-martissant-et-a-village-de-dieu/"
-      }
-    ]
-  },
 
 {
     "id": "qh-salvador-293-militaires-rentrent-remplaces-volontaires-bukele-2026-12-24",
@@ -10014,33 +10280,6 @@ export const STORIES: Story[] = [
     ],
   },
 
-  {
-    id: "qh-copa-duodecima-etoile-brillante-2026-12-01",
-    tier: "quick-hit",
-    topic: "sports",
-    publishedAt: "2026-12-01",
-    publishedTime: "2026-12-01T08:28:00-05:00",
-    headline: {
-      ht: "Foutbòl: 12yèm Copa Duodécima a ap reyini dis ekip jèn soti 19 rive 22 desanm",
-      fr: "Football : la 12e Copa Duodécima réunira dix équipes de jeunes du 19 au 22 décembre",
-    },
-    teaser: {
-      ht: "FC Étoile Brillante òganize tounwa a sou teren Union School, nan senk kategori.",
-      fr: "Le FC Étoile Brillante organise le tournoi sur le terrain d'Union School, dans cinq catégories.",
-    },
-    brief: {
-      ht: "FC Étoile Brillante ap òganize 12yèm edisyon Copa Duodécima a soti 19 rive 22 desanm 2026, yon tounwa foutbòl pou jèn ki ap reyini dis ekip sou teren Union School, dapre Vant Bèf Info.",
-      fr: "Le FC Étoile Brillante organisera du 19 au 22 décembre 2026 la 12e édition de la Copa Duodécima, un tournoi de football pour jeunes qui réunira dix équipes sur le terrain d'Union School, rapporte Vant Bèf Info.",
-    },
-    body: {
-      ht: "Tiraj osò a fèt fen novanm pandan yon seremoni nan Union School. Jwè yo ap separe nan senk kategori, e divizyon U-15 la poukont li gen kat ekip. Gen twofe ak meday pou chanpyon yo ak finalis yo, dapre òganizatè yo.\n\nPou premye fwa, yon seremoni ouvèti ap fèt anvan tounwa a. Prezidan klib la, Pudens Saint-Louis, vle yon konpetisyon ki pi byen òganize pou make douz lane Étoile Brillante.",
-      fr: "Le tirage au sort a eu lieu fin novembre lors d'une cérémonie à Union School. Les joueurs seront répartis dans cinq catégories, et la division U-15 comptera à elle seule quatre équipes. Trophées et médailles récompenseront les champions et les finalistes, selon les organisateurs.\n\nNouveauté cette année, une cérémonie d'ouverture précédera le tournoi. Le président du club, Pudens Saint-Louis, veut une compétition mieux structurée pour marquer les douze ans de l'Étoile Brillante.",
-    },
-    sources: ["Vant Bèf Info"],
-    sourceLinks: [
-      { name: "Vant Bèf Info", url: "https://vantbefinfo.com/football-dix-equipes-attendues-a-la-12e-edition-de-la-copa-duodecima-en-decembre/" },
-    ],
-  },
 
   {
     id: "ntk-gran-ravin-bilan-pnh-maranatha-ti-lapli-2026-11-30",
