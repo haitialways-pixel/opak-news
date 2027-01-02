@@ -16,6 +16,448 @@ import type { Story, TopicId } from "../types";
  */
 export const STORIES: Story[] = [
   {
+    "id": "ntk-plus-30000-deplaces-carrefour-port-au-prince-onu-2026-12-17",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:17:32-05:00",
+    "headline": {
+      "fr": "SUIVI : plus de 47000 personnes ont fui les violences à Carrefour, le plus grand déplacement depuis mars 2025"
+    },
+    "teaser": {
+      "fr": "D'après l'OIM, 83 % des déplacés sont accueillis par des familles."
+    },
+    "brief": {
+      "fr": "SUIVI, 2 janvier : les violences armées, principalement à Carrefour, ont contraint environ 47427 personnes, soit 13057 ménages, à quitter leur domicile entre le 30 novembre et le 31 décembre 2026, selon un nouveau bilan de l'Organisation internationale pour les migrations (OIM) rapporté par RHINEWS."
+    },
+    "body": {
+      "fr": "Le précédent bilan, publié le 23 décembre, recensait environ 39000 déplacés répartis dans 10855 ménages, ce qui représente une hausse de près de 22 %. L'OIM présente cet épisode comme le plus important déplacement massif en Haïti depuis les attaques armées de mars 2025 contre Mirebalais et Saut-d'Eau, dans le Centre.\n\nLa grande majorité des déplacés, soit 83 %, ont trouvé refuge auprès de familles d'accueil, tandis que 15 % sont hébergés dans des sites de déplacement. Les 2 % restants demeurent bloqués au port Abraham et au port de l'Autorité portuaire nationale (APN), précise l'OIM, toujours selon RHINEWS.\n\nLes quatre départements du Grand Sud accueillent 53 % de ces personnes, surtout dans le Sud-Est et la Grand'Anse. Le département de l'Ouest en accueille 44 %, principalement à Port-au-Prince et à Cité Soleil.\n\nVendredi 1er janvier, le Bureau des Nations unies pour la coordination des affaires humanitaires (OCHA) a lui aussi fait état de plus de 47000 déplacés à cause des violences à Carrefour, rapporte Le Nouvelliste. Ces départs ont eu lieu pendant les opérations menées contre les gangs par les forces haïtiennes, appuyées notamment par des militaires salvadoriens. RHINEWS précise que le bilan de l'OIM reste provisoire."
+    },
+    "sources": [
+      "RHINEWS (1er janvier)",
+      "Le Nouvelliste (1er janvier)",
+      "Le Nouvelliste",
+      "NAGO News",
+      "ONU",
+      "OCHA"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (1er janvier)",
+        "url": "https://www.rhinews.com/actualites/haiti-les-violences-a-carrefour-ont-deplace-47-427-personnes-le-plus-important-deplacement-massif-depuis-mars-2025-selon-lonu/"
+      },
+      {
+        "name": "Le Nouvelliste (1er janvier)",
+        "url": "https://lenouvelliste.com/en/article/275438/haiti-47-000-people-displaced-near-the-capital-since-the-start-of-clashes-with-gangs"
+      },
+      {
+        "name": "Le Nouvelliste (16 décembre)",
+        "url": "https://lenouvelliste.com/article/274994/les-violences-a-port-au-prince-contraignent-plus-de-30-000-personnes-a-fuir"
+      },
+      {
+        "name": "NAGO News (17 décembre)",
+        "url": "https://news.nago.tv/plus-de-30-000-deplaces-en-deux-semaines-a-port-au-prince-et-carrefour"
+      },
+      {
+        "name": "Le Nouvelliste (16 décembre)",
+        "url": "https://lenouvelliste.com/article/275026/carrefour-les-operations-se-poursuivent-et-la-reponse-humanitaire-va-sameliorer-selon-les-autorites-haitiennes"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-codes-penaux-mjsp-lancement-7-janvier-comadh-contre-report-2026-12-23",
+    "tier": "need-to-know",
+    "topic": "justice",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:16:32-05:00",
+    "headline": {
+      "fr": "SUIVI : les nouveaux Codes pénal et de procédure pénale sont en vigueur depuis le 1er janvier"
+    },
+    "teaser": {
+      "fr": "Plusieurs magistrats et avocats avaient exprimé des réserves sur leur application."
+    },
+    "brief": {
+      "fr": "SUIVI, 2 janvier : les nouveaux Codes pénal et de procédure pénale sont entrés en vigueur le vendredi 1er janvier 2027, malgré les réserves de magistrats, d'avocats et d'organisations de défense des droits humains sur les conditions de leur application, rapporte RHINEWS."
+    },
+    "body": {
+      "fr": "Selon le Centre d'analyse et de recherche en droits de l'homme (CARDH), cité par RHINEWS, cette entrée en vigueur fait suite à une décision du Conseil des ministres prise le 30 décembre 2026. Les nouveaux textes remplacent des règles dont une grande partie remontait à 1835, après plusieurs reports et révisions depuis la publication des décrets initiaux le 24 juin 2020.\n\nLe CARDH demande maintenant aux autorités de faire connaître les nouveaux codes dans tout le pays et de réunir les conditions nécessaires à leur application, rapporte RHINEWS. Le nouveau Code pénal fait notamment du harcèlement sexuel une infraction et renforce la protection des victimes de violences sexuelles, tandis que le Code de procédure pénale confie à un juge des libertés le contrôle de la détention avant jugement, selon le Programme des Nations unies pour le développement cité par Antigua News.\n\nLe Conseil supérieur du pouvoir judiciaire (CSPJ) et plusieurs associations de magistrats avaient demandé un report, faute de personnel suffisamment formé et de moyens dans les tribunaux. Le ministère de la Justice prévoit de tenir la cérémonie officielle de lancement le jeudi 7 janvier 2027 à l'hôtel Karibe, comme l'avait annoncé Le Quotidien 509."
+    },
+    "sources": [
+      "RHINEWS (1er janvier)",
+      "Antigua News (2 janvier)",
+      "Le Quotidien 509",
+      "Le Nouvelliste"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (1er janvier)",
+        "url": "https://www.rhinews.com/actualites/haiti-apres-plusieurs-reports-et-malgre-les-contestations-les-nouveaux-codes-penal-et-de-procedure-penale-entrent-en-vigueur-ce-1er-janvier-2027/"
+      },
+      {
+        "name": "Antigua News (2 janvier)",
+        "url": "https://antigua.news/2027/01/02/haiti-new-criminal-codes-take-effect-pretrial-detention"
+      },
+      {
+        "name": "Le Quotidien 509 (22 décembre)",
+        "url": "https://lequotidien509.com/haiti-politique-le-gouvernement-maintient-le-cap-sur-lentree-en-vigueur-des-nouveaux-codes-penal-et-de-procedure-penale/"
+      },
+      {
+        "name": "Le Nouvelliste, COMADH (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275175/entree-en-vigueur-des-nouveaux-codes-le-comadh-soppose-a-tout-report"
+      },
+      {
+        "name": "Le Nouvelliste, décret sur l'organisation judiciaire (22 décembre)",
+        "url": "https://lenouvelliste.com/article/275191/reforme-penale-les-dix-changements-majeurs-du-nouveau-decret-sur-lorganisation-judiciaire"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "ntk-fils-aime-73-milliards-gourdes-justice-defense-pnh-2027-01-02",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:15:32-05:00",
+    "headline": {
+      "fr": "Fils-Aimé annonce 73 milliards de gourdes pour la justice et la défense, dont plus de 51 milliards pour la PNH"
+    },
+    "teaser": {
+      "fr": "Le Premier ministre veut aussi porter l'armée à 15000 militaires en trois ans."
+    },
+    "brief": {
+      "fr": "Le Premier ministre Alix Didier Fils-Aimé a annoncé vendredi 1er janvier 2027 une enveloppe de 73 milliards de gourdes consacrée à la justice et à la défense, dont plus de 51 milliards de gourdes pour la Police nationale d'Haïti (PNH), rapporte RHINEWS."
+    },
+    "body": {
+      "fr": "Dans son discours pour les 223 ans de l'indépendance, il a précisé qu'environ 22 milliards de gourdes sont prévus pour l'achat d'équipements et de matériels, selon RHINEWS. Le Nouvelliste rapporte également ce montant global de 73 milliards de gourdes destiné au renforcement de la sécurité en 2027.\n\nLe chef du gouvernement a promis de redoubler d'efforts contre les gangs cette année et de reprendre le contrôle de toute la commune de Carrefour, puis du reste du territoire, rapporte Le Nouvelliste. Il a aussi annoncé que la justice sera mobilisée pour poursuivre aussi bien les « gangs en sandales » que les « gangs en cravate », selon RHINEWS.\n\nToujours d'après RHINEWS, Alix Didier Fils-Aimé réitère son objectif de porter les effectifs des Forces armées d'Haïti (FAd'H) à 15000 militaires au cours des trois prochaines années."
+    },
+    "sources": [
+      "RHINEWS (1er janvier)",
+      "Le Nouvelliste (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (1er janvier)",
+        "url": "https://www.rhinews.com/politique/alix-didier-fils-aime-promet-a-nouveau-de-reconquerir-le-territoire-et-de-porter-les-effectifs-de-larmee-a-15-000-militaires-en-trois-ans/"
+      },
+      {
+        "name": "Le Nouvelliste (1er janvier)",
+        "url": "https://lenouvelliste.com/en/article/275431/73-billion-gourdes-to-strengthen-security-in-2027"
+      }
+    ]
+  },
+  {
+    "id": "ntk-savane-carree-policier-interpelle-enlevement-presume-2027-01-02",
+    "tier": "need-to-know",
+    "topic": "security",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:14:32-05:00",
+    "headline": {
+      "fr": "Savane Carrée : un policier et trois autres hommes interpellés dans une affaire d'enlèvement présumé"
+    },
+    "teaser": {
+      "fr": "La police a trouvé une personne menottée dans leur véhicule sans plaque."
+    },
+    "brief": {
+      "fr": "Des agents de l'Unité départementale de maintien de l'ordre (UDMO) du Nord-Est ont interpellé quatre hommes, dont un policier, le jeudi 31 décembre 2026 à Savane Carrée, rapporte RHINEWS. Les hommes se trouvaient dans un véhicule sans plaque d'immatriculation avec une cinquième personne, menottée."
+    },
+    "body": {
+      "fr": "L'intervention a eu lieu vers 15 h 15 au point de contrôle situé sur la route entre Cap-Haïtien et Ouanaminthe, selon RHINEWS. Les agents ont arrêté un Toyota 4Runner beige. Centre à la UNE, cité par RHINEWS, indique que l'intervention aurait suivi une alerte concernant un enlèvement signalé sur la route de Quartier-Morin, dans le Nord.\n\nParmi les personnes arrêtées figure Saint-Louis Jamesson, un agent de la Police nationale d'Haïti (PNH) présenté comme un membre de l'unité EPINES en mission à Pont-Sondé. RHINEWS identifie les trois autres hommes comme Pierre Atoune, Morency Jackson et Charles Edris. L'identité de la personne menottée n'a pas été rendue publique.\n\nJS Média, également cité par RHINEWS, rapporte que les policiers ont saisi deux armes à feu de marque Taurus, des chargeurs et du matériel de communication. Les quatre hommes ont été remis à l'UDMO du Nord en vue de la poursuite des investigations. L'enquête doit encore établir le rôle présumé de chacun et les circonstances dans lesquelles la cinquième personne a été privée de sa liberté."
+    },
+    "sources": [
+      "RHINEWS (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (1er janvier)",
+        "url": "https://www.rhinews.com/actualites/haiti-un-policier-et-trois-autres-hommes-interpelles-a-savane-carree-dans-une-affaire-presumee-denlevement/"
+      }
+    ]
+  },
+  {
+    "id": "qh-ocha-39-cas-malnutrition-aigue-sites-deplaces-2027-01-02",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:13:32-05:00",
+    "headline": {
+      "fr": "L'ONU signale 39 cas de malnutrition aiguë sur deux sites de déplacés à Carrefour et Port-au-Prince"
+    },
+    "teaser": {
+      "fr": "Dix de ces cas sont sévères, et l'aide humanitaire peine à atteindre Carrefour."
+    },
+    "brief": {
+      "fr": "Au moins 39 cas de malnutrition aiguë, dont 10 sévères, ont été dépistés sur deux sites de déplacés à Carrefour et à Port-au-Prince, selon un rapport des Nations unies publié jeudi 31 décembre 2026, rapporte RHINEWS."
+    },
+    "body": {
+      "fr": "Dans ce rapport arrêté au 30 décembre, le Bureau des Nations unies pour la coordination des affaires humanitaires (OCHA) indique que l'accès des organisations humanitaires à Carrefour reste fortement restreint, selon RHINEWS. L'approvisionnement en eau potable demeure difficile dans une grande partie de la commune, où la Direction nationale de l'eau potable et de l'assainissement (DINEPA) assure seulement une desserte partielle.\n\nPour répondre aux besoins alimentaires, le Programme alimentaire mondial (PAM) a fourni environ 46,6 tonnes de vivres au Fonds d'assistance économique et sociale (FAES). Ces vivres doivent permettre de préparer près de 105000 repas chauds dans le corridor sud, précise RHINEWS.\n\nL'organisation Mouvman Fanm Vizyonè Dayiti (MOFAVIDA) a assuré plus de 1280 consultations médicales et psychosociales avec plusieurs partenaires, dont l'Organisation internationale pour les migrations (OIM). D'après le même rapport cité par RHINEWS, des cliniques mobiles ont aussi été déployées au Champ-de-Mars, à Gressier, à Léogâne et à Petit-Goâve."
+    },
+    "sources": [
+      "RHINEWS (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "RHINEWS (1er janvier)",
+        "url": "https://www.rhinews.com/actualites/haiti-crise-humanitaire-lonu-signale-39-cas-de-malnutrition-aigue-dont-10-severes-sur-deux-sites-de-deplaces/"
+      }
+    ]
+  },
+  {
+    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:12:32-05:00",
+    "headline": {
+      "fr": "SUIVI : Cuba reconnaît fabriquer des drones dans l'usine de La Havane frappée par les États-Unis"
+    },
+    "teaser": {
+      "fr": "Le directeur de l'usine affirme que ces appareils sont destinés à la défense du pays."
+    },
+    "brief": {
+      "fr": "SUIVI, 2 janvier : le directeur de l'usine militaire frappée par les États-Unis à La Havane a reconnu vendredi 1er janvier 2027 que le site fabriquait des drones aériens et navals, rapporte Vant Bèf Info d'après l'AFP."
+    },
+    "body": {
+      "fr": "Le capitaine Lázaro Hernández Gómez dirige cette entreprise de l'armée cubaine, située dans le quartier de Casablanca. Il a estimé devant l'AFP qu'il y avait 20 à 30 drones aériens et environ 50 drones navals dans l'usine, selon Vant Bèf Info. Il affirme que cette activité récente relève de la défense nationale et que Cuba n'utilise pas d'armes offensives.\n\nD'après le directeur, cité par Vant Bèf Info, l'entreprise répare aussi l'équipement et l'armement de la marine cubaine et fabrique des appareils ménagers. Il ne conteste pas l'authenticité des photos diffusées par Washington pour justifier la frappe, qui reposait sur l'existence présumée d'un programme de drones capable d'atteindre le territoire américain.\n\nLes deux camps ne donnent pas le même nombre de bombes : Hernández Gómez parle de 16, alors que le président américain Donald Trump a déclaré que des avions de chasse en ont largué 32, rapporte Vant Bèf Info."
+    },
+    "sources": [
+      "Vant Bèf Info (1er janvier)",
+      "RHINEWS (30 décembre)",
+      "Vant Bèf Info (30 décembre)",
+      "RHINEWS (29 décembre)",
+      "The Haitian Times (29 décembre)",
+      "Vant Bèf Info (29 décembre)",
+      "BBC",
+      "Les Echos",
+      "franceinfo (avec AFP)",
+      "France 24",
+      "Belga / L'Avenir"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Vant Bèf Info (1er janvier)",
+        "url": "https://vantbefinfo.com/cuba-reconnait-fabriquer-des-drones-dans-une-usine-bombardee-par-les-etats-unis/"
+      },
+      {
+        "name": "RHINEWS (30 décembre)",
+        "url": "https://www.rhinews.com/politique/les-etats-unis-prolongent-jusquau-1er-janvier-linterdiction-de-survol-de-lest-de-cuba-en-raison-des-activites-militaires/"
+      },
+      {
+        "name": "Vant Bèf Info (30 décembre)",
+        "url": "https://vantbefinfo.com/cuba-diaz-canel-refuse-de-capituler-face-aux-etats-unis-apres-les-attaques-contre-la-havane/"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/politique/apres-les-frappes-americaines-contre-cuba-haiti-organise-le-retour-volontaire-de-ses-etudiants/"
+      },
+      {
+        "name": "RHINEWS (29 décembre)",
+        "url": "https://www.rhinews.com/actualites/cuba-les-democrates-americains-prevoient-un-vote-le-5-janvier-pour-empecher-trump-de-lancer-de-nouvelles-frappes-sans-lautorisation-du-congres/"
+      },
+      {
+        "name": "The Haitian Times (29 décembre)",
+        "url": "https://haitiantimes.com/2026/12/29/haiti-urges-nationals-caution-us-attacks-cuba/"
+      },
+      {
+        "name": "Vant Bèf Info (29 décembre)",
+        "url": "https://vantbefinfo.com/cuba-les-etats-unis-defendent-leurs-frappes-devant-lonu-moscou-et-pekin-condamnent/"
+      },
+      {
+        "name": "BBC (28 décembre)",
+        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
+      },
+      {
+        "name": "BBC, direct (28 décembre)",
+        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
+      },
+      {
+        "name": "Les Echos (28 décembre)",
+        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
+      },
+      {
+        "name": "franceinfo avec AFP (28 décembre)",
+        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
+      },
+      {
+        "name": "France 24, direct (28 décembre)",
+        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+      },
+      {
+        "name": "L'Avenir / Belga (28 décembre)",
+        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
+      }
+    ],
+    "isFollowUp": true
+  },
+  {
+    "id": "qh-iran-trump-nouvelles-frappes-etats-unis-israel-2027-01-02",
+    "tier": "quick-hit",
+    "topic": "security",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:11:32-05:00",
+    "headline": {
+      "fr": "Trump annonce de nouvelles frappes des États-Unis et d'Israël contre l'Iran"
+    },
+    "teaser": {
+      "fr": "Des médias iraniens ont signalé des explosions à Téhéran et à Mashhad."
+    },
+    "brief": {
+      "fr": "Le président américain Donald Trump a annoncé vendredi 1er janvier 2027 de nouvelles frappes conjointes des États-Unis et d'Israël contre l'Iran, rapporte Juno7 en citant l'Associated Press."
+    },
+    "body": {
+      "fr": "Des médias iraniens ont signalé des explosions à Téhéran, à Mashhad et dans d'autres villes du pays, selon Juno7. Axios avait été le premier à faire état de ces nouvelles frappes, avant que Reuters ne relaie l'information.\n\nAu moment de la publication de Juno7 vendredi soir, l'étendue des dégâts et le nombre éventuel de victimes n'étaient pas connus."
+    },
+    "sources": [
+      "Juno7 (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (1er janvier)",
+        "url": "https://www.juno7.ht/iran-des-explosions-signalees-a-teheran-des-frappes-evoquees-par-axios"
+      }
+    ]
+  },
+  {
+    "id": "qh-wyclef-jean-madeline-nelson-film-tropic-sun-cap-haitien-2027-01-02",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:10:32-05:00",
+    "headline": {
+      "fr": "Wyclef Jean devient producteur exécutif d'un film tourné au Cap-Haïtien"
+    },
+    "teaser": {
+      "fr": "« The Tropic Sun and His Eyes » a été présenté au festival de Tribeca en 2026."
+    },
+    "brief": {
+      "fr": "Wyclef Jean et la dirigeante de l'industrie musicale Madeline Nelson sont devenus producteurs exécutifs de « The Tropic Sun and His Eyes », un film tourné au Cap-Haïtien, rapporte Variety dans un article publié vendredi 1er janvier 2027."
+    },
+    "body": {
+      "fr": "Réalisé par Elisee Junior St Preux et présenté en première au festival de Tribeca en 2026, le film raconte le retour en Haïti d'un jeune homme de 26 ans qui veut revoir son père, avec qui il a perdu contact. L'acteur et musicien Stevenson Jean joue ce rôle, selon Variety.\n\nWyclef Jean a expliqué à Variety qu'il a accepté immédiatement parce que le réalisateur montre un portrait humain de son pays d'origine, qui s'éloigne des récits habituels sur Haïti. Le film a remporté trois prix aux Globe Awards 2026 de l'Africa International Film Festival, dont ceux du meilleur scénario et du meilleur long métrage international, ainsi que celui du meilleur acteur pour Stevenson Jean.\n\nSelon la production, citée par Variety, 95 % de l'équipe était composée de personnes d'origine haïtienne. Le réalisateur a réuni les fonds nécessaires grâce à une campagne de financement participatif."
+    },
+    "sources": [
+      "Variety (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Variety (1er janvier)",
+        "url": "https://variety.com/2027/film/news/wyclef-jean-haiti-film-tropic-sun-and-his-eyes-1236986827/"
+      }
+    ]
+  },
+  {
+    "id": "qh-foot-melchie-dumornay-17-buts-meilleure-buteuse-ol-lyonnes-2027-01-02",
+    "tier": "quick-hit",
+    "topic": "sports",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:09:32-05:00",
+    "headline": {
+      "fr": "Foot féminin : Melchie Dumornay, meilleure buteuse de l'OL Lyonnes à la mi-saison avec 17 buts"
+    },
+    "teaser": {
+      "fr": "L'internationale haïtienne devance Ada Hegerberg et Marie-Antoinette Katoto."
+    },
+    "brief": {
+      "fr": "L'internationale haïtienne Melchie Dumornay termine la première partie de la saison 2026-2027 en tête des buteuses de l'OL Lyonnes, avec 17 buts toutes compétitions confondues, rapporte Haiti Tempo."
+    },
+    "body": {
+      "fr": "D'après Haiti Tempo, la joueuse surnommée Corventina a marqué 13 buts en championnat de France et quatre en Ligue des champions féminine. Ada Hegerberg et Marie-Antoinette Katoto partagent la deuxième place au sein du club avec 15 buts chacune."
+    },
+    "sources": [
+      "Haiti Tempo (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Haiti Tempo (1er janvier)",
+        "url": "https://haititempo.com/foot-fem-france-corventina-reine-des-buteuses-dol-lyonnes-a-la-mi-saison/"
+      }
+    ]
+  },
+  {
+    "id": "qh-jour-des-aieux-2-janvier-histoire-dessalines-soulouque-2027-01-02",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:08:32-05:00",
+    "headline": {
+      "fr": "Jour des Aïeux : Haïti honore ses héros ce 2 janvier, une fête d'abord consacrée à Dessalines"
+    },
+    "teaser": {
+      "fr": "La commémoration a pris une dimension officielle sous le gouvernement de Faustin Soulouque."
+    },
+    "brief": {
+      "fr": "Haïti célèbre ce samedi 2 janvier 2027 le Jour des Aïeux, consacré aux femmes et aux hommes qui ont conquis l'indépendance du pays. À l'origine, cette date rendait spécialement hommage à Jean-Jacques Dessalines, rappelle Rezo Nòdwès."
+    },
+    "body": {
+      "fr": "Selon Rezo Nòdwès, la fête a pris une dimension officielle sous Faustin Soulouque. En 1848, son gouvernement a adopté une disposition prévoyant une fête nationale en l'honneur de Dessalines, et la Constitution impériale de 1849 a consacré le 2 janvier à sa mémoire.\n\nEn 1854, des salves de canon, un défilé militaire, une messe et des illuminations ont marqué cette journée à Port-au-Prince, rapporte Rezo Nòdwès. L'hommage s'étend aujourd'hui à l'ensemble des héros de l'indépendance."
+    },
+    "sources": [
+      "Rezo Nòdwès (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Rezo Nòdwès (1er janvier)",
+        "url": "https://rezonodwes.com/2027/01/le-jour-des-aieux-cette-tradition-haitienne-dont-lorigine-remonte-a-faustin-soulouque/"
+      }
+    ]
+  },
+  {
+    "id": "qh-meteo-2-janvier-2027-vents-vagues-littoral-2027-01-02",
+    "tier": "quick-hit",
+    "topic": "society",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:07:32-05:00",
+    "headline": {
+      "fr": "Météo : des vents soutenus et des vagues encore présents sur les côtes haïtiennes ce samedi"
+    },
+    "teaser": {
+      "fr": "Peu de pluie est attendue aux Cayes, tandis que Jérémie peut connaître des averses."
+    },
+    "brief": {
+      "fr": "Des vents du nord-est de 28 à 37 km/h sont prévus ce samedi 2 janvier 2027 au large du sud d'Haïti, avec des vagues de 0,9 à 1,5 mètre, selon les prévisions du Centre national des ouragans rapportées vendredi par Juno7."
+    },
+    "body": {
+      "fr": "Au large du Nord, le Centre national des ouragans prévoit des vagues de 0,9 à 1,5 mètre samedi. Dans le passage du Vent, les vents devraient faiblir samedi pour atteindre 28 à 37 km/h, rapporte Juno7.\n\nSur terre, les données de l'agence américaine NOAA citées par Juno7 annoncent peu de pluie aux Cayes et aux Gonaïves, avec environ 27 °C dans l'après-midi. Jacmel devrait atteindre une température semblable, tandis que des averses restent possibles à Jérémie, où le thermomètre devrait indiquer environ 26 °C."
+    },
+    "sources": [
+      "Juno7 (1er janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (1er janvier)",
+        "url": "https://www.juno7.ht/meteo-haiti-1-janvier-2027"
+      }
+    ]
+  },
+  {
+    "id": "qh-brh-taux-reference-130-88-2027-01-02",
+    "tier": "quick-hit",
+    "topic": "economy",
+    "publishedAt": "2027-01-02",
+    "publishedTime": "2027-01-02T07:06:32-05:00",
+    "headline": {
+      "fr": "La BRH maintient son taux de référence à 130,88 gourdes pour un dollar ce samedi 2 janvier"
+    },
+    "teaser": {
+      "fr": "Le taux est identique à celui de vendredi."
+    },
+    "brief": {
+      "fr": "La Banque de la République d'Haïti (BRH) a fixé son taux de référence à 130,88 gourdes pour un dollar américain ce samedi 2 janvier 2027, rapporte Juno7 en citant le tableau officiel de la banque centrale."
+    },
+    "body": {
+      "fr": "Ce taux est inchangé par rapport à celui du vendredi 1er janvier 2027, selon le tableau de la BRH repris par Juno7."
+    },
+    "sources": [
+      "Juno7 (2 janvier)"
+    ],
+    "sourceLinks": [
+      {
+        "name": "Juno7 (2 janvier)",
+        "url": "https://www.juno7.ht/haiti-taux-de-reference-brh-samedi-2-janvier-2027"
+      }
+    ]
+  },
+  {
     "id": "ntk-cote-ivoire-750-militaires-depart-29-decembre-frg-2026-12-26",
     "tier": "need-to-know",
     "topic": "security",
@@ -698,88 +1140,6 @@ export const STORIES: Story[] = [
         "url": "https://vantbefinfo.com/haiti-tchad-vers-un-renforcement-du-contingent-tchadien-et-de-la-formation-des-fadh/"
       }
     ]
-  },
-  {
-    "id": "qh-cuba-frappe-americaine-port-la-havane-2026-12-28",
-    "tier": "quick-hit",
-    "topic": "security",
-    "publishedAt": "2026-12-31",
-    "publishedTime": "2026-12-31T06:52:35-05:00",
-    "headline": {
-      "fr": "SUIVI : Cuba, les États-Unis prolongent jusqu'au 1er janvier les restrictions de survol"
-    },
-    "teaser": {
-      "fr": "La FAA invoque la poursuite d'activités militaires à l'est de l'île, tandis que Miguel Díaz-Canel rejette les accusations américaines."
-    },
-    "brief": {
-      "fr": "SUIVI, 31 décembre : l'Administration fédérale américaine de l'aviation (FAA) a prolongé jusqu'au vendredi 1er janvier 2027 à 14 heures, heure de Port-au-Prince, les restrictions imposées à l'aviation civile américaine dans une partie de l'est de Cuba, rapporte RHINEWS."
-    },
-    "body": {
-      "fr": "Ces restrictions devaient prendre fin mercredi 30 décembre à 14 heures. La FAA, dont RHINEWS cite le nouvel avis aux pilotes, justifie leur prolongation par les risques liés aux activités militaires en cours. La zone couvre notamment Santiago de Cuba et la baie de Guantánamo, où les États-Unis ont une base militaire, et les restrictions s'y appliquent à toutes les altitudes, sauf dérogations et urgences.\n\nL'avis de la FAA ne précise pas la nature des activités militaires et n'indique pas si de nouvelles frappes sont prévues. D'autres secteurs de l'espace aérien cubain connaissent une reprise partielle du trafic depuis mardi, selon RHINEWS.\n\nDans son podcast radio, le président cubain Miguel Díaz-Canel a refusé mercredi toute capitulation face aux États-Unis, rapporte Vant Bèf Info. Il a rejeté les motifs avancés par Washington pour les attaques contre La Havane et affirmé que les drones visibles sur les photos américaines ne représentaient aucune menace. Il a remercié le Mexique, la Russie, la Chine et le Brésil pour leur soutien, tout en critiquant l'Argentine et la Colombie, qui ont voté avec les États-Unis au Conseil de sécurité de l'ONU."
-    },
-    "sources": [
-      "RHINEWS (30 décembre)",
-      "Vant Bèf Info (30 décembre)",
-      "RHINEWS (29 décembre)",
-      "The Haitian Times (29 décembre)",
-      "Vant Bèf Info (29 décembre)",
-      "BBC",
-      "Les Echos",
-      "franceinfo (avec AFP)",
-      "France 24",
-      "Belga / L'Avenir"
-    ],
-    "sourceLinks": [
-      {
-        "name": "RHINEWS (30 décembre)",
-        "url": "https://www.rhinews.com/politique/les-etats-unis-prolongent-jusquau-1er-janvier-linterdiction-de-survol-de-lest-de-cuba-en-raison-des-activites-militaires/"
-      },
-      {
-        "name": "Vant Bèf Info (30 décembre)",
-        "url": "https://vantbefinfo.com/cuba-diaz-canel-refuse-de-capituler-face-aux-etats-unis-apres-les-attaques-contre-la-havane/"
-      },
-      {
-        "name": "RHINEWS (29 décembre)",
-        "url": "https://www.rhinews.com/politique/apres-les-frappes-americaines-contre-cuba-haiti-organise-le-retour-volontaire-de-ses-etudiants/"
-      },
-      {
-        "name": "RHINEWS (29 décembre)",
-        "url": "https://www.rhinews.com/actualites/cuba-les-democrates-americains-prevoient-un-vote-le-5-janvier-pour-empecher-trump-de-lancer-de-nouvelles-frappes-sans-lautorisation-du-congres/"
-      },
-      {
-        "name": "The Haitian Times (29 décembre)",
-        "url": "https://haitiantimes.com/2026/12/29/haiti-urges-nationals-caution-us-attacks-cuba/"
-      },
-      {
-        "name": "Vant Bèf Info (29 décembre)",
-        "url": "https://vantbefinfo.com/cuba-les-etats-unis-defendent-leurs-frappes-devant-lonu-moscou-et-pekin-condamnent/"
-      },
-      {
-        "name": "BBC (28 décembre)",
-        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
-      },
-      {
-        "name": "BBC, direct (28 décembre)",
-        "url": "https://www.bbc.com/news/live/c3y0xv8jlpgwt"
-      },
-      {
-        "name": "Les Echos (28 décembre)",
-        "url": "https://www.lesechos.fr/monde/ameriques/cuba-trump-affirme-que-les-etats-unis-ont-lance-une-frappe-de-precision-dans-le-port-de-la-havane-2269546"
-      },
-      {
-        "name": "franceinfo avec AFP (28 décembre)",
-        "url": "https://www.franceinfo.fr/monde/cuba/une-installation-militaire-et-un-chantier-naval-vises-par-des-chasseurs-f-35-ce-que-l-on-sait-des-frappes-americaines-menees-sur-cuba_8346770.html"
-      },
-      {
-        "name": "France 24, direct (28 décembre)",
-        "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
-      },
-      {
-        "name": "L'Avenir / Belga (28 décembre)",
-        "url": "https://www.lavenir.net/actu/monde/2026/12/28/lattaque-des-etats-unis-viole-le-droit-international-denonce-le-gouvernement-cubain-XOQENVJ4NVCBBJBWJ7F24Z2BRM/"
-      }
-    ],
-    "isFollowUp": true
   },
   {
     "id": "qh-mci-eau-contaminee-carburant-absence-bilan-controles-2026-12-31",
@@ -3050,43 +3410,6 @@ export const STORIES: Story[] = [
     ]
   },
 
-{
-    "id": "qh-codes-penaux-mjsp-lancement-7-janvier-comadh-contre-report-2026-12-23",
-    "tier": "quick-hit",
-    "topic": "justice",
-    "publishedAt": "2026-12-23",
-    "publishedTime": "2026-12-23T08:15:00-05:00",
-    "headline": {
-      "fr": "Nouveaux codes pénaux : le ministère de la Justice prévoit leur lancement le 7 janvier, tandis que le COMADH s'oppose à tout report"
-    },
-    "teaser": {
-      "fr": "Le MJSP a convié les parquets et le personnel judiciaire à une cérémonie à l'hôtel Karibe. Des associations de magistrats et le CSPJ réclament toujours un délai."
-    },
-    "brief": {
-      "fr": "Le ministère de la Justice et de la Sécurité publique (MJSP) a annoncé une cérémonie de lancement des nouveaux Codes pénal et de procédure pénale le jeudi 7 janvier 2027, à 9 h 30, à l'hôtel Karibe, rapporte Le Quotidien 509. L'invitation, signée par le ministre Patrick Pélissier, est adressée notamment aux commissaires du gouvernement, à leurs substituts, aux greffiers et aux huissiers."
-    },
-    "body": {
-      "fr": "Cette annonce intervient alors que plusieurs associations de magistrats demandent le report de l'entrée en vigueur des deux codes, prévue le 1er janvier 2027. Selon l'Association professionnelle des magistrats (APM), seuls quelque 200 magistrats sur un millier ont été formés à ces textes, et la majorité des greffiers, huissiers et officiers de police judiciaire n'ont pas reçu la formation requise. Certaines fonctions créées par la réforme, comme le juge des libertés et le juge de l'application des peines, ne sont pas encore opérationnelles, rappelle le quotidien. Le Conseil supérieur du pouvoir judiciaire (CSPJ) et le Bureau des droits humains en Haïti mettent en garde contre les risques de paralysie des tribunaux et d'insécurité juridique.\n\nLe Collectif des magistrats debout d'Haïti (COMADH) défend une position inverse. Dans une note publiée le 21 décembre, il soutient le maintien de l'échéance et estime que les difficultés d'application doivent donner lieu à des mesures d'accompagnement plutôt qu'à un nouveau report, rapporte Le Nouvelliste. Un nouveau décret sur l'organisation judiciaire, destiné à remplacer celui de 1995, doit entrer en vigueur en même temps que les nouveaux codes."
-    },
-    "sources": [
-      "Le Quotidien 509",
-      "Le Nouvelliste"
-    ],
-    "sourceLinks": [
-      {
-        "name": "Le Quotidien 509 (22 décembre)",
-        "url": "https://lequotidien509.com/haiti-politique-le-gouvernement-maintient-le-cap-sur-lentree-en-vigueur-des-nouveaux-codes-penal-et-de-procedure-penale/"
-      },
-      {
-        "name": "Le Nouvelliste, COMADH (22 décembre)",
-        "url": "https://lenouvelliste.com/article/275175/entree-en-vigueur-des-nouveaux-codes-le-comadh-soppose-a-tout-report"
-      },
-      {
-        "name": "Le Nouvelliste, décret sur l'organisation judiciaire (22 décembre)",
-        "url": "https://lenouvelliste.com/article/275191/reforme-penale-les-dix-changements-majeurs-du-nouveau-decret-sur-lorganisation-judiciaire"
-      }
-    ]
-  },
 
 {
     "id": "qh-union-europeenne-900-000-euros-aide-humanitaire-carrefour-2026-12-23",
@@ -5047,35 +5370,6 @@ export const STORIES: Story[] = [
     ]
   },
 
-  {
-    id: "ntk-plus-30000-deplaces-carrefour-port-au-prince-onu-2026-12-17",
-    tier: "need-to-know",
-    topic: "security",
-    publishedAt: "2026-12-17",
-    publishedTime: "2026-12-17T08:40:00-05:00",
-    headline: {
-      ht: "Plis pase 30000 moun kouri kite kay yo nan zòn Pòtoprens ak Kafou depi 30 novanm, dapre ONI",
-      fr: "Plus de 30000 personnes ont fui les violences à Port-au-Prince et Carrefour depuis le 30 novembre, selon l'ONU",
-    },
-    teaser: {
-      ht: "Chif la prèske double an kèk jou. 90% lekòl nan zòn Kafou fèmen.",
-      fr: "Le chiffre a presque doublé en quelques jours. 90% des écoles de la zone de Carrefour sont fermées.",
-    },
-    brief: {
-      ht: "Plis pase 30000 moun oblije kite kay yo nan zòn Pòtoprens, sitou Kafou, depi 30 novanm 2026, dapre yon bilan pasyèl ONI pibliye mèkredi 16 desanm, Le Nouvelliste ak NAGO News rapòte. Chif la te anviwon 17000 le 13 desanm.",
-      fr: "Plus de 30000 personnes ont été contraintes de fuir les violences armées dans la région de Port-au-Prince, notamment à Carrefour, depuis le 30 novembre 2026, selon un bilan partiel de l'ONU publié le mercredi 16 décembre, rapportent Le Nouvelliste et NAGO News. Le chiffre était d'environ 17000 le 13 décembre.",
-    },
-    body: {
-      ht: "Plis pase mwatye moun ki deplase yo nan sit akèy, lòt yo lakay fanmi. Yo te sitou nan Kafou, Site Solèy, Petyonvil, Pòtoprens ak Leyogàn, dapre Le Nouvelliste. Plis pase 1200 moun ki soti Kafou nan twa sant nan zòn metwopoliten an, e otorite yo ap fè evakyasyon pa lanmè ak de bato pou mennen moun Miragwàn, Leyogàn ak Ti Gwav, dapre OCHA NAGO News site.\n\nOCHA di vyolans lan ap kraze sèvis esansyèl yo. Lopital advantis Diquini sispann travay depi 11 desanm, e nan lopital Raoul Pierre-Louis se sèlman matènite ak ijans ki toujou ap mache. Anviwon 90% lekòl nan zòn Kafou te fèmen 14 desanm: plis pase 127000 timoun pa gen lekòl e plis pase 4200 pwofesè touche. PAM di manje ap manke, sa fè pri yo monte.\n\nDe sous wo plase di Le Nouvelliste mèkredi operasyon yo ap kontinye nan Kafou, wout Kafou rive Gressier louvri, men gen kèk pòch rezistans. Youn nan sous yo di PNH pa pèdi okenn ajan. ONI te deja konte omwen 297 mò ant 2 ak 10 desanm.",
-      fr: "Plus de la moitié des déplacés ont trouvé refuge dans des sites d'accueil, les autres sont hébergés par des familles. Ils se trouvaient principalement à Carrefour, Cité Soleil, Pétion-Ville, Port-au-Prince et Léogâne, selon Le Nouvelliste. Plus de 1200 déplacés de Carrefour sont accueillis dans trois centres de l'aire métropolitaine, et les autorités organisent des évacuations par la mer à bord de deux embarcations affrétées vers Miragoâne, Léogâne et Petit-Goâve, selon l'OCHA cité par NAGO News.\n\nL'OCHA avertit que la violence perturbe gravement les services essentiels. L'hôpital adventiste de Diquini a suspendu ses activités le 11 décembre, et à l'hôpital Raoul Pierre-Louis seuls la maternité et les urgences fonctionnent encore. Environ 90% des écoles de la zone de Carrefour étaient fermées au 14 décembre : plus de 127000 enfants n'ont plus classe et plus de 4200 enseignants sont touchés. Le PAM signale que la pénurie de vivres fait grimper les prix.\n\nDeux sources haut placées ont affirmé mercredi au Nouvelliste que les opérations se poursuivent à Carrefour, que la route de Carrefour à Gressier est ouverte et qu'il reste des poches de résistance. L'une d'elles a assuré que la PNH n'a subi aucune perte. L'ONU avait déjà recensé au moins 297 morts entre le 2 et le 10 décembre.",
-    },
-    sources: ["Le Nouvelliste", "NAGO News", "ONU", "OCHA"],
-    sourceLinks: [
-      { name: "Le Nouvelliste (16 décembre)", url: "https://lenouvelliste.com/article/274994/les-violences-a-port-au-prince-contraignent-plus-de-30-000-personnes-a-fuir" },
-      { name: "NAGO News (17 décembre)", url: "https://news.nago.tv/plus-de-30-000-deplaces-en-deux-semaines-a-port-au-prince-et-carrefour" },
-      { name: "Le Nouvelliste (16 décembre)", url: "https://lenouvelliste.com/article/275026/carrefour-les-operations-se-poursuivent-et-la-reponse-humanitaire-va-sameliorer-selon-les-autorites-haitiennes" },
-    ],
-  },
 
   {
     id: "ntk-cepel-huit-candidats-presidence-demission-fils-aime-2026-12-17",
